@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Thu 29 Oct to Fri 27 Nov
+## The last 30 days · Fri 30 Oct to Sat 28 Nov
 
 ### Stories with staying power
 
@@ -21,21 +21,21 @@ How often each topic came up per daily edition, this month against the month bef
 
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
-| Long context and memory | 1.4 | 4.4 | Down 67% |
 | Safety and security | 1.7 | 0.5 | Up 2.9x |
-| AI for science | 2.8 | 1.2 | Up 2.2x |
-| Benchmarks and evaluation | 7.3 | 14.6 | Down 50% |
-| Diffusion models | 1.2 | 2.1 | Down 42% |
-| Inference cost and speed | 3.1 | 4.6 | Steady |
-| Multimodal and vision | 13.3 | 18.9 | Steady |
-| Robotics | 3.1 | 2.2 | Steady |
+| Long context and memory | 1.5 | 4.4 | Down 65% |
+| AI for science | 2.8 | 1.1 | Up 2.4x |
+| Benchmarks and evaluation | 7.4 | 14.1 | Down 47% |
+| Diffusion models | 1.2 | 1.9 | Down 35% |
+| Inference cost and speed | 3.2 | 4.3 | Steady |
+| Multimodal and vision | 13.7 | 18.2 | Steady |
+| Robotics | 3.1 | 2.3 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
     x-axis ["Multimodal and vision", "Benchmarks and evaluation", "Inference cost and speed", "Robotics", "AI for science", "Safety and security", "Long context and memory", "Diffusion models"]
     y-axis "Mentions"
-    bar [13.3, 7.3, 3.1, 3.1, 2.8, 1.7, 1.4, 1.2]
+    bar [13.7, 7.4, 3.2, 3.1, 2.8, 1.7, 1.5, 1.2]
 ```
 
 [All 29 editions this month, and every one before](README.md)

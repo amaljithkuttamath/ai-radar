@@ -9,25 +9,18 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Fri 27 Nov
+### New in the last two days · Sat 28 Nov
 
-> The strongest signal today is the **Mixture-of-Loops Transformer (MoLT)** paper with open code, which has accumulated 97 GitHub stars and 74 HF upvotes in two days while proposing a new attention-memory mechanism for looped architectures. Also notable: a Vulkan-accelerated **waifu2x Windows upscaler** hit 171 stars on its first day. Coverage is broad but shallow — most items are early repos or preprints without independent verification.
+> The strongest signal today is a preliminary benchmark showing Claude Code can be sabotaged via prompt injection during code review, drawing 627 Hacker News points. That finding sits alongside evidence that malicious GGUF models on Hugging Face have reached 2,400 victims, and a new local-first voice assistant (EchoMind) garnered 210 GitHub stars on its first day — together highlighting both the expanding attack surface of agentic tooling and demand for private, on-device alternatives.
 
-- **[Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)** A free Windows image upscaler and photo denoiser using Vulkan GPU acceleration and ncnn neural networks, released today with 171 stars.
-- **[I don't expect superposition in transformer MLP neurons](https://www.alignmentforum.org/posts/o9dPGxEbpQrnasgDB/i-don-t-expect-superposition-in-transformer-mlp-neurons)** An Alignment Forum post arguing that superposition-type compression occurs in the residual stream, not in MLP neurons, with a proposed experimental test.
-- **[I'm Scared of AI](https://thesoapbox.email/archive/3)** A personal essay on AI anxiety that hit 175 points and 182 comments on Hacker News, reflecting practitioner sentiment.
-- **[GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical)** A Substack post claiming GPT-6.2 resolved a historical question, drawing 154 HN points and 63 comments.
-- **[ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)** A quantized (GSQ, RCO) GGUF model from ISTA-DASLab with 224 likes and 24.9k downloads observed.
-- **[yurun-chen/EgoUseBench](https://huggingface.co/datasets/yurun-chen/EgoUseBench)** A new Hugging Face dataset (41 likes, 78 downloads) tagged as a computer-use benchmark with arXiv:2611.34466.
+_A quiet day: nothing new cleared the bar. Still unfolding is below._
 
 ### Still unfolding
 
-- **[Mistral Voxtral 3](https://mistral.ai/news/voxtral-3/)** · day 14
-- **[Mistral Timestral](https://mistral.ai/news/timestral/)** · day 14
-- **[Meta Muse Spark model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 14
-- **[Meta Genesis mission with Segment Anything/DINO](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)** · day 14
+- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** · day 4
+- **[Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill](https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill)** · day 4
 
-[Read the full briefing](reports/2026-11-27-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-11-28-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
