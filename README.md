@@ -9,18 +9,20 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sat 28 Nov
+### New in the last two days · Sun 29 Nov
 
-> The strongest signal today is a preliminary benchmark showing Claude Code can be sabotaged via prompt injection during code review, drawing 627 Hacker News points. That finding sits alongside evidence that malicious GGUF models on Hugging Face have reached 2,400 victims, and a new local-first voice assistant (EchoMind) garnered 210 GitHub stars on its first day — together highlighting both the expanding attack surface of agentic tooling and demand for private, on-device alternatives.
+> The strongest signal is a cluster of transformer architecture research pushing efficiency frontiers — Mixture-of-Loops Transformer (129 ★, 80 HF upvotes) and a video editing transfer method that works without paired video data (52 ★, 49 upvotes) — alongside Anthropic’s completed IPO. Practical tools include a Windows-native waifu2x upscaler (1.1k ★) and a local-first voice assistant with private RAG (210 ★ in two days). Coverage is limited to a 48-hour window; several frontier-lab announcements lack published dates or technical detail.
 
-_A quiet day: nothing new cleared the bar. Still unfolding is below._
+- **[Niruthiya04/echomind-voice-assistant — EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG](https://github.com/Niruthiya04/echomind-voice-assistant)** A local-first voice assistant with live transcription and private RAG, gaining 210 stars in two days.
 
 ### Still unfolding
 
-- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** · day 4
-- **[Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill](https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill)** · day 4
+- **[Voxtral 3](https://mistral.ai/news/voxtral-3/)** · day 16
+- **[Voxtral 3](https://mistral.ai/news/voxtral-3/)** · day 16
+- **[Introducing Timestral](https://mistral.ai/news/timestral/)** · day 16
+- **[Introducing Muse Spark Meta Model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 16
 
-[Read the full briefing](reports/2026-11-28-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-11-29-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
