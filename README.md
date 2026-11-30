@@ -9,20 +9,20 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sun 29 Nov
+### New in the last two days · Mon 30 Nov
 
-> The strongest signal is a cluster of transformer architecture research pushing efficiency frontiers — Mixture-of-Loops Transformer (129 ★, 80 HF upvotes) and a video editing transfer method that works without paired video data (52 ★, 49 upvotes) — alongside Anthropic’s completed IPO. Practical tools include a Windows-native waifu2x upscaler (1.1k ★) and a local-first voice assistant with private RAG (210 ★ in two days). Coverage is limited to a 48-hour window; several frontier-lab announcements lack published dates or technical detail.
+> Three frontier labs shipped agentic announcements today: OpenAI detailed Netomi’s enterprise agent studio, NVIDIA posted a Nemotron 3.5 Super VL post-training guide for computer-use agents, and Google profiled its Antigravity coding agent. At the same time, two high-signal community projects hit the front page — an LLM initialized from Gemini 4 weights expressed as code, and a clean-room Rust kernel driver for Nvidia GPUs — signaling momentum in open model initialization and open GPU software stacks.
 
-- **[Niruthiya04/echomind-voice-assistant — EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG](https://github.com/Niruthiya04/echomind-voice-assistant)** A local-first voice assistant with live transcription and private RAG, gaining 210 stars in two days.
+_A quiet day: nothing new cleared the bar. Still unfolding is below._
 
 ### Still unfolding
 
-- **[Voxtral 3](https://mistral.ai/news/voxtral-3/)** · day 16
-- **[Voxtral 3](https://mistral.ai/news/voxtral-3/)** · day 16
-- **[Introducing Timestral](https://mistral.ai/news/timestral/)** · day 16
-- **[Introducing Muse Spark Meta Model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 16
+- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** · day 6
+- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** · day 5
+- **[Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575)** · day 5
+- **[Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)** · day 4
 
-[Read the full briefing](reports/2026-11-29-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-11-30-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
