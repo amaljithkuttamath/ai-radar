@@ -1,43 +1,43 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "mode": "deterministic",
   "grader_model": "",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
-  "digest_commit_time_utc": "2026-11-30T23:54:19Z",
-  "age_hours_at_eval": 0.0,
+  "digest_commit_time_utc": "2026-12-02T08:26:00Z",
+  "age_hours_at_eval": 0.01,
   "tier0": {
     "module_hash": "b9d5d0f52167",
     "metrics": {
-      "age_h": 0.0,
-      "links_total": 26,
-      "links_broken": 0,
-      "links_unverified": 0,
-      "main_items": 3,
-      "main_score_mean": null,
+      "age_h": 0.01,
+      "links_total": 30,
+      "links_broken": 1,
+      "links_unverified": 2,
+      "main_items": 16,
+      "main_score_mean": 2.17,
       "sections_present": 6,
-      "expected_sections": 3,
+      "expected_sections": 4,
       "tracked_items": 60,
-      "reobservation_rate": 1.0,
-      "traction_observations": 57,
+      "reobservation_rate": 0.983,
+      "traction_observations": 55,
       "degraded_synthesis": false,
-      "forecast_accuracy": 0.333,
+      "forecast_accuracy": 0.3,
       "claims_open": 0
     },
     "checks": [
       {
         "key": "structure",
         "ok": true,
-        "detail": "title and 6 section(s); 3/7 of the prompt's sections present"
+        "detail": "title and 6 section(s); 4/7 of the prompt's sections present"
       },
       {
         "key": "main_list_nonempty",
         "ok": true,
-        "detail": "3 main-list item(s)"
+        "detail": "16 main-list item(s)"
       },
       {
         "key": "links_resolve",
-        "ok": true,
-        "detail": "every link answered 2xx"
+        "ok": false,
+        "detail": "1 dead link(s) (404), first https://github.com/Red2076-arch/waifu2x-image-upscaler-windows"
       },
       {
         "key": "synthesis_present",
@@ -47,10 +47,12 @@
       {
         "key": "traction_observed",
         "ok": true,
-        "detail": "re-observed 100% of 60 tracked items"
+        "detail": "re-observed 98% of 60 tracked items"
       }
     ],
-    "failed": []
+    "failed": [
+      "links_resolve"
+    ]
   },
   "revs": {
     "prompt_rev": "6efe309",
@@ -65,10 +67,23 @@
     }
   },
   "trusted": {
-    "reobservation_rate": 1.0,
-    "forecast_accuracy": 0.333
+    "reobservation_rate": 0.983,
+    "forecast_accuracy": 0.3
   },
-  "broken_urls": [],
+  "broken_urls": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50717029",
+      "status": 405
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=50724017",
+      "status": 405
+    },
+    {
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "status": 404
+    }
+  ],
   "missed_stories": [],
   "degraded_reason": "--tier0-only: model call skipped by request"
 }

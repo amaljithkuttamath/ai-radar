@@ -8,6 +8,8 @@ Item format:
 
 ## Open — pipeline (ai-radar)
 
+- [ ] 2026-12-02 · Fix tier-0 `links_resolve` · `distill/digest.md` — 1 dead link(s) (404), first https://github.com/Red2076-arch/waifu2x-image-upscaler-windows — triggered by deterministic check links_resolve
+
 - [ ] 2026-10-14 · Fix tier-0 `links_resolve` · `distill/digest.md` — 8 dead link(s) (404, 404, 404), first https://github.com/ProAS/ProAS — triggered by deterministic check links_resolve
 
 - [ ] 2026-10-07 · Fix tier-0 `links_resolve` · `distill/digest.md` — 6 dead link(s) (404, 404, 404), first https://github.com/vetta-agents/vetta — triggered by deterministic check links_resolve
