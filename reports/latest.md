@@ -1,85 +1,87 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-11-29](2026-11-29-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-11-30](2026-11-30-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-11-30
+# AI Radar — 2026-12-02
 
-Three frontier labs shipped agentic announcements today: OpenAI detailed Netomi’s enterprise agent studio, NVIDIA posted a Nemotron 3.5 Super VL post-training guide for computer-use agents, and Google profiled its Antigravity coding agent. At the same time, two high-signal community projects hit the front page — an LLM initialized from Gemini 4 weights expressed as code, and a clean-room Rust kernel driver for Nvidia GPUs — signaling momentum in open model initialization and open GPU software stacks.
+The strongest signal today is the emergence of agent harnesses that strip away hard-coded presets: Microsoft’s Freehand argues that frontier models no longer need prompts, tool suites, or timeout rules baked in, while Berkeley’s FrontierCS 2 shows agents can now recover deleted key contributions from 28 of 48 CS papers. Meanwhile, NVIDIA and Google DeepMind released open infrastructure for physical AI sensing and scientific literature verification respectively, and InternLM’s Sage-Interaction demonstrates full-duplex communication with asynchronous task delegation.
 
 ## What changed
 
-**New to radar (5 shown of 59)**
-- [nvidia/PhysicalAI-Autonomous-Vehicles (HF Dataset)](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) · 4/5
-- [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) · 3/5
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) · 3/5
-- [mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui) · 3/5
-- [Lego-X/UXInteract (HF Dataset)](https://huggingface.co/datasets/Lego-X/UXInteract) · 3/5
+**New to radar (103 items)**
+- [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) · 4/5
+- [gaia-benchmark/GAIA (HF Dataset)](https://huggingface.co/datasets/gaia-benchmark/GAIA) · 4/5
+- [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) · 3/5
+- [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](https://arxiv.org/abs/2612.02431) · 3/5
+- [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://arxiv.org/abs/2612.02428) · 3/5
 
-**Climbing (7)**
-- [yurun-chen/EgoUseBench (HF Dataset)](https://huggingface.co/datasets/yurun-chen/EgoUseBench) · 4/5 (+1)
-- [datapointai/multilingual-tts-ad-human-preferences-270k (HF Dataset)](https://huggingface.co/datasets/datapointai/multilingual-tts-ad-human-preferences-270k) · 3/5 (+1)
-- [ccore/CCORE-Web-Designs (HF Dataset)](https://huggingface.co/datasets/ccore/CCORE-Web-Designs) · 3/5 (+1)
-- [axelered/papyrus](https://github.com/axelered/papyrus) · 3/5 (+1)
-- [OneBoxCream/DyLoMo-DiT](https://github.com/OneBoxCream/DyLoMo-DiT) · 3/5 (+1)
-- [facedev0/cs2-chat-toxicity-5m (HF Dataset)](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) · 2/5 (+1)
-- [liumindmind/Fable-Kawaii-3D-ThreeJS (HF Dataset)](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) · 2/5 (+1)
+**Climbing (2 items)**
+- [liumindmind/Fable-Kawaii-3D-ThreeJS (HF Dataset)](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) · 3/5 — traction rising for 4 days
+- [facedev0/cs2-chat-toxicity-5m (HF Dataset)](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) · 3/5 — traction rising for 4 days
 
 ## Main list
 
-### Agentic announcements from frontier labs
-[Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) · 1/5  
-OpenAI published a customer story describing Netomi’s Agentic Digital Experience Studio, which uses OpenAI models to reshape a brand’s digital surface per visitor. Matters if you build or evaluate enterprise agent platforms. (OpenAI Blog)
+### Agents
 
-[Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/) · 1/5  
-NVIDIA released a technical walkthrough for post-training Nemotron 3.5 Super VL on browser workflows using NeMo Gym and NeMo RL, with behavior-change measurement. Matters if you fine-tune vision-language models for GUI agents. (NVIDIA Technical Blog)
+**[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) · 4/5**  
+InternLM released an omni interaction model that combines full-duplex communication with agentic task delegation through asynchronous background execution, trained via a role-playing multi-agent system on real-world scenarios. Matters if you build real-time assistants that must handle long-running tasks while staying responsive. [GitHub](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/)
 
-[How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) · 1/5  
-Google profiled Varun Mohan and the Antigravity coding agent, describing how agentic workflows are changing internal development. Matters if you track coding-agent adoption at scale. (Google AI Blog)
+**[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) · 3/5**  
+Microsoft introduced a general-purpose agent harness that removes preset prompts, tool suites, timeout rules, and memory compaction decisions, letting frontier models decide how to approach each task. Matters if you develop agent frameworks and want to avoid hard-coded harness constraints that become a cage for capable models. [GitHub](https://github.com/microsoft/FreeHand) · [Project](https://microsoft.github.io/FreeHand/)
 
-### High-traction community projects
-[I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) · 3/5  
-A developer published an LLM whose initial weights were generated as source code by Gemini 4, with a live demo and 468 Hacker News points. Matters if you explore programmatic weight initialization or model-authoring workflows. (Hacker News discussion)
+**[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/) · 2/5**  
+Berkeley AI Research benchmarked frontier agents on 48 published CS papers with key contributions deleted; the best agent recovered 28 of them, with the top three within a point of each other. Matters if you evaluate coding agents on real software engineering tasks rather than synthetic benchmarks. [Paper](https://arxiv.org/abs/2610.29932) · [Leaderboard](https://frontier-cs.org/#leaderboard) · [Code](https://github.com/FrontierCS/FrontierCS-2)
 
-[Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) · 3/5  
-A clean-room Rust kernel driver for Nvidia GPUs reached 765 Hacker News points and 382 comments, with a GitHub repo under active development. Matters if you need open GPU kernel infrastructure or are evaluating Rust in kernel space. (Hacker News discussion)
+**[Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/) · 1/5**  
+NVIDIA published a reference architecture for scaling data processing pipelines that feed proprietary enterprise knowledge to agentic workloads. Matters if you design infrastructure for agents that need secure, governed access to distributed company data. (lab release)
 
-[mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui) · 3/5  
-A fork of the Oobabooga WebUI added Windows-focused improvements and gathered 502 GitHub stars in its first day. Matters if you maintain local LLM serving stacks and want a Windows-friendly UI. (GitHub)
+**[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/) · 1/5**  
+NVIDIA’s VP of Enterprise outlined infrastructure controls built specifically for agents, emphasizing that trust requires agent-native security primitives. Matters if you deploy agents in regulated environments and need hardware-rooted trust boundaries. (lab release)
 
-### Research & policy
-[Forgotten, or just hidden? Stress testing how AI models unlearn](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/) · 1/5  
-Microsoft Research showed that standard unlearning benchmarks can be fooled; strategic prompts recover “forgotten” data, revealing a gap between apparent and robust forgetting. Matters if you design data-removal pipelines or compliance tooling. (Microsoft Research)
+### Infrastructure & Hardware
 
-[Bringing climate risk into focus with GenFocal](https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/) · 1/5  
-Google Research introduced GenFocal, a generative downscaling model for climate-risk assessment, targeting financial and planning use cases. Matters if you apply generative models to geospatial or climate data. (Google Research)
+**[Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) · 2/5**  
+Google DeepMind launched Antigravity, a system that turns scientific papers into curated datasets and verified manuscripts with citation checking. Matters if you work with scientific literature pipelines or need automated fact-checking for research workflows. (lab release)
 
-[People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) · 1/5  
-OpenAI proposed a starting point for shared AI safety standards aimed at keeping human control as capabilities advance. Matters if you track governance frameworks or safety-standard interoperability. (OpenAI Blog)
+**[NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/) · 2/5**  
+NVIDIA open-sourced Aerial Sense, extracting object detection, tracking, and localization from 5G/6G signals without dedicated radar hardware, including software, developer tools, and datasets. Matters if you build physical AI systems that can leverage existing wireless infrastructure for sensing. (lab release)
 
-[Introducing Mistral Multimodal Embed](https://mistral.ai/news/mistral-multimodal-embed/) · 1/5  
-Mistral AI launched a multimodal embedding model supporting text and image inputs for retrieval and clustering. Matters if you need open-weight multimodal embeddings for RAG or search. (Mistral AI News)
+### Cost & Efficiency
 
-## Watch-list / Still developing
+**[Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) · 2/5**  
+Requesty analyzed the cost difference between Claude’s 5-minute and GPT’s 30-minute prompt caches, showing how pause duration materially affects API spend for intermittent workloads. Matters if you optimize LLM API costs for applications with bursty or conversational traffic patterns. [HN discussion](https://news.ycombinator.com/item?id=50717029) (383 points)
 
-**Rising traction (observed 2 days, climbing)**
-- [facedev0/cs2-chat-toxicity-5m (HF Dataset)](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) · 2/5 — 79 likes, 73 downloads; multilingual CS2 chat toxicity labels.
-- [liumindmind/Fable-Kawaii-3D-ThreeJS (HF Dataset)](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) · 2/5 — 77 likes, 1.7k downloads; 3D kawaii assets with Three.js renders.
+### Research & Models
 
-**Carryover papers & projects (multi-day streaks)**
-- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) · 3/5 — 5 runs, +2.9 traction; MoLA attention passes KV as memory across loops. [GitHub](https://github.com/hustvl/MoLT)
-- [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575) · 3/5 — 5 runs, +1.8 traction; medical MLLM scaling study with preview repo. [GitHub](https://github.com/Sage-Med/Sage-Med-Preview)
-- [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) · 3/5 — 3 runs, 1.6k stars; Vulkan/ncnn upscaler for Windows.
-- [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) · 2/5 — 4 days, 171k downloads; mixed-precision quantized mini model.
-- [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) · 2/5 — 6 days, 659k downloads; 2-bit ternary 27B GGUF.
-- Anthropic IPO filings (2 posts) — closing and pricing announcements.
-- Mistral Voxtral 3, Meta Muse Spark API, Meta Genesis Mission posts — lab announcements from prior weeks.
+**[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) · 3/5**  
+HUST-VL introduced MoLT with Mixture-of-Loops Attention (MoLA) that uses KV as memory for seamless loop transitions, improving the expressivity-efficiency frontier of looped Transformers. Matters if you research efficient long-context architectures or need reusable layer designs for recurrent depth. [GitHub](https://github.com/hustvl/MoLT) (carryover, traction Δ +2.98, 6-day streak)
+
+**[Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) · 2/5**  
+Simon Willison demonstrated that code-driven illustrations (SVG, Canvas, procedural generation) outperform raster image model outputs for technical communication, editing, and version control. Matters if you generate diagrams, charts, or visual explanations programmatically and need editable, resolution-independent assets. [HN discussion](https://news.ycombinator.com/item?id=50724017) (161 points)
+
+**[poseljacob/Inkling-2-Mini-tweet-v5 (HF Model)](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5) · 2/5**  
+Jacob Posey released a LoRA fine-tune of Inkling-2-Mini for Twitter AI detection using DeBERTa-v3, observed at 214 HF likes. Matters if you need lightweight social media content classification for platform moderation or analytics.
+
+**[ScienceGradient/shoal — Shoal on your computer](https://github.com/ScienceGradient/shoal) · 2/5**  
+ScienceGradient launched Shoal, a local sign-in layer that lets any coding agent work on their platform with one authentication. Matters if you manage multiple coding agents and want unified, portable credentials across tools. (55 ★ observed)
+
+## Still developing
+
+- [facedev0/cs2-chat-toxicity-5m (HF Dataset)](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) · 3/5 — 124 likes, 199 downloads, climbing 4 days
+- [liumindmind/Fable-Kawaii-3D-ThreeJS (HF Dataset)](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) · 3/5 — 132 likes, 2.6k downloads, climbing 4 days
+- [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575) · 3/5 — 91 HF upvotes, 39 ★, traction Δ +1.92 (7-day streak)
+- [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) · 3/5 — 1.65k ★, Vulkan/ncnn upscaler for Windows
+- [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (HF Model)](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) · 2/5 — 552 likes, 202k downloads, mixed-precision GGUF
+
+**Story arcs (rising traction ≥3 consecutive runs)**  
+3AGameFactory-Motion (8 runs, +92%), Mixture-of-Loops Transformer (6 runs, +74%), Jeveration (13 runs, +65%), WeMM-Ecom (8 runs, +60%), Improving Video Editing Without Videos (6 runs, +58%), PartAgent (7 runs, +56%), Embo-Harness (8 runs, +53%), Embodied AI Mirror Test (7 runs, +46%), Motion Mamba 2.0 (8 runs, +45%), ThinkMorph-SSL (7 runs, +44%).
 
 ## Action items
 
-1. **Read** the [NVIDIA Nemotron post-training guide](https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/) if you build computer-use agents; it includes NeMo Gym/RL configs and behavior-diff measurement.
-2. **Try** the [weights-as-code demo](https://weights-as-code.pages.dev/) to see Gemini 4-generated weight initialization in action; useful for programmatic model-authoring experiments.
-3. **Track** [Nvdriver](https://github.com/QuixiAI/nvdriver) — a clean-room Rust Nvidia kernel driver gaining rapid community review; relevant for open GPU stack work.
+- **Read** the [FrontierCS 2 paper](https://arxiv.org/abs/2610.29932) and [leaderboard](https://frontier-cs.org/#leaderboard) — the first agent coding benchmark where frontier models recover real deleted contributions from published CS papers.
+- **Try** [Freehand](https://github.com/microsoft/FreeHand) — a harness that removes preset prompts, tool suites, and memory rules, letting the model decide its own approach; useful for testing whether your agent workflows over-constrain capable models.
+- **Track** [Mixture-of-Loops Transformer](https://github.com/hustvl/MoLT) — its KV-as-memory loop mechanism shows strong traction (6-day streak, +2.98 traction Δ) and may influence efficient long-context architecture choices.
 
 ---
 
-Collection was incomplete: lab_blogs.
+Collection was incomplete: arxiv, lab_blogs.

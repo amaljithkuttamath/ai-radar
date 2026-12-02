@@ -9,20 +9,25 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Mon 30 Nov
+### New in the last two days · Wed 2 Dec
 
-> Three frontier labs shipped agentic announcements today: OpenAI detailed Netomi’s enterprise agent studio, NVIDIA posted a Nemotron 3.5 Super VL post-training guide for computer-use agents, and Google profiled its Antigravity coding agent. At the same time, two high-signal community projects hit the front page — an LLM initialized from Gemini 4 weights expressed as code, and a clean-room Rust kernel driver for Nvidia GPUs — signaling momentum in open model initialization and open GPU software stacks.
+> The strongest signal today is the emergence of agent harnesses that strip away hard-coded presets: Microsoft’s Freehand argues that frontier models no longer need prompts, tool suites, or timeout rules baked in, while Berkeley’s FrontierCS 2 shows agents can now recover deleted key contributions from 28 of 48 CS papers. Meanwhile, NVIDIA and Google DeepMind released open infrastructure for physical AI sensing and scientific literature verification respectively, and InternLM’s Sage-Interaction demonstrates full-duplex communication with asynchronous task delegation.
 
-_A quiet day: nothing new cleared the bar. Still unfolding is below._
+- **[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084)** InternLM released an omni interaction model that combines full-duplex communication with agentic task delegation through asynchronous background execution, trained via a role-play…
+- **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)** Microsoft introduced a general-purpose agent harness that removes preset prompts, tool suites, timeout rules, and memory compaction decisions, letting frontier models decide how t…
+- **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/)** Berkeley AI Research benchmarked frontier agents on 48 published CS papers with key contributions deleted; the best agent recovered 28 of them, with the top three within a point o…
+- **[Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/)** NVIDIA published a reference architecture for scaling data processing pipelines that feed proprietary enterprise knowledge to agentic workloads.
+- **[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/)** NVIDIA’s VP of Enterprise outlined infrastructure controls built specifically for agents, emphasizing that trust requires agent-native security primitives.
+- **[Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)** Google DeepMind launched Antigravity, a system that turns scientific papers into curated datasets and verified manuscripts with citation checking.
 
 ### Still unfolding
 
-- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** · day 6
-- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** · day 5
-- **[Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575)** · day 5
-- **[Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)** · day 4
+- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** · day 7
+- **[Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575)** · day 7
+- **[Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)** · day 6
+- **[ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (HF Model)](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)** · day 6
 
-[Read the full briefing](reports/2026-11-30-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-02-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
