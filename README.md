@@ -9,25 +9,18 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Wed 2 Dec
+### New in the last two days · Thu 3 Dec
 
-> The strongest signal today is the emergence of agent harnesses that strip away hard-coded presets: Microsoft’s Freehand argues that frontier models no longer need prompts, tool suites, or timeout rules baked in, while Berkeley’s FrontierCS 2 shows agents can now recover deleted key contributions from 28 of 48 CS papers. Meanwhile, NVIDIA and Google DeepMind released open infrastructure for physical AI sensing and scientific literature verification respectively, and InternLM’s Sage-Interaction demonstrates full-duplex communication with asynchronous task delegation.
+> The strongest signal today is a cluster of new benchmarks and methods for physical and multimodal intelligence: EmbodiVerse introduces a 1,000-task, 143-embodiment benchmark for open-world robotics; DiffusionPOND demonstrates online RL for few-step diffusion without teacher models; and Beers unlocks pixel-space generation inside a pretrained VLM. Frontier labs also shipped updates: OpenAI highlighted Momentic’s agentic testing workflow, Mistral released a watermark+detection system under speculative decoding, and NVIDIA documented Nemotron post-training for scientific domains.
 
-- **[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084)** InternLM released an omni interaction model that combines full-duplex communication with agentic task delegation through asynchronous background execution, trained via a role-play…
-- **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)** Microsoft introduced a general-purpose agent harness that removes preset prompts, tool suites, timeout rules, and memory compaction decisions, letting frontier models decide how t…
-- **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/)** Berkeley AI Research benchmarked frontier agents on 48 published CS papers with key contributions deleted; the best agent recovered 28 of them, with the top three within a point o…
-- **[Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/)** NVIDIA published a reference architecture for scaling data processing pipelines that feed proprietary enterprise knowledge to agentic workloads.
-- **[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/)** NVIDIA’s VP of Enterprise outlined infrastructure controls built specifically for agents, emphasizing that trust requires agent-native security primitives.
-- **[Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)** Google DeepMind launched Antigravity, a system that turns scientific papers into curated datasets and verified manuscripts with citation checking.
+- **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362)** MirroS-Lab released a 1,000-task benchmark spanning 143 embodiments built through a real-to-sim pipeline, including disruption scenarios for adaptation testing.
+- **[Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](https://arxiv.org/abs/2612.04330)** StageCraft introduces a training-free agentic framework that reconstructs articulated 3D scenes from RGB-D and rehearses motions in a resettable sandbox before robot execution.
+- **[StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL](https://arxiv.org/abs/2612.04220)** A static weight-editing method extracts length-coupled Fisher directions from easy-stratified rollouts to suppress overthinking in long-CoT models, with zero inference overhead.
+- **[Variable-size Discovery and Representation of Atomic Propositions](https://arxiv.org/abs/2612.04123)** Atomic Proposition Embeddings (APE) use a slot mechanism over an encoder to dynamically encode sentences as variable-size bags of proposition vectors, trained on a decomposed Wiki…
+- **[LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc)** Official benchmark dataset for audio classification with eval YAML, CC-BY-4.0, ~1K–10K samples in Parquet.
+- **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/)** Berkeley AI Research deleted key contributions from 48 published CS repos and tasked frontier agents to restore them; best agent succeeded on 28.
 
-### Still unfolding
-
-- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** · day 7
-- **[Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575)** · day 7
-- **[Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)** · day 6
-- **[ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (HF Model)](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF)** · day 6
-
-[Read the full briefing](reports/2026-12-02-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-03-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

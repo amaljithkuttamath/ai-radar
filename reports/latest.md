@@ -1,87 +1,116 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-11-30](2026-11-30-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-02](2026-12-02-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-02
+# AI Radar — 2026-12-03
 
-The strongest signal today is the emergence of agent harnesses that strip away hard-coded presets: Microsoft’s Freehand argues that frontier models no longer need prompts, tool suites, or timeout rules baked in, while Berkeley’s FrontierCS 2 shows agents can now recover deleted key contributions from 28 of 48 CS papers. Meanwhile, NVIDIA and Google DeepMind released open infrastructure for physical AI sensing and scientific literature verification respectively, and InternLM’s Sage-Interaction demonstrates full-duplex communication with asynchronous task delegation.
+The strongest signal today is a cluster of new benchmarks and methods for physical and multimodal intelligence: EmbodiVerse introduces a 1,000-task, 143-embodiment benchmark for open-world robotics; DiffusionPOND demonstrates online RL for few-step diffusion without teacher models; and Beers unlocks pixel-space generation inside a pretrained VLM. Frontier labs also shipped updates: OpenAI highlighted Momentic’s agentic testing workflow, Mistral released a watermark+detection system under speculative decoding, and NVIDIA documented Nemotron post-training for scientific domains.
 
 ## What changed
 
-**New to radar (103 items)**
-- [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) · 4/5
-- [gaia-benchmark/GAIA (HF Dataset)](https://huggingface.co/datasets/gaia-benchmark/GAIA) · 4/5
-- [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) · 3/5
-- [EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback](https://arxiv.org/abs/2612.02431) · 3/5
-- [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://arxiv.org/abs/2612.02428) · 3/5
+**New to radar** (534 items):  
+- [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) — large-scale benchmark across 143 embodiments with real-to-sim pipeline  
+- [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) — teacher-free online RL for few-step generators via distribution matching  
+- [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://arxiv.org/abs/2612.03216) — end-to-end UMM preserving native VLM encoder/backbone for generation and editing  
+- [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) — OpenAI case study on agentic testing with GPT-6.2 Sol/Luna  
+- [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector](https://mistral.ai/news/keyrings-textorca-watermark/) — Mistral’s speculative-decoding watermark release  
 
-**Climbing (2 items)**
-- [liumindmind/Fable-Kawaii-3D-ThreeJS (HF Dataset)](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) · 3/5 — traction rising for 4 days
-- [facedev0/cs2-chat-toxicity-5m (HF Dataset)](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) · 3/5 — traction rising for 4 days
+**Climbing** (3 items):  
+- [LumineResearch/Lumine2-data (HF Dataset)](https://huggingface.co/datasets/LumineResearch/Lumine2-data) — traction rising (mag +1.2)  
+- [poseljacob/tweet-human-vs-ai-v5 (HF Dataset)](https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5) — traction rising (mag +0.37)  
+- [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://arxiv.org/abs/2612.02428) — traction rising (mag +2.8)  
+
+**Cooled** (14 items):  
+- [nvidia/PhysicalAI-Human-1M-100K (HF Dataset)](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K) — traction falling (mag –0.72)  
+- [SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures](https://arxiv.org/abs/2612.02438) — traction falling (mag –1.61)  
+- [nvidia/USDCraft-10K (HF Dataset)](https://huggingface.co/datasets/nvidia/USDCraft-10K) — score –1, traction falling  
+- [nvidia/PhysicalAI-Autonomous-Vehicles (HF Dataset)](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) — score –1, traction falling  
+- [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) — score –1, traction falling (mag –3.3)  
 
 ## Main list
 
-### Agents
+### Benchmark
+**[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) · 4/5**  
+MirroS-Lab released a 1,000-task benchmark spanning 143 embodiments built through a real-to-sim pipeline, including disruption scenarios for adaptation testing. Matters if you evaluate robot policies beyond narrow platforms. [GitHub](https://github.com/MirroS-Lab/EmbodiVerse) · [Project](https://embodiverse.github.io)
 
-**[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) · 4/5**  
-InternLM released an omni interaction model that combines full-duplex communication with agentic task delegation through asynchronous background execution, trained via a role-playing multi-agent system on real-world scenarios. Matters if you build real-time assistants that must handle long-running tasks while staying responsive. [GitHub](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/)
+**[Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](https://arxiv.org/abs/2612.04330) · 2/5**  
+StageCraft introduces a training-free agentic framework that reconstructs articulated 3D scenes from RGB-D and rehearses motions in a resettable sandbox before robot execution. Matters if you build manipulation systems that need verifiable geometric reasoning.
 
-**[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) · 3/5**  
-Microsoft introduced a general-purpose agent harness that removes preset prompts, tool suites, timeout rules, and memory compaction decisions, letting frontier models decide how to approach each task. Matters if you develop agent frameworks and want to avoid hard-coded harness constraints that become a cage for capable models. [GitHub](https://github.com/microsoft/FreeHand) · [Project](https://microsoft.github.io/FreeHand/)
+**[StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL](https://arxiv.org/abs/2612.04220) · 2/5**  
+A static weight-editing method extracts length-coupled Fisher directions from easy-stratified rollouts to suppress overthinking in long-CoT models, with zero inference overhead. Matters if you serve reasoning models and need latency control without RL.
+
+**[Variable-size Discovery and Representation of Atomic Propositions](https://arxiv.org/abs/2612.04123) · 2/5**  
+Atomic Proposition Embeddings (APE) use a slot mechanism over an encoder to dynamically encode sentences as variable-size bags of proposition vectors, trained on a decomposed WikiSplit. Matters if you work on semantic representation or retrieval beyond fixed-size embeddings.
+
+**[LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc) · 2/5**  
+Official benchmark dataset for audio classification with eval YAML, CC-BY-4.0, ~1K–10K samples in Parquet. Matters if you need a standardized audio classification eval.
 
 **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/) · 2/5**  
-Berkeley AI Research benchmarked frontier agents on 48 published CS papers with key contributions deleted; the best agent recovered 28 of them, with the top three within a point of each other. Matters if you evaluate coding agents on real software engineering tasks rather than synthetic benchmarks. [Paper](https://arxiv.org/abs/2610.29932) · [Leaderboard](https://frontier-cs.org/#leaderboard) · [Code](https://github.com/FrontierCS/FrontierCS-2)
+Berkeley AI Research deleted key contributions from 48 published CS repos and tasked frontier agents to restore them; best agent succeeded on 28. Matters if you track agentic code generation capability. [Paper](https://arxiv.org/abs/2610.29932) · [Leaderboard](https://frontier-cs.org/#leaderboard) · [Code](https://github.com/FrontierCS/FrontierCS-2)
 
-**[Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture](https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/) · 1/5**  
-NVIDIA published a reference architecture for scaling data processing pipelines that feed proprietary enterprise knowledge to agentic workloads. Matters if you design infrastructure for agents that need secure, governed access to distributed company data. (lab release)
+### Agents
+**[Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) · 1/5**  
+OpenAI case study: Momentic uses GPT-6.2 Sol and Luna to run agentic test workflows, bug bashes, and failure diagnosis. Matters if you explore agentic QA in production.
 
-**[NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/) · 1/5**  
-NVIDIA’s VP of Enterprise outlined infrastructure controls built specifically for agents, emphasizing that trust requires agent-native security primitives. Matters if you deploy agents in regulated environments and need hardware-rooted trust boundaries. (lab release)
+**[Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain](https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/) · 1/5**  
+NVIDIA documents post-training Nemotron for scientific agentic workflows where researchers delegate complex hypotheses to autonomous agents. Matters if you adapt foundation models for domain-specific agent loops.
 
-### Infrastructure & Hardware
+**[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) · 3/5**  
+InternLM’s Sage-Interaction combines full-duplex communication with asynchronous background task delegation via a role-playing multi-agent training framework. Matters if you build real-time assistants that offload long-horizon tasks. [GitHub](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/)
 
-**[Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) · 2/5**  
-Google DeepMind launched Antigravity, a system that turns scientific papers into curated datasets and verified manuscripts with citation checking. Matters if you work with scientific literature pipelines or need automated fact-checking for research workflows. (lab release)
+**[Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System](https://arxiv.org/abs/2612.04234) · 2/5**  
+Study of 95 defects across 57 agent commits in a deployed system; many involve inconsistent sources of truth and incomplete change propagation, most missed by automated tests. Matters if you rely on coding agents and need better defect detection.
 
-**[NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/) · 2/5**  
-NVIDIA open-sourced Aerial Sense, extracting object detection, tracking, and localization from 5G/6G signals without dedicated radar hardware, including software, developer tools, and datasets. Matters if you build physical AI systems that can leverage existing wireless infrastructure for sensing. (lab release)
+### Beers
+**[Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://arxiv.org/abs/2612.03216) · 4/5**  
+Ernie Research’s Beers preserves a pretrained VLM’s native encoder and language backbone for unified understanding, generation, and editing without separate diffusion backbones or VAEs. Matters if you want native VLM generation without auxiliary decoders. [GitHub](https://github.com/ernie-research/Beers) · [Project](https://ernie-research.github.io/Beers/)
 
-### Cost & Efficiency
+**[WAMderer: Spatially Grounded World-Action Model for Coherent Traversals](https://arxiv.org/abs/2612.04359) · 3/5**  
+KAIST CVLab introduces image-aligned camera-ray tokens and shared spatiotemporal positional encoding to jointly generate camera trajectories and video, with an auxiliary depth branch. Matters if you need coherent 3D-consistent video generation from sparse views. [GitHub](https://github.com/cvlab-kaist/WAMderer) · [Project](https://cvlab-kaist.github.io/WAMderer/)
 
-**[Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) · 2/5**  
-Requesty analyzed the cost difference between Claude’s 5-minute and GPT’s 30-minute prompt caches, showing how pause duration materially affects API spend for intermittent workloads. Matters if you optimize LLM API costs for applications with bursty or conversational traffic patterns. [HN discussion](https://news.ycombinator.com/item?id=50717029) (383 points)
+### Other
+**[DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) · 4/5**  
+Tencent TEXCH proposes online RL for few-step generators using only distribution matching over policy rollouts with black-box rewards, eliminating teacher models and proxy objectives. Matters if you fine-tune diffusion for downstream rewards efficiently. [GitHub](https://github.com/Tencent-TEXCH/DiffusionPOND) · [Project](https://zhenglin-cheng.com/diffusion_pond)
 
-### Research & Models
+**[Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector](https://mistral.ai/news/keyrings-textorca-watermark/) · 1/5**  
+Mistral releases a watermark+detection system served under speculative decoding, preserving output diversity. Matters if you deploy LLMs and need provenance without quality loss.
 
-**[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) · 3/5**  
-HUST-VL introduced MoLT with Mixture-of-Loops Attention (MoLA) that uses KV as memory for seamless loop transitions, improving the expressivity-efficiency frontier of looped Transformers. Matters if you research efficient long-context architectures or need reusable layer designs for recurrent depth. [GitHub](https://github.com/hustvl/MoLT) (carryover, traction Δ +2.98, 6-day streak)
+**[Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding](https://arxiv.org/abs/2612.04349) · 3/5**  
+Quartet4D constructs question-aligned relative trajectories for MLLMs, showing world-coordinate trajectories give limited gains while perspective-aligned motion substantially improves 4D QA. Matters if you build video-language models for spatial reasoning. [GitHub](https://github.com/cvlab-kaist/Quartet4D) · [Project](https://cvlab-kaist.github.io/Quartet4D/)
 
-**[Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) · 2/5**  
-Simon Willison demonstrated that code-driven illustrations (SVG, Canvas, procedural generation) outperform raster image model outputs for technical communication, editing, and version control. Matters if you generate diagrams, charts, or visual explanations programmatically and need editable, resolution-independent assets. [HN discussion](https://news.ycombinator.com/item?id=50724017) (161 points)
+**[JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177) · 3/5**  
+JeVLM interleaves a frozen VLM’s fast “Pilot” decisions with slower “Reasoner” passes to create a System 1.5 reasoner without extra training. Matters if you need efficient VLM reasoning with adaptive compute. [GitHub](https://github.com/SuhZhang/JeVLM) · [Project](https://suhzhang.github.io/JeVLM/)
 
-**[poseljacob/Inkling-2-Mini-tweet-v5 (HF Model)](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5) · 2/5**  
-Jacob Posey released a LoRA fine-tune of Inkling-2-Mini for Twitter AI detection using DeBERTa-v3, observed at 214 HF likes. Matters if you need lightweight social media content classification for platform moderation or analytics.
-
-**[ScienceGradient/shoal — Shoal on your computer](https://github.com/ScienceGradient/shoal) · 2/5**  
-ScienceGradient launched Shoal, a local sign-in layer that lets any coding agent work on their platform with one authentication. Matters if you manage multiple coding agents and want unified, portable credentials across tools. (55 ★ observed)
+**[Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907) · 2/5**  
+Unifies vertical depth loops (shared layers per token) and horizontal cross-token loops (state passing) into a single recurrent architecture to compound efficiency gains at fixed parameter count. Matters if you explore parameter-efficient scaling beyond standard depth/width.
 
 ## Still developing
 
-- [facedev0/cs2-chat-toxicity-5m (HF Dataset)](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) · 3/5 — 124 likes, 199 downloads, climbing 4 days
-- [liumindmind/Fable-Kawaii-3D-ThreeJS (HF Dataset)](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) · 3/5 — 132 likes, 2.6k downloads, climbing 4 days
-- [Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575) · 3/5 — 91 HF upvotes, 39 ★, traction Δ +1.92 (7-day streak)
-- [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) · 3/5 — 1.65k ★, Vulkan/ncnn upscaler for Windows
-- [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF (HF Model)](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) · 2/5 — 552 likes, 202k downloads, mixed-precision GGUF
+- [Sage-Interaction](https://arxiv.org/abs/2612.02084) — carryover (2 runs, traction Δ +2.5), 106 GH stars, 57 HF upvotes  
+- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) — carryover (2 runs), DeepMind release  
+- [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/) — carryover (2 runs)  
+- [LumineResearch/Lumine2-data (HF Dataset)](https://huggingface.co/datasets/LumineResearch/Lumine2-data) — carryover (2 runs, momentum +1.2), 77 likes, 7,829 downloads  
+- [ScienceGradient/shoal](https://github.com/ScienceGradient/shoal) — carryover (2 runs), 64 GH stars  
+- [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/) — carryover (2 runs), NVIDIA release  
+- [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) — carryover (2 runs), DeepMind release  
+- [Amazon Ergo 1.1T-A55B: new US Open Weights Leader](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/) — carryover (2 runs)  
 
-**Story arcs (rising traction ≥3 consecutive runs)**  
-3AGameFactory-Motion (8 runs, +92%), Mixture-of-Loops Transformer (6 runs, +74%), Jeveration (13 runs, +65%), WeMM-Ecom (8 runs, +60%), Improving Video Editing Without Videos (6 runs, +58%), PartAgent (7 runs, +56%), Embo-Harness (8 runs, +53%), Embodied AI Mirror Test (7 runs, +46%), Motion Mamba 2.0 (8 runs, +45%), ThinkMorph-SSL (7 runs, +44%).
+## Watch-list
+
+- [NandhaKishorM/sthiti](https://github.com/NandhaKishorM/sthiti) — new, 108 GH stars, continuous learning method with change verification  
+- [LumineResearch/Lumine2 (HF Model)](https://huggingface.co/LumineResearch/Lumine2) — new, 231 likes, 1,208 downloads, game-agent multimodal model  
+- [alesha-pro/Looped-Qwen3.8-Flash-Next (HF Model)](https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next) — new, 199 likes, recurrent-depth Looped Transformer  
+- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) — HN 283 pts, interactive threat-model visualization  
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — HN 874 pts, crypto+AI mailing list discussion  
 
 ## Action items
 
-- **Read** the [FrontierCS 2 paper](https://arxiv.org/abs/2610.29932) and [leaderboard](https://frontier-cs.org/#leaderboard) — the first agent coding benchmark where frontier models recover real deleted contributions from published CS papers.
-- **Try** [Freehand](https://github.com/microsoft/FreeHand) — a harness that removes preset prompts, tool suites, and memory rules, letting the model decide its own approach; useful for testing whether your agent workflows over-constrain capable models.
-- **Track** [Mixture-of-Loops Transformer](https://github.com/hustvl/MoLT) — its KV-as-memory loop mechanism shows strong traction (6-day streak, +2.98 traction Δ) and may influence efficient long-context architecture choices.
+**Read:** [EmbodiVerse paper](https://arxiv.org/abs/2612.04362) — the first large-scale open-world embodiment benchmark; useful for designing robot evaluation that goes beyond tabletop tasks.
+
+**Try:** [DiffusionPOND GitHub](https://github.com/Tencent-TEXCH/DiffusionPOND) — teacher-free online RL for few-step diffusion; test on your own reward functions if you distill or fine-tune diffusion models.
+
+**Track:** [Beers GitHub](https://github.com/ernie-research/Beers) — native VLM pixel-space generation without auxiliary decoders; watch for release of training code and model weights to unify understanding/generation in one backbone.
 
 ---
 
-Collection was incomplete: arxiv, lab_blogs.
+Collection was incomplete: lab_blogs.
