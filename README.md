@@ -9,18 +9,18 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Thu 3 Dec
+### New in the last two days · Fri 4 Dec
 
-> The strongest signal today is a cluster of new benchmarks and methods for physical and multimodal intelligence: EmbodiVerse introduces a 1,000-task, 143-embodiment benchmark for open-world robotics; DiffusionPOND demonstrates online RL for few-step diffusion without teacher models; and Beers unlocks pixel-space generation inside a pretrained VLM. Frontier labs also shipped updates: OpenAI highlighted Momentic’s agentic testing workflow, Mistral released a watermark+detection system under speculative decoding, and NVIDIA documented Nemotron post-training for scientific domains.
+> A wave of new agentic benchmarks and long-horizon world-model evaluations dominates the last 48 hours: six papers introduce testbeds that measure tool use, protein folding, navigation over hours, and city-scale simulation. In parallel, video diffusion distillation advances with AnyFlow 2.0, and an embodied-agent post-training harness (EviPilot) demonstrates evidence-grounded control. Two carryovers — EmbodiVerse and DiffusionPOND — are climbing sharply on traction.
 
-- **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362)** MirroS-Lab released a 1,000-task benchmark spanning 143 embodiments built through a real-to-sim pipeline, including disruption scenarios for adaptation testing.
-- **[Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](https://arxiv.org/abs/2612.04330)** StageCraft introduces a training-free agentic framework that reconstructs articulated 3D scenes from RGB-D and rehearses motions in a resettable sandbox before robot execution.
-- **[StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL](https://arxiv.org/abs/2612.04220)** A static weight-editing method extracts length-coupled Fisher directions from easy-stratified rollouts to suppress overthinking in long-CoT models, with zero inference overhead.
-- **[Variable-size Discovery and Representation of Atomic Propositions](https://arxiv.org/abs/2612.04123)** Atomic Proposition Embeddings (APE) use a slot mechanism over an encoder to dynamically encode sentences as variable-size bags of proposition vectors, trained on a decomposed Wiki…
-- **[LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc)** Official benchmark dataset for audio classification with eval YAML, CC-BY-4.0, ~1K–10K samples in Parquet.
-- **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/)** Berkeley AI Research deleted key contributions from 48 published CS repos and tasked frontier agents to restore them; best agent succeeded on 28.
+- **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)** Researchers introduce a paradigm where agents dynamically compose perception tools, inspect intermediate results, and adapt strategies for 3D structure-from-motion tasks instead o…
+- **[Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?](https://arxiv.org/abs/2612.05675)** A new benchmark asks coding agents to predict all-atom protein structures under fixed time budgets across standardized targets, measuring reliability of general-purpose agents on…
+- **[WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396)** 840 first-person navigation sessions across 120 environments, durations 1–60 minutes, with metrics for pose drift and revisit verification.
+- **[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)** An agentic world model that decides viewpoint and altitude for city-scale scenarios (floods, fallen trees) rather than relying on user-specified camera paths.
+- **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362)** Carryover climbing hard: 1,000 tasks spanning 143 embodiments derived from real-world scenarios, now at 215 HF upvotes and 98 GitHub stars (traction delta +3.04).
+- **[Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection)** Apollo Research releases a framework decomposing RL dynamics into interpretable traits, with data and code on Hugging Face and GitHub.
 
-[Read the full briefing](reports/2026-12-03-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-04-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

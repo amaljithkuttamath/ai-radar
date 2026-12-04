@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Wed 4 Nov to Thu 3 Dec
+## The last 30 days · Thu 5 Nov to Fri 4 Dec
 
 ### Stories with staying power
 
@@ -12,8 +12,8 @@ What changed in AI, in plain words.
 - **[Improving and Expanding Video Editing Capabilities Without Videos](https://arxiv.org/abs/2611.34941)** HorizonWind2004 proposed Image-to-Video Transfer (I2VT), which post-trains a video editor on single images using an image editor as teacher — no paired video data required. · 3 editions, first seen Thu 26 Nov
 - **[Sage-Med: Scaling Medical Multimodal Intelligence](https://arxiv.org/abs/2611.34575)** The Sage-Med team published a 35B-parameter medical MLLM (3B activated) showing that scaling model size mainly helps text, not multimodal perception, and released a preview checkp… · 3 editions, first seen Thu 26 Nov
 - **[Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security)** Text-generation/qa dataset (Apache-2.0, <1k examples). · 3 editions, first seen Fri 6 Nov
-- **[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084)** InternLM released an omni interaction model that combines full-duplex communication with agentic task delegation through asynchronous background execution, trained via a role-play… · 2 editions, first seen Wed 2 Dec
-- **[WorldLeague: Benchmarking Physical Agency](https://arxiv.org/abs/2611.30989)** A new benchmark with 60 simulated robot tasks measures autonomous progress toward physical goals, covering perception, memory, planning, and action in a unified WorldSim environme… · 2 editions, first seen Tue 24 Nov
+- **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362)** MirroS-Lab released a 1,000-task benchmark spanning 143 embodiments built through a real-to-sim pipeline, including disruption scenarios for adaptation testing. · 2 editions, first seen Thu 3 Dec
+- **[DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900)** Tencent TEXCH proposes online RL for few-step generators using only distribution matching over policy rollouts with black-box rewards, eliminating teacher models and proxy objecti… · 2 editions, first seen Thu 3 Dec
 
 ### Where attention moved
 
@@ -22,20 +22,20 @@ How often each topic came up per daily edition, this month against the month bef
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
 | Safety and security | 2.0 | 0.2 | Up 6.7x |
-| AI for science | 3.0 | 1.3 | Up 2.2x |
-| Computer-use agents | 0.6 | 1.0 | Down 36% |
-| Benchmarks and evaluation | 7.8 | 11.4 | Steady |
+| AI for science | 3.2 | 1.4 | Up 2.2x |
+| Retrieval and RAG | 1.5 | 2.3 | Down 35% |
 | Open-weight models | 0.9 | 1.3 | Steady |
-| Long context and memory | 1.9 | 2.6 | Steady |
-| Multimodal and vision | 13.7 | 17.7 | Steady |
-| Reasoning | 2.4 | 1.9 | Steady |
+| Benchmarks and evaluation | 8.2 | 11.1 | Steady |
+| Multimodal and vision | 13.4 | 17.9 | Steady |
+| Long context and memory | 1.9 | 2.4 | Steady |
+| Agents | 14.5 | 12.3 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Multimodal and vision", "Benchmarks and evaluation", "AI for science", "Reasoning", "Safety and security", "Long context and memory", "Open-weight models", "Computer-use agents"]
+    x-axis ["Agents", "Multimodal and vision", "Benchmarks and evaluation", "AI for science", "Safety and security", "Long context and memory", "Retrieval and RAG", "Open-weight models"]
     y-axis "Mentions"
-    bar [13.7, 7.8, 3.0, 2.4, 2.0, 1.9, 0.9, 0.6]
+    bar [14.5, 13.4, 8.2, 3.2, 2.0, 1.9, 1.5, 0.9]
 ```
 
 [All 28 editions this month, and every one before](README.md)

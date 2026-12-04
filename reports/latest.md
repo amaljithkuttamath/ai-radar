@@ -1,115 +1,106 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-02](2026-12-02-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-03](2026-12-03-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-03
+# AI Radar — 2026-12-04
 
-The strongest signal today is a cluster of new benchmarks and methods for physical and multimodal intelligence: EmbodiVerse introduces a 1,000-task, 143-embodiment benchmark for open-world robotics; DiffusionPOND demonstrates online RL for few-step diffusion without teacher models; and Beers unlocks pixel-space generation inside a pretrained VLM. Frontier labs also shipped updates: OpenAI highlighted Momentic’s agentic testing workflow, Mistral released a watermark+detection system under speculative decoding, and NVIDIA documented Nemotron post-training for scientific domains.
+A wave of new agentic benchmarks and long-horizon world-model evaluations dominates the last 48 hours: six papers introduce testbeds that measure tool use, protein folding, navigation over hours, and city-scale simulation. In parallel, video diffusion distillation advances with AnyFlow 2.0, and an embodied-agent post-training harness (EviPilot) demonstrates evidence-grounded control. Two carryovers — EmbodiVerse and DiffusionPOND — are climbing sharply on traction.
 
 ## What changed
 
-**New to radar** (534 items):  
-- [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) — large-scale benchmark across 143 embodiments with real-to-sim pipeline  
-- [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) — teacher-free online RL for few-step generators via distribution matching  
-- [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://arxiv.org/abs/2612.03216) — end-to-end UMM preserving native VLM encoder/backbone for generation and editing  
-- [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) — OpenAI case study on agentic testing with GPT-6.2 Sol/Luna  
-- [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector](https://mistral.ai/news/keyrings-textorca-watermark/) — Mistral’s speculative-decoding watermark release  
+**New to radar (553 items)**
+- [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) — agents that dynamically compose perception tools for 3D reconstruction
+- [Dream-Folding-Bench](https://arxiv.org/abs/2612.05675) — coding-agent benchmark for all-atom protein structure prediction
+- [AnyFlow 2.0](https://arxiv.org/abs/2612.05524) — single-stage video diffusion distillation via distributional trajectory regression
+- [WBench-Long](https://arxiv.org/abs/2612.05396) — 840 navigation sessions up to one hour for interactive world models
+- [From Visual Questions to Execution](https://arxiv.org/abs/2612.05163) — EviPilot: VLM trained with persistent Python workspace for tool composition
 
-**Climbing** (3 items):  
-- [LumineResearch/Lumine2-data (HF Dataset)](https://huggingface.co/datasets/LumineResearch/Lumine2-data) — traction rising (mag +1.2)  
-- [poseljacob/tweet-human-vs-ai-v5 (HF Dataset)](https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5) — traction rising (mag +0.37)  
-- [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://arxiv.org/abs/2612.02428) — traction rising (mag +2.8)  
+**Climbing (13 items)**
+- [EmbodiVerse](https://arxiv.org/abs/2612.04362) — 1,000 tasks across 143 embodiments; traction delta +3.04 (215 HF upvotes, 98 GH stars)
+- [nvidia/PhysicalAI-Autonomous-Vehicles](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) — score +1, magnitude +0.03
+- [nvidia/USDCraft-Daily-10K](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K) — score +1, magnitude +1.38
+- [Seeing Motion from the Right Perspective](https://arxiv.org/abs/2612.04349) — magnitude +1.44
 
-**Cooled** (14 items):  
-- [nvidia/PhysicalAI-Human-1M-100K (HF Dataset)](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K) — traction falling (mag –0.72)  
-- [SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures](https://arxiv.org/abs/2612.02438) — traction falling (mag –1.61)  
-- [nvidia/USDCraft-10K (HF Dataset)](https://huggingface.co/datasets/nvidia/USDCraft-10K) — score –1, traction falling  
-- [nvidia/PhysicalAI-Autonomous-Vehicles (HF Dataset)](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) — score –1, traction falling  
-- [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442) — score –1, traction falling (mag –3.3)  
+**Cooled (2 items)**
+- [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — score –1
+- [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) — score –1
 
 ## Main list
 
 ### Benchmark
+
+**[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) · 4/5**  
+Researchers introduce a paradigm where agents dynamically compose perception tools, inspect intermediate results, and adapt strategies for 3D structure-from-motion tasks instead of following fixed pipelines. A project page with code is linked.  
+Matters if you build vision systems that must handle unexpected inputs or sensor combinations.  
+[Project](https://agentic-geometric-perception.github.io/)
+
+**[Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?](https://arxiv.org/abs/2612.05675) · 3/5**  
+A new benchmark asks coding agents to predict all-atom protein structures under fixed time budgets across standardized targets, measuring reliability of general-purpose agents on scientific tasks.  
+Matters if you evaluate agent capabilities on real-world scientific reasoning or need a reproducible protein-folding testbed.  
+[GitHub](https://github.com/google-research/dream-folding-bench)
+
+**[WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396) · 3/5**  
+840 first-person navigation sessions across 120 environments, durations 1–60 minutes, with metrics for pose drift and revisit verification.  
+Matters if you train or evaluate world models that must maintain spatial consistency over long horizons.  
+[GitHub](https://github.com/meituan-longcat/WBench-Long) · [Project](https://meituan-longcat.github.io/WBench/long/)
+
+**[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) · 3/5**  
+An agentic world model that decides viewpoint and altitude for city-scale scenarios (floods, fallen trees) rather than relying on user-specified camera paths.  
+Matters if you work on geographic simulation, urban planning tools, or agent-driven camera control.  
+[GitHub](https://github.com/naver-ai/seoul-world-model-2) · [Project](https://seoul-world-model-2.github.io/)
+
 **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) · 4/5**  
-MirroS-Lab released a 1,000-task benchmark spanning 143 embodiments built through a real-to-sim pipeline, including disruption scenarios for adaptation testing. Matters if you evaluate robot policies beyond narrow platforms. [GitHub](https://github.com/MirroS-Lab/EmbodiVerse) · [Project](https://embodiverse.github.io)
+Carryover climbing hard: 1,000 tasks spanning 143 embodiments derived from real-world scenarios, now at 215 HF upvotes and 98 GitHub stars (traction delta +3.04).  
+Matters if you need a broad, embodiment-agnostic benchmark for physical AI beyond tabletop manipulation.  
+[GitHub](https://github.com/MirroS-Lab/EmbodiVerse) · [Project](https://embodiverse.github.io)
 
-**[Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation](https://arxiv.org/abs/2612.04330) · 2/5**  
-StageCraft introduces a training-free agentic framework that reconstructs articulated 3D scenes from RGB-D and rehearses motions in a resettable sandbox before robot execution. Matters if you build manipulation systems that need verifiable geometric reasoning.
+**[Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection) · 2/5**  
+Apollo Research releases a framework decomposing RL dynamics into interpretable traits, with data and code on Hugging Face and GitHub.  
+Matters if you study reward-model behavior, policy interpretability, or alignment auditing.  
+[ArXiv](https://arxiv.org/abs/2612.04323) · [GitHub](https://github.com/ApolloResearch/rl-dynamics)
 
-**[StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL](https://arxiv.org/abs/2612.04220) · 2/5**  
-A static weight-editing method extracts length-coupled Fisher directions from easy-stratified rollouts to suppress overthinking in long-CoT models, with zero inference overhead. Matters if you serve reasoning models and need latency control without RL.
+### Distillation
 
-**[Variable-size Discovery and Representation of Atomic Propositions](https://arxiv.org/abs/2612.04123) · 2/5**  
-Atomic Proposition Embeddings (APE) use a slot mechanism over an encoder to dynamically encode sentences as variable-size bags of proposition vectors, trained on a decomposed WikiSplit. Matters if you work on semantic representation or retrieval beyond fixed-size embeddings.
+**[AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://arxiv.org/abs/2612.05524) · 3/5**  
+Single-stage distillation framework using distributional trajectory regression to preserve teacher dynamics and diversity in few-step video diffusion models.  
+Matters if you deploy video generation at latency-constrained inference or research distillation objectives.  
+[Project](https://nvlabs.github.io/AnyFlow/2.0/)
 
-**[LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc) · 2/5**  
-Official benchmark dataset for audio classification with eval YAML, CC-BY-4.0, ~1K–10K samples in Parquet. Matters if you need a standardized audio classification eval.
+**[DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) · 3/5**  
+Carryover climbing: RL directly on few-step generators without pretrained teachers or composite objectives; 32 GitHub stars, 64 HF upvotes (traction delta +2.03).  
+Matters if you optimize diffusion models for specific rewards while keeping rollout cost low.  
+[GitHub](https://github.com/Tencent-TEXCH/DiffusionPOND) · [Project](https://zhenglin-cheng.com/diffusion_pond)
 
-**[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/) · 2/5**  
-Berkeley AI Research deleted key contributions from 48 published CS repos and tasked frontier agents to restore them; best agent succeeded on 28. Matters if you track agentic code generation capability. [Paper](https://arxiv.org/abs/2610.29932) · [Leaderboard](https://frontier-cs.org/#leaderboard) · [Code](https://github.com/FrontierCS/FrontierCS-2)
+### Agents & embodiment
 
-### Agents
-**[Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic) · 1/5**  
-OpenAI case study: Momentic uses GPT-6.2 Sol and Luna to run agentic test workflows, bug bashes, and failure diagnosis. Matters if you explore agentic QA in production.
+**[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163) · 3/5**  
+EviPilot: a VLM trained through a persistent Python workspace that composes perception tools, computes over outputs, and reuses intermediates; combines cold-start SFT with RL from execution feedback.  
+Matters if you build embodied agents that must gather visual evidence before acting.  
+[Project](https://xpeng-robotics.github.io/EviPilot)
 
-**[Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain](https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/) · 1/5**  
-NVIDIA documents post-training Nemotron for scientific agentic workflows where researchers delegate complex hypotheses to autonomous agents. Matters if you adapt foundation models for domain-specific agent loops.
+**[EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture](https://arxiv.org/abs/2612.06320) · 2/5**  
+Fuses event-camera streams with IMU data for robust egocentric motion capture under fast motion, low light, and occlusion.  
+Matters if you work on wearable motion capture, AR/VR tracking, or sensor fusion for dynamic scenes.
 
-**[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) · 3/5**  
-InternLM’s Sage-Interaction combines full-duplex communication with asynchronous background task delegation via a role-playing multi-agent training framework. Matters if you build real-time assistants that offload long-horizon tasks. [GitHub](https://github.com/InternLM/Sage-Interaction) · [Project](https://internlm.github.io/Sage-Interaction/)
+## Watch-list / Still developing
 
-**[Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System](https://arxiv.org/abs/2612.04234) · 2/5**  
-Study of 95 defects across 57 agent commits in a deployed system; many involve inconsistent sources of truth and incomplete change propagation, most missed by automated tests. Matters if you rely on coding agents and need better defect detection.
-
-### Beers
-**[Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://arxiv.org/abs/2612.03216) · 4/5**  
-Ernie Research’s Beers preserves a pretrained VLM’s native encoder and language backbone for unified understanding, generation, and editing without separate diffusion backbones or VAEs. Matters if you want native VLM generation without auxiliary decoders. [GitHub](https://github.com/ernie-research/Beers) · [Project](https://ernie-research.github.io/Beers/)
-
-**[WAMderer: Spatially Grounded World-Action Model for Coherent Traversals](https://arxiv.org/abs/2612.04359) · 3/5**  
-KAIST CVLab introduces image-aligned camera-ray tokens and shared spatiotemporal positional encoding to jointly generate camera trajectories and video, with an auxiliary depth branch. Matters if you need coherent 3D-consistent video generation from sparse views. [GitHub](https://github.com/cvlab-kaist/WAMderer) · [Project](https://cvlab-kaist.github.io/WAMderer/)
-
-### Other
-**[DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) · 4/5**  
-Tencent TEXCH proposes online RL for few-step generators using only distribution matching over policy rollouts with black-box rewards, eliminating teacher models and proxy objectives. Matters if you fine-tune diffusion for downstream rewards efficiently. [GitHub](https://github.com/Tencent-TEXCH/DiffusionPOND) · [Project](https://zhenglin-cheng.com/diffusion_pond)
-
-**[Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector](https://mistral.ai/news/keyrings-textorca-watermark/) · 1/5**  
-Mistral releases a watermark+detection system served under speculative decoding, preserving output diversity. Matters if you deploy LLMs and need provenance without quality loss.
-
-**[Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding](https://arxiv.org/abs/2612.04349) · 3/5**  
-Quartet4D constructs question-aligned relative trajectories for MLLMs, showing world-coordinate trajectories give limited gains while perspective-aligned motion substantially improves 4D QA. Matters if you build video-language models for spatial reasoning. [GitHub](https://github.com/cvlab-kaist/Quartet4D) · [Project](https://cvlab-kaist.github.io/Quartet4D/)
-
-**[JeVLM: System 1.5 Made Easy for VLMs](https://arxiv.org/abs/2612.04177) · 3/5**  
-JeVLM interleaves a frozen VLM’s fast “Pilot” decisions with slower “Reasoner” passes to create a System 1.5 reasoner without extra training. Matters if you need efficient VLM reasoning with adaptive compute. [GitHub](https://github.com/SuhZhang/JeVLM) · [Project](https://suhzhang.github.io/JeVLM/)
-
-**[Recurloop Transformer: Superposition Across Depth and Tokens](https://arxiv.org/abs/2612.03907) · 2/5**  
-Unifies vertical depth loops (shared layers per token) and horizontal cross-token loops (state passing) into a single recurrent architecture to compound efficiency gains at fixed parameter count. Matters if you explore parameter-efficient scaling beyond standard depth/width.
-
-## Still developing
-
-- [Sage-Interaction](https://arxiv.org/abs/2612.02084) — carryover (2 runs, traction Δ +2.5), 106 GH stars, 57 HF upvotes  
-- [Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/) — carryover (2 runs), DeepMind release  
-- [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](http://bair.berkeley.edu/blog/2026/12/02/fcs2/) — carryover (2 runs)  
-- [LumineResearch/Lumine2-data (HF Dataset)](https://huggingface.co/datasets/LumineResearch/Lumine2-data) — carryover (2 runs, momentum +1.2), 77 likes, 7,829 downloads  
-- [ScienceGradient/shoal](https://github.com/ScienceGradient/shoal) — carryover (2 runs), 64 GH stars  
-- [NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/) — carryover (2 runs), NVIDIA release  
-- [CellGemma: Predicting cell responses to help accelerate cancer research](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) — carryover (2 runs), DeepMind release  
-- [Amazon Ergo 1.1T-A55B: new US Open Weights Leader](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/) — carryover (2 runs)  
-
-## Watch-list
-
-- [NandhaKishorM/sthiti](https://github.com/NandhaKishorM/sthiti) — new, 108 GH stars, continuous learning method with change verification  
-- [LumineResearch/Lumine2 (HF Model)](https://huggingface.co/LumineResearch/Lumine2) — new, 231 likes, 1,208 downloads, game-agent multimodal model  
-- [alesha-pro/Looped-Qwen3.8-Flash-Next (HF Model)](https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next) — new, 199 likes, recurrent-depth Looped Transformer  
-- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) — HN 283 pts, interactive threat-model visualization  
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — HN 874 pts, crypto+AI mailing list discussion  
+- [LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc) — audio benchmark dataset, carryover (97 likes, 435 downloads)
+- [NandhaKishorM/sthiti](https://github.com/NandhaKishorM/sthiti) — continual-learning method beyond fine-tuning, carryover (129 stars)
+- [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) — Chinese tutorial: tokenizer, attention, training, LoRA/QLoRA/DPO (369 stars)
+- [PLAIDEval](https://arxiv.org/abs/2612.06258) — prompt-level instruction-following benchmark with 78 constraint types
+- [GlimpseBC](https://arxiv.org/abs/2612.06251) — saccadic visual policies under hard pixel budget
+- [Signals, Not Verdicts](https://arxiv.org/abs/2612.06137) — PrismGuard runtime protection for tool-using agents (28 HF upvotes)
+- [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — new MoE model (3,915 HF likes)
+- [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) — quantized variant (1,281 likes)
+- Lab announcements: [OpenAI alignment measurement](https://openai.com/index/how-we-measure-alignment), [NVIDIA NIM 2× throughput](https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/), [Google MedGemma 2](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/), [Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/), [Gemini mid-conversation updates](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/), [Apple FastFrames](https://machinelearning.apple.com/research/fastframes-video-generation)
 
 ## Action items
 
-**Read:** [EmbodiVerse paper](https://arxiv.org/abs/2612.04362) — the first large-scale open-world embodiment benchmark; useful for designing robot evaluation that goes beyond tabletop tasks.
+**Read** — [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) and its [project page](https://agentic-geometric-perception.github.io/) for the agentic tool-composition paradigm applied to 3D vision.
 
-**Try:** [DiffusionPOND GitHub](https://github.com/Tencent-TEXCH/DiffusionPOND) — teacher-free online RL for few-step diffusion; test on your own reward functions if you distill or fine-tune diffusion models.
+**Try** — [Dream-Folding-Bench](https://github.com/google-research/dream-folding-bench) to stress-test a coding agent on protein structure prediction with fixed compute budgets.
 
-**Track:** [Beers GitHub](https://github.com/ernie-research/Beers) — native VLM pixel-space generation without auxiliary decoders; watch for release of training code and model weights to unify understanding/generation in one backbone.
+**Track** — [EmbodiVerse](https://github.com/MirroS-Lab/EmbodiVerse) as it expands; the 143-embodiment benchmark is becoming the reference for open-world physical intelligence evaluation.
 
 ---
 
