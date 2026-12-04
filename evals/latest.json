@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "mode": "deterministic",
   "grader_model": "",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
-  "digest_commit_time_utc": "2026-12-03T13:05:11Z",
+  "digest_commit_time_utc": "2026-12-04T19:35:59Z",
   "age_hours_at_eval": 0.01,
   "tier0": {
     "module_hash": "b9d5d0f52167",
     "metrics": {
       "age_h": 0.01,
-      "links_total": 52,
+      "links_total": 43,
       "links_broken": 0,
       "links_unverified": 0,
-      "main_items": 21,
-      "main_score_mean": 2.41,
-      "sections_present": 5,
-      "expected_sections": 5,
+      "main_items": 13,
+      "main_score_mean": 3.0,
+      "sections_present": 7,
+      "expected_sections": 3,
       "tracked_items": 60,
-      "reobservation_rate": 0.983,
-      "traction_observations": 56,
+      "reobservation_rate": 1.0,
+      "traction_observations": 55,
       "degraded_synthesis": false,
       "forecast_accuracy": 0.3,
       "claims_open": 0
@@ -27,12 +27,12 @@
       {
         "key": "structure",
         "ok": true,
-        "detail": "title and 5 section(s); 5/7 of the prompt's sections present"
+        "detail": "title and 7 section(s); 3/7 of the prompt's sections present"
       },
       {
         "key": "main_list_nonempty",
         "ok": true,
-        "detail": "21 main-list item(s)"
+        "detail": "13 main-list item(s)"
       },
       {
         "key": "links_resolve",
@@ -47,7 +47,7 @@
       {
         "key": "traction_observed",
         "ok": true,
-        "detail": "re-observed 98% of 60 tracked items"
+        "detail": "re-observed 100% of 60 tracked items"
       }
     ],
     "failed": []
@@ -65,7 +65,7 @@
     }
   },
   "trusted": {
-    "reobservation_rate": 0.983,
+    "reobservation_rate": 1.0,
     "forecast_accuracy": 0.3
   },
   "broken_urls": [],
