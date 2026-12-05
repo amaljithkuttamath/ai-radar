@@ -9,18 +9,25 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Fri 4 Dec
+### New in the last two days · Sat 5 Dec
 
-> A wave of new agentic benchmarks and long-horizon world-model evaluations dominates the last 48 hours: six papers introduce testbeds that measure tool use, protein folding, navigation over hours, and city-scale simulation. In parallel, video diffusion distillation advances with AnyFlow 2.0, and an embodied-agent post-training harness (EviPilot) demonstrates evidence-grounded control. Two carryovers — EmbodiVerse and DiffusionPOND — are climbing sharply on traction.
+> The strongest signal today is the EmbodiVerse benchmark, a 1,000-task suite across 143 embodiments for evaluating physical AI in open-world conditions, backed by 215 HF upvotes and 107 GitHub stars. Parallel verification efforts appear in BAIR’s FantasticML platform for expert-validated ML progress and the joint Anthropic–OpenAI disclosure of mathematical weaknesses in deployed cryptography. Agentic tooling also surfaced: OpenAI released mcpfs (MCP filesystem servers), a Blender MCP addon hit 781 stars in one day, and Seoul World Model 2 advances city-scale simulation with agentic viewpoint selection.
 
-- **[Agentic Geometric Perception](https://arxiv.org/abs/2612.06322)** Researchers introduce a paradigm where agents dynamically compose perception tools, inspect intermediate results, and adapt strategies for 3D structure-from-motion tasks instead o…
-- **[Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?](https://arxiv.org/abs/2612.05675)** A new benchmark asks coding agents to predict all-atom protein structures under fixed time budgets across standardized targets, measuring reliability of general-purpose agents on…
-- **[WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396)** 840 first-person navigation sessions across 120 environments, durations 1–60 minutes, with metrics for pose drift and revisit verification.
-- **[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)** An agentic world model that decides viewpoint and altitude for city-scale scenarios (floods, fallen trees) rather than relying on user-specified camera paths.
-- **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362)** Carryover climbing hard: 1,000 tasks spanning 143 embodiments derived from real-world scenarios, now at 215 HF upvotes and 98 GitHub stars (traction delta +3.04).
-- **[Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition](https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection)** Apollo Research releases a framework decomposing RL dynamics into interpretable traits, with data and code on Hugging Face and GitHub.
+- **[Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/)** BAIR launched FantasticML, an expert-verified leaderboard and platform for tracking reproducible ML progress, addressing the verification gap that lets LLM claims go unchecked.
+- **[BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)** BAIR published its NeurIPS 2026 paper index with categories for interpretability, sparse autoencoders, and probing.
+- **[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)** NAVER AI extended its city-scale world model with agentic viewpoint selection—choosing aerial or ground perspectives based on scenario semantics (floods vs.
+- **[OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs)** OpenAI released MCP filesystem servers (read, write, list, glob) as a reference implementation for the Model Context Protocol.
+- **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** A Blender addon exposing an MCP server for visual chat, scene manipulation, and multi-agent workflows, compatible with ChatGPT, Claude, Gemini, Ollama, and OpenCode.
+- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** Both labs independently found mathematical weaknesses in widely deployed cryptography during unreleased model testing; the flaws are not in NIST post-quantum standards and pose no…
 
-[Read the full briefing](reports/2026-12-04-digest.md) · [Every edition](reports/README.md)
+### Still unfolding
+
+- **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362)** · day 3
+- **[DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900)** · day 3
+- **[LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc)** · day 3
+- **[Mistral Keyrings & TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/)** · day 3
+
+[Read the full briefing](reports/2026-12-05-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
