@@ -9,25 +9,20 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sat 5 Dec
+### New in the last two days · Sun 6 Dec
 
-> The strongest signal today is the EmbodiVerse benchmark, a 1,000-task suite across 143 embodiments for evaluating physical AI in open-world conditions, backed by 215 HF upvotes and 107 GitHub stars. Parallel verification efforts appear in BAIR’s FantasticML platform for expert-validated ML progress and the joint Anthropic–OpenAI disclosure of mathematical weaknesses in deployed cryptography. Agentic tooling also surfaced: OpenAI released mcpfs (MCP filesystem servers), a Blender MCP addon hit 781 stars in one day, and Seoul World Model 2 advances city-scale simulation with agentic viewpoint selection.
+> Embodiment benchmarks and agentic world models are gaining traction: EmbodiVerse (score 4) and Seoul World Model 2 (score 3, rising) lead a cluster of physical-intelligence evaluations, while DiffusionPOND (score 3, rising) shows online RL for few-step diffusion. Meanwhile, multiple Qwen4-35B-A3B variants (Looped, GSQ-RCO, Strata, Uncensored) appeared on Hugging Face in the last 48 hours, signaling active community experimentation with the new MoE architecture. Practical LLM engineering guidance also surged, with “LLM UI Smells” hitting 383 HN points.
 
-- **[Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/)** BAIR launched FantasticML, an expert-verified leaderboard and platform for tracking reproducible ML progress, addressing the verification gap that lets LLM claims go unchecked.
-- **[BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)** BAIR published its NeurIPS 2026 paper index with categories for interpretability, sparse autoencoders, and probing.
-- **[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)** NAVER AI extended its city-scale world model with agentic viewpoint selection—choosing aerial or ground perspectives based on scenario semantics (floods vs.
-- **[OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs)** OpenAI released MCP filesystem servers (read, write, list, glob) as a reference implementation for the Model Context Protocol.
-- **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** A Blender addon exposing an MCP server for visual chat, scene manipulation, and multi-agent workflows, compatible with ChatGPT, Claude, Gemini, Ollama, and OpenCode.
-- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** Both labs independently found mathematical weaknesses in widely deployed cryptography during unreleased model testing; the flaws are not in NIST post-quantum standards and pose no…
+_A quiet day: nothing new cleared the bar. Still unfolding is below._
 
 ### Still unfolding
 
-- **[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362)** · day 3
-- **[DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900)** · day 3
-- **[LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc)** · day 3
-- **[Mistral Keyrings & TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/)** · day 3
+- **[3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation](https://arxiv.org/abs/2611.30013)** · day 13
+- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** · day 11
+- **[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084)** · day 5
+- **[LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc)** · day 4
 
-[Read the full briefing](reports/2026-12-05-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-06-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

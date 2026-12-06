@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · **This week** · [This month](month.md)
 
-## The week · Sun 29 Nov to Sat 5 Dec
+## The week · Mon 30 Nov to Sun 6 Dec
 
 ### The stories that mattered
 
@@ -20,20 +20,20 @@ How often each topic came up per daily edition, this week against the week befor
 
 | Topic | This week | Before | Trend |
 |---|---:|---:|---|
-| Diffusion models | 5.3 | 1.0 | Up 4.9x |
-| AI for science | 4.3 | 1.6 | Up 2.7x |
-| Safety and security | 1.7 | 0.6 | Up 2.6x |
-| Retrieval and RAG | 1.0 | 0.4 | Up 2.1x |
-| Inference cost and speed | 3.5 | 2.1 | Up 1.6x |
-| Long context and memory | 1.7 | 2.7 | Down 37% |
+| Diffusion models | 6.2 | 0.9 | Up 6.5x |
+| AI for science | 4.3 | 1.0 | Up 4.0x |
+| Safety and security | 1.7 | 0.4 | Up 3.3x |
+| Multimodal and vision | 7.0 | 20.4 | Down 65% |
+| Long context and memory | 1.3 | 3.0 | Down 54% |
 | Coding agents | 1.8 | 1.1 | Up 1.6x |
-| Robotics | 2.0 | 3.1 | Down 35% |
+| Agents | 18.8 | 12.3 | Up 1.5x |
+| Reasoning | 2.0 | 1.3 | Up 1.5x |
 
 ### Every edition this week
 
+- [Sun 6 Dec](2026-12-06-digest.md)
 - [Sat 5 Dec](2026-12-05-digest.md)
 - [Fri 4 Dec](2026-12-04-digest.md)
 - [Thu 3 Dec](2026-12-03-digest.md)
 - [Wed 2 Dec](2026-12-02-digest.md)
 - [Mon 30 Nov](2026-11-30-digest.md)
-- [Sun 29 Nov](2026-11-29-digest.md)
