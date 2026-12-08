@@ -21,13 +21,13 @@ How often each topic came up per daily edition, this week against the week befor
 | Topic | This week | Before | Trend |
 |---|---:|---:|---|
 | Computer-use agents | 0.0 | 1.8 | Down 95% |
-| Diffusion models | 6.8 | 0.7 | Up 9.0x |
-| AI for science | 4.7 | 0.7 | Up 6.2x |
-| Retrieval and RAG | 0.2 | 1.3 | Down 81% |
-| Multimodal and vision | 5.8 | 21.7 | Down 73% |
-| Long context and memory | 1.2 | 3.2 | Down 61% |
-| Safety and security | 1.3 | 0.5 | Up 2.4x |
-| Agents | 18.2 | 11.8 | Up 1.5x |
+| Diffusion models | 6.3 | 0.7 | Up 8.4x |
+| AI for science | 4.3 | 0.7 | Up 5.8x |
+| Multimodal and vision | 6.3 | 21.7 | Down 70% |
+| Retrieval and RAG | 0.3 | 1.3 | Down 70% |
+| Safety and security | 1.5 | 0.5 | Up 2.7x |
+| Long context and memory | 1.3 | 3.2 | Down 56% |
+| Coding agents | 1.8 | 1.0 | Up 1.8x |
 
 ### Every edition this week
 

@@ -4,71 +4,91 @@
 
 # AI Radar — 2026-12-08
 
-The strongest signal today is the EmbodiVerse benchmark (score 4), a 1,000-task suite spanning 143 embodiments for open-world physical intelligence, alongside LiquidAI's audio-fc benchmark (score 4) and Google/Kaggle's new evaluation intensive course. These point to a convergence on rigorous evaluation infrastructure. Meanwhile, NVIDIA released open models for researchers at NeurIPS, and meshmuse debuted an AI assistant for Blender with 396 GitHub stars in its first day.
+The strongest signal today is **LoopMax**, a speculative-decoding method tailored for looped transformers that claims to recover the latency penalty of recurrent depth; it arrives with a public repo and 63 HF upvotes. A cluster of new benchmarks and agent frameworks also appeared: WorldGround3D (any-prompt 3D grounding), Seoul Drive Model (city-scale traffic simulation coupled to video generation), DejaVuBench (ultra-long-horizon agent memory), and Luban (composable embodied agents with closed-loop execution). Several frontier labs posted announcements — NVIDIA on scaling coding agents with Amazon Ergo, Perplexity Computer on local accelerated hardware, and Google on a Kaggle AI evaluation intensive — but these carry only lab-release signals without independent artifacts.
 
-### What changed
+## What changed
 
-**New to radar**
-- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — AI assistant and MCP bridge for Blender
-- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — Repository reduction preserving selected behaviors
-- [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) — Blender MCP in Rust, 20x faster tool calls
-- [superj0107/dsh-pojia](https://github.com/superj0107/dsh-pojia) — DeepSeek Harness integration package
-- [Ramakm/agentic-ai-from-scratch](https://github.com/Ramakm/agentic-ai-from-scratch) — Learn agentic AI from scratch
+**New to radar** (509 items; top movers):  
+- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533) · 4/5  
+- [d3xvn/pawn — 0.94M-parameter chess transformer, 74.6% on DeepMind puzzles](https://github.com/d3xvn/pawn) · 4/5  
+- [WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild](https://arxiv.org/abs/2612.11709) · 3/5  
+- [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222) · 3/5  
+- [Luban-Agents/Luban — Composable embodied agents with observable closed-loop execution](https://github.com/Luban-Agents/Luban) · 3/5  
 
-**Climbing**
-- [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) — Character voice dataset (score +1)
-- [PrevisWorld/PrevisWorld](https://huggingface.co/datasets/PrevisWorld/PrevisWorld) — Dataset (score +1)
-- [ScienceGradient/shoal](https://github.com/ScienceGradient/shoal) — Universal coding agent sign-in (score +1)
-- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — Game-playing learning framework (magnitude +0.86)
-- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) — Quantized model (magnitude +0.66)
+**Climbing** (3 items):  
+- [keirioriawy1989/freelane — Free AI API: 13 top models behind one OpenAI-compatible endpoint](https://github.com/keirioriawy1989/freelane) · 3/5 (Δ+1)  
+- [felipebossolani/roadmap-engenharia-ia — IA engineering roadmap in Portuguese](https://github.com/felipebossolani/roadmap-engenharia-ia) · 3/5 (Δ+1)  
+- [CohereLabs/cohere-transcribe-2.0 (HF Model)](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) · 2/5 (magnitude Δ+0.56)  
 
-### Main list
+**Cooled** (1 item):  
+- [google/medgemma-2-26B-A4B-it (HF Model)](https://huggingface.co/google/medgemma-2-26B-A4B-it) · 2/5 (Δ−1)
 
-1. [Join Google and Kaggle's new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) · 1/5 (lab release)  
-   Google and Kaggle launched an AI Evaluation Intensive course starting January 2027. Matters if you need structured training on model evaluation methodologies.
+## Main list
 
-2. [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/) · 1/5 (lab release)  
-   NVIDIA released open models at NeurIPS for researchers to own and adapt. Matters if you work on domain-specific model adaptation.
+### LoopMax: Aggressive Speculative Decoding for Looped Transformers · 4/5
+Haiquan Lu et al. introduced LoopMax, a speculative-decoding scheme that aligns draft predictions with the recurrent depth of looped transformers to avoid the prefix-shrinkage problem of standard speculative decoding. The method targets models that reuse a shared Transformer block across depths — a architecture family gaining traction for parameter efficiency.  
+**Matters if** you serve or research recurrent-depth LLMs and need lower latency without model surgery.  
+[GitHub](https://github.com/haiquanlu/LoopMax) · [Project page](https://haiquanlu.github.io/LoopMax/)
 
-3. [American Manufacturing Needs You, NVIDIA's Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/) · 1/5 (lab release)  
-   NVIDIA's suppliers discuss advanced semiconductor supply chains and factory simulation. Matters if you track hardware infrastructure for AI.
+### WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild · 3/5
+PolyU VCLab released a system that grounds 3D objects from free-form natural language prompts — descriptions by appearance, spatial relations, or intent — rather than fixed category names or boxes. A GitHub repo and project page are available.  
+**Matters if** you build robotics or AR pipelines that need open-vocabulary 3D localization from messy human instructions.  
+[GitHub](https://github.com/PolyU-VCLab/WorldGround3D) · [Project page](https://polyu-vclab.github.io/WorldGround3D-page/)
 
-4. [liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender](https://github.com/liebridunin1973/meshmuse) · 3/5  
-   An AI assistant and MCP bridge for Blender lets users chat with local or cloud models to build objects, materials, and lights. Matters if you integrate LLMs into 3D content pipelines.
+### Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds · 3/5
+NAVER AI couples a city-scale traffic simulation (lane-level maps, signal data, loop detectors) with video generation to produce a driving world model that captures both street appearance and traffic dynamics. 104 HF upvotes observed.  
+**Matters if** you work on autonomous-driving simulation, world models, or need controllable traffic scenarios for training/eval.  
+[GitHub](https://github.com/naver-ai/seoul-drive-model) · [Project page](https://seoul-drive-model.github.io/)
 
-5. [HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything](https://github.com/HKUDS/Game-Anything) · 3/5  
-   A framework for agents to play games and learn general skills, now at 2,346 stars. Matters if you research game-based agent training.
+### Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell · 1/5 (lab release)
+NVIDIA’s technical blog describes running long-horizon coding agents (multi-file edits, doc lookup, test loops) on Vera Rubin and Blackwell GPUs using Amazon Ergo. No public artifact linked.  
+**Matters if** you plan GPU-cluster deployments for agentic coding workloads and want vendor-validated reference architectures.  
+[NVIDIA Blog](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/)
 
-6. [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) · 4/5  
-   A 1,000-task benchmark across 143 embodiments for open-world physical intelligence, with GitHub repo and project page. Matters if you evaluate robotic or embodied AI systems.
+### Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA · 1/5 (lab release)
+Perplexity’s local agent platform (Nemotron models, NVIDIA accelerated compute) is deployed internally at NVIDIA for knowledge retrieval, ops automation, and strategy work. No public artifact.  
+**Matters if** you evaluate on-prem agent platforms that blend local LLMs with enterprise knowledge bases.  
+[NVIDIA Blog](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/)
 
-7. [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) · 3/5  
-   An agentic world model that simulates scenarios in Seoul from multiple viewpoints, with code and project page. Matters if you build city-scale simulation or agentic video generation.
+### Join Google and Kaggle’s new AI Evaluation Intensive · 1/5 (lab release)
+Google announces a January 2027 intensive course on AI evaluation via Kaggle. Registration link only; no materials released yet.  
+**Matters if** you want structured training on eval methodologies for production LLM systems.  
+[Google AI Blog](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)
 
-8. [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) · 3/5  
-   A new RL method for few-step diffusion models that eliminates teacher dependencies, with Tencent implementation. Matters if you optimize diffusion model inference speed.
+### WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling · 2/5
+Tencent ARC contributes a dataset pairing agent-built coarse proxies (varying fidelity/modality) with video diffusion renderers, targeting long-term consistency in interactive world models. 3 HF upvotes.  
+**Matters if** you train or benchmark hybrid 3D/video world models and need diverse proxy-conditioned trajectories with loop closures.  
+[GitHub](https://github.com/TencentARC/WorldRender) · [Project page](https://luocfprime.github.io/WorldRender/)
 
-9. [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) · 2/5  
-   A mixed-precision quantized Qwen4-35B-A3B model (GSQ-RCO) with 491K downloads. Matters if you deploy large MoE models on limited hardware.
+### BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack · 2/5
+A unified backdoor attack on GNNs that adapts triggers to structural context, claiming stronger multi-target and defense-aware performance. Code artifact linked.  
+**Matters if** you secure graph-based systems (fraud detection, recommendation) and need red-teaming tools that reflect adaptive threat models.  
+[arXiv](https://arxiv.org/abs/2612.11681)
 
-10. [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) · 3/5  
-    An agentic approach to 3D structure and motion recovery that dynamically composes tools and adapts strategies. Matters if you work on geometric computer vision with LLM agents.
+### Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule · 2/5
+Proposes early stopping based on stabilization of the Ricci Correlation (Pearson correlation between metric and Ricci curvature tensors of feature manifolds), moving beyond loss-based criteria. Artifact linked.  
+**Matters if** you seek theoretically grounded, architecture-agnostic stopping rules for long training runs.  
+[arXiv](https://arxiv.org/abs/2612.11657)
 
-### Watch-list / Still developing
+### SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation · 2/5
+A spatially enhanced VLA model that injects manipulation-relevant 3D geometry (via a new 565K trajectory-aligned QA dataset) into action generation. Artifact linked.  
+**Matters if** you build vision-language-action policies and need stronger geometric grounding for precise manipulation.  
+[arXiv](https://arxiv.org/abs/2612.11628)
 
-- [LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc) · 4/5 — Audio benchmark dataset with 1,246 downloads
-- [sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) · 2/5 — Looped transformer variant for Qwen4 MoE
-- [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) · 3/5 — Character voice dataset, 2,501 downloads
-- [3AGameFactory-Motion](https://arxiv.org/abs/2611.30013) — 13-day streak, agentic rigging for 3D assets (+93% traction)
-- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) — 11-day streak, recurrent depth architecture (+76% traction)
-- [Sage-Interaction](https://arxiv.org/abs/2612.02084) — 6-day streak, omni interaction model with task delegation (+67% traction)
+## Still developing
 
-### Action items
+- [LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc) · 4/5 — observed 6 consecutive days, magnitude Δ+98.1%; benchmark dataset for audio evaluation (190 likes, 1.5K downloads).  
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (HF Model)](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) · 2/5 — 3 days on radar, momentum 0.79; quantized MoE variant (1.0M downloads observed).  
+- [sliderforthewin/Looped-Qwen4-35B-A3B (HF Model)](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) · 2/5 — 3 days on radar, momentum 0.25; looped-transformer MoE for Apple Silicon (326 likes).  
+- [keirioriawy1989/freelane](https://github.com/keirioriawy1989/freelane) · 3/5 — climbing (Δ+1); unified OpenAI-compatible endpoint for 13 models.  
+- [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) · 2/5 — climbing (magnitude Δ+0.56); Apache 2.0 speech-to-text models.
 
-- **Read** the [EmbodiVerse paper](https://arxiv.org/abs/2612.04362) and [GitHub repo](https://github.com/MirroS-Lab/EmbodiVerse) for the 1,000-task physical intelligence benchmark.
-- **Try** the [meshmuse Blender addon](https://github.com/liebridunin1973/meshmuse) for AI-assisted 3D scene building via chat.
-- **Track** the [LiquidAI/audio-fc dataset](https://huggingface.co/datasets/LiquidAI/audio-fc) for audio model evaluation benchmarks.
+## Action items
+
+1. **Try** LoopMax’s [GitHub repo](https://github.com/haiquanlu/LoopMax) on a looped-transformer checkpoint (e.g., the Looped-Qwen4 model above) to measure speculative-decoding speedup on your serving stack.  
+2. **Read** the [WorldGround3D paper](https://arxiv.org/abs/2612.11709) and [demo page](https://polyu-vclab.github.io/WorldGround3D-page/) if your pipeline needs open-vocabulary 3D grounding — the any-prompt capability closes a practical gap in current detectors.  
+3. **Track** the [LiquidAI/audio-fc dataset](https://huggingface.co/datasets/LiquidAI/audio-fc) — it has risen steadily for six days (190 likes, 1.5K downloads) and may become a standard audio eval benchmark; incorporate it into your next model-audit cycle.
 
 ---
 
-Collection was incomplete: hf_papers, lab_blogs.
+Collection was incomplete: lab_blogs.

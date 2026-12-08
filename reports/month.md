@@ -21,21 +21,21 @@ How often each topic came up per daily edition, this month against the month bef
 
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
-| Open-weight models | 0.4 | 1.6 | Down 69% |
-| Safety and security | 1.8 | 0.6 | Up 2.5x |
-| Coding agents | 1.0 | 0.4 | Up 2.5x |
+| Open-weight models | 0.5 | 1.6 | Down 67% |
+| Coding agents | 1.1 | 0.4 | Up 2.6x |
+| Safety and security | 1.8 | 0.6 | Up 2.6x |
 | AI for science | 2.9 | 1.7 | Up 1.7x |
-| Retrieval and RAG | 1.3 | 2.2 | Down 40% |
-| Long context and memory | 1.4 | 2.3 | Down 37% |
-| Multimodal and vision | 12.1 | 16.9 | Steady |
-| Benchmarks and evaluation | 8.6 | 10.8 | Steady |
+| Retrieval and RAG | 1.3 | 2.2 | Down 38% |
+| Long context and memory | 1.4 | 2.3 | Down 35% |
+| Multimodal and vision | 12.2 | 16.9 | Steady |
+| Benchmarks and evaluation | 8.5 | 10.8 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
     x-axis ["Multimodal and vision", "Benchmarks and evaluation", "AI for science", "Safety and security", "Long context and memory", "Retrieval and RAG", "Coding agents", "Open-weight models"]
     y-axis "Mentions"
-    bar [12.1, 8.6, 2.9, 1.8, 1.4, 1.3, 1.0, 0.4]
+    bar [12.2, 8.5, 2.9, 1.8, 1.4, 1.3, 1.1, 0.5]
 ```
 
 [All 27 editions this month, and every one before](README.md)

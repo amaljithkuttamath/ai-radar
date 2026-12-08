@@ -11,9 +11,13 @@ what matters, with every link checked against its source.
 
 ### New in the last two days · Tue 8 Dec
 
-> The strongest signal today is the EmbodiVerse benchmark (score 4), a 1,000-task suite spanning 143 embodiments for open-world physical intelligence, alongside LiquidAI's audio-fc benchmark (score 4) and Google/Kaggle's new evaluation intensive course. These point to a convergence on rigorous evaluation infrastructure. Meanwhile, NVIDIA released open models for researchers at NeurIPS, and meshmuse debuted an AI assistant for Blender with 396 GitHub stars in its first day.
+> The strongest signal today is **LoopMax**, a speculative-decoding method tailored for looped transformers that claims to recover the latency penalty of recurrent depth; it arrives with a public repo and 63 HF upvotes. A cluster of new benchmarks and agent frameworks also appeared: WorldGround3D (any-prompt 3D grounding), Seoul Drive Model (city-scale traffic simulation coupled to video generation), DejaVuBench (ultra-long-horizon agent memory), and Luban (composable embodied agents with closed-loop execution). Several frontier labs posted announcements — NVIDIA on scaling coding agents with Amazon Ergo, Perplexity Computer on local accelerated hardware, and Google on a Kaggle AI evaluation intensive — but these carry only lab-release signals without independent artifacts.
 
 _A quiet day: nothing new cleared the bar. Still unfolding is below._
+
+### Still unfolding
+
+- **[LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc)** · day 6
 
 [Read the full briefing](reports/2026-12-08-digest.md) · [Every edition](reports/README.md)
 

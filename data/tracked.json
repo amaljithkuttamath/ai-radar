@@ -813,6 +813,76 @@
 "title": "Agentic Geometric Perception",
 "url": "https://arxiv.org/abs/2612.06322"
 },
+"arxiv:2612.11222": {
+"category": "research",
+"first_seen": "2026-12-08",
+"flat_runs": 0,
+"id": "arxiv:2612.11222",
+"keywords": [
+"Consensus Cache",
+"LLM server agent",
+"city-scale traffic simulation",
+"client agents",
+"consistent world",
+"executable program",
+"lane-level road maps",
+"signal data"
+],
+"last_seen": "2026-12-08",
+"links": {
+"github": "https://github.com/naver-ai/seoul-drive-model",
+"project": "https://seoul-drive-model.github.io/"
+},
+"mag_history": [
+4.654
+],
+"misses": 0,
+"peak_mag": 4.654,
+"signals": {
+"hf_comments": 3,
+"hf_upvotes": 104
+},
+"source": "arXiv cs.CV",
+"streak": 1,
+"summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that ",
+"title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+"url": "https://arxiv.org/abs/2612.11222"
+},
+"arxiv:2612.11533": {
+"category": "research",
+"first_seen": "2026-12-08",
+"flat_runs": 0,
+"id": "arxiv:2612.11533",
+"keywords": [
+"DFlash",
+"LoopMax",
+"LoopSpec",
+"Looped Transformers",
+"accepted prefix",
+"auto-regressive decoding",
+"decoding latency",
+"draft model"
+],
+"last_seen": "2026-12-08",
+"links": {
+"github": "https://github.com/haiquanlu/LoopMax",
+"project": "https://haiquanlu.github.io/LoopMax/"
+},
+"mag_history": [
+4.1589
+],
+"misses": 0,
+"peak_mag": 4.1589,
+"signals": {
+"hf_comments": 4,
+"hf_upvotes": 63
+},
+"source": "arXiv cs.AI",
+"streak": 1,
+"summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by ",
+"title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+"url": "https://arxiv.org/abs/2612.11533"
+},
 "ghrepo:HKUDS/Game-Anything": {
 "category": "releases",
 "first_seen": "2026-12-08",
@@ -977,29 +1047,6 @@
 "summary": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
 "title": "pierridotite/mobile-agent-testers \u2014 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
 "url": "https://github.com/pierridotite/mobile-agent-testers"
-},
-"ghrepo:sous-labs/songe": {
-"category": "releases",
-"first_seen": "2026-12-08",
-"flat_runs": 0,
-"id": "ghrepo:sous-labs/songe",
-"keywords": [],
-"last_seen": "2026-12-08",
-"links": {},
-"mag_history": [
-3.5804
-],
-"misses": 0,
-"peak_mag": 3.5804,
-"signals": {
-"gh_forks": 113,
-"gh_stars": 1287
-},
-"source": "GitHub Search",
-"streak": 1,
-"summary": "A training engine for your local model, using your idle compute",
-"title": "sous-labs/songe \u2014 A training engine for your local model, using your idle compute",
-"url": "https://github.com/sous-labs/songe"
 },
 "ghrepo:sybil-solutions/inference-optimisation-skill": {
 "category": "releases",
@@ -1669,30 +1716,6 @@
 "summary": "\u00b7 tags: license:other, region:us",
 "title": "nvidia/PhysicalAI-Autonomous-Vehicles (HF Dataset)",
 "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles"
-},
-"hfdataset:nvidia/USDCraft-Daily-10K": {
-"category": "releases",
-"first_seen": "2026-12-08",
-"flat_runs": 0,
-"id": "hfdataset:nvidia/USDCraft-Daily-10K",
-"keywords": [],
-"last_seen": "2026-12-08",
-"links": {},
-"mag_history": [
-3.6428
-],
-"misses": 0,
-"peak_mag": 3.6428,
-"signals": {
-"hf_downloads": 97832,
-"hf_likes": 181,
-"hf_trending": 19.5
-},
-"source": "HF Trending Datasets",
-"streak": 1,
-"summary": "\u00b7 tags: task_categories:robotics, license:apache-2.0, size_categories:1K<n<10K, modality:3d, modality:image, arxiv:2612.03411",
-"title": "nvidia/USDCraft-Daily-10K (HF Dataset)",
-"url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K"
 },
 "hfdataset:nvidia/simready-assets": {
 "category": "releases",
