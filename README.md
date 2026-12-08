@@ -9,20 +9,13 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sun 6 Dec
+### New in the last two days · Tue 8 Dec
 
-> Embodiment benchmarks and agentic world models are gaining traction: EmbodiVerse (score 4) and Seoul World Model 2 (score 3, rising) lead a cluster of physical-intelligence evaluations, while DiffusionPOND (score 3, rising) shows online RL for few-step diffusion. Meanwhile, multiple Qwen4-35B-A3B variants (Looped, GSQ-RCO, Strata, Uncensored) appeared on Hugging Face in the last 48 hours, signaling active community experimentation with the new MoE architecture. Practical LLM engineering guidance also surged, with “LLM UI Smells” hitting 383 HN points.
+> The strongest signal today is the EmbodiVerse benchmark (score 4), a 1,000-task suite spanning 143 embodiments for open-world physical intelligence, alongside LiquidAI's audio-fc benchmark (score 4) and Google/Kaggle's new evaluation intensive course. These point to a convergence on rigorous evaluation infrastructure. Meanwhile, NVIDIA released open models for researchers at NeurIPS, and meshmuse debuted an AI assistant for Blender with 396 GitHub stars in its first day.
 
 _A quiet day: nothing new cleared the bar. Still unfolding is below._
 
-### Still unfolding
-
-- **[3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation](https://arxiv.org/abs/2611.30013)** · day 13
-- **[Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)** · day 11
-- **[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084)** · day 5
-- **[LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc)** · day 4
-
-[Read the full briefing](reports/2026-12-06-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-08-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

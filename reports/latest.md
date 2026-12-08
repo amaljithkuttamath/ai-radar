@@ -1,82 +1,74 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-05](2026-12-05-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-06](2026-12-06-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-06
+# AI Radar — 2026-12-08
 
-Embodiment benchmarks and agentic world models are gaining traction: EmbodiVerse (score 4) and Seoul World Model 2 (score 3, rising) lead a cluster of physical-intelligence evaluations, while DiffusionPOND (score 3, rising) shows online RL for few-step diffusion. Meanwhile, multiple Qwen4-35B-A3B variants (Looped, GSQ-RCO, Strata, Uncensored) appeared on Hugging Face in the last 48 hours, signaling active community experimentation with the new MoE architecture. Practical LLM engineering guidance also surged, with “LLM UI Smells” hitting 383 HN points.
+The strongest signal today is the EmbodiVerse benchmark (score 4), a 1,000-task suite spanning 143 embodiments for open-world physical intelligence, alongside LiquidAI's audio-fc benchmark (score 4) and Google/Kaggle's new evaluation intensive course. These point to a convergence on rigorous evaluation infrastructure. Meanwhile, NVIDIA released open models for researchers at NeurIPS, and meshmuse debuted an AI assistant for Blender with 396 GitHub stars in its first day.
 
-## What changed
+### What changed
 
 **New to radar**
-- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · 3/5
-- [HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything](https://github.com/HKUDS/Game-Anything) · 3/5
-- [OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268) · 2/5
-- [sliderforthewin/Looped-Qwen4-35B-A3B (HF Model)](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) · 2/5
-- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (HF Model)](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) · 2/5
+- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — AI assistant and MCP bridge for Blender
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — Repository reduction preserving selected behaviors
+- [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) — Blender MCP in Rust, 20x faster tool calls
+- [superj0107/dsh-pojia](https://github.com/superj0107/dsh-pojia) — DeepSeek Harness integration package
+- [Ramakm/agentic-ai-from-scratch](https://github.com/Ramakm/agentic-ai-from-scratch) — Learn agentic AI from scratch
 
 **Climbing**
-- [nvidia/USDCraft-Daily-10K (HF Dataset)](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K) · 4/5
-- [LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc) · 4/5
-- [commoncrawl/atlantic-cc-v1.0 (HF Dataset)](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) · 3/5
-- [Inception3D/HABI-12K (HF Dataset)](https://huggingface.co/datasets/Inception3D/HABI-12K) · 3/5
-- [codepawl/kicad-3d-glb (HF Dataset)](https://huggingface.co/datasets/codepawl/kicad-3d-glb) · 3/5
+- [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) — Character voice dataset (score +1)
+- [PrevisWorld/PrevisWorld](https://huggingface.co/datasets/PrevisWorld/PrevisWorld) — Dataset (score +1)
+- [ScienceGradient/shoal](https://github.com/ScienceGradient/shoal) — Universal coding agent sign-in (score +1)
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — Game-playing learning framework (magnitude +0.86)
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) — Quantized model (magnitude +0.66)
 
-## Main list
+### Main list
 
-[LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · 3/5  
-A curated catalog of recurring UX anti-patterns in LLM-powered interfaces (streaming latency, silent failures, context loss) with concrete mitigations. Matters if you ship chat or agent UIs and want a checklist to catch regressions before users do. [HN discussion](https://news.ycombinator.com/item?id=50783703)
+1. [Join Google and Kaggle's new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) · 1/5 (lab release)  
+   Google and Kaggle launched an AI Evaluation Intensive course starting January 2027. Matters if you need structured training on model evaluation methodologies.
 
-[HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything](https://github.com/HKUDS/Game-Anything) · 3/5  
-A framework that turns arbitrary video games into training environments for generalist agents, with a plugin architecture for game integration and a benchmark suite. Matters if you build agentic systems and need diverse, interactive task distributions beyond static datasets. (420 ★ observed)
+2. [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/) · 1/5 (lab release)  
+   NVIDIA released open models at NeurIPS for researchers to own and adapt. Matters if you work on domain-specific model adaptation.
 
-[OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268) · 2/5  
-A viral thread dissecting OpenAI’s disclosed advertising revenue figure, arguing it extrapolates from a single-day test. Matters if you track AI business models or need to pressure-test public financial claims. [HN discussion](https://news.ycombinator.com/item?id=50784182)
+3. [American Manufacturing Needs You, NVIDIA's Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/) · 1/5 (lab release)  
+   NVIDIA's suppliers discuss advanced semiconductor supply chains and factory simulation. Matters if you track hardware infrastructure for AI.
 
-[sliderforthewin/Looped-Qwen4-35B-A3B (HF Model)](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) · 2/5  
-A recurrent-depth (“looped”) variant of Qwen4-35B-A3B that reuses layers to trade compute for depth at inference time. Matters if you experiment with depth-recurrent architectures or need a smaller-footprint MoE for long-context tasks. (229 likes observed)
+4. [liebridunin1973/meshmuse — AI assistant and MCP bridge for Blender](https://github.com/liebridunin1973/meshmuse) · 3/5  
+   An AI assistant and MCP bridge for Blender lets users chat with local or cloud models to build objects, materials, and lights. Matters if you integrate LLMs into 3D content pipelines.
 
-[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (HF Model)](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) · 2/5  
-A mixed-precision GGUF quant (GSQ + RCO) of Qwen4-35B-A3B targeting better quality/size trade-offs on consumer GPUs. Matters if you deploy quantized MoE models locally and want a ready-made artifact to benchmark against. (328 likes observed)
+5. [HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything](https://github.com/HKUDS/Game-Anything) · 3/5  
+   A framework for agents to play games and learn general skills, now at 2,346 stars. Matters if you research game-based agent training.
 
-[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) · 3/5  
-An agentic world model that chooses viewpoint and altitude to simulate hypothetical scenarios (floods, traffic, construction) across a real-city 3D reconstruction. Carryover — 3 runs, traction rising (momentum 2.0). Matters if you build simulation-driven planners or need a testbed for geographic reasoning. [GitHub](https://github.com/naver-ai/seoul-world-model-2) · [Project](https://seoul-world-model-2.github.io/)
+6. [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) · 4/5  
+   A 1,000-task benchmark across 143 embodiments for open-world physical intelligence, with GitHub repo and project page. Matters if you evaluate robotic or embodied AI systems.
 
-[Oiltheexemplify/ai-crypto-signals — AI crypto signal bot for Windows](https://github.com/Oiltheexemplify/ai-crypto-signals) · 3/5  
-A desktop/Telegram bot that emits real-time BTC/ETH/altcoin entry, take-profit, and stop-loss signals. Matters if you study LLM-assisted trading workflows or need a reference for local-first, auditable agent tooling. (177 ★ observed)
+7. [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) · 3/5  
+   An agentic world model that simulates scenarios in Seoul from multiple viewpoints, with code and project page. Matters if you build city-scale simulation or agentic video generation.
 
-[EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) · 4/5  
-A 1,000-task, 143-embodiment benchmark for open-world robotic generalization, with a unified evaluation protocol and baseline results. Carryover — 4 runs, traction rising (momentum 2.0). Matters if you evaluate physical-intelligence policies or need a standardized suite beyond single-robot tasks. [GitHub](https://github.com/MirroS-Lab/EmbodiVerse) · [Project](https://embodiverse.github.io)
+8. [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) · 3/5  
+   A new RL method for few-step diffusion models that eliminates teacher dependencies, with Tencent implementation. Matters if you optimize diffusion model inference speed.
 
-[Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/) · 2/5  
-BAIR launches FantasticML, an expert-verified leaderboard for ML research automation, addressing the verification gap that blocks superhuman progress in empirical ML. Matters if you build AI research agents or need trustworthy benchmarks for automated experimentation. [FantasticML](https://fantastic-ml.com)
+9. [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) · 2/5  
+   A mixed-precision quantized Qwen4-35B-A3B model (GSQ-RCO) with 491K downloads. Matters if you deploy large MoE models on limited hardware.
 
-[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · 1/5  
-Frontier labs jointly disclose cryptographic weaknesses found during model testing and endorse rapid migration to post-quantum standards. Lab release. Matters if you manage crypto-dependent infrastructure or track AI-assisted vulnerability discovery.
+10. [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) · 3/5  
+    An agentic approach to 3D structure and motion recovery that dynamically composes tools and adapts strategies. Matters if you work on geometric computer vision with LLM agents.
 
-## Watch-list / Still developing
+### Watch-list / Still developing
 
-- [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) · 3/5 — carryover, 3 runs, low momentum (0.2)
-- [LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc) · 4/5 — carryover, 4 runs, climbing (momentum 0.7)
-- [RPGForgeAI/librivox-character-voices (HF Dataset)](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) · 2/5 — carryover, 3 runs
-- [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) · 3/5 — carryover, 4 runs, rising (momentum 2.1) [GitHub](https://github.com/Tencent-TEXCH/DiffusionPOND)
-- [3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation](https://arxiv.org/abs/2611.30013) — STORY ARC, 12-day streak, +93% traction
-- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) — STORY ARC, 10-day streak, +76% traction
-- [EmbodiVerse: Benchmarking General Physical Intelligence](https://arxiv.org/abs/2612.04362) — STORY ARC, 4-day streak, +67% traction
-- [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) — STORY ARC, 5-day streak, +65% traction
-- [Video Models as Generative Renderers](https://arxiv.org/abs/2612.02428) — STORY ARC, 5-day streak, +65% traction
-- [Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/) · 1/5 — lab release, carryover
-- [Keyrings and TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/) · 1/5 — lab release, carryover
-- [Joint statement on post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) · 1/5 — lab release, carryover
+- [LiquidAI/audio-fc](https://huggingface.co/datasets/LiquidAI/audio-fc) · 4/5 — Audio benchmark dataset with 1,246 downloads
+- [sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) · 2/5 — Looped transformer variant for Qwen4 MoE
+- [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) · 3/5 — Character voice dataset, 2,501 downloads
+- [3AGameFactory-Motion](https://arxiv.org/abs/2611.30013) — 13-day streak, agentic rigging for 3D assets (+93% traction)
+- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) — 11-day streak, recurrent depth architecture (+76% traction)
+- [Sage-Interaction](https://arxiv.org/abs/2612.02084) — 6-day streak, omni interaction model with task delegation (+67% traction)
 
-## Action items
+### Action items
 
-**Read** — [EmbodiVerse paper](https://arxiv.org/abs/2612.04362) and [GitHub](https://github.com/MirroS-Lab/EmbodiVerse): the first large-scale open-world embodiment benchmark; useful for designing evals that go beyond single-robot tasks.
-
-**Try** — [LLM UI Smells gist](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb): run the checklist against your chat/agent frontend to catch streaming, context, and error-handling regressions.
-
-**Track** — Qwen4-35B-A3B variant proliferation on Hugging Face (Looped, GSQ-RCO, Strata, Uncensored): signals active community optimization of the new MoE; watch for a consolidated best-practice quant or adapter strategy to emerge.
+- **Read** the [EmbodiVerse paper](https://arxiv.org/abs/2612.04362) and [GitHub repo](https://github.com/MirroS-Lab/EmbodiVerse) for the 1,000-task physical intelligence benchmark.
+- **Try** the [meshmuse Blender addon](https://github.com/liebridunin1973/meshmuse) for AI-assisted 3D scene building via chat.
+- **Track** the [LiquidAI/audio-fc dataset](https://huggingface.co/datasets/LiquidAI/audio-fc) for audio model evaluation benchmarks.
 
 ---
 
-Collection was incomplete: lab_blogs.
+Collection was incomplete: hf_papers, lab_blogs.
