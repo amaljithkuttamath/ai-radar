@@ -3,36 +3,36 @@
   "mode": "deterministic",
   "grader_model": "",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
-  "digest_commit_time_utc": "2026-12-08T00:17:26Z",
-  "age_hours_at_eval": 0.0,
+  "digest_commit_time_utc": "2026-12-08T22:13:15Z",
+  "age_hours_at_eval": 0.01,
   "tier0": {
     "module_hash": "b9d5d0f52167",
     "metrics": {
-      "age_h": 0.0,
-      "links_total": 23,
+      "age_h": 0.01,
+      "links_total": 26,
       "links_broken": 0,
       "links_unverified": 0,
-      "main_items": 0,
-      "main_score_mean": null,
-      "sections_present": 6,
-      "expected_sections": 3,
+      "main_items": 10,
+      "main_score_mean": 2.57,
+      "sections_present": 4,
+      "expected_sections": 4,
       "tracked_items": 60,
       "reobservation_rate": 1.0,
       "traction_observations": 48,
       "degraded_synthesis": false,
       "forecast_accuracy": 0.3,
-      "claims_open": 2
+      "claims_open": 0
     },
     "checks": [
       {
         "key": "structure",
         "ok": true,
-        "detail": "title and 6 section(s); 3/7 of the prompt's sections present"
+        "detail": "title and 4 section(s); 4/7 of the prompt's sections present"
       },
       {
         "key": "main_list_nonempty",
-        "ok": null,
-        "detail": "main list has content (10 link(s), 2986 chars) in a shape this checker does not recognise — not read as empty"
+        "ok": true,
+        "detail": "10 main-list item(s)"
       },
       {
         "key": "links_resolve",
