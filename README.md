@@ -9,17 +9,13 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Tue 8 Dec
+### New in the last two days · Thu 10 Dec
 
-> The strongest signal today is **LoopMax**, a speculative-decoding method tailored for looped transformers that claims to recover the latency penalty of recurrent depth; it arrives with a public repo and 63 HF upvotes. A cluster of new benchmarks and agent frameworks also appeared: WorldGround3D (any-prompt 3D grounding), Seoul Drive Model (city-scale traffic simulation coupled to video generation), DejaVuBench (ultra-long-horizon agent memory), and Luban (composable embodied agents with closed-loop execution). Several frontier labs posted announcements — NVIDIA on scaling coding agents with Amazon Ergo, Perplexity Computer on local accelerated hardware, and Google on a Kaggle AI evaluation intensive — but these carry only lab-release signals without independent artifacts.
+> OpenAI and Mazda published a joint exploration of AI agents for automotive design, using simulation to test crash components and aerodynamics. Theta, a foundation model trained directly on neural-network weights, drew 473 Hacker News points. Meanwhile, a wave of new benchmarks targets multi-image visual agents, inference-time robot steering, and test-time expert reduction in multilingual MoEs.
 
 _A quiet day: nothing new cleared the bar. Still unfolding is below._
 
-### Still unfolding
-
-- **[LiquidAI/audio-fc (HF Dataset)](https://huggingface.co/datasets/LiquidAI/audio-fc)** · day 6
-
-[Read the full briefing](reports/2026-12-08-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-10-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

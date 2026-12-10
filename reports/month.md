@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Mon 9 Nov to Tue 8 Dec
+## The last 30 days · Wed 11 Nov to Thu 10 Dec
 
 ### Stories with staying power
 
@@ -17,25 +17,25 @@ What changed in AI, in plain words.
 
 ### Where attention moved
 
-How often each topic came up per daily edition, this month against the month before (27 editions against 25). Counted from the digests' wording, so read it as direction, not exact size.
+How often each topic came up per daily edition, this month against the month before (26 editions against 25). Counted from the digests' wording, so read it as direction, not exact size.
 
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
-| Open-weight models | 0.5 | 1.6 | Down 67% |
-| Coding agents | 1.1 | 0.4 | Up 2.6x |
-| Safety and security | 1.8 | 0.6 | Up 2.6x |
-| AI for science | 2.9 | 1.7 | Up 1.7x |
-| Retrieval and RAG | 1.3 | 2.2 | Down 38% |
-| Long context and memory | 1.4 | 2.3 | Down 35% |
-| Multimodal and vision | 12.2 | 16.9 | Steady |
-| Benchmarks and evaluation | 8.5 | 10.8 | Steady |
+| Open-weight models | 0.3 | 1.8 | Down 81% |
+| Coding agents | 1.2 | 0.4 | Up 2.9x |
+| Retrieval and RAG | 1.2 | 2.4 | Down 47% |
+| AI for science | 3.0 | 1.9 | Up 1.5x |
+| Safety and security | 1.5 | 1.0 | Steady |
+| Agents | 15.3 | 11.3 | Steady |
+| Multimodal and vision | 12.5 | 15.5 | Steady |
+| Long context and memory | 1.5 | 1.8 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Multimodal and vision", "Benchmarks and evaluation", "AI for science", "Safety and security", "Long context and memory", "Retrieval and RAG", "Coding agents", "Open-weight models"]
+    x-axis ["Agents", "Multimodal and vision", "AI for science", "Safety and security", "Long context and memory", "Coding agents", "Retrieval and RAG", "Open-weight models"]
     y-axis "Mentions"
-    bar [12.2, 8.5, 2.9, 1.8, 1.4, 1.3, 1.1, 0.5]
+    bar [15.3, 12.5, 3.0, 1.5, 1.5, 1.2, 1.2, 0.3]
 ```
 
-[All 27 editions this month, and every one before](README.md)
+[All 26 editions this month, and every one before](README.md)
