@@ -9,13 +9,18 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Thu 10 Dec
+### New in the last two days · Fri 11 Dec
 
-> OpenAI and Mazda published a joint exploration of AI agents for automotive design, using simulation to test crash components and aerodynamics. Theta, a foundation model trained directly on neural-network weights, drew 473 Hacker News points. Meanwhile, a wave of new benchmarks targets multi-image visual agents, inference-time robot steering, and test-time expert reduction in multilingual MoEs.
+> Three frontier labs shipped benchmark and tooling updates: Apple released ASTRA-bench, a 2,413-scenario agent benchmark grounded in longitudinal personal context; Amazon found ~40% of AutomationBench's 600 public tasks have verifier or instruction defects; NVIDIA published MockOptix to let AI coding agents refactor OptiX applications without GPU hardware. Meanwhile, Qwen-SVG hit the Hacker News front page (675 points) and a wave of new agent infrastructure papers appeared — PicoVMs for deterministic VM snapshots, PyRUA-Coder's code-based robot actions, and C³-Edit's systematic image-editing benchmark.
 
-_A quiet day: nothing new cleared the bar. Still unfolding is below._
+- **[Shoring up the AutomationBench benchmark](https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark)** Amazon Science published an audit showing roughly 40% of AutomationBench's 600 public tasks contain verifier or instruction defects requiring modification.
+- **[ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context](https://machinelearning.apple.com/research/astra-bench)** Apple introduced a 2,413-scenario benchmark that unifies time-evolving personal context, an interactive toolbox, and multi-step reasoning across four longitudinal personas.
+- **[C³-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions](https://arxiv.org/abs/2612.16893)** VisionXLab released C³-Edit Bench, 1,300 tasks across four difficulty tiers evaluating scene complexity, fine-grained constraints, and operation compositions with atomic checklist…
+- **[Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works](https://arxiv.org/abs/2612.16595)** Study demonstrates that AI detectors reliable on long text collapse on short social-media posts, and that multimodal bot detectors lack validated evaluation protocols.
+- **[Develop NVIDIA OptiX Applications Faster with MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/)** NVIDIA released MockOptix, a CPU-only shim that lets AI coding agents refactor OptiX ray-tracing code without GPU hardware.
+- **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)** Proposes Residual Contextual Reasoning (RCR) using code-based action representations instead of end-effector poses, arguing executable code inherently captures spatial-temporal lo…
 
-[Read the full briefing](reports/2026-12-10-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-11-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

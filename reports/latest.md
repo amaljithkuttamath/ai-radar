@@ -1,83 +1,91 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-08](2026-12-08-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-10](2026-12-10-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-10
+# AI Radar — 2026-12-11
 
-OpenAI and Mazda published a joint exploration of AI agents for automotive design, using simulation to test crash components and aerodynamics. Theta, a foundation model trained directly on neural-network weights, drew 473 Hacker News points. Meanwhile, a wave of new benchmarks targets multi-image visual agents, inference-time robot steering, and test-time expert reduction in multilingual MoEs.
+Three frontier labs shipped benchmark and tooling updates: Apple released ASTRA-bench, a 2,413-scenario agent benchmark grounded in longitudinal personal context; Amazon found ~40% of AutomationBench's 600 public tasks have verifier or instruction defects; NVIDIA published MockOptix to let AI coding agents refactor OptiX applications without GPU hardware. Meanwhile, Qwen-SVG hit the Hacker News front page (675 points) and a wave of new agent infrastructure papers appeared — PicoVMs for deterministic VM snapshots, PyRUA-Coder's code-based robot actions, and C³-Edit's systematic image-editing benchmark.
 
 ## What changed
 
-**New to radar**  
-• [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/)  
-• [raingracklegive/AI-Engineering-Workshop](https://github.com/raingracklegive/AI-Engineering-Workshop)  
-• [QuarkLocksmithDetect/AI-Engineering-Lab](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab)  
-• [swarmbaserecord93/FreqtradeEnhanced](https://github.com/swarmbaserecord93/FreqtradeEnhanced)  
-• [fiendpelicanmarch/OllamaDesktop](https://github.com/fiendpelicanmarch/OllamaDesktop)
+**New to radar** (top 5 of 553): [d3xvn/pawn](https://github.com/d3xvn/pawn) — 0.94M-parameter chess transformer, 74.6% on DeepMind puzzles without search · [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) · [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — one-command local uncensored model installer for Ollama · [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) (HF Dataset) · [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — Blender AI assistant with MCP bridge
 
-**Climbing**  
-• [actava/verticalexploit (HF Dataset)](https://huggingface.co/datasets/actava/verticalexploit)  
-• [r3nzsec/air-ds-2026-001-artex-mizan-chain (HF Dataset)](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain)  
-• [google/medgemma-2-26B-A4B-it (HF Model)](https://huggingface.co/google/medgemma-2-26B-A4B-it)  
-• [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222)
+**Climbing**: [mirabase/mirabase](https://github.com/mirabase/mirabase) — agentic Dropbox for shared file/memory context (score 3→4, mag +0.11)
 
-**Cooled**  
-• [google/cellgemma-e4b (HF Model)](https://huggingface.co/google/cellgemma-e4b)
+**Cooled**: [google/medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it) (HF Model) (score 3→2, mag +0.08)
 
 ## Main list
 
-[How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) · 1/5  
-OpenAI and Mazda released a joint write-up describing AI agents that simulate crash components and aerodynamics to inform automotive design. Matters if you build simulation-driven design pipelines or agent tooling for engineering workflows.
+### Benchmark & evaluation
 
-[Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) · 3/5  
-WeightSpace Labs introduced Theta, a model trained on the weight manifolds of other neural networks, and opened a Hugging Face dataset of embeddings. Matters if you research weight-space representations, model merging, or neural-network functional priors. [HF Dataset](https://huggingface.co/datasets/weightspacelabs/theta-embeddings)
+**[Shoring up the AutomationBench benchmark](https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark) · 1/5**  
+Amazon Science published an audit showing roughly 40% of AutomationBench's 600 public tasks contain verifier or instruction defects requiring modification.  
+Matters if you rely on AutomationBench for agent evaluation — the defect rate undermines reported scores.  
+*Lab release; observed 2026-12-10*
 
-[TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images](https://arxiv.org/abs/2612.13699) · 2/5  
-Researchers published a 1,349-task benchmark for Think-with-Multiple-Images agents, spanning eight capability categories and three difficulty levels. Matters if you evaluate or build multi-image tool-using agents.
+**[ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context](https://machinelearning.apple.com/research/astra-bench) · 1/5**  
+Apple introduced a 2,413-scenario benchmark that unifies time-evolving personal context, an interactive toolbox, and multi-step reasoning across four longitudinal personas.  
+Matters if you build personal assistants or evaluate agent planning — it adds context continuity missing from single-turn benchmarks.  
+*Lab release; observed 2026-12-10*
 
-[Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models](https://arxiv.org/abs/2612.13645) · 2/5  
-A sparse-autoencoder steering method operates on VLA model weights at inference time to amplify target concepts without retraining. Matters if you deploy vision-language-action models and need runtime behavior control.
+**[C³-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions](https://arxiv.org/abs/2612.16893) · 2/5**  
+VisionXLab released C³-Edit Bench, 1,300 tasks across four difficulty tiers evaluating scene complexity, fine-grained constraints, and operation compositions with atomic checklist verification.  
+Matters if you develop or test instruction-based image editors — it systematizes what "complex editing" means.  
+[GitHub](https://github.com/VisionXLab/C3-Edit) · observed 2026-12-10
 
-[EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning](https://arxiv.org/abs/2612.13599) · 2/5  
-A new event-camera dataset and benchmark target microsecond-latency motion reasoning under glare and night conditions where frame cameras degrade. Matters if you work on low-latency perception for autonomous driving.
+**[Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works](https://arxiv.org/abs/2612.16595) · 2/5**  
+Study demonstrates that AI detectors reliable on long text collapse on short social-media posts, and that multimodal bot detectors lack validated evaluation protocols.  
+Matters if you operate content-moderation pipelines — short-form detection remains an open problem.  
+Observed 2026-12-10
 
-[OfficeRL: Training Office-Editing Agents via Verified Task Synthesis](https://arxiv.org/abs/2612.13448) · 2/5  
-An RL framework synthesizes verifiable editing tasks across documents, spreadsheets, and presentations to train cross-application agents. Matters if you build productivity agents that manipulate office files.
+### Agents & robotics
 
-[Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation](https://arxiv.org/abs/2612.13434) · 2/5  
-An equivariant molecular-orbital encoder predicts initial-state circuits for unseen molecules without per-molecule optimization. Matters if you explore ML for quantum chemistry initialization.
+**[Develop NVIDIA OptiX Applications Faster with MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/) · 1/5**  
+NVIDIA released MockOptix, a CPU-only shim that lets AI coding agents refactor OptiX ray-tracing code without GPU hardware.  
+Matters if you integrate AI coding agents into graphics/rendering workflows — removes the GPU dependency for development loops.  
+*Lab release; observed 2026-12-10*
 
-[Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs](https://arxiv.org/abs/2612.13386) · 2/5  
-The first systematic multilingual study of top-k expert reduction shows graceful degradation to 75% retained experts, then sharp collapse across 100 languages and three MoE models. Matters if you serve MoE models and need multilingual cost-accuracy trade-offs.
+**[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) · 2/5**  
+Proposes Residual Contextual Reasoning (RCR) using code-based action representations instead of end-effector poses, arguing executable code inherently captures spatial-temporal logic and reduces explicit chain-of-thought needs.  
+Matters if you build robot agents — code-as-action is a compelling alternative to low-level control tokens.  
+Observed 2026-12-10 · 16 HF upvotes
 
-[Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction](https://arxiv.org/abs/2612.13312) · 2/5  
-An LLM-driven search pairs mathematical formulations of what to preserve with derived selection rules, outperforming heuristic token selectors. Matters if you optimize vision-language model inference budgets.
+**[PicoVMs: Agent Environments as Deterministic State Machines](https://arxiv.org/abs/2612.16603) · 2/5**  
+Introduces picoVMs: lightweight VMs co-designed with a deviceless hypercall interface, deterministic snapshot/branching, and single-kernel VMM for reproducible, branchable agent sandboxes.  
+Matters if you run untrusted agent code — deterministic snapshots enable replay debugging and safe rollback.  
+Observed 2026-12-10
 
-[Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets](https://arxiv.org/abs/2612.13190) · 2/5  
-Global Latent Workspace architectures are evaluated at ImageNet scale with five frozen specialists across vision, language, and symbolic modalities. Matters if you integrate heterogeneous pretrained models into a shared latent space.
+### Generative models & multimodal
 
-## Still developing
+**[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) · 3/5**  
+Qwen team released an SVG generation model; hit 675 points / 94 comments on Hacker News.  
+Matters if you need programmatic vector graphics — early community traction suggests usable output quality.  
+[HN discussion](https://news.ycombinator.com/item?id=50837516) · observed 2026-12-10
 
-[Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) · 3/5 — observed 5 consecutive runs, GitHub stars 145, HF upvotes 118, traction rising. [GitHub](https://github.com/naver-ai/seoul-world-model-2) · [Project](https://seoul-world-model-2.github.io/)
+**[Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance](https://arxiv.org/abs/2612.16660) · 2/5**  
+Training-free I2V method grounds a specific target instance from a single image and applies frequency-selective guidance to complete manipulation trajectories without fine-tuning.  
+Matters if you generate robot manipulation videos from static images — avoids dataset curation and fine-tuning costs.  
+Observed 2026-12-10
 
-[r3nzsec/air-ds-2026-001-artex-mizan-chain (HF Dataset)](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) · 3/5 — climbing (score +1, magnitude +0.83), 1.6K downloads, 255 likes.
+**[GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA](https://arxiv.org/abs/2612.16608) · 2/5**  
+Shows raw attention peaks on evidence for only 1.6% of questions vs 55.5% for relative attention; reallocates tokens to attended regions for training-free UHR remote-sensing VQA.  
+Matters if you process gigapixel imagery with token-budgeted MLLMs — attention-guided token allocation recovers fine detail.  
+Observed 2026-12-10
 
-[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (HF Model)](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) · 2/5 — 1.6M downloads, 1.3K likes, mixed-precision quantization.
+## Watch-list / Still developing
 
-[RPGForgeAI/librivox-character-voices (HF Dataset)](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) · 3/5 — 3.7K downloads, 308 likes, CC0/CC-BY audio for TTS.
+**Carryovers (rising traction)**: [ACERobotics/Kairos-Data](https://huggingface.co/datasets/ACERobotics/Kairos-Data) (HF Dataset, 176 likes, 901 downloads, +0.13 traction) · [avbiswas/gta-6-driving-84K](https://huggingface.co/datasets/avbiswas/gta-6-driving-84K) (HF Dataset, 307 likes, 1,751 downloads, +0.09) · [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) (HF Model, 650 likes, 2,847 downloads, momentum 0.25)
 
-[Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell](https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/) · 1/5 — NVIDIA technical blog on long-running coding agents (lab release).
+**Tracked items (multi-day)**: [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) (6 days, 1,450 likes, 2.2M downloads, momentum 1.04) · [Anthropic/OpenAI joint cryptography statement](https://www.anthropic.com/news/joint-statement-cryptography) (7 days) · [Mistral Keyrings/TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/) (9 days) · [Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/) (8 days) · [Meta Muse Spark API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) (30 days) · [Meta Genesis Mission](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/) (30 days) · [NVIDIA Omniverse frontier agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) (42 days)
 
-[Perplexity Computer Runs on NVIDIA Accelerated Computing](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/) · 1/5 — Perplexity’s local agent platform on Nemotron models (lab release).
+**New this window (score ≥2, not in main list)**: [Unlocking Compositional Visual Generation via RL](https://arxiv.org/abs/2612.16496) · [HeCo: Fast-Slow Hebbian Co-Processors](https://arxiv.org/abs/2612.16354) · [Into the Continuum: Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) · [BAE: MT Evaluation Beyond Semantic Adequacy](https://arxiv.org/abs/2612.15964) · [RobotArena∞ 360](https://arxiv.org/abs/2612.15479) · [Zero-Shot Temporal Action Detection Benchmark](https://arxiv.org/abs/2612.15254) · [Artex: AI Autonomous Penetration Testing](https://github.com/BaaRai/ARTEX) (64 HN pts) · [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (1,780 ★) · [Steelman-Labs/dexter](https://github.com/Steelman-Labs/dexter) (56 ★, VLA for computer use)
 
 ## Action items
 
-**Read** — [Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs](https://arxiv.org/abs/2612.13386) for concrete multilingual degradation curves before cutting experts in production MoE serving.
-
-**Try** — [raingracklegive/AI-Engineering-Workshop](https://github.com/raingracklegive/AI-Engineering-Workshop) (116 stars) or [QuarkLocksmithDetect/AI-Engineering-Lab](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab) (118 stars) for hands-on LLM, RAG, and agent tutorials updated this week.
-
-**Track** — [Seoul World Model 2](https://arxiv.org/abs/2612.05086) — 5-day radar streak with rising GitHub/HF traction; the agentic city-simulation repo and project page are active.
+**Read** — [ASTRA-bench](https://machinelearning.apple.com/research/astra-bench): the only agent benchmark with longitudinal personal context; study its event-driven scenario generation if you evaluate planning over time.  
+**Try** — [MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/): drop-in CPU shim for OptiX; lets your coding agent iterate on ray-tracing kernels without GPU cycles.  
+**Track** — [PicoVMs](https://arxiv.org/abs/2612.16603): deterministic VM snapshots for agent sandboxes; if the artifact releases, it could replace heavyweight containers for reproducible tool-use environments.
 
 ---
 
-Collection was incomplete: hf_papers, lab_blogs.
+Collection was incomplete: lab_blogs.
