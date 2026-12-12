@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Thu 12 Nov to Fri 11 Dec
+## The last 30 days · Fri 13 Nov to Sat 12 Dec
 
 ### Stories with staying power
 
@@ -22,20 +22,20 @@ How often each topic came up per daily edition, this month against the month bef
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
 | Open-weight models | 0.3 | 1.8 | Down 81% |
-| Coding agents | 1.3 | 0.3 | Up 3.7x |
-| Retrieval and RAG | 1.1 | 2.5 | Down 51% |
-| Diffusion models | 1.9 | 1.2 | Up 1.6x |
+| Coding agents | 1.4 | 0.3 | Up 3.8x |
+| Retrieval and RAG | 0.9 | 2.8 | Down 66% |
+| Diffusion models | 2.0 | 1.2 | Up 1.6x |
 | AI for science | 2.9 | 2.0 | Steady |
-| Agents | 15.6 | 11.2 | Steady |
+| Agents | 15.3 | 11.4 | Steady |
 | Safety and security | 1.4 | 1.1 | Steady |
-| Multimodal and vision | 12.5 | 15.0 | Steady |
+| Multimodal and vision | 12.1 | 14.8 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Agents", "Multimodal and vision", "AI for science", "Diffusion models", "Safety and security", "Coding agents", "Retrieval and RAG", "Open-weight models"]
+    x-axis ["Agents", "Multimodal and vision", "AI for science", "Diffusion models", "Coding agents", "Safety and security", "Retrieval and RAG", "Open-weight models"]
     y-axis "Mentions"
-    bar [15.6, 12.5, 2.9, 1.9, 1.4, 1.3, 1.1, 0.3]
+    bar [15.3, 12.1, 2.9, 2.0, 1.4, 1.4, 0.9, 0.3]
 ```
 
 [All 27 editions this month, and every one before](README.md)

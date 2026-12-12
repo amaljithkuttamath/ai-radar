@@ -1,90 +1,91 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-10](2026-12-10-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-11](2026-12-11-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-11
+# AI Radar — 2026-12-12
 
-Three frontier labs shipped benchmark and tooling updates: Apple released ASTRA-bench, a 2,413-scenario agent benchmark grounded in longitudinal personal context; Amazon found ~40% of AutomationBench's 600 public tasks have verifier or instruction defects; NVIDIA published MockOptix to let AI coding agents refactor OptiX applications without GPU hardware. Meanwhile, Qwen-SVG hit the Hacker News front page (675 points) and a wave of new agent infrastructure papers appeared — PicoVMs for deterministic VM snapshots, PyRUA-Coder's code-based robot actions, and C³-Edit's systematic image-editing benchmark.
+OpenAI’s GPT-6.3 Astra launch dominates discussion with two Hacker News threads exceeding 1,400 combined points, while NVIDIA, Google, and DeepMind each published frontier-lab updates on retail assistants, eye-screening deployment, and grid optimization. A batch of 10 new arXiv papers arrives together, covering metric geometry estimation, streaming 3D Gaussian splatting, document forgery twins, historical document restoration, SystemVerilog testbench checking, forecast auditing, Chinese medical benchmarks, and recursive self-improvement regressions.
 
 ## What changed
 
-**New to radar** (top 5 of 553): [d3xvn/pawn](https://github.com/d3xvn/pawn) — 0.94M-parameter chess transformer, 74.6% on DeepMind puzzles without search · [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) · [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — one-command local uncensored model installer for Ollama · [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) (HF Dataset) · [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — Blender AI assistant with MCP bridge
+**New to radar**  
+- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) — Portable Windows exe for chatting with local GGUF models  
+- [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) — Offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone  
+- [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) — Turn any data into a verified, schema-grounded ontology with provenance  
+- [AxiomicLabs/DCLM-X (HF Dataset)](https://huggingface.co/datasets/AxiomicLabs/DCLM-X)  
+- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch) — Turn Gemini Web into a local Coding Agent or subagent for Claude Code  
 
-**Climbing**: [mirabase/mirabase](https://github.com/mirabase/mirabase) — agentic Dropbox for shared file/memory context (score 3→4, mag +0.11)
+**Climbing**  
+- [Steelman-Labs/dexter](https://github.com/Steelman-Labs/dexter) — Dexter-1 visual-language-action model for computer use (score +1, mag +0.36)  
+- [uni-medical/Sage-Med-Harness](https://github.com/uni-medical/Sage-Med-Harness) — Open component ecosystem for medical AI agents (score +1, mag +0.02)  
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — Uncensored AI installer for Ollama (mag +0.53)  
 
-**Cooled**: [google/medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it) (HF Model) (score 3→2, mag +0.08)
+**Cooled**  
+- [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) (mag −2.08)  
+- [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) (score −1, mag +0.04)  
+- [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) (score −1, mag +0.05)  
+- [PyRUA-Coder 1.0](https://arxiv.org/abs/2612.17172) (score −1, mag −2.83)  
+- [C³-Edit](https://arxiv.org/abs/2612.16893) (score −1, mag −0.69)  
 
 ## Main list
 
-### Benchmark & evaluation
+### [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/) · 1/5  
+NVIDIA published a technical guide for scaling retail AI assistants using Nemotron models, targeting third-party agent traffic. Matters if you serve LLM-based shopping assistants and need throughput optimization. Lab release.
 
-**[Shoring up the AutomationBench benchmark](https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark) · 1/5**  
-Amazon Science published an audit showing roughly 40% of AutomationBench's 600 public tasks contain verifier or instruction defects requiring modification.  
-Matters if you rely on AutomationBench for agent evaluation — the defect rate undermines reported scores.  
-*Lab release; observed 2026-12-10*
+### [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · 2/5  
+OpenAI announced GPT-6.3 Astra; the Hacker News thread drew 1,205 points and 686 comments. Matters if you track frontier model releases and community reception signals.
 
-**[ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context](https://machinelearning.apple.com/research/astra-bench) · 1/5**  
-Apple introduced a 2,413-scenario benchmark that unifies time-evolving personal context, an interactive toolbox, and multi-step reasoning across four longitudinal personas.  
-Matters if you build personal assistants or evaluate agent planning — it adds context continuity missing from single-turn benchmarks.  
-*Lab release; observed 2026-12-10*
+### [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 2/5  
+Artificial Analysis benchmarks Astra one point below Claude Fable 5.2 at roughly one-quarter the cost per task. Matters if you evaluate cost-performance tradeoffs for production LLM routing.
 
-**[C³-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions](https://arxiv.org/abs/2612.16893) · 2/5**  
-VisionXLab released C³-Edit Bench, 1,300 tasks across four difficulty tiers evaluating scene complexity, fine-grained constraints, and operation compositions with atomic checklist verification.  
-Matters if you develop or test instruction-based image editors — it systematizes what "complex editing" means.  
-[GitHub](https://github.com/VisionXLab/C3-Edit) · observed 2026-12-10
+### [Ambitious mechanistic estimation](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation) · 2/5  
+ARC published a detailed framework for indefinitely scalable alignment via mechanistic estimation of model intentions. Matters if you follow alignment research and want a concrete, artifact-backed roadmap.
 
-**[Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works](https://arxiv.org/abs/2612.16595) · 2/5**  
-Study demonstrates that AI detectors reliable on long text collapse on short social-media posts, and that multimodal bot detectors lack validated evaluation protocols.  
-Matters if you operate content-moderation pipelines — short-form detection remains an open problem.  
-Observed 2026-12-10
+### [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) · 2/5  
+A method that unlocks in-the-wild metric scale estimation by detecting “accidental rulers” of known size in images, avoiding synthetic data reliance. Matters if you build 3D vision pipelines needing absolute scale without controlled sensors.
 
-### Agents & robotics
+### [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335) · 2/5  
+ReMemSplat introduces token-memory retrieval to streaming 3D Gaussian splatting, reducing redundant Gaussians and misalignment in long sequences. Matters if you work on real-time 3D reconstruction from video streams.
 
-**[Develop NVIDIA OptiX Applications Faster with MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/) · 1/5**  
-NVIDIA released MockOptix, a CPU-only shim that lets AI coding agents refactor OptiX ray-tracing code without GPU hardware.  
-Matters if you integrate AI coding agents into graphics/rendering workflows — removes the GPU dependency for development loops.  
-*Lab release; observed 2026-12-10*
+### [DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection](https://arxiv.org/abs/2612.17277) · 2/5  
+A 43k-sample paired dataset where forgeries differ from genuine documents only by targeted edits, spanning receipts, invoices, forms, and technical docs. Matters if you develop document forensics or need evaluation benchmarks for generative forgery detection.
 
-**[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172) · 2/5**  
-Proposes Residual Contextual Reasoning (RCR) using code-based action representations instead of end-effector poses, arguing executable code inherently captures spatial-temporal logic and reduces explicit chain-of-thought needs.  
-Matters if you build robot agents — code-as-action is a compelling alternative to low-level control tokens.  
-Observed 2026-12-10 · 16 HF upvotes
+### [RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration](https://arxiv.org/abs/2612.17201) · 2/5  
+Uses AIGC to synthesize realistic color degradations for historical documents and a radical-aware DiT for Chinese character fidelity. Matters if you restore archival materials or need synthetic degradation pipelines.
 
-**[PicoVMs: Agent Environments as Deterministic State Machines](https://arxiv.org/abs/2612.16603) · 2/5**  
-Introduces picoVMs: lightweight VMs co-designed with a deviceless hypercall interface, deterministic snapshot/branching, and single-kernel VMM for reproducible, branchable agent sandboxes.  
-Matters if you run untrusted agent code — deterministic snapshots enable replay debugging and safe rollback.  
-Observed 2026-12-10
+### [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](https://arxiv.org/abs/2612.17179) · 2/5  
+A post-training approach that generates both stimulus and functional checking code for SystemVerilog, using faulty design variants to train checking capability. Matters if you apply LLMs to hardware verification and need automated assertion generation.
 
-### Generative models & multimodal
+### [An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting](https://arxiv.org/abs/2612.17169) · 2/5  
+Post-hoc diagnostics separating forecast influence, latent localization, and channel coupling with matched statistical tests. Matters if you audit or deploy multivariate forecasting systems and need interpretability tooling.
 
-**[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) · 3/5**  
-Qwen team released an SVG generation model; hit 675 points / 94 comments on Hacker News.  
-Matters if you need programmatic vector graphics — early community traction suggests usable output quality.  
-[HN discussion](https://news.ycombinator.com/item?id=50837516) · observed 2026-12-10
+## Still developing
 
-**[Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance](https://arxiv.org/abs/2612.16660) · 2/5**  
-Training-free I2V method grounds a specific target instance from a single image and applies frequency-selective guidance to complete manipulation trajectories without fine-tuning.  
-Matters if you generate robot manipulation videos from static images — avoids dataset curation and fine-tuning costs.  
-Observed 2026-12-10
+**Carryovers (rising traction)**  
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 5,133 ★, traction +0.53 (2 runs)  
+- [hfdataset:cfahlgren1/oneshot-3d-bench](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) — 258 likes, 2,553 downloads, traction +0.07 (2 runs)  
+- [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) — 1,338 ★, traction +0.05 (2 runs)  
+- [hfdataset:r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) — 348 likes, 4,895 downloads, traction +1.05 (5 runs)  
+- [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) — 1,118 likes, 5,992 downloads, traction +0.63 (3 runs)  
+- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) — 1,789 likes, 2.79M downloads, traction +1.19 (7 runs)  
 
-**[GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA](https://arxiv.org/abs/2612.16608) · 2/5**  
-Shows raw attention peaks on evidence for only 1.6% of questions vs 55.5% for relative attention; reallocates tokens to attended regions for training-free UHR remote-sensing VQA.  
-Matters if you process gigapixel imagery with token-budgeted MLLMs — attention-guided token allocation recovers fine detail.  
-Observed 2026-12-10
-
-## Watch-list / Still developing
-
-**Carryovers (rising traction)**: [ACERobotics/Kairos-Data](https://huggingface.co/datasets/ACERobotics/Kairos-Data) (HF Dataset, 176 likes, 901 downloads, +0.13 traction) · [avbiswas/gta-6-driving-84K](https://huggingface.co/datasets/avbiswas/gta-6-driving-84K) (HF Dataset, 307 likes, 1,751 downloads, +0.09) · [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) (HF Model, 650 likes, 2,847 downloads, momentum 0.25)
-
-**Tracked items (multi-day)**: [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) (6 days, 1,450 likes, 2.2M downloads, momentum 1.04) · [Anthropic/OpenAI joint cryptography statement](https://www.anthropic.com/news/joint-statement-cryptography) (7 days) · [Mistral Keyrings/TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/) (9 days) · [Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/) (8 days) · [Meta Muse Spark API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) (30 days) · [Meta Genesis Mission](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/) (30 days) · [NVIDIA Omniverse frontier agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) (42 days)
-
-**New this window (score ≥2, not in main list)**: [Unlocking Compositional Visual Generation via RL](https://arxiv.org/abs/2612.16496) · [HeCo: Fast-Slow Hebbian Co-Processors](https://arxiv.org/abs/2612.16354) · [Into the Continuum: Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) · [BAE: MT Evaluation Beyond Semantic Adequacy](https://arxiv.org/abs/2612.15964) · [RobotArena∞ 360](https://arxiv.org/abs/2612.15479) · [Zero-Shot Temporal Action Detection Benchmark](https://arxiv.org/abs/2612.15254) · [Artex: AI Autonomous Penetration Testing](https://github.com/BaaRai/ARTEX) (64 HN pts) · [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) (1,780 ★) · [Steelman-Labs/dexter](https://github.com/Steelman-Labs/dexter) (56 ★, VLA for computer use)
+**Story arcs (≥3 consecutive runs, rising traction)**  
+- [Sage-Interaction](https://arxiv.org/abs/2612.02084) — 9 runs, +68.3% mag  
+- [Video Models as Generative Renderers](https://arxiv.org/abs/2612.02428) — 9 runs, +67.5% mag  
+- [Seoul World Model 2](https://arxiv.org/abs/2612.05086) — 7 runs, +65.9% mag  
+- [EmbodiVerse](https://arxiv.org/abs/2612.04362) — 8 runs, +63.7% mag  
+- [DiffusionPOND](https://arxiv.org/abs/2612.03900) — 8 runs, +55.9% mag  
+- [Beers](https://arxiv.org/abs/2612.03216) — 8 runs, +52.1% mag  
+- [LoopMax](https://arxiv.org/abs/2612.11533) — 4 runs, +49.8% mag  
+- [Seoul Drive Model](https://arxiv.org/abs/2612.11222) — 4 runs, +46.3% mag  
+- [Seeing Motion from the Right Perspective](https://arxiv.org/abs/2612.04349) — 8 runs, +42.8% mag  
+- [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) — 9 runs, +27.6% mag  
 
 ## Action items
 
-**Read** — [ASTRA-bench](https://machinelearning.apple.com/research/astra-bench): the only agent benchmark with longitudinal personal context; study its event-driven scenario generation if you evaluate planning over time.  
-**Try** — [MockOptix](https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/): drop-in CPU shim for OptiX; lets your coding agent iterate on ray-tracing kernels without GPU cycles.  
-**Track** — [PicoVMs](https://arxiv.org/abs/2612.16603): deterministic VM snapshots for agent sandboxes; if the artifact releases, it could replace heavyweight containers for reproducible tool-use environments.
+- **Read** the [MAGE paper](https://arxiv.org/abs/2612.17342) for a practical metric-scale estimation technique that works on arbitrary in-the-wild images without synthetic training data.  
+- **Try** the [DocTwin dataset](https://arxiv.org/abs/2612.17277) (32k train / 3.7k val / 7.6k test) to benchmark document forgery detectors on paired, factorized edits.  
+- **Track** the [GPT-6.3 Astra cost-performance discussion](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) and [OpenAI’s announcement](https://openai.com/index/introducing-gpt-6-3-astra/) for API pricing and availability signals that affect production routing decisions.
 
 ---
 
