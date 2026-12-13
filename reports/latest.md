@@ -1,92 +1,81 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-11](2026-12-11-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-12](2026-12-12-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-12
+# AI Radar — 2026-12-13
 
-OpenAI’s GPT-6.3 Astra launch dominates discussion with two Hacker News threads exceeding 1,400 combined points, while NVIDIA, Google, and DeepMind each published frontier-lab updates on retail assistants, eye-screening deployment, and grid optimization. A batch of 10 new arXiv papers arrives together, covering metric geometry estimation, streaming 3D Gaussian splatting, document forgery twins, historical document restoration, SystemVerilog testbench checking, forecast auditing, Chinese medical benchmarks, and recursive self-improvement regressions.
+OpenAI's GPT-6.3 Astra launch dominates the window: the model claims stronger Terminal-Bench scores than Gemini 4 Neon and Claude Fable 5.2 at one-tenth the cost per task, and it already powers a new AI trading-agent framework. Separately, a Hacker News post asserts an OpenAI proof of the Extended Riemann Hypothesis has passed Lean verification. NVIDIA published a Nemotron-based retail assistant reference, and several open datasets and models gained traction.
 
 ## What changed
 
-**New to radar**  
-- [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) — Portable Windows exe for chatting with local GGUF models  
-- [ThinkOffApp/tensorfold-iphone](https://github.com/ThinkOffApp/tensorfold-iphone) — Offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone  
-- [gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything) — Turn any data into a verified, schema-grounded ontology with provenance  
-- [AxiomicLabs/DCLM-X (HF Dataset)](https://huggingface.co/datasets/AxiomicLabs/DCLM-X)  
-- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch) — Turn Gemini Web into a local Coding Agent or subagent for Claude Code  
+**New to radar (24 items)**  
+- [51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.](https://github.com/51bodila/awesome-chatgpt-trading) · 3/5  
+- [google/magenta-realtime-3 (HF Model)](https://huggingface.co/google/magenta-realtime-3) · 3/5  
+- [capture0x/redwitness — AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.](https://github.com/capture0x/redwitness) · 3/5  
+- [titisseptian-SS/omniroute-explorer — OmniRoute Explorer: Lightweight, Open-Access Routing Tool](https://github.com/titisseptian-SS/omniroute-explorer) · 3/5  
+- [thebodytheory01-commits/final-round-ai-desktop — Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions](https://github.com/thebodytheory01-commits/final-round-ai-desktop) · 3/5  
 
-**Climbing**  
-- [Steelman-Labs/dexter](https://github.com/Steelman-Labs/dexter) — Dexter-1 visual-language-action model for computer use (score +1, mag +0.36)  
-- [uni-medical/Sage-Med-Harness](https://github.com/uni-medical/Sage-Med-Harness) — Open component ecosystem for medical AI agents (score +1, mag +0.02)  
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — Uncensored AI installer for Ollama (mag +0.53)  
-
-**Cooled**  
-- [Into the Continuum: Efficient Semi-Continuous Diffusion LLMs](https://arxiv.org/abs/2612.16310) (mag −2.08)  
-- [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) (score −1, mag +0.04)  
-- [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) (score −1, mag +0.05)  
-- [PyRUA-Coder 1.0](https://arxiv.org/abs/2612.17172) (score −1, mag −2.83)  
-- [C³-Edit](https://arxiv.org/abs/2612.16893) (score −1, mag −0.69)  
+**Climbing (1 item)**  
+- [gogoymh/ontology-anything — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.](https://github.com/gogoymh/ontology-anything) · 3/5  
 
 ## Main list
 
-### [Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/) · 1/5  
-NVIDIA published a technical guide for scaling retail AI assistants using Nemotron models, targeting third-party agent traffic. Matters if you serve LLM-based shopping assistants and need throughput optimization. Lab release.
+### Agents
+**[OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) · 2/5**  
+A Hacker News post (167 points, 99 comments) links to an MIT page claiming OpenAI has produced a Lean-verified proof of the Extended Riemann Hypothesis. The artifact is a Lean repository; the claim has not been independently confirmed by the mathematical community. Matters if you track AI-assisted theorem proving or formal verification pipelines.  
+[Discussion](https://news.ycombinator.com/item?id=50870672)
 
-### [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · 2/5  
-OpenAI announced GPT-6.3 Astra; the Hacker News thread drew 1,205 points and 686 comments. Matters if you track frontier model releases and community reception signals.
+**[Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/) · 1/5**  
+NVIDIA published a reference architecture using Nemotron models for retail shopping assistants that sit between retailers and third-party AI agents. The post describes scaling patterns for multi-tenant agent workloads. Matters if you serve LLM agents at scale or build retail-facing AI.  
+[Blog](https://developer.nvidia.com/blog/?p=126519)
 
-### [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 2/5  
-Artificial Analysis benchmarks Astra one point below Claude Fable 5.2 at roughly one-quarter the cost per task. Matters if you evaluate cost-performance tradeoffs for production LLM routing.
+**[sous-labs/songe — A training engine for your local model, using your idle compute](https://github.com/sous-labs/songe) · 3/5**  
+A local training engine that leverages idle GPU/CPU cycles to fine-tune or continue training models on-device. The repo has 1,319 GitHub stars (observed). Matters if you experiment with personal model adaptation without cloud costs.  
+[Repo](https://github.com/sous-labs/songe)
 
-### [Ambitious mechanistic estimation](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation) · 2/5  
-ARC published a detailed framework for indefinitely scalable alignment via mechanistic estimation of model intentions. Matters if you follow alignment research and want a concrete, artifact-backed roadmap.
+**[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) · 2/5**  
+Simon Willison summarizes OpenAI's self-reported benchmarks: GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth Fable's cost per task, with native audio/video and persistent mode. Artificial Analysis rates Fable 5.2 Max slightly higher. Matters if you evaluate frontier model trade-offs for coding agents or cost-sensitive deployments.  
+[OpenAI announcement](https://openai.com/index/introducing-gpt-6-3-astra/)
 
-### [MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342) · 2/5  
-A method that unlocks in-the-wild metric scale estimation by detecting “accidental rulers” of known size in images, avoiding synthetic data reliance. Matters if you build 3D vision pipelines needing absolute scale without controlled sensors.
+**[Ambitious mechanistic estimation](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation) · 2/5**  
+ARC publishes a detailed framework for indefinitely scalable alignment via mechanistic estimation — constraining intentions of arbitrarily intelligent systems. The document synthesizes years of interpretability and mechanistic interpretability research into a single architecture. Matters if you work on alignment theory, interpretability tooling, or safety evals.  
+[Alignment Forum post](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation)
 
-### [Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335) · 2/5  
-ReMemSplat introduces token-memory retrieval to streaming 3D Gaussian splatting, reducing redundant Gaussians and misalignment in long sequences. Matters if you work on real-time 3D reconstruction from video streams.
+**[10 years: From a landmark paper to one million AI eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/) · 1/5**  
+Google Research recounts the deployment path from a 2016 diabetic retinopathy paper to over one million clinical screenings. The piece emphasizes regulatory, hardware, and workflow integration steps. Matters if you translate research models into regulated production systems.  
+[Google Research blog](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)
 
-### [DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection](https://arxiv.org/abs/2612.17277) · 2/5  
-A 43k-sample paired dataset where forgeries differ from genuine documents only by targeted edits, spanning receipts, invoices, forms, and technical docs. Matters if you develop document forensics or need evaluation benchmarks for generative forgery detection.
+**[Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) · 1/5**  
+DeepMind describes CANOS-PST and CANOS-Switch, AI systems that help grid operators relieve congestion in milliseconds. The blog frames it as a real-time control application. Matters if you apply RL or optimization to critical infrastructure.  
+[DeepMind blog](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)
 
-### [RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration](https://arxiv.org/abs/2612.17201) · 2/5  
-Uses AIGC to synthesize realistic color degradations for historical documents and a radical-aware DiT for Chinese character fidelity. Matters if you restore archival materials or need synthetic degradation pipelines.
+**[51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.](https://github.com/51bodila/awesome-chatgpt-trading) · 3/5**  
+A comprehensive repo combining quant-trading education with a runnable multi-agent trading system that uses GPT-6.3 Astra via OpenAI Agents SDK. Includes backtests, a bull/bear committee, and Alpaca paper/live trading. 877 stars (observed). Matters if you prototype financial agents or study multi-agent orchestration patterns.  
+[Repo](https://github.com/51bodila/awesome-chatgpt-trading)
 
-### [From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking](https://arxiv.org/abs/2612.17179) · 2/5  
-A post-training approach that generates both stimulus and functional checking code for SystemVerilog, using faulty design variants to train checking capability. Matters if you apply LLMs to hardware verification and need automated assertion generation.
+**[cfahlgren1/oneshot-3d-bench (HF Dataset)](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) · 3/5**  
+A benchmark dataset for single-image 3D reconstruction (text-to-3D, CC-BY-4.0, ~1K samples). 258 likes, 2,825 downloads (observed). Matters if you evaluate or train 3D generation models.  
+[Dataset](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench)
 
-### [An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting](https://arxiv.org/abs/2612.17169) · 2/5  
-Post-hoc diagnostics separating forecast influence, latent localization, and channel coupling with matched statistical tests. Matters if you audit or deploy multivariate forecasting systems and need interpretability tooling.
+**[ACE-Music/ACE-Music-V1-Flash (HF Model)](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) · 2/5**  
+A text-to-music generation model (safetensors). 447 likes, 1,251 downloads (observed). Matters if you need a lightweight music-generation checkpoint for prototyping.  
+[Model](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
 
 ## Still developing
 
-**Carryovers (rising traction)**  
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 5,133 ★, traction +0.53 (2 runs)  
-- [hfdataset:cfahlgren1/oneshot-3d-bench](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) — 258 likes, 2,553 downloads, traction +0.07 (2 runs)  
-- [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) — 1,338 ★, traction +0.05 (2 runs)  
-- [hfdataset:r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) — 348 likes, 4,895 downloads, traction +1.05 (5 runs)  
-- [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) — 1,118 likes, 5,992 downloads, traction +0.63 (3 runs)  
-- [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) — 1,789 likes, 2.79M downloads, traction +1.19 (7 runs)  
-
-**Story arcs (≥3 consecutive runs, rising traction)**  
-- [Sage-Interaction](https://arxiv.org/abs/2612.02084) — 9 runs, +68.3% mag  
-- [Video Models as Generative Renderers](https://arxiv.org/abs/2612.02428) — 9 runs, +67.5% mag  
-- [Seoul World Model 2](https://arxiv.org/abs/2612.05086) — 7 runs, +65.9% mag  
-- [EmbodiVerse](https://arxiv.org/abs/2612.04362) — 8 runs, +63.7% mag  
-- [DiffusionPOND](https://arxiv.org/abs/2612.03900) — 8 runs, +55.9% mag  
-- [Beers](https://arxiv.org/abs/2612.03216) — 8 runs, +52.1% mag  
-- [LoopMax](https://arxiv.org/abs/2612.11533) — 4 runs, +49.8% mag  
-- [Seoul Drive Model](https://arxiv.org/abs/2612.11222) — 4 runs, +46.3% mag  
-- [Seeing Motion from the Right Perspective](https://arxiv.org/abs/2612.04349) — 8 runs, +42.8% mag  
-- [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) — 9 runs, +27.6% mag  
+- **[r3nzsec/air-ds-2026-001-artex-mizan-chain (HF Dataset)](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) · 3/5** — Cybersecurity/DFIR dataset, 343 likes, 7,767 downloads (observed), 6 days on radar, momentum 1.04.
+- **[Nanbeige/Nanbeige4.3-3B (HF Model)](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) · 2/5** — 3B LLM tagged for agents, 1,196 likes, 8,899 downloads (observed), 4 days on radar, momentum 0.67.
+- **[Scheming Assessments: Apollo Research's Embedded Evaluations Program](https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations) · 1/5** — New Apollo Research program for embedded scheming evaluations; first seen today.
+- **[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift...](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/) · 1/5** — Latent Space coverage of the Astra launch; first seen today.
+- **[Sign in with Bluesky for Datasette...](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) · 1/5** — Datasette AT Protocol auth plugin; first seen today.
+- **[Forensic Analysis Reveals Chip Origins of Open-Weight AI Models](https://spectrum.ieee.org/ai-model-forensics-chip-origins) · 1/5** — IEEE Spectrum piece on chip-level model forensics; first seen today.
 
 ## Action items
 
-- **Read** the [MAGE paper](https://arxiv.org/abs/2612.17342) for a practical metric-scale estimation technique that works on arbitrary in-the-wild images without synthetic training data.  
-- **Try** the [DocTwin dataset](https://arxiv.org/abs/2612.17277) (32k train / 3.7k val / 7.6k test) to benchmark document forgery detectors on paired, factorized edits.  
-- **Track** the [GPT-6.3 Astra cost-performance discussion](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) and [OpenAI’s announcement](https://openai.com/index/introducing-gpt-6-3-astra/) for API pricing and availability signals that affect production routing decisions.
+**Read** — [GPT-6.3 Astra benchmarks and cost claims](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) to compare against your current coding-agent model spend.  
+**Try** — [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) repo's paper-trading mode to see how GPT-6.3 Astra performs in a multi-agent financial workflow.  
+**Track** — [cfahlgren1/oneshot-3d-bench](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) if you evaluate 3D reconstruction; downloads are rising (2,825 observed).
 
 ---
 
-Collection was incomplete: lab_blogs.
+Collection was incomplete: hf_papers, lab_blogs.

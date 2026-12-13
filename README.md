@@ -9,25 +9,18 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sat 12 Dec
+### New in the last two days · Sun 13 Dec
 
-> OpenAI’s GPT-6.3 Astra launch dominates discussion with two Hacker News threads exceeding 1,400 combined points, while NVIDIA, Google, and DeepMind each published frontier-lab updates on retail assistants, eye-screening deployment, and grid optimization. A batch of 10 new arXiv papers arrives together, covering metric geometry estimation, streaming 3D Gaussian splatting, document forgery twins, historical document restoration, SystemVerilog testbench checking, forecast auditing, Chinese medical benchmarks, and recursive self-improvement regressions.
+> OpenAI's GPT-6.3 Astra launch dominates the window: the model claims stronger Terminal-Bench scores than Gemini 4 Neon and Claude Fable 5.2 at one-tenth the cost per task, and it already powers a new AI trading-agent framework. Separately, a Hacker News post asserts an OpenAI proof of the Extended Riemann Hypothesis has passed Lean verification. NVIDIA published a Nemotron-based retail assistant reference, and several open datasets and models gained traction.
 
-- **[Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/)** NVIDIA published a technical guide for scaling retail AI assistants using Nemotron models, targeting third-party agent traffic.
-- **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** OpenAI announced GPT-6.3 Astra; the Hacker News thread drew 1,205 points and 686 comments.
-- **[GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)** Artificial Analysis benchmarks Astra one point below Claude Fable 5.2 at roughly one-quarter the cost per task.
-- **[Ambitious mechanistic estimation](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation)** ARC published a detailed framework for indefinitely scalable alignment via mechanistic estimation of model intentions.
-- **[MAGE: Metric Agentic Geometry Estimation using Accidental Rulers](https://arxiv.org/abs/2612.17342)** A method that unlocks in-the-wild metric scale estimation by detecting “accidental rulers” of known size in images, avoiding synthetic data reliance.
-- **[Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval](https://arxiv.org/abs/2612.17335)** ReMemSplat introduces token-memory retrieval to streaming 3D Gaussian splatting, reducing redundant Gaussians and misalignment in long sequences.
+- **[OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)** A Hacker News post (167 points, 99 comments) links to an MIT page claiming OpenAI has produced a Lean-verified proof of the Extended Riemann Hypothesis.
+- **[Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/)** NVIDIA published a reference architecture using Nemotron models for retail shopping assistants that sit between retailers and third-party AI agents.
+- **[sous-labs/songe — A training engine for your local model, using your idle compute](https://github.com/sous-labs/songe)** A local training engine that leverages idle GPU/CPU cycles to fine-tune or continue training models on-device.
+- **[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)** Simon Willison summarizes OpenAI's self-reported benchmarks: GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth Fable's cost per task, with…
+- **[Ambitious mechanistic estimation](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation)** ARC publishes a detailed framework for indefinitely scalable alignment via mechanistic estimation — constraining intentions of arbitrarily intelligent systems.
+- **[10 years: From a landmark paper to one million AI eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)** Google Research recounts the deployment path from a 2016 diabetic retinopathy paper to over one million clinical screenings.
 
-### Still unfolding
-
-- **[Sage-Interaction](https://arxiv.org/abs/2612.02084)** · day 11
-- **[EmbodiVerse](https://arxiv.org/abs/2612.04362)** · day 10
-- **[DiffusionPOND](https://arxiv.org/abs/2612.03900)** · day 10
-- **[Beers](https://arxiv.org/abs/2612.03216)** · day 10
-
-[Read the full briefing](reports/2026-12-12-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-13-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
