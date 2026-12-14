@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-14",
+  "mode": "deterministic",
+  "grader_model": "",
+  "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
+  "digest_commit_time_utc": "2026-12-14T02:19:30Z",
+  "age_hours_at_eval": 0.0,
+  "tier0": {
+    "module_hash": "b9d5d0f52167",
+    "metrics": {
+      "age_h": 0.0,
+      "links_total": 25,
+      "links_broken": 0,
+      "links_unverified": 2,
+      "main_items": 12,
+      "main_score_mean": 2.33,
+      "sections_present": 6,
+      "expected_sections": 4,
+      "tracked_items": 60,
+      "reobservation_rate": 1.0,
+      "traction_observations": 58,
+      "degraded_synthesis": false,
+      "forecast_accuracy": 0.583,
+      "claims_open": 0
+    },
+    "checks": [
+      {
+        "key": "structure",
+        "ok": true,
+        "detail": "title and 6 section(s); 4/7 of the prompt's sections present"
+      },
+      {
+        "key": "main_list_nonempty",
+        "ok": true,
+        "detail": "12 main-list item(s)"
+      },
+      {
+        "key": "links_resolve",
+        "ok": true,
+        "detail": "no dead links; 2/25 declined to answer"
+      },
+      {
+        "key": "synthesis_present",
+        "ok": true,
+        "detail": "digest carries model synthesis"
+      },
+      {
+        "key": "traction_observed",
+        "ok": true,
+        "detail": "re-observed 100% of 60 tracked items"
+      }
+    ],
+    "failed": []
+  },
+  "revs": {
+    "prompt_rev": "6efe309",
+    "config_rev": "ca1958e",
+    "files": {
+      "distill/digest.md": "6efe309",
+      "distill/brief_spec.md": "3ed73c5",
+      "config/profile.yaml": "48361eb",
+      "config/sources.yaml": "2121db5",
+      "config/routines.yaml": "2121db5",
+      "config/broken_sources.yaml": "ca1958e"
+    }
+  },
+  "trusted": {
+    "reobservation_rate": 1.0,
+    "forecast_accuracy": 0.583
+  },
+  "broken_urls": [
+    {
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "status": 403
+    },
+    {
+      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+      "status": 429
+    }
+  ],
+  "missed_stories": [],
+  "degraded_reason": "--tier0-only: model call skipped by request"
+}
