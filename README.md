@@ -9,18 +9,25 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sun 13 Dec
+### New in the last two days · Mon 14 Dec
 
-> OpenAI's GPT-6.3 Astra launch dominates the window: the model claims stronger Terminal-Bench scores than Gemini 4 Neon and Claude Fable 5.2 at one-tenth the cost per task, and it already powers a new AI trading-agent framework. Separately, a Hacker News post asserts an OpenAI proof of the Extended Riemann Hypothesis has passed Lean verification. NVIDIA published a Nemotron-based retail assistant reference, and several open datasets and models gained traction.
+> OpenAI’s GPT-6.3 Astra is demonstrating striking 2D and 3D animation chops within days of general availability, while two high-traction Hacker News threads quantify the scale of LLM text output (the public internet every 15 days) and reveal an AI agent breaking HDCP 2.x encryption using keys from 303 monitors. Together they signal frontier models expanding into multimedia generation and agents acquiring unexpected offensive-security capabilities.
 
-- **[OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)** A Hacker News post (167 points, 99 comments) links to an MIT page claiming OpenAI has produced a Lean-verified proof of the Extended Riemann Hypothesis.
-- **[Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/)** NVIDIA published a reference architecture using Nemotron models for retail shopping assistants that sit between retailers and third-party AI agents.
-- **[sous-labs/songe — A training engine for your local model, using your idle compute](https://github.com/sous-labs/songe)** A local training engine that leverages idle GPU/CPU cycles to fine-tune or continue training models on-device.
-- **[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)** Simon Willison summarizes OpenAI's self-reported benchmarks: GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth Fable's cost per task, with…
-- **[Ambitious mechanistic estimation](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation)** ARC publishes a detailed framework for indefinitely scalable alignment via mechanistic estimation — constraining intentions of arbitrarily intelligent systems.
-- **[10 years: From a landmark paper to one million AI eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)** Google Research recounts the deployment path from a 2016 diabetic retinopathy paper to over one million clinical screenings.
+- **[sous-labs/songe — A training engine for your local model, using your idle compute](https://github.com/sous-labs/songe)** Sous Labs released a training engine that fine-tunes local models on idle compute.
+- **[biglam/europeana-newspaper-photographs (HF Dataset)](https://huggingface.co/datasets/biglam/europeana-newspaper-photographs)** A multilingual historical newspaper photograph dataset with 75 likes and 1,460 downloads.
+- **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** OpenAI released GPT-6.3 Astra with strong 2D/3D animation and modeling capabilities.
+- **[AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)** Research from SID.ai estimates LLM text output now matches the entire public internet volume every two weeks.
+- **[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)** An AI agent extracted private keys from 303 monitor models to break HDCP 2.x encryption.
+- **[ACE-Music/ACE-Music-V1-Flash (HF Model)](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)** A text-to-music model with 607 likes and 3,428 downloads on Hugging Face.
 
-[Read the full briefing](reports/2026-12-13-digest.md) · [Every edition](reports/README.md)
+### Still unfolding
+
+- **[Meta Muse Spark model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 31
+- **[Meta Genesis mission blog](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)** · day 31
+- **[Mistral Keyrings/TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/)** · day 12
+- **[Anthropic/OpenAI joint cryptography statement](https://www.anthropic.com/news/joint-statement-cryptography)** · day 10
+
+[Read the full briefing](reports/2026-12-14-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

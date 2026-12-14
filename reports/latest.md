@@ -1,80 +1,71 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-12](2026-12-12-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-13](2026-12-13-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-13
+# AI Radar — 2026-12-14
 
-OpenAI's GPT-6.3 Astra launch dominates the window: the model claims stronger Terminal-Bench scores than Gemini 4 Neon and Claude Fable 5.2 at one-tenth the cost per task, and it already powers a new AI trading-agent framework. Separately, a Hacker News post asserts an OpenAI proof of the Extended Riemann Hypothesis has passed Lean verification. NVIDIA published a Nemotron-based retail assistant reference, and several open datasets and models gained traction.
+OpenAI’s GPT-6.3 Astra is demonstrating striking 2D and 3D animation chops within days of general availability, while two high-traction Hacker News threads quantify the scale of LLM text output (the public internet every 15 days) and reveal an AI agent breaking HDCP 2.x encryption using keys from 303 monitors. Together they signal frontier models expanding into multimedia generation and agents acquiring unexpected offensive-security capabilities.
 
 ## What changed
 
-**New to radar (24 items)**  
-- [51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.](https://github.com/51bodila/awesome-chatgpt-trading) · 3/5  
-- [google/magenta-realtime-3 (HF Model)](https://huggingface.co/google/magenta-realtime-3) · 3/5  
-- [capture0x/redwitness — AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.](https://github.com/capture0x/redwitness) · 3/5  
-- [titisseptian-SS/omniroute-explorer — OmniRoute Explorer: Lightweight, Open-Access Routing Tool](https://github.com/titisseptian-SS/omniroute-explorer) · 3/5  
-- [thebodytheory01-commits/final-round-ai-desktop — Final Round AI Desktop: Real-Time Interview Coaching, Speech Transcription, and Response Suggestions](https://github.com/thebodytheory01-commits/final-round-ai-desktop) · 3/5  
+**New to radar**
+- [priyankavergadia/fde-cookbook — 30 AI system design recipes for Forward Deployed Engineers](https://github.com/priyankavergadia/fde-cookbook) · 3/5
+- [O2eg/prompt-and-agent-engineering — Practical guide to prompt engineering and agentic development](https://github.com/O2eg/prompt-and-agent-engineering) · 3/5
+- [Luban-Agents/Luban — Composable embodied agents with observable closed-loop execution](https://github.com/Luban-Agents/Luban) · 3/5
+- [RSI-Exam/RSI-Exam-1.0 (HF Dataset)](https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0) · 3/5
+- [felipebossolani/roadmap-engenharia-ia — Portuguese AI engineering roadmap from backend to production](https://github.com/felipebossolani/roadmap-engenharia-ia) · 3/5
 
-**Climbing (1 item)**  
-- [gogoymh/ontology-anything — Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.](https://github.com/gogoymh/ontology-anything) · 3/5  
+**Climbing**
+- [taskdeskdev/taskdesk — Background AI agents with your tools and logins](https://github.com/taskdeskdev/taskdesk) · 3/5 (score +1)
 
 ## Main list
 
-### Agents
-**[OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) · 2/5**  
-A Hacker News post (167 points, 99 comments) links to an MIT page claiming OpenAI has produced a Lean-verified proof of the Extended Riemann Hypothesis. The artifact is a Lean repository; the claim has not been independently confirmed by the mathematical community. Matters if you track AI-assisted theorem proving or formal verification pipelines.  
-[Discussion](https://news.ycombinator.com/item?id=50870672)
-
-**[Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/) · 1/5**  
-NVIDIA published a reference architecture using Nemotron models for retail shopping assistants that sit between retailers and third-party AI agents. The post describes scaling patterns for multi-tenant agent workloads. Matters if you serve LLM agents at scale or build retail-facing AI.  
-[Blog](https://developer.nvidia.com/blog/?p=126519)
-
+### Sous-Labssonge
 **[sous-labs/songe — A training engine for your local model, using your idle compute](https://github.com/sous-labs/songe) · 3/5**  
-A local training engine that leverages idle GPU/CPU cycles to fine-tune or continue training models on-device. The repo has 1,319 GitHub stars (observed). Matters if you experiment with personal model adaptation without cloud costs.  
-[Repo](https://github.com/sous-labs/songe)
+Sous Labs released a training engine that fine-tunes local models on idle compute. Matters if you run local LLMs and want continuous adaptation without cloud costs. Observed at 1,326 GitHub stars.
 
-**[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) · 2/5**  
-Simon Willison summarizes OpenAI's self-reported benchmarks: GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth Fable's cost per task, with native audio/video and persistent mode. Artificial Analysis rates Fable 5.2 Max slightly higher. Matters if you evaluate frontier model trade-offs for coding agents or cost-sensitive deployments.  
-[OpenAI announcement](https://openai.com/index/introducing-gpt-6-3-astra/)
+**[51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone](https://github.com/51bodila/all-uncensored-ai) · 3/5**  
+A one-command installer picks, tunes, and runs uncensored models locally via Ollama. Matters if you need private, offline model deployment with minimal setup. Observed at 6,292 GitHub stars.
 
-**[Ambitious mechanistic estimation](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation) · 2/5**  
-ARC publishes a detailed framework for indefinitely scalable alignment via mechanistic estimation — constraining intentions of arbitrarily intelligent systems. The document synthesizes years of interpretability and mechanistic interpretability research into a single architecture. Matters if you work on alignment theory, interpretability tooling, or safety evals.  
-[Alignment Forum post](https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation)
-
-**[10 years: From a landmark paper to one million AI eye screenings](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/) · 1/5**  
-Google Research recounts the deployment path from a 2016 diabetic retinopathy paper to over one million clinical screenings. The piece emphasizes regulatory, hardware, and workflow integration steps. Matters if you translate research models into regulated production systems.  
-[Google Research blog](https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/)
-
-**[Easing power grid congestion](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) · 1/5**  
-DeepMind describes CANOS-PST and CANOS-Switch, AI systems that help grid operators relieve congestion in milliseconds. The blog frames it as a real-time control application. Matters if you apply RL or optimization to critical infrastructure.  
-[DeepMind blog](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)
-
-**[51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.](https://github.com/51bodila/awesome-chatgpt-trading) · 3/5**  
-A comprehensive repo combining quant-trading education with a runnable multi-agent trading system that uses GPT-6.3 Astra via OpenAI Agents SDK. Includes backtests, a bull/bear committee, and Alpaca paper/live trading. 877 stars (observed). Matters if you prototype financial agents or study multi-agent orchestration patterns.  
-[Repo](https://github.com/51bodila/awesome-chatgpt-trading)
-
+### Dataset
 **[cfahlgren1/oneshot-3d-bench (HF Dataset)](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) · 3/5**  
-A benchmark dataset for single-image 3D reconstruction (text-to-3D, CC-BY-4.0, ~1K samples). 258 likes, 2,825 downloads (observed). Matters if you evaluate or train 3D generation models.  
-[Dataset](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench)
+A benchmark dataset for one-shot text-to-3D generation with 284 likes and 3,054 downloads. Matters if you evaluate or train 3D generation models.
+
+**[biglam/europeana-newspaper-photographs (HF Dataset)](https://huggingface.co/datasets/biglam/europeana-newspaper-photographs) · 2/5**  
+A multilingual historical newspaper photograph dataset with 75 likes and 1,460 downloads. Matters if you train vision-language models on archival or multilingual visual data.
+
+### Other
+**[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · 2/5**  
+OpenAI released GPT-6.3 Astra with strong 2D/3D animation and modeling capabilities. Matters if you build multimedia generation pipelines or evaluate frontier model video skills.
+
+**[AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) · 2/5**  
+Research from SID.ai estimates LLM text output now matches the entire public internet volume every two weeks. Matters if you track data provenance, training data exhaustion, or synthetic content detection. 354 HN points observed.
+
+**[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) · 2/5**  
+An AI agent extracted private keys from 303 monitor models to break HDCP 2.x encryption. Matters if you work on hardware security, content protection, or adversarial AI capabilities. 433 HN points observed.
 
 **[ACE-Music/ACE-Music-V1-Flash (HF Model)](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) · 2/5**  
-A text-to-music generation model (safetensors). 447 likes, 1,251 downloads (observed). Matters if you need a lightweight music-generation checkpoint for prototyping.  
-[Model](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
+A text-to-music model with 607 likes and 3,428 downloads on Hugging Face. Matters if you need fast music generation for prototypes or creative tools.
+
+**[thinkingmachines/Inkling-2-Mini-Base (HF Model)](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base) · 2/5**  
+A small MoE vision-language model (image-text-to-text) with 295 likes and 3,052 downloads. Matters if you deploy efficient multimodal models on constrained hardware.
 
 ## Still developing
-
-- **[r3nzsec/air-ds-2026-001-artex-mizan-chain (HF Dataset)](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) · 3/5** — Cybersecurity/DFIR dataset, 343 likes, 7,767 downloads (observed), 6 days on radar, momentum 1.04.
-- **[Nanbeige/Nanbeige4.3-3B (HF Model)](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) · 2/5** — 3B LLM tagged for agents, 1,196 likes, 8,899 downloads (observed), 4 days on radar, momentum 0.67.
-- **[Scheming Assessments: Apollo Research's Embedded Evaluations Program](https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations) · 1/5** — New Apollo Research program for embedded scheming evaluations; first seen today.
-- **[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift...](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/) · 1/5** — Latent Space coverage of the Astra launch; first seen today.
-- **[Sign in with Bluesky for Datasette...](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) · 1/5** — Datasette AT Protocol auth plugin; first seen today.
-- **[Forensic Analysis Reveals Chip Origins of Open-Weight AI Models](https://spectrum.ieee.org/ai-model-forensics-chip-origins) · 1/5** — IEEE Spectrum piece on chip-level model forensics; first seen today.
+- [Anthropic risk report updates](https://www.anthropic.com/news/risk-report-updates) — lab release, tracked 4 days
+- [Anthropic/OpenAI joint cryptography statement](https://www.anthropic.com/news/joint-statement-cryptography) — lab release, tracked 10 days
+- [Mistral Keyrings/TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/) — lab release, tracked 12 days
+- [Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/) — lab release, tracked 11 days
+- [Meta Muse Spark model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) — lab release, tracked 33 days
+- [Meta Genesis mission blog](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/) — lab release, tracked 33 days
+- [Latent Space GPT-6.3 Astra coverage](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/) — tracked 2 days
+- [Apollo Research scheming assessments](https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations) — tracked 2 days
+- [IEEE Spectrum AI model forensics](https://spectrum.ieee.org/ai-model-forensics-chip-origins) — tracked 2 days
+- [shot-scraper video for agents](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — new, score 1
 
 ## Action items
-
-**Read** — [GPT-6.3 Astra benchmarks and cost claims](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) to compare against your current coding-agent model spend.  
-**Try** — [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) repo's paper-trading mode to see how GPT-6.3 Astra performs in a multi-agent financial workflow.  
-**Track** — [cfahlgren1/oneshot-3d-bench](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) if you evaluate 3D reconstruction; downloads are rising (2,825 observed).
+- **Try:** [sous-labs/songe](https://github.com/sous-labs/songe) for local model fine-tuning on idle compute.
+- **Read:** [Simon Willison’s GPT-6.3 Astra hands-on](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) for video/3D prompting patterns.
+- **Track:** HDCP 2.x break implications for hardware-rooted trust in AI systems — [mlq.ai coverage](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/).
 
 ---
 
