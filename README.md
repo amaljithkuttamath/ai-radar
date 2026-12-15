@@ -9,25 +9,25 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Mon 14 Dec
+### New in the last two days · Tue 15 Dec
 
-> OpenAI’s GPT-6.3 Astra is demonstrating striking 2D and 3D animation chops within days of general availability, while two high-traction Hacker News threads quantify the scale of LLM text output (the public internet every 15 days) and reveal an AI agent breaking HDCP 2.x encryption using keys from 303 monitors. Together they signal frontier models expanding into multimedia generation and agents acquiring unexpected offensive-security capabilities.
+> OpenAI and Anthropic published joint guidance on AI liability insurance and cryptography standards, while NVIDIA outlined infrastructure investment priorities as models improve. A wave of new agent benchmarks (AS1Bench, RuleReveal, SWE-Quant) and robotics papers (Bayesian-RUA, MARCS, ScaleMore) signals a shift toward evaluating decision-making over raw capability. Meanwhile, open-source tools like freefall (551★) and keytremor (264★) demonstrate macOS voice/screen agents and hardware side-channel attacks respectively.
 
-- **[sous-labs/songe — A training engine for your local model, using your idle compute](https://github.com/sous-labs/songe)** Sous Labs released a training engine that fine-tunes local models on idle compute.
-- **[biglam/europeana-newspaper-photographs (HF Dataset)](https://huggingface.co/datasets/biglam/europeana-newspaper-photographs)** A multilingual historical newspaper photograph dataset with 75 likes and 1,460 downloads.
-- **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)** OpenAI released GPT-6.3 Astra with strong 2D/3D animation and modeling capabilities.
-- **[AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)** Research from SID.ai estimates LLM text output now matches the entire public internet volume every two weeks.
-- **[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)** An AI agent extracted private keys from 303 monitor models to break HDCP 2.x encryption.
-- **[ACE-Music/ACE-Music-V1-Flash (HF Model)](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)** A text-to-music model with 607 likes and 3,428 downloads on Hugging Face.
+- **[What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)** NVIDIA’s Nemotron Labs series argues that as model quality rises, competitive advantage shifts to data flywheels, evaluation infrastructure, and hardware-aware optimization rather…
+- **[Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)** Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+- **[Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api)** Ollive AI builds an insurance layer for AI liability using OpenAI’s Decisions API to flag potential violations and Codex to test fixes automatically.
+- **[Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/)** NVIDIA shows coding agents discovering mixed-integer programming formulations and tuning cuOpt solver parameters, producing reusable algorithm components.
+- **[walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.](https://github.com/walidboulanouar/freefall)** A macOS voice-and-screen agent that clicks, types, and navigates any application using local or remote models, positioned as an open alternative to OpenAI’s Skydive.
+- **[Wait till AI turns its attention to papers in the humanities and social sciences](https://news.ycombinator.com/item?id=50894420)** Hacker News discussion (166 points, 217 comments) on Paul Graham’s tweet about LLMs transforming humanities research, surfacing workflow ideas and tooling gaps.
 
 ### Still unfolding
 
-- **[Meta Muse Spark model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 31
-- **[Meta Genesis mission blog](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)** · day 31
-- **[Mistral Keyrings/TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/)** · day 12
-- **[Anthropic/OpenAI joint cryptography statement](https://www.anthropic.com/news/joint-statement-cryptography)** · day 10
+- **[FEATURED](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 32
+- **[How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)** · day 32
+- **[Keyrings and TextOrca: a diversity-preserving, distortion-free watermark](https://mistral.ai/news/keyrings-textorca-watermark/)** · day 13
+- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** · day 11
 
-[Read the full briefing](reports/2026-12-14-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-15-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

@@ -1,72 +1,69 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-13](2026-12-13-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-14](2026-12-14-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-14
+# AI Radar — 2026-12-15
 
-OpenAI’s GPT-6.3 Astra is demonstrating striking 2D and 3D animation chops within days of general availability, while two high-traction Hacker News threads quantify the scale of LLM text output (the public internet every 15 days) and reveal an AI agent breaking HDCP 2.x encryption using keys from 303 monitors. Together they signal frontier models expanding into multimedia generation and agents acquiring unexpected offensive-security capabilities.
+OpenAI and Anthropic published joint guidance on AI liability insurance and cryptography standards, while NVIDIA outlined infrastructure investment priorities as models improve. A wave of new agent benchmarks (AS1Bench, RuleReveal, SWE-Quant) and robotics papers (Bayesian-RUA, MARCS, ScaleMore) signals a shift toward evaluating decision-making over raw capability. Meanwhile, open-source tools like freefall (551★) and keytremor (264★) demonstrate macOS voice/screen agents and hardware side-channel attacks respectively.
 
 ## What changed
 
-**New to radar**
-- [priyankavergadia/fde-cookbook — 30 AI system design recipes for Forward Deployed Engineers](https://github.com/priyankavergadia/fde-cookbook) · 3/5
-- [O2eg/prompt-and-agent-engineering — Practical guide to prompt engineering and agentic development](https://github.com/O2eg/prompt-and-agent-engineering) · 3/5
-- [Luban-Agents/Luban — Composable embodied agents with observable closed-loop execution](https://github.com/Luban-Agents/Luban) · 3/5
-- [RSI-Exam/RSI-Exam-1.0 (HF Dataset)](https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0) · 3/5
-- [felipebossolani/roadmap-engenharia-ia — Portuguese AI engineering roadmap from backend to production](https://github.com/felipebossolani/roadmap-engenharia-ia) · 3/5
-
-**Climbing**
-- [taskdeskdev/taskdesk — Background AI agents with your tools and logins](https://github.com/taskdeskdev/taskdesk) · 3/5 (score +1)
+- [walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.](https://github.com/walidboulanouar/freefall) · 3/5
+- [ds-kimi/keytremor — Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.](https://github.com/ds-kimi/keytremor) · 3/5
+- [Linus-Ma/CryptoPerpML — Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.](https://github.com/Linus-Ma/CryptoPerpML) · 3/5
+- [dmoliveira/scikit-learn-in-rust — Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.](https://github.com/dmoliveira/scikit-learn-in-rust) · 3/5
+- [deepseek-ai/DeepSeek-V4.1-Flash-1214 (HF Model)](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) · 3/5
 
 ## Main list
 
-### Sous-Labssonge
-**[sous-labs/songe — A training engine for your local model, using your idle compute](https://github.com/sous-labs/songe) · 3/5**  
-Sous Labs released a training engine that fine-tunes local models on idle compute. Matters if you run local LLMs and want continuous adaptation without cloud costs. Observed at 1,326 GitHub stars.
+### [What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/) · 2/5
+NVIDIA’s Nemotron Labs series argues that as model quality rises, competitive advantage shifts to data flywheels, evaluation infrastructure, and hardware-aware optimization rather than chasing the latest weights. Matters if you allocate compute budget or design model-serving platforms.
 
-**[51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone](https://github.com/51bodila/all-uncensored-ai) · 3/5**  
-A one-command installer picks, tunes, and runs uncensored models locally via Ollama. Matters if you need private, offline model deployment with minimal setup. Observed at 6,292 GitHub stars.
+### [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) · 1/5
+Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs. Matters if you work on AI governance, risk modeling, or agent deployment guardrails.
 
-### Dataset
-**[cfahlgren1/oneshot-3d-bench (HF Dataset)](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) · 3/5**  
-A benchmark dataset for one-shot text-to-3D generation with 284 likes and 3,054 downloads. Matters if you evaluate or train 3D generation models.
+### [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api) · 1/5
+Ollive AI builds an insurance layer for AI liability using OpenAI’s Decisions API to flag potential violations and Codex to test fixes automatically. Matters if you implement compliance checks or automated remediation for agent workflows.
 
-**[biglam/europeana-newspaper-photographs (HF Dataset)](https://huggingface.co/datasets/biglam/europeana-newspaper-photographs) · 2/5**  
-A multilingual historical newspaper photograph dataset with 75 likes and 1,460 downloads. Matters if you train vision-language models on archival or multilingual visual data.
+### [Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/) · 1/5
+NVIDIA shows coding agents discovering mixed-integer programming formulations and tuning cuOpt solver parameters, producing reusable algorithm components. Matters if you combine LLMs with combinatorial optimization or build agent-driven solver pipelines.
 
-### Other
-**[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · 2/5**  
-OpenAI released GPT-6.3 Astra with strong 2D/3D animation and modeling capabilities. Matters if you build multimedia generation pipelines or evaluate frontier model video skills.
+### [walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.](https://github.com/walidboulanouar/freefall) · 3/5
+A macOS voice-and-screen agent that clicks, types, and navigates any application using local or remote models, positioned as an open alternative to OpenAI’s Skydive. Matters if you prototype desktop automation, accessibility tooling, or model-agnostic agent runtimes.
 
-**[AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) · 2/5**  
-Research from SID.ai estimates LLM text output now matches the entire public internet volume every two weeks. Matters if you track data provenance, training data exhaustion, or synthetic content detection. 354 HN points observed.
+### [Wait till AI turns its attention to papers in the humanities and social sciences](https://news.ycombinator.com/item?id=50894420) · 2/5
+Hacker News discussion (166 points, 217 comments) on Paul Graham’s tweet about LLMs transforming humanities research, surfacing workflow ideas and tooling gaps. Matters if you build research assistants, citation graph tools, or domain-specific fine-tunes.
 
-**[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) · 2/5**  
-An AI agent extracted private keys from 303 monitor models to break HDCP 2.x encryption. Matters if you work on hardware security, content protection, or adversarial AI capabilities. 433 HN points observed.
+### [Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/) · 2/5
+Berkeley researchers apply RL with finite-difference gradients to post-train flow-based image generators, improving human preference alignment without classifier-free guidance. Matters if you serve diffusion or flow models and need preference tuning with lower inference overhead.
 
-**[ACE-Music/ACE-Music-V1-Flash (HF Model)](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) · 2/5**  
-A text-to-music model with 607 likes and 3,428 downloads on Hugging Face. Matters if you need fast music generation for prototypes or creative tools.
+### [GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors](https://arxiv.org/abs/2612.22925) · 2/5
+GenMap replaces image-encoder pretraining (DINO) with video diffusion priors for multi-view 3D reconstruction, showing better geometric scaling as pretrained capacity grows. Matters if you work on 3D asset pipelines, Gaussian splatting, or view-synthesis models.
 
-**[thinkingmachines/Inkling-2-Mini-Base (HF Model)](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base) · 2/5**  
-A small MoE vision-language model (image-text-to-text) with 295 likes and 3,052 downloads. Matters if you deploy efficient multimodal models on constrained hardware.
+### [Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](https://arxiv.org/abs/2612.22791) · 2/5
+A model-agnostic epistemic control layer that maintains posterior distributions over depth, mask, and execution feedback, preventing empty-grasp loops under sensor drift without simulator resets. Matters if you deploy vision-language agents on physical manipulators with noisy perception.
+
+### [HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining](https://arxiv.org/abs/2612.22742) · 2/5
+A deraining framework that models rain streaks as anisotropic Gaussian primitives within a simplicial complex, capturing geometric structure and higher-order spatial dependencies. Matters if you build low-level vision restoration or study geometric priors in diffusion models.
 
 ## Still developing
-- [Anthropic risk report updates](https://www.anthropic.com/news/risk-report-updates) — lab release, tracked 4 days
-- [Anthropic/OpenAI joint cryptography statement](https://www.anthropic.com/news/joint-statement-cryptography) — lab release, tracked 10 days
-- [Mistral Keyrings/TextOrca watermark](https://mistral.ai/news/keyrings-textorca-watermark/) — lab release, tracked 12 days
-- [Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/) — lab release, tracked 11 days
-- [Meta Muse Spark model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) — lab release, tracked 33 days
-- [Meta Genesis mission blog](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/) — lab release, tracked 33 days
-- [Latent Space GPT-6.3 Astra coverage](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/) — tracked 2 days
-- [Apollo Research scheming assessments](https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations) — tracked 2 days
-- [IEEE Spectrum AI model forensics](https://spectrum.ieee.org/ai-model-forensics-chip-origins) — tracked 2 days
-- [shot-scraper video for agents](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — new, score 1
+
+- [cfahlgren1/oneshot-3d-bench (HF Dataset)](https://huggingface.co/datasets/cfahlgren1/oneshot-3d-bench) · 3/5 — 310 likes, 3,312 downloads; 5 radar runs, traction rising
+- [avbiswas/gta-6-driving-84K (HF Dataset)](https://huggingface.co/datasets/avbiswas/gta-6-driving-84K) · 3/5 — 389 likes, 2,176 downloads; 6 radar runs, traction rising
+- [ACE-Music/ACE-Music-V1-Flash (HF Model)](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) · 2/5 — 762 likes, 5,367 downloads; 3 radar runs, traction rising
+- [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) · 1/5 — Anthropic lab release; 11 radar runs
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · 1/5 — Joint lab release; 11 radar runs
+- [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark](https://mistral.ai/news/keyrings-textorca-watermark/) · 1/5 — Mistral lab release; 13 radar runs
+- [Introducing Mistral Crash Dynamics.](https://mistral.ai/news/mistral-crash-dynamics/) · 1/5 — Mistral lab release; 12 radar runs
+- [FEATURED](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) · 1/5 — Meta lab release; 34 radar runs
+- [How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/) · 1/5 — Meta lab release; 34 radar runs
 
 ## Action items
-- **Try:** [sous-labs/songe](https://github.com/sous-labs/songe) for local model fine-tuning on idle compute.
-- **Read:** [Simon Willison’s GPT-6.3 Astra hands-on](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) for video/3D prompting patterns.
-- **Track:** HDCP 2.x break implications for hardware-rooted trust in AI systems — [mlq.ai coverage](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/).
+
+- **Read** the [FDFO blog post](https://bair.berkeley.edu/blog/2026/12/13/fdfo/) for a practical RL post-training recipe that avoids CFG at inference — relevant if you serve flow-based generators.
+- **Try** [freefall](https://github.com/walidboulanouar/freefall) to prototype a local macOS voice/screen agent; it works with any OpenAI-compatible endpoint and exposes a simple Python API.
+- **Track** the [AS1Bench](https://arxiv.org/abs/2612.22634) and [RuleReveal](https://arxiv.org/abs/2612.22586) benchmarks — they define the first agent-lifecycle and deployment-aware evaluation suites, useful for regression testing agent decision quality.
 
 ---
 
-Collection was incomplete: hf_papers, lab_blogs.
+Collection was incomplete: lab_blogs.
