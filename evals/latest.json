@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "mode": "deterministic",
   "grader_model": "",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
-  "digest_commit_time_utc": "2026-12-14T02:19:30Z",
+  "digest_commit_time_utc": "2026-12-15T08:13:23Z",
   "age_hours_at_eval": 0.0,
   "tier0": {
     "module_hash": "b9d5d0f52167",
@@ -11,14 +11,14 @@
       "age_h": 0.0,
       "links_total": 25,
       "links_broken": 0,
-      "links_unverified": 2,
-      "main_items": 12,
-      "main_score_mean": 2.33,
-      "sections_present": 6,
+      "links_unverified": 1,
+      "main_items": 10,
+      "main_score_mean": 1.8,
+      "sections_present": 4,
       "expected_sections": 4,
       "tracked_items": 60,
       "reobservation_rate": 1.0,
-      "traction_observations": 58,
+      "traction_observations": 57,
       "degraded_synthesis": false,
       "forecast_accuracy": 0.583,
       "claims_open": 0
@@ -27,17 +27,17 @@
       {
         "key": "structure",
         "ok": true,
-        "detail": "title and 6 section(s); 4/7 of the prompt's sections present"
+        "detail": "title and 4 section(s); 4/7 of the prompt's sections present"
       },
       {
         "key": "main_list_nonempty",
         "ok": true,
-        "detail": "12 main-list item(s)"
+        "detail": "10 main-list item(s)"
       },
       {
         "key": "links_resolve",
         "ok": true,
-        "detail": "no dead links; 2/25 declined to answer"
+        "detail": "no dead links; 1/25 declined to answer"
       },
       {
         "key": "synthesis_present",
@@ -70,12 +70,8 @@
   },
   "broken_urls": [
     {
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "status": 403
-    },
-    {
-      "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
-      "status": 429
+      "url": "https://news.ycombinator.com/item?id=50894420",
+      "status": 405
     }
   ],
   "missed_stories": [],
