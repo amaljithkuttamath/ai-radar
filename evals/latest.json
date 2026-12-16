@@ -3,22 +3,22 @@
   "mode": "deterministic",
   "grader_model": "",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
-  "digest_commit_time_utc": "2026-12-16T04:58:18Z",
+  "digest_commit_time_utc": "2026-12-16T20:12:41Z",
   "age_hours_at_eval": 0.01,
   "tier0": {
     "module_hash": "b9d5d0f52167",
     "metrics": {
       "age_h": 0.01,
-      "links_total": 38,
+      "links_total": 37,
       "links_broken": 0,
       "links_unverified": 0,
-      "main_items": 14,
-      "main_score_mean": 1.7,
-      "sections_present": 8,
-      "expected_sections": 3,
+      "main_items": 10,
+      "main_score_mean": 1.8,
+      "sections_present": 7,
+      "expected_sections": 4,
       "tracked_items": 60,
       "reobservation_rate": 0.983,
-      "traction_observations": 58,
+      "traction_observations": 56,
       "degraded_synthesis": false,
       "forecast_accuracy": 0.583,
       "claims_open": 2
@@ -27,12 +27,12 @@
       {
         "key": "structure",
         "ok": true,
-        "detail": "title and 8 section(s); 3/7 of the prompt's sections present"
+        "detail": "title and 7 section(s); 4/7 of the prompt's sections present"
       },
       {
         "key": "main_list_nonempty",
         "ok": true,
-        "detail": "14 main-list item(s)"
+        "detail": "10 main-list item(s)"
       },
       {
         "key": "links_resolve",
