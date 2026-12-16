@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · **This week** · [This month](month.md)
 
-## The week · Wed 9 Dec to Tue 15 Dec
+## The week · Thu 10 Dec to Wed 16 Dec
 
 ### The stories that mattered
 
@@ -16,21 +16,22 @@ What changed in AI, in plain words.
 
 ### Heating up and cooling off
 
-How often each topic came up per daily edition, this week against the week before (6 editions against 6). Counted from the digests' wording, so read it as direction, not exact size.
+How often each topic came up per daily edition, this week against the week before (7 editions against 5). Counted from the digests' wording, so read it as direction, not exact size.
 
 | Topic | This week | Before | Trend |
 |---|---:|---:|---|
-| Diffusion models | 1.0 | 6.3 | Down 83% |
-| Inference cost and speed | 1.7 | 4.5 | Down 62% |
-| Long context and memory | 0.5 | 1.3 | Down 58% |
-| AI for science | 2.2 | 4.3 | Down 49% |
-| Reasoning | 1.0 | 2.0 | Down 48% |
-| Safety and security | 0.8 | 1.5 | Down 42% |
-| Benchmarks and evaluation | 8.5 | 12.2 | Steady |
-| Multimodal and vision | 8.0 | 6.3 | Steady |
+| Diffusion models | 1.1 | 7.6 | Down 84% |
+| Inference cost and speed | 1.7 | 5.4 | Down 67% |
+| Reasoning | 1.1 | 2.4 | Down 50% |
+| AI for science | 1.9 | 3.6 | Down 47% |
+| Robotics | 2.3 | 3.6 | Down 36% |
+| Multimodal and vision | 8.3 | 5.8 | Steady |
+| Benchmarks and evaluation | 9.4 | 13.0 | Steady |
+| Coding agents | 1.6 | 1.4 | Steady |
 
 ### Every edition this week
 
+- [Wed 16 Dec](2026-12-16-digest.md)
 - [Tue 15 Dec](2026-12-15-digest.md)
 - [Mon 14 Dec](2026-12-14-digest.md)
 - [Sun 13 Dec](2026-12-13-digest.md)

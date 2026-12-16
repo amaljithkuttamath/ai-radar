@@ -9,25 +9,25 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Tue 15 Dec
+### New in the last two days · Wed 16 Dec
 
-> OpenAI and Anthropic published joint guidance on AI liability insurance and cryptography standards, while NVIDIA outlined infrastructure investment priorities as models improve. A wave of new agent benchmarks (AS1Bench, RuleReveal, SWE-Quant) and robotics papers (Bayesian-RUA, MARCS, ScaleMore) signals a shift toward evaluating decision-making over raw capability. Meanwhile, open-source tools like freefall (551★) and keytremor (264★) demonstrate macOS voice/screen agents and hardware side-channel attacks respectively.
+> Frontier labs published a wave of agentic tooling and enterprise analyses today, while researchers released a cluster of new benchmarks for surgical vision-language models, RL expert merging, and document faithfulness. The strongest signal is the convergence on dynamic evaluation: OpenAI, NVIDIA, and academic groups all framed the next bottleneck as continuous, gaming-resistant assessment rather than static leaderboards.
 
-- **[What Should Companies Invest in When AI Models Keep Getting Better?](https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/)** NVIDIA’s Nemotron Labs series argues that as model quality rises, competitive advantage shifts to data flywheels, evaluation infrastructure, and hardware-aware optimization rather…
-- **[Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)** Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
-- **[Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api)** Ollive AI builds an insurance layer for AI liability using OpenAI’s Decisions API to flag potential violations and Codex to test fixes automatically.
-- **[Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt](https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/)** NVIDIA shows coding agents discovering mixed-integer programming formulations and tuning cuOpt solver parameters, producing reusable algorithm components.
-- **[walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.](https://github.com/walidboulanouar/freefall)** A macOS voice-and-screen agent that clicks, types, and navigates any application using local or remote models, positioned as an open alternative to OpenAI’s Skydive.
-- **[Wait till AI turns its attention to papers in the humanities and social sciences](https://news.ycombinator.com/item?id=50894420)** Hacker News discussion (166 points, 217 comments) on Paul Graham’s tweet about LLMs transforming humanities research, surfacing workflow ideas and tooling gaps.
+- **[AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)** OpenAI published a report showing enterprise AI use more than doubled in 2026, with agents spreading across industries.
+- **[NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/)** NVIDIA released Nemotron 3.5 Decision, a model tuned for the rapid judgment calls agents make at each step.
+- **[SEA: Stateful Execution Environment for Conversational Big Data Analytics](https://arxiv.org/abs/2612.24641)** Researchers introduced SEA, a stateful environment that encodes the predictable workflow of conversational data analytics.
+- **[Repair or Recall? Measuring Document Faithfulness with Counterfactual PDF Perturbations](https://arxiv.org/abs/2612.24622)** A new benchmark, WikiPDF-VQA, perturbs answer-bearing cells in rendered PDFs to separate reading from recall in vision-language models.
+- **[Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](https://arxiv.org/abs/2612.24800)** InternLM researchers released Sage Evolve, a dual-loop framework where a dynamic evaluator (Sage Atlas) continuously steers training priorities without leaking into the optimizati…
+- **[VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning](https://arxiv.org/abs/2612.24740)** The paper argues visual datasets should be generative processes, with questions generated at the policy’s learning frontier during training and evaluation.
 
 ### Still unfolding
 
-- **[FEATURED](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 32
-- **[How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)** · day 32
-- **[Keyrings and TextOrca: a diversity-preserving, distortion-free watermark](https://mistral.ai/news/keyrings-textorca-watermark/)** · day 13
-- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** · day 11
+- **[FEATURED — Muse Spark Meta Model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 33
+- **[How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)** · day 33
+- **[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084)** · day 15
+- **[Keyrings and TextOrca: a diversity-preserving, distortion-free watermark](https://mistral.ai/news/keyrings-textorca-watermark/)** · day 14
 
-[Read the full briefing](reports/2026-12-15-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-16-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Mon 16 Nov to Tue 15 Dec
+## The last 30 days · Tue 17 Nov to Wed 16 Dec
 
 ### Stories with staying power
 
@@ -17,25 +17,25 @@ What changed in AI, in plain words.
 
 ### Where attention moved
 
-How often each topic came up per daily edition, this month against the month before (27 editions against 26). Counted from the digests' wording, so read it as direction, not exact size.
+How often each topic came up per daily edition, this month against the month before (27 editions against 27). Counted from the digests' wording, so read it as direction, not exact size.
 
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
-| Open-weight models | 0.2 | 1.7 | Down 82% |
-| Coding agents | 1.4 | 0.3 | Up 3.5x |
-| Retrieval and RAG | 0.9 | 2.7 | Down 66% |
-| Diffusion models | 2.0 | 1.2 | Up 1.7x |
-| Agents | 15.6 | 11.4 | Steady |
-| Robotics | 3.3 | 2.6 | Steady |
-| Multimodal and vision | 11.7 | 14.0 | Steady |
-| Benchmarks and evaluation | 9.4 | 8.4 | Steady |
+| Open-weight models | 0.2 | 1.6 | Down 81% |
+| Retrieval and RAG | 0.8 | 2.6 | Down 66% |
+| Coding agents | 1.3 | 0.5 | Up 2.4x |
+| Diffusion models | 2.1 | 1.1 | Up 1.8x |
+| Robotics | 3.4 | 2.5 | Steady |
+| Inference cost and speed | 3.0 | 3.9 | Steady |
+| Agents | 14.8 | 12.4 | Steady |
+| AI for science | 2.2 | 2.7 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Agents", "Multimodal and vision", "Benchmarks and evaluation", "Robotics", "Diffusion models", "Coding agents", "Retrieval and RAG", "Open-weight models"]
+    x-axis ["Agents", "Robotics", "Inference cost and speed", "AI for science", "Diffusion models", "Coding agents", "Retrieval and RAG", "Open-weight models"]
     y-axis "Mentions"
-    bar [15.6, 11.7, 9.4, 3.3, 2.0, 1.4, 0.9, 0.2]
+    bar [14.8, 3.4, 3.0, 2.2, 2.1, 1.3, 0.8, 0.2]
 ```
 
 [All 27 editions this month, and every one before](README.md)
