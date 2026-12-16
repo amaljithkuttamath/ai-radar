@@ -299,6 +299,41 @@
 "title": "Agentic Geometric Perception",
 "url": "https://arxiv.org/abs/2612.06322"
 },
+"arxiv:2612.11004": {
+"category": "research",
+"first_seen": "2026-12-16",
+"flat_runs": 0,
+"id": "arxiv:2612.11004",
+"keywords": [
+"AV-DuplexBench",
+"assistant state",
+"audio-visual interaction systems",
+"audio-visual streams",
+"behavior change",
+"behavior preservation",
+"continuous visual streams",
+"cue modality"
+],
+"last_seen": "2026-12-16",
+"links": {
+"github": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+"project": "https://seerray-lab.github.io/AV-DuplexBench/"
+},
+"mag_history": [
+3.6376
+],
+"misses": 0,
+"peak_mag": 3.6376,
+"signals": {
+"hf_comments": 1,
+"hf_upvotes": 37
+},
+"source": "HF Daily Papers",
+"streak": 1,
+"summary": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and pres",
+"title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+"url": "https://arxiv.org/abs/2612.11004"
+},
 "arxiv:2612.11222": {
 "category": "research",
 "first_seen": "2026-12-08",
@@ -471,30 +506,6 @@
 "title": "HKUDS/Game-Anything \u2014 Game-Anything: Play Games. Learn Anything",
 "url": "https://github.com/HKUDS/Game-Anything"
 },
-"ghrepo:NVlabs/nanolize": {
-"category": "releases",
-"first_seen": "2026-12-15",
-"flat_runs": 0,
-"id": "ghrepo:NVlabs/nanolize",
-"keywords": [],
-"last_seen": "2026-12-16",
-"links": {},
-"mag_history": [
-3.587,
-3.6076
-],
-"misses": 0,
-"peak_mag": 3.6076,
-"signals": {
-"gh_forks": 80,
-"gh_stars": 1359
-},
-"source": "GitHub Search",
-"streak": 2,
-"summary": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
-"title": "NVlabs/nanolize \u2014 Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
-"url": "https://github.com/NVlabs/nanolize"
-},
 "ghrepo:agentes-chat/agentes-chat": {
 "category": "releases",
 "first_seen": "2026-12-08",
@@ -595,7 +606,7 @@
 3.639,
 3.6428
 ],
-"misses": 1,
+"misses": 2,
 "peak_mag": 3.6428,
 "signals": {
 "gh_forks": 28,
@@ -665,33 +676,6 @@
 "summary": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
 "title": "pierridotite/mobile-agent-testers \u2014 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
 "url": "https://github.com/pierridotite/mobile-agent-testers"
-},
-"ghrepo:sous-labs/songe": {
-"category": "releases",
-"first_seen": "2026-12-12",
-"flat_runs": 0,
-"id": "ghrepo:sous-labs/songe",
-"keywords": [],
-"last_seen": "2026-12-16",
-"links": {},
-"mag_history": [
-3.5916,
-3.5927,
-3.5953,
-3.5995,
-3.6013
-],
-"misses": 0,
-"peak_mag": 3.6013,
-"signals": {
-"gh_forks": 115,
-"gh_stars": 1342
-},
-"source": "GitHub Search",
-"streak": 5,
-"summary": "A training engine for your local model, using your idle compute",
-"title": "sous-labs/songe \u2014 A training engine for your local model, using your idle compute",
-"url": "https://github.com/sous-labs/songe"
 },
 "ghrepo:walidboulanouar/freefall": {
 "category": "releases",
@@ -1113,6 +1097,30 @@
 "summary": "\u00b7 tags: task_categories:image-text-to-text, language:en, license:other, size_categories:n<1K, arxiv:2611.38972, region:us",
 "title": "SeerRay-Lab/TAE-Bench (HF Dataset)",
 "url": "https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench"
+},
+"hfdataset:Spawning/PD12M": {
+"category": "releases",
+"first_seen": "2026-12-16",
+"flat_runs": 0,
+"id": "hfdataset:Spawning/PD12M",
+"keywords": [],
+"last_seen": "2026-12-16",
+"links": {},
+"mag_history": [
+3.8187
+],
+"misses": 0,
+"peak_mag": 3.8187,
+"signals": {
+"hf_downloads": 21173,
+"hf_likes": 233,
+"hf_trending": 17
+},
+"source": "HF Trending Datasets",
+"streak": 1,
+"summary": "\u00b7 tags: language:en, license:cdla-permissive-2.0, size_categories:10M<n<100M, format:parquet, modality:image, modality:tabular",
+"title": "Spawning/PD12M (HF Dataset)",
+"url": "https://huggingface.co/datasets/Spawning/PD12M"
 },
 "hfdataset:TheAgenticDataCompany/open-yap-1k": {
 "category": "releases",

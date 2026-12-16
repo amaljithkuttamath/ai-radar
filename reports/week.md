@@ -21,13 +21,13 @@ How often each topic came up per daily edition, this week against the week befor
 | Topic | This week | Before | Trend |
 |---|---:|---:|---|
 | Diffusion models | 1.1 | 7.6 | Down 84% |
-| Inference cost and speed | 1.7 | 5.4 | Down 67% |
-| Reasoning | 1.1 | 2.4 | Down 50% |
-| AI for science | 1.9 | 3.6 | Down 47% |
-| Robotics | 2.3 | 3.6 | Down 36% |
-| Multimodal and vision | 8.3 | 5.8 | Steady |
+| Inference cost and speed | 1.6 | 5.4 | Down 70% |
+| Reasoning | 0.9 | 2.4 | Down 62% |
 | Benchmarks and evaluation | 9.4 | 13.0 | Steady |
-| Coding agents | 1.6 | 1.4 | Steady |
+| Robotics | 2.7 | 3.6 | Steady |
+| Multimodal and vision | 7.6 | 5.8 | Steady |
+| Safety and security | 1.3 | 1.0 | Steady |
+| AI for science | 2.9 | 3.6 | Steady |
 
 ### Every edition this week
 

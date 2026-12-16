@@ -4,101 +4,98 @@
 
 # AI Radar — 2026-12-16
 
-Frontier labs published a wave of agentic tooling and enterprise analyses today, while researchers released a cluster of new benchmarks for surgical vision-language models, RL expert merging, and document faithfulness. The strongest signal is the convergence on dynamic evaluation: OpenAI, NVIDIA, and academic groups all framed the next bottleneck as continuous, gaming-resistant assessment rather than static leaderboards.
+Self-evolving agent frameworks and full-duplex interaction benchmarks lead this cycle, with Sage Evolve and AV‑DuplexBench both climbing in traction. New open‑source agent tooling (Opensky, freefall) and DeepSeek’s latest Flash model signal rapid iteration in deployable agents. Frontier labs published hardware standards and secure packaging for agentic artifacts.
 
 ## What changed
 
 **New to radar**  
-- [ricky12808/kronos-autotrader-bot](https://github.com/ricky12808/kronos-autotrader-bot) — Kronos Autotrader Bot schedules daily scans, ranks signals and paper-trades top stocks.  
-- [Meh4058/crypto-analytics-platform](https://github.com/Meh4058/crypto-analytics-platform) — Crypto Analytics Platform lets you place simulated trades and track wallet values.  
-- [aporiafox/AI-Xue](https://github.com/aporiafox/AI-Xue) — Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs).  
-- [uni-medical/Sage-Med-Harness](https://github.com/uni-medical/Sage-Med-Harness) — An open component ecosystem for medical AI agents: discover capabilities, build agents, improve through task feedback.  
-- [banbanzhige/zeqi](https://github.com/banbanzhige/zeqi) — ZeQi · 面向普通人的免费本地 AI 求职决策工作台.
+- [microsoft/Dayhoff (HF Dataset)](https://huggingface.co/datasets/microsoft/Dayhoff) · 4/5  
+- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) · 3/5  
+- [Generated-Computers/GCPU — The operating system for AI agents, running entirely inside the GPU](https://github.com/Generated-Computers/GCPU) · 3/5  
+- [biglam/historical-newspaper-photographs (HF Dataset)](https://huggingface.co/datasets/biglam/historical-newspaper-photographs) · 3/5  
+- [Luban-Agents/Luban — Composable embodied agents with observable closed-loop execution](https://github.com/Luban-Agents/Luban) · 3/5  
 
 **Climbing**  
-- [momozi1996/awesome-gpt-6.3-astra-games](https://github.com/momozi1996/awesome-gpt-6.3-astra-games) — GPT-6.3 Astra 游戏合集 🎮 154+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏.  
-- [DSFFGFG456/fable-5-coding-and-debugging-traces](https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces) — HF Dataset.  
-- [biglam/europeana-newspaper-photographs](https://huggingface.co/datasets/biglam/europeana-newspaper-photographs) — HF Dataset.  
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — The #1 open-source alternative to OpenAI Skydive. Voice + screen agent for macOS.
+- [Finding scientific opportunities for artificial intelligence](https://arxiv.org/abs/2612.23625) · 2/5 (score +2)  
+- [Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](https://arxiv.org/abs/2612.24800) · 3/5 (score +1)  
+- [AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue](https://arxiv.org/abs/2612.11004) · 3/5 (score +1)  
+- [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502) · 2/5 (score +1)  
+- [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271) · 2/5 (score +1)  
 
 **Cooled**  
-- [nvidia/USDCraft-Daily-10K](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K) — HF Dataset.  
-- [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](https://arxiv.org/abs/2612.22658) — arXiv paper.
+- [google/magenta-realtime-3 (HF Model)](https://huggingface.co/google/magenta-realtime-3) · 2/5 (score −1)
 
 ## Main list
 
-### Agents
-**[AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) · 1/5**  
-OpenAI published a report showing enterprise AI use more than doubled in 2026, with agents spreading across industries.  
-Matters if you track enterprise adoption curves and need to plan for agentic workflows in 2027.
+### Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation · 3/5
+[InternLM released Sage Evolve 1.0](https://arxiv.org/abs/2612.24800), an open-source dual-loop framework that pairs model optimization with a dynamic evaluation suite (Sage Atlas) to prevent benchmark saturation and gaming.  
+Matters if you build post-training pipelines that need continuous capability observation without leakage.  
+[GitHub](https://github.com/InternLM/Sage-Evolve) · [Project page](https://sage-evolve.github.io/)
 
-**[NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/) · 1/5**  
-NVIDIA released Nemotron 3.5 Decision, a model tuned for the rapid judgment calls agents make at each step.  
-Matters if you build agent pipelines that need low-latency tool selection and safety checks.
+### CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers · 2/5
+[Researchers introduced CertMem](https://arxiv.org/abs/2612.24625), a memory architecture for LLM agents that preserves conflicting fact versions using certain-answer semantics instead of overwriting, addressing partial-order evidence in long-running interactions.  
+Matters if you deploy agents that maintain weeks-long user histories and need auditable conflict resolution.
 
-**[SEA: Stateful Execution Environment for Conversational Big Data Analytics](https://arxiv.org/abs/2612.24641) · 2/5**  
-Researchers introduced SEA, a stateful environment that encodes the predictable workflow of conversational data analytics.  
-Matters if you deploy LLM agents for multi-turn data exploration and want to avoid re-planning from scratch.
+### From States to Transitions: Revisiting Representation Alignment in World-Action Models · 2/5
+[A new method DRAWAM](https://arxiv.org/abs/2612.24271) disentangles physical dynamics from visual appearance in world-action models by aligning policies with dynamic representations rather than static frames, improving robustness to visual distribution shifts in robot manipulation.  
+Matters if you adapt video generators for robotic control and need sim-to-real transfer.  
+[Project page](https://zhxie0117.github.io/drawam/)
 
-**[Repair or Recall? Measuring Document Faithfulness with Counterfactual PDF Perturbations](https://arxiv.org/abs/2612.24622) · 2/5**  
-A new benchmark, WikiPDF-VQA, perturbs answer-bearing cells in rendered PDFs to separate reading from recall in vision-language models.  
-Matters if you evaluate document understanding systems and need to measure faithfulness to the provided context.
+### AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue · 3/5
+[SeerRay Lab released AV-DuplexBench](https://arxiv.org/abs/2612.11004), a unified benchmark for full-duplex audio-visual interaction that evaluates both behavioral change and preservation across assistant states and cue modalities.  
+Matters if you build real-time multimodal assistants and need standardized evaluation of turn-taking and backchanneling.  
+[GitHub](https://github.com/SeerRay-Lab/AV-DuplexBench) · [Project page](https://seerray-lab.github.io/AV-DuplexBench/)
 
-### Evaluation
-**[Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](https://arxiv.org/abs/2612.24800) · 2/5**  
-InternLM researchers released Sage Evolve, a dual-loop framework where a dynamic evaluator (Sage Atlas) continuously steers training priorities without leaking into the optimization loop.  
-Matters if you work on self-improving models and need evaluation that resists overfitting and rubric gaming.
+### UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body · 2/5
+[UniBody accelerates whole-body 3D mesh recovery](https://arxiv.org/abs/2612.24195) by replacing per-person hand-crop branching with a single decoder, enabling multi-person scaling without heuristic merging.  
+Matters if you run SAM-based 3D human reconstruction at scale and need throughput gains.  
+[GitHub](https://github.com/DaraVaram/UniBody) · [Project page](https://daravaram.github.io/UniBody/)
 
-**[VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning](https://arxiv.org/abs/2612.24740) · 2/5**  
-The paper argues visual datasets should be generative processes, with questions generated at the policy’s learning frontier during training and evaluation.  
-Matters if you train multimodal reasoning models with RL and need datasets that adapt to model capability.
+### Finding scientific opportunities for artificial intelligence · 2/5
+[The AI Science Navigator analyzed 24,349 research questions](https://arxiv.org/abs/2612.23625) across 24 fields and found 47.2% of AI-ready problems with limited prior progress show substantial advancement when all scientific methods are considered.  
+Matters if you map research landscapes or allocate compute to high-impact scientific AI applications.  
+[GitHub](https://github.com/Jeryi-Sun/ai-science-navigator) · [Project page](https://aisciencenavigator.top/)
 
-### Cost
-**[The judgement bubble](https://openai.com/index/the-judgement-bubble) · 1/5**  
-OpenAI researchers Hemanth Asirvatham and Elliott Mokski analyze why the cost of taking advice leaves room for human judgement even with superintelligent AI.  
-Matters if you design systems where AI advice is a paid input and need to understand the economics of delegation.
+### Advancing the Model Hardware Standard with Arm · 1/5
+[Anthropic announced a partnership with Arm and HHMI Janelia](https://www.anthropic.com/news/model-hardware-standard-arm) to expand the Model Hardware Standard, broadening the range of physical devices AI agents can operate.  
+Matters if you integrate agents with robotics or IoT hardware and need a vendor-neutral control interface.  
+Lab release
 
-**[Merging RL Experts: Skills Add, Drifts Compound](https://arxiv.org/abs/2612.24751) · 2/5**  
-Merging independently trained RL experts preserves specialized skills but produces superadditive drift on general-domain predictions (1.2–2× the sum of individual drifts).  
-Matters if you merge policies to save compute and must quantify the trade-off between skill retention and base-model degradation.
+### The judgement bubble · 1/5
+[OpenAI published an essay](https://openai.com/index/the-judgement-bubble) arguing that the cost of taking advice preserves space for human judgement even with superintelligent AI systems.  
+Matters if you design human-AI delegation workflows and need framing for oversight economics.  
+Lab release
 
-### Benchmark
-**[Benchmarking vision-language models for surgical action anticipation](https://arxiv.org/abs/2612.24762) · 2/5**  
-STABench is the first benchmark asking VLMs to predict the complete set of concurrent actions in the next surgical segment from video frames and workflow history.  
-Matters if you develop or evaluate vision-language models for intraoperative assistance.
+### AI use is accelerating. So is the gap between companies. · 1/5
+[OpenAI reported enterprise AI use more than doubled in 2026](https://openai.com/index/enterprise-ai-in-2027) with agents spreading across industries, outlining frontier-firm practices for agentic enterprises in 2027.  
+Matters if you plan organizational AI adoption and want benchmarks for agent deployment maturity.  
+Lab release
 
-**[FAVOR: Robust Audio-Visual 4D Face Reconstruction Under Occlusion](https://arxiv.org/abs/2612.24746) · 2/5**  
-FAVOR integrates cross-modal attention and a Soft-DTW loss to reconstruct 4D faces from monocular video when facial regions are occluded.  
-Matters if you build audio-visual face reconstruction pipelines that must handle real-world occlusions.
+### Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills · 1/5
+[NVIDIA detailed a verifiable, OCI-packaged skill distribution model](https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/) for coding agents, enabling secure installation of executable plugins with supply-chain attestation.  
+Matters if you manage agent plugin ecosystems and need signed, sandboxed skill deployment.  
+Lab release
 
-## Watch-list / Still developing
+## Still developing
 
-**Carryover candidates**  
-- [AxiomicLabs/DCLM-X (HF Dataset)](https://huggingface.co/datasets/AxiomicLabs/DCLM-X) — 216 likes, 2.4k downloads; tracked 3 runs.  
-- [biglam/europeana-newspaper-photographs (HF Dataset)](https://huggingface.co/datasets/biglam/europeana-newspaper-photographs) — 149 likes, 2.3k downloads; seen 3 days.  
-- [ACE-Music/ACE-Music-V1-Flash (HF Model)](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) — 892 likes, 6.7k downloads; seen 4 days.  
-- [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark](https://mistral.ai/news/keyrings-textorca-watermark/) — Mistral lab release; 14 days on radar.  
-- [Introducing Mistral Crash Dynamics.](https://mistral.ai/news/mistral-crash-dynamics/) — Mistral lab release; 13 days on radar.  
-- [FEATURED — Muse Spark Meta Model API](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) — Meta lab release; 35 days on radar.  
-- [How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/) — Meta lab release; 35 days on radar.
+- [RSI-Exam/RSI-Exam-1.0 (HF Dataset)](https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0) · 3/5 — carryover (3 runs, traction Δ +0.18)  
+- [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark](https://mistral.ai/news/keyrings-textorca-watermark/) · 1/5 — seen 14 days, lab release  
+- [Introducing Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/) · 1/5 — seen 13 days, lab release  
+- [FEATURED (Meta Muse Spark)](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) · 1/5 — seen 35 days, lab release  
+- [How Meta's AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/) · 1/5 — seen 35 days, lab release  
 
-**Story arcs (rising traction ≥3 consecutive runs)**  
-- [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) — 13-day streak, +69% magnitude.  
-- [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://arxiv.org/abs/2612.02428) — 13-day streak, +68.6% magnitude.  
-- [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) — 11-day streak, +67.3% magnitude.  
-- [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) — 12-day streak, +65.3% magnitude.  
-- [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) — 12-day streak, +57.5% magnitude.  
-- [Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model](https://arxiv.org/abs/2612.03216) — 12-day streak, +52.3% magnitude.  
-- [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533) — 8-day streak, +50.3% magnitude.  
-- [Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds](https://arxiv.org/abs/2612.11222) — 8-day streak, +47.9% magnitude.  
-- [google/cellgemma-e4b (HF Model)](https://huggingface.co/google/cellgemma-e4b) — 13-day streak, +28.6% magnitude.  
-- [google/medgemma-2-E4B-it (HF Model)](https://huggingface.co/google/medgemma-2-E4B-it) — 10-day streak, +26.8% magnitude.
+**Story arcs** (rising traction ≥3 consecutive runs)  
+- [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) — 13 runs, +69% mag  
+- [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://arxiv.org/abs/2612.02428) — 13 runs, +68.6% mag  
+- [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) — 11 runs, +67.3% mag  
+- [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) — 12 runs, +65.3% mag  
+- [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) — 12 runs, +57.5% mag  
 
 ## Action items
 
-- **Read** the [Sage Evolve paper](https://arxiv.org/abs/2612.24800) and browse the [GitHub repo](https://github.com/InternLM/Sage-Evolve) to see how a dynamic evaluator can steer self-improving training without leakage.  
-- **Try** the [Nemotron 3.5 Decision model](https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/) for agentic tool selection and safety gating; NVIDIA provides a hosted endpoint and weights.  
-- **Track** the [STABench surgical anticipation benchmark](https://arxiv.org/abs/2612.24762) — it is the first to test VLMs on concurrent action prediction from real operative video, and the leaderboard will reveal which architectures generalize to the OR.
+- **Try** [Sage Evolve](https://github.com/InternLM/Sage-Evolve) — run the dual-loop self-evolution framework on a post-training task to test dynamic evaluation against benchmark saturation.  
+- **Read** [AV-DuplexBench](https://arxiv.org/abs/2612.11004) — the first unified benchmark for full-duplex audio-visual dialogue; essential if you ship real-time multimodal assistants.  
+- **Track** [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) — 3,189 HF likes, 44.5k downloads observed; the Flash variant is beating Sonnet 5.5 and GPT-6 Astra on coding benchmarks per Requesty’s evaluation.
 
 ---
 

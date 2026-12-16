@@ -23,19 +23,19 @@ How often each topic came up per daily edition, this month against the month bef
 |---|---:|---:|---|
 | Open-weight models | 0.2 | 1.6 | Down 81% |
 | Retrieval and RAG | 0.8 | 2.6 | Down 66% |
-| Coding agents | 1.3 | 0.5 | Up 2.4x |
+| Coding agents | 1.3 | 0.5 | Up 2.5x |
 | Diffusion models | 2.1 | 1.1 | Up 1.8x |
-| Robotics | 3.4 | 2.5 | Steady |
+| Robotics | 3.5 | 2.5 | Steady |
 | Inference cost and speed | 3.0 | 3.9 | Steady |
-| Agents | 14.8 | 12.4 | Steady |
-| AI for science | 2.2 | 2.7 | Steady |
+| Agents | 15.0 | 12.4 | Steady |
+| Benchmarks and evaluation | 9.8 | 8.3 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Agents", "Robotics", "Inference cost and speed", "AI for science", "Diffusion models", "Coding agents", "Retrieval and RAG", "Open-weight models"]
+    x-axis ["Agents", "Benchmarks and evaluation", "Robotics", "Inference cost and speed", "Diffusion models", "Coding agents", "Retrieval and RAG", "Open-weight models"]
     y-axis "Mentions"
-    bar [14.8, 3.4, 3.0, 2.2, 2.1, 1.3, 0.8, 0.2]
+    bar [15.0, 9.8, 3.5, 3.0, 2.1, 1.3, 0.8, 0.2]
 ```
 
 [All 27 editions this month, and every one before](README.md)
