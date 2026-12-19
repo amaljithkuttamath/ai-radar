@@ -9,20 +9,13 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Wed 16 Dec
+### New in the last two days · Sat 19 Dec
 
-> Self-evolving agent frameworks and full-duplex interaction benchmarks lead this cycle, with Sage Evolve and AV‑DuplexBench both climbing in traction. New open‑source agent tooling (Opensky, freefall) and DeepSeek’s latest Flash model signal rapid iteration in deployable agents. Frontier labs published hardware standards and secure packaging for agentic artifacts.
+> Three new benchmarks — AutoCV-Bench, WorldAtlas, and PEAR-Go — arrived together with open repositories and human-expert baselines, signaling a push to evaluate frontier models as autonomous engineers rather than predictors. At the same time, ESPA and chonk.cpp demonstrate trillion-parameter inference on consumer hardware, and Anthropic’s Rattle language offers an agent-native programming surface.
 
 _A quiet day: nothing new cleared the bar. Still unfolding is below._
 
-### Still unfolding
-
-- **[FEATURED (Meta Muse Spark)](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/)** · day 33
-- **[How Meta's AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/)** · day 33
-- **[Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084)** · day 15
-- **[Keyrings and TextOrca: a diversity-preserving, distortion-free watermark](https://mistral.ai/news/keyrings-textorca-watermark/)** · day 14
-
-[Read the full briefing](reports/2026-12-16-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-19-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

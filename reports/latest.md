@@ -1,102 +1,72 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-15](2026-12-15-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-16](2026-12-16-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-16
+# AI Radar — 2026-12-19
 
-Self-evolving agent frameworks and full-duplex interaction benchmarks lead this cycle, with Sage Evolve and AV‑DuplexBench both climbing in traction. New open‑source agent tooling (Opensky, freefall) and DeepSeek’s latest Flash model signal rapid iteration in deployable agents. Frontier labs published hardware standards and secure packaging for agentic artifacts.
+Three new benchmarks — AutoCV-Bench, WorldAtlas, and PEAR-Go — arrived together with open repositories and human-expert baselines, signaling a push to evaluate frontier models as autonomous engineers rather than predictors. At the same time, ESPA and chonk.cpp demonstrate trillion-parameter inference on consumer hardware, and Anthropic’s Rattle language offers an agent-native programming surface.
 
 ## What changed
 
-**New to radar**  
-- [microsoft/Dayhoff (HF Dataset)](https://huggingface.co/datasets/microsoft/Dayhoff) · 4/5  
-- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) · 3/5  
-- [Generated-Computers/GCPU — The operating system for AI agents, running entirely inside the GPU](https://github.com/Generated-Computers/GCPU) · 3/5  
-- [biglam/historical-newspaper-photographs (HF Dataset)](https://huggingface.co/datasets/biglam/historical-newspaper-photographs) · 3/5  
-- [Luban-Agents/Luban — Composable embodied agents with observable closed-loop execution](https://github.com/Luban-Agents/Luban) · 3/5  
+**New to radar**
+- [AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://arxiv.org/abs/2612.29408)
+- [WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238)
+- [PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072)
+- [ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://arxiv.org/abs/2612.29160)
+- [Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132)
 
-**Climbing**  
-- [Finding scientific opportunities for artificial intelligence](https://arxiv.org/abs/2612.23625) · 2/5 (score +2)  
-- [Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation](https://arxiv.org/abs/2612.24800) · 3/5 (score +1)  
-- [AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue](https://arxiv.org/abs/2612.11004) · 3/5 (score +1)  
-- [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://arxiv.org/abs/2612.24502) · 2/5 (score +1)  
-- [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271) · 2/5 (score +1)  
-
-**Cooled**  
-- [google/magenta-realtime-3 (HF Model)](https://huggingface.co/google/magenta-realtime-3) · 2/5 (score −1)
+**Climbing**
+- [nanafy/memhole — 99.1% LongMemEval recall](https://github.com/nanafy/memhole)
+- [AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue](https://arxiv.org/abs/2612.11004)
+- [baselabs/nibbling-environments (HF Dataset)](https://huggingface.co/datasets/baselabs/nibbling-environments)
+- [ernie-research/Unlimited-SVG-Bench (HF Dataset)](https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench)
 
 ## Main list
 
-### Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation · 3/5
-[InternLM released Sage Evolve 1.0](https://arxiv.org/abs/2612.24800), an open-source dual-loop framework that pairs model optimization with a dynamic evaluation suite (Sage Atlas) to prevent benchmark saturation and gaming.  
-Matters if you build post-training pipelines that need continuous capability observation without leakage.  
-[GitHub](https://github.com/InternLM/Sage-Evolve) · [Project page](https://sage-evolve.github.io/)
+[AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?](https://arxiv.org/abs/2612.29408) · 4/5  
+MBZUAI researchers introduced AutoCV-Bench, a suite of 46 application-level computer vision problems with human expert references and compute budgets, to evaluate whether frontier models can act as autonomous CV engineers. Matters if you build vision systems and want a benchmark for end-to-end agentic development. [GitHub](https://github.com/mbzuai-oryx/autocv-bench) · [Project](https://mbzuai-oryx.github.io/autocv-bench/)
 
-### CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers · 2/5
-[Researchers introduced CertMem](https://arxiv.org/abs/2612.24625), a memory architecture for LLM agents that preserves conflicting fact versions using certain-answer semantics instead of overwriting, addressing partial-order evidence in long-running interactions.  
-Matters if you deploy agents that maintain weeks-long user histories and need auditable conflict resolution.
+[WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence](https://arxiv.org/abs/2612.29238) · 4/5  
+OpenEnvision released WorldAtlas, a unified benchmark with 5,000 core world specifications and 4,961 evaluator-side tests across video synthesis, 3D/4D generation, and interactive world models. Matters if you work on world models or need consistent evaluation across generation paradigms. [GitHub](https://github.com/OpenEnvision/WorldAtlas) · [Project](https://openenvision.org/WorldAtlas)
 
-### From States to Transitions: Revisiting Representation Alignment in World-Action Models · 2/5
-[A new method DRAWAM](https://arxiv.org/abs/2612.24271) disentangles physical dynamics from visual appearance in world-action models by aligning policies with dynamic representations rather than static frames, improving robustness to visual distribution shifts in robot manipulation.  
-Matters if you adapt video generators for robotic control and need sim-to-real transfer.  
-[Project page](https://zhxie0117.github.io/drawam/)
+[PEAR-Go: Learning to Use Robots Efficiently](https://arxiv.org/abs/2612.29072) · 4/5  
+Researchers proposed PEAR-Go, a post-training method using atomic-task training and process rewards to cut robot-use agent training costs while improving capabilities. Matters if you train robot-control agents and need sample-efficient reinforcement learning. [GitHub](https://github.com/czg1225/PEAR-Go) · [Project](https://czg1225.github.io/PEAR-Go-Project-Page/)
 
-### AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue · 3/5
-[SeerRay Lab released AV-DuplexBench](https://arxiv.org/abs/2612.11004), a unified benchmark for full-duplex audio-visual interaction that evaluates both behavioral change and preservation across assistant states and cue modalities.  
-Matters if you build real-time multimodal assistants and need standardized evaluation of turn-taking and backchanneling.  
-[GitHub](https://github.com/SeerRay-Lab/AV-DuplexBench) · [Project page](https://seerray-lab.github.io/AV-DuplexBench/)
+[ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices](https://arxiv.org/abs/2612.29160) · 3/5  
+PKU researchers presented ESPA, a system that runs trillion-parameter models on consumer laptops and phones by chunking tokens and distributing weights across the full memory hierarchy. Matters if you deploy large models locally and need privacy-preserving inference without cloud calls. [GitHub](https://github.com/DAGroup-PKU/ESPA) · [Project](https://dagroup-pku.github.io/ESPAxLUMI.github.io/)
 
-### UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body · 2/5
-[UniBody accelerates whole-body 3D mesh recovery](https://arxiv.org/abs/2612.24195) by replacing per-person hand-crop branching with a single decoder, enabling multi-person scaling without heuristic merging.  
-Matters if you run SAM-based 3D human reconstruction at scale and need throughput gains.  
-[GitHub](https://github.com/DaraVaram/UniBody) · [Project page](https://daravaram.github.io/UniBody/)
+[Recurva: Explicit Recursive Self-Improvement via Nested Loops](https://arxiv.org/abs/2612.29132) · 3/5  
+LARK AI Lab introduced Recurva, an infrastructure for designing and auditing recursive self-improvement algorithms with nested loops that separate task gains from improvement-mechanism gains. Matters if you research self-improving AI systems and need reproducible experimental infrastructure. [GitHub](https://github.com/LARK-AI-Lab/Recurva)
 
-### Finding scientific opportunities for artificial intelligence · 2/5
-[The AI Science Navigator analyzed 24,349 research questions](https://arxiv.org/abs/2612.23625) across 24 fields and found 47.2% of AI-ready problems with limited prior progress show substantial advancement when all scientific methods are considered.  
-Matters if you map research landscapes or allocate compute to high-impact scientific AI applications.  
-[GitHub](https://github.com/Jeryi-Sun/ai-science-navigator) · [Project page](https://aisciencenavigator.top/)
+[Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction](https://arxiv.org/abs/2612.29005) · 3/5  
+Researchers built DyadKit and SubtleLens to frame behavioral perception as active investigation over full dyadic video streams, moving beyond fixed-label clip classification. Matters if you build multimodal agents that must interpret subtle human nonverbal cues in conversation. [GitHub](https://github.com/CoderChen01/agentic-behavioral-perception) · [Project](https://junjie-chen.info/agentic-behavioral-perception/)
 
-### Advancing the Model Hardware Standard with Arm · 1/5
-[Anthropic announced a partnership with Arm and HHMI Janelia](https://www.anthropic.com/news/model-hardware-standard-arm) to expand the Model Hardware Standard, broadening the range of physical devices AI agents can operate.  
-Matters if you integrate agents with robotics or IoT hardware and need a vendor-neutral control interface.  
-Lab release
+[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) · 3/5  
+A Hacker News submission demonstrated 107.9 tokens/second on a single RTX 3090 running Mistral 5 Nano (95B) via chonk.cpp, a quantized inference engine. Matters if you serve large models on consumer GPUs and need high-throughput local inference. [Discussion](https://news.ycombinator.com/item?id=50956530)
 
-### The judgement bubble · 1/5
-[OpenAI published an essay](https://openai.com/index/the-judgement-bubble) arguing that the cost of taking advice preserves space for human judgement even with superintelligent AI systems.  
-Matters if you design human-AI delegation workflows and need framing for oversight economics.  
-Lab release
+[Anthropic's Rattle Language](https://github.com/anthropics/rattle) · 3/5  
+Anthropic open-sourced Rattle, a programming language for AI agents, attracting 740 HN points and 410 comments for its design around tool use and agent control flow. Matters if you build agent frameworks and want a language tailored for LLM-driven control. [Discussion](https://news.ycombinator.com/item?id=50953345)
 
-### AI use is accelerating. So is the gap between companies. · 1/5
-[OpenAI reported enterprise AI use more than doubled in 2026](https://openai.com/index/enterprise-ai-in-2027) with agents spreading across industries, outlining frontier-firm practices for agentic enterprises in 2027.  
-Matters if you plan organizational AI adoption and want benchmarks for agent deployment maturity.  
-Lab release
+[Open-sourcing replications of 12 system card alignment evaluations](https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment) · 2/5  
+The Anthropic Fellows Program released open replications of 12 system-card alignment evaluations with an interactive website and GitHub repository. Matters if you run safety evals and need reproducible, open benchmarks for alignment testing. [GitHub](https://github.com/safety-research/open_prosaic_evals) · [Website](https://safety-research-public.github.io/frontier-eval-replications-blog/)
 
-### Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills · 1/5
-[NVIDIA detailed a verifiable, OCI-packaged skill distribution model](https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/) for coding agents, enabling secure installation of executable plugins with supply-chain attestation.  
-Matters if you manage agent plugin ecosystems and need signed, sandboxed skill deployment.  
-Lab release
+[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](https://arxiv.org/abs/2612.29447) · 2/5  
+Researchers introduced S²-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density without labels. Matters if you train joint-embedding models and want sparse representations without manual scheduling.
 
 ## Still developing
 
-- [RSI-Exam/RSI-Exam-1.0 (HF Dataset)](https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0) · 3/5 — carryover (3 runs, traction Δ +0.18)  
-- [Keyrings and TextOrca: a diversity-preserving, distortion-free watermark](https://mistral.ai/news/keyrings-textorca-watermark/) · 1/5 — seen 14 days, lab release  
-- [Introducing Mistral Crash Dynamics](https://mistral.ai/news/mistral-crash-dynamics/) · 1/5 — seen 13 days, lab release  
-- [FEATURED (Meta Muse Spark)](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) · 1/5 — seen 35 days, lab release  
-- [How Meta's AI Models Are Powering the First Wave of Genesis Mission Projects](https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/) · 1/5 — seen 35 days, lab release  
+[AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue](https://arxiv.org/abs/2612.11004) · 4/5 — observed 4 days, climbing (traction Δ +1.52), 16 GH stars, 41 HF upvotes. [GitHub](https://github.com/SeerRay-Lab/AV-DuplexBench) · [Project](https://seerray-lab.github.io/AV-DuplexBench/)
 
-**Story arcs** (rising traction ≥3 consecutive runs)  
-- [Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation](https://arxiv.org/abs/2612.02084) — 13 runs, +69% mag  
-- [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://arxiv.org/abs/2612.02428) — 13 runs, +68.6% mag  
-- [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086) — 11 runs, +67.3% mag  
-- [EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments](https://arxiv.org/abs/2612.04362) — 12 runs, +65.3% mag  
-- [DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models](https://arxiv.org/abs/2612.03900) — 12 runs, +57.5% mag  
+[baselabs/nibbling-environments (HF Dataset)](https://huggingface.co/datasets/baselabs/nibbling-environments) · 2/5 — observed 4 days, climbing (traction Δ +1.19), 109 HF likes, 1,502 downloads.
+
+[walidboulanouar/freefall — Voice + screen agent for macOS](https://github.com/walidboulanouar/freefall) · 3/5 — observed 5 days, 32,846 GH stars (observed), momentum +2.0.
+
+[dmoliveira/scikit-learn-in-rust](https://github.com/dmoliveira/scikit-learn-in-rust) · 3/5 — observed 5 days, 106 GH stars, momentum +0.09.
+
+Story arcs (9–11 day streaks): [LoopMax](https://arxiv.org/abs/2612.11533), [Seoul Drive Model](https://arxiv.org/abs/2612.11222), [google/medgemma-2-E4B-it](https://huggingface.co/google/medgemma-2-E4B-it), [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal), [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset), [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data), [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0), [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices), [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS), [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai).
 
 ## Action items
 
-- **Try** [Sage Evolve](https://github.com/InternLM/Sage-Evolve) — run the dual-loop self-evolution framework on a post-training task to test dynamic evaluation against benchmark saturation.  
-- **Read** [AV-DuplexBench](https://arxiv.org/abs/2612.11004) — the first unified benchmark for full-duplex audio-visual dialogue; essential if you ship real-time multimodal assistants.  
-- **Track** [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) — 3,189 HF likes, 44.5k downloads observed; the Flash variant is beating Sonnet 5.5 and GPT-6 Astra on coding benchmarks per Requesty’s evaluation.
-
----
-
-Collection was incomplete: lab_blogs.
+- **Read:** [AutoCV-Bench paper](https://arxiv.org/abs/2612.29408) and [GitHub](https://github.com/mbzuai-oryx/autocv-bench) for a new agentic CV benchmark with 46 real problems and compute budgets.  
+- **Try:** [chonk.cpp](https://github.com/V3sr/chonk.cpp) to reproduce 107.9 tok/s on an RTX 3090 with Mistral 5 Nano (95B) via quantized inference.  
+- **Track:** [AV-DuplexBench](https://arxiv.org/abs/2612.11004) — climbing benchmark for full-duplex audio-visual dialogue with rising traction (Δ+1.52 over 4 days).

@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Tue 17 Nov to Wed 16 Dec
+## The last 30 days · Fri 20 Nov to Sat 19 Dec
 
 ### Stories with staying power
 
@@ -17,25 +17,25 @@ What changed in AI, in plain words.
 
 ### Where attention moved
 
-How often each topic came up per daily edition, this month against the month before (27 editions against 27). Counted from the digests' wording, so read it as direction, not exact size.
+How often each topic came up per daily edition, this month against the month before (25 editions against 28). Counted from the digests' wording, so read it as direction, not exact size.
 
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
-| Open-weight models | 0.2 | 1.6 | Down 81% |
-| Retrieval and RAG | 0.8 | 2.6 | Down 66% |
-| Coding agents | 1.3 | 0.5 | Up 2.5x |
-| Diffusion models | 2.1 | 1.1 | Up 1.8x |
-| Robotics | 3.5 | 2.5 | Steady |
-| Inference cost and speed | 3.0 | 3.9 | Steady |
-| Agents | 15.0 | 12.4 | Steady |
-| Benchmarks and evaluation | 9.8 | 8.3 | Steady |
+| Open-weight models | 0.2 | 1.5 | Down 78% |
+| Retrieval and RAG | 0.6 | 2.6 | Down 74% |
+| Coding agents | 1.4 | 0.5 | Up 2.3x |
+| Diffusion models | 2.2 | 1.0 | Up 2.1x |
+| Reasoning | 1.6 | 2.5 | Down 35% |
+| Inference cost and speed | 2.9 | 3.9 | Steady |
+| AI for science | 2.3 | 2.9 | Steady |
+| Benchmarks and evaluation | 10.1 | 8.2 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Agents", "Benchmarks and evaluation", "Robotics", "Inference cost and speed", "Diffusion models", "Coding agents", "Retrieval and RAG", "Open-weight models"]
+    x-axis ["Benchmarks and evaluation", "Inference cost and speed", "AI for science", "Diffusion models", "Reasoning", "Coding agents", "Retrieval and RAG", "Open-weight models"]
     y-axis "Mentions"
-    bar [15.0, 9.8, 3.5, 3.0, 2.1, 1.3, 0.8, 0.2]
+    bar [10.1, 2.9, 2.3, 2.2, 1.6, 1.4, 0.6, 0.2]
 ```
 
-[All 27 editions this month, and every one before](README.md)
+[All 25 editions this month, and every one before](README.md)
