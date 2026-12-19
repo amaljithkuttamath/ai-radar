@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:04:02.103396+00:00",
+  "generated": "2026-12-19T19:22:44.338336+00:00",
   "repo": "amaljithkuttamath/ai-radar",
   "status": "warn",
   "signals": [
@@ -7,9 +7,9 @@
       "key": "digest",
       "label": "Daily digest",
       "status": "ok",
-      "age_h": 23.9,
+      "age_h": 3.6,
       "threshold_h": 48,
-      "detail": "last digest committed 23h ago",
+      "detail": "last digest committed 3h ago",
       "url": "https://github.com/amaljithkuttamath/ai-radar/blob/main/reports/latest.md"
     },
     {
@@ -25,9 +25,9 @@
       "key": "evals",
       "label": "Eval loop",
       "status": "warn",
-      "age_h": 23.9,
+      "age_h": 3.6,
       "threshold_h": 48,
-      "detail": "grader last committed 23h ago \u00b7 tier 0 only, no model judgement",
+      "detail": "grader last committed 3h ago \u00b7 tier 0 only, no model judgement",
       "url": "https://github.com/amaljithkuttamath/ai-radar/blob/main/evals/latest.json"
     },
     {
@@ -48,18 +48,18 @@
       "status": "ok",
       "conclusion": "success",
       "fail_streak": 0,
-      "last_run_at": "2026-12-17T17:01:37Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/50108153013",
+      "last_run_at": "2026-12-19T15:40:03Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/50506074451",
       "observed": true
     },
     {
       "key": "distill",
       "label": "Distill digest",
-      "status": "warn",
-      "conclusion": "failure",
-      "fail_streak": 1,
-      "last_run_at": "2026-12-17T17:07:04Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/50108394174",
+      "status": "ok",
+      "conclusion": "success",
+      "fail_streak": 0,
+      "last_run_at": "2026-12-19T15:45:38Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/50506170234",
       "observed": true
     },
     {
@@ -68,8 +68,8 @@
       "status": "ok",
       "conclusion": "success",
       "fail_streak": 0,
-      "last_run_at": "2026-12-17T19:29:46Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/50138681227",
+      "last_run_at": "2026-12-19T18:58:59Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/50526801923",
       "observed": true
     }
   ]
