@@ -36,8 +36,11 @@ README_START = "<!-- frontpage:start -->"
 README_END = "<!-- frontpage:end -->"
 
 # `**[Title](url)** · 3/5`, `### [Title](url) · 3/5`, `### 1. [Title](url) · 3/5`, or a bullet.
+# Also a bare `[Title](url) · 3/5`: the 2026-12-19 edition used it for all ten stories, and the
+# README told readers "nothing new cleared the bar". The score is required there, because a
+# line of secondary links ("[GitHub](...) · [Project](...)") must not become a story.
 ITEM_RE = re.compile(
-    r"^(?:\*\*|#{3}\s+(?:\d+\.\s+)?|[-*]\s+(?:\*\*)?)\[(?P<title>[^\]]+)\]\((?P<url>[^)\s]+)\)(?:\*\*)?"
+    r"^(?:\*\*|#{3}\s+(?:\d+\.\s+)?|[-*]\s+(?:\*\*)?|(?=\[[^\]]+\]\([^)\s]+\)\s*·\s*\d\s*/\s*5))\[(?P<title>[^\]]+)\]\((?P<url>[^)\s]+)\)(?:\*\*)?"
     r"(?:\s*·\s*(?P<score>\d)\s*/\s*5)?(?P<rest>.*)$",
     re.MULTILINE,
 )

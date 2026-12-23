@@ -167,7 +167,8 @@ monolithic manual workflow was removed to eliminate a second writer path.
 | Expired/missing corpus artifact | CI stops before synthesis |
 | Invalid configuration | CLI exits 2 before collection |
 | Permanent provider failure or unusable answer | Visible deterministic fallback; transient failures still stop the run |
-| Date/link/HTML validation failure | No publication; existing digest remains authoritative |
+| Invented secondary link | Link removed with a log line; the edition publishes |
+| Date/primary-link/HTML validation failure | No publication; existing digest remains authoritative |
 | Index/state/receipt error | Handled errors restore previous publication files |
 | Replay capture failure | Warning; validated publication may complete |
 | Independent grader stops | Existing watchdog checks evaluation artifact freshness |
