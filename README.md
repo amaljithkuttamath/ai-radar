@@ -52,15 +52,15 @@ Interconnects, One Useful Thing, Ahead of AI, Lil'Log, Eugene Yan); and policy a
 
 | signal | status | detail |
 |---|---|---|
-| [Daily digest](https://github.com/amaljithkuttamath/ai-radar/blob/main/reports/latest.md) | 🔴 down | last digest committed 3d ago |
+| [Daily digest](https://github.com/amaljithkuttamath/ai-radar/blob/main/reports/latest.md) | 🔴 down | last digest committed 4d ago |
 | [Model synthesis](https://github.com/amaljithkuttamath/ai-radar/blob/main/reports/latest.md) | 🟢 ok | latest digest carries model synthesis |
-| [Eval loop](https://github.com/amaljithkuttamath/ai-radar/blob/main/evals/latest.json) | 🔴 down | grader last committed 3d ago · tier 0 only, no model judgement |
-| [Self-healing loop](https://github.com/amaljithkuttamath/ai-radar/issues?q=is%3Aissue+is%3Aopen+label%3Awatchdog) | 🟡 warn | alarm #52 open 22h |
-| [Collect corpus](https://github.com/amaljithkuttamath/ai-radar/actions/runs/51127432026) | 🟢 ok | last run success |
-| [Distill digest](https://github.com/amaljithkuttamath/ai-radar/actions/runs/51127631536) | 🔴 down | 3 consecutive failures |
-| [Watchdog](https://github.com/amaljithkuttamath/ai-radar/actions/runs/51164192471) | 🟡 warn | 2 consecutive failures |
+| [Eval loop](https://github.com/amaljithkuttamath/ai-radar/blob/main/evals/latest.json) | 🔴 down | grader last committed 4d ago · tier 0 only, no model judgement |
+| [Self-healing loop](https://github.com/amaljithkuttamath/ai-radar/issues?q=is%3Aissue+is%3Aopen+label%3Awatchdog) | 🟡 warn | alarm #52 open 46h |
+| [Collect corpus](https://github.com/amaljithkuttamath/ai-radar/actions/runs/51397143680) | 🟢 ok | last run success |
+| [Distill digest](https://github.com/amaljithkuttamath/ai-radar/actions/runs/51397311149) | 🔴 down | 3 consecutive failures |
+| [Watchdog](https://github.com/amaljithkuttamath/ai-radar/actions/runs/51430089297) | 🟡 warn | 3 consecutive failures |
 
-Generated 2026-12-22 21:06 UTC by `scripts/health.py`.
+Generated 2026-12-23 20:56 UTC by `scripts/health.py`.
 
 <!-- health:end -->
 
