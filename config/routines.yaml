@@ -11,7 +11,7 @@ collectors:
 
 distill:
   window: 48h        # 24h daily / 48h default / 7d weekly
-  max_items: 10       # main list cap
+  max_items: 5        # main list cap; short enough to read in a couple of minutes
   focus: []
   market: false        # on => append mechanism-mapping to score>=4 items (NOT advice)
   include_threshold: 2   # score >= this -> main list; ==1 -> watch-list; <=0 drop

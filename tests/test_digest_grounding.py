@@ -89,7 +89,7 @@ def test_removing_the_only_unsupported_section_falls_back(monkeypatch):
     raw = "# AI Radar\n\n## Story arcs\n\n- Invented growth."
     out = _synthesize(monkeypatch, raw, prompt)
     assert "Degraded run — no model synthesis" in out
-    assert "**Main list**" in out
+    assert "## Main list" in out
     assert "Invented growth" not in out
 
 

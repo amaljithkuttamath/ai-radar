@@ -36,6 +36,7 @@ Run: python -m distill.synthesize
 """
 
 from __future__ import annotations
+import html
 import os
 import re
 import sys
@@ -346,8 +347,8 @@ def build_prompt(
     # registers. Empty/first-run delta degrades to no "What changed" section.
     delta = compute_delta(items)
     delta_note = (
-        "\n\nMOVERS since the previous run (use these to write the 'What changed' section; "
-        "if first_run is true, skip that section). Counts are exact; `top` lists the highest-"
+        "\n\nMOVERS since the previous run (use `climbing` and `cooled` to write the 'What changed' "
+        "section; if first_run is true, skip that section). Counts are exact; `top` lists the highest-"
         "ranked movers in each bucket (the long tail is summarized to counts):\n"
         + json.dumps(_compact_delta(delta), indent=2)
         + "\n"
@@ -358,7 +359,7 @@ def build_prompt(
     if arcs:
         arcs_note = (
             "\n\nSTORY ARCS (items with rising traction across >= 3 consecutive runs; "
-            "use these for the optional 'Story arcs' subsection in the digest):\n"
+            "evidence for calling an item Climbing; do not write a separate section for them):\n"
             + json.dumps(arcs, indent=2)
             + "\n"
         )
@@ -377,9 +378,8 @@ def build_prompt(
             for iid in c.get("item_ids") or []:
                 id_to_label[iid] = c["label"]
         clusters_note = (
-            "\n\nTOPIC CLUSTERS (emergent themes for the main list; group items under these "
-            "short headers in the output. Items not in a cluster go under their natural "
-            "position. Degrade to the flat list if clusters don't add clarity):\n"
+            "\n\nTOPIC CLUSTERS (candidates about the same theme; use them to avoid picking several "
+            "stories that say the same thing. Do not add theme headings to the report):\n"
             + json.dumps(clusters, indent=2)
             + "\n"
         )
@@ -399,7 +399,7 @@ def build_prompt(
         "than padding.\n"
         "Items with carryover=true are NOT new: the radar has been tracking them for "
         "`runs_tracked` runs since `first_seen`, and their traction figures were re-observed "
-        "just now. Put them under 'Still developing' with their current numbers, unless "
+        "just now. Put them under 'Still developing', unless "
         "traction_delta is strongly positive — a carryover that is still climbing hard has "
         "earned a main-list slot. Never describe a carryover as new.\n"
         "Candidates are already in news order (news_rank: importance x freshness x "
@@ -522,9 +522,47 @@ def extract_candidates(user: str) -> list | None:
     return None
 
 
+def plain_text(value: str) -> str:
+    """Source text as inert prose: no tags, no bare URLs, no Markdown link syntax.
+
+    The backup edition quotes sources directly, and `validate_report` rightly refuses raw
+    HTML and unknown URLs. On 2026-12-18, 12-20 and 12-21 that combination made the safety
+    net reject itself: an RSS summary full of `<span>`, a post titled "The <datasette-lite>
+    Web Component", and a provider error message that contained the provider's own URL.
+    """
+    text = re.sub(
+        r"</?(?:p|br|div|span|a|b|i|em|strong|ul|ol|li|h[1-6]|img|code|pre|blockquote)\b[^>]*>",
+        " ",
+        html.unescape(value),
+        flags=re.I,
+    )
+    text = re.sub(r"https?://\S+", "", text)
+    text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    return re.sub(r"([\\`*\[\]])", r"\\\1", " ".join(text.split()))
+
+
+def _excerpt(text: str, limit: int = 240) -> str:
+    """Cut raw source text at a word boundary, before escaping, so no entity is split."""
+    text = " ".join(re.sub(r"<[^>]*>?", " ", html.unescape(text)).split()) if "<" in text else text
+    if len(text) <= limit:
+        return plain_text(text)
+    return plain_text(text[:limit].rsplit(" ", 1)[0]) + "…"
+
+
+_OBSERVED = (
+    ("hf_upvotes", "HF upvotes"),
+    ("gh_stars", "GitHub stars"),
+    ("hn_points", "HN points"),
+    ("hf_likes", "HF likes"),
+    ("hf_downloads", "HF downloads"),
+    ("reddit_score", "Reddit score"),
+)
+
+
 def call_template(system: str, user: str) -> str:
     """No-model backend: generate a structured report from the top scored items directly.
-    Runs without an API key, and is what a permanent backend failure degrades to."""
+    Runs without an API key, and is what a permanent backend failure degrades to. It keeps
+    the model edition's shape (short list, `### [title](url)`), so every reader page parses it."""
     items = extract_candidates(user)
     if items is None:
         # Loud, because this is the floor. Nothing catches a bad digest below this point.
@@ -541,17 +579,6 @@ def call_template(system: str, user: str) -> str:
             "a fix will produce the digest.\n"
         )
 
-    today = f"{datetime.now(timezone.utc):%Y-%m-%d}"
-    lines = [
-        f"# AI Radar — {today}",
-        "",
-        f"**Top-line** — {len(items)} candidate items scored in the last {WINDOW}. "
-        "Run with `RADAR_MODEL_BACKEND=anthropic` (or `auto` with ANTHROPIC_API_KEY set) "
-        "for model synthesis and insights.",
-        "",
-    ]
-
-    # Main list — respect THRESHOLD and MAX_ITEMS
     # Same routing rule the model gets: a frontier lab's own announcement qualifies at
     # score 1, so the no-model fallback does not bury a launch the model path would lead with.
     main = [
@@ -559,78 +586,34 @@ def call_template(system: str, user: str) -> str:
         for i in items
         if (i.get("score") or 0) >= THRESHOLD or (i.get("lab_release") and (i.get("score") or 0) >= 1)
     ]
-    if main:
-        lines.append(
-            f"**Main list** ({len(main)} scored ≥{THRESHOLD}, showing top {min(len(main), MAX_ITEMS)})"
-        )
-        for i in main[:MAX_ITEMS]:
-            sigs = []
-            if i.get("hf_upvotes"):
-                sigs.append(f"{i['hf_upvotes']} HF upvotes")
-            if i.get("gh_stars"):
-                sigs.append(f"{i['gh_stars']} GitHub stars")
-            if i.get("hn_points"):
-                sigs.append(f"{i['hn_points']} HN points")
-            if i.get("hf_likes"):
-                sigs.append(f"{i['hf_likes']} HF likes")
-            if i.get("hf_downloads"):
-                sigs.append(f"{i['hf_downloads']} HF downloads")
-            if i.get("observed_at"):
-                sigs.append(f"observed {i['observed_at']}")
-            if i.get("reddit_score"):
-                sigs.append(f"{i['reddit_score']} Reddit score")
-            signal_str = " · ".join(sigs) if sigs else "no tracked traction signal"
-            summary = (i.get("summary") or i.get("brief") or "")[:300]
-            lines.append(f"- **{i['title']}** [{i['category']}] · score {i['score']}/5")
-            lines.append(f"  Source: {i['source']} · [{i['url']}]({i['url']})")
-            lines.append(f"  Signal: {signal_str}")
-            if i.get("reasons"):
-                lines.append(f"  Reasons: {', '.join(i['reasons'])}")
-            if summary:
-                lines.append(f"  Source summary: {summary}")
-            lines.append("")
-    else:
-        lines.append("**Main list**")
-        lines.append(f"_No items scored ≥{THRESHOLD} in this window._")
-        lines.append("")
-
-    # Watch list — items exactly one point below threshold
     main_ids = {id(i) for i in main}
     watch = [i for i in items if (i.get("score") or 0) == max(1, THRESHOLD - 1) and id(i) not in main_ids]
-    if watch:
-        lines.append(f"**Watch-list** ({len(watch)} items)")
-        for i in watch[:8]:
-            sigs = []
-            if i.get("hf_upvotes"):
-                sigs.append(f"{i['hf_upvotes']} HF upvotes")
-            if i.get("gh_stars"):
-                sigs.append(f"{i['gh_stars']} GitHub stars")
-            if i.get("hn_points"):
-                sigs.append(f"{i['hn_points']} HN points")
-            if i.get("hf_likes"):
-                sigs.append(f"{i['hf_likes']} HF likes")
-            if i.get("hf_downloads"):
-                sigs.append(f"{i['hf_downloads']} HF downloads")
+    lines = [
+        f"# AI Radar — {datetime.now(timezone.utc):%Y-%m-%d}",
+        "",
+        f"Today's top {min(len(main), MAX_ITEMS)} stories, in ranked order. No model was available to "
+        "explain them, so the descriptions are quoted from the sources.",
+        "",
+        "## Main list",
+        "",
+    ]
+    if not main:
+        lines += [f"_No items scored ≥{THRESHOLD} in this window._", ""]
+    for i in main[:MAX_ITEMS]:
+        lines += [f"### [{plain_text(i['title'])}]({i['url']}) · {i['score']}/5", ""]
+        if summary := _excerpt(i.get("summary") or i.get("brief") or ""):
+            lines += [summary, ""]
+        counts = [f"{i[key]} {label}" for key, label in _OBSERVED if i.get(key)]
+        note = f"From {plain_text(i['source'])}"
+        if counts:
+            note += " · " + " · ".join(counts)
             if i.get("observed_at"):
-                sigs.append(f"observed {i['observed_at']}")
-            if i.get("reddit_score"):
-                sigs.append(f"{i['reddit_score']} Reddit score")
-            signal_str = " · ".join(sigs) if sigs else "no tracked traction signal"
-            lines.append(f"- {i['title']} · {i['source']} · score {i['score']}/5 · {signal_str}")
+                note += f" (observed {i['observed_at']})"
+        lines += [note, ""]
+    if watch:
+        lines += ["## Watch-list", ""]
+        lines += [f"- [{plain_text(i['title'])}]({i['url']}) · {plain_text(i['source'])}" for i in watch[:5]]
         lines.append("")
-
-    lines.append("**Insights**")
-    lines.append("- Template backend shows raw scored items without model judgment.")
-    lines.append(
-        "- Set a model backend for synthesis: `export RADAR_MODEL_BACKEND=anthropic` + `export ANTHROPIC_API_KEY=...`"
-    )
-    lines.append("")
-
-    lines.append("**Action items**")
-    lines.append("- Review main-list items for personal relevance.")
-    lines.append(f"- Re-run with `WINDOW=7d` if the {WINDOW} window is too quiet.")
-    lines.append("")
-
     return "\n".join(lines)
 
 
@@ -656,12 +639,9 @@ def degraded_banner(backend: str, reason: str) -> str:
     concluding the radar got worse rather than that a provider went away.
     """
     return (
-        f"> **Degraded run — no model synthesis.** The `{backend}` backend failed "
-        f"permanently ({reason}), so this digest was assembled directly from scored "
-        "items and observed signals. Rankings and traction numbers are real; the "
-        "connective prose, the top-line read, and the insights are absent rather "
-        "than machine-written. See `docs/architecture/adr/0006-model-backend-after-"
-        "github-models.md`.\n\n"
+        f"> **Degraded run — no model synthesis.** The `{backend}` model did not give a usable "
+        f"answer ({plain_text(reason)[:200]}), so nobody has summarized today's stories. The ranking "
+        "and the numbers are real; the descriptions are quoted from the sources.\n\n"
     )
 
 
@@ -930,6 +910,32 @@ def validate_report(report: str, user: str, candidates: int) -> None:
         raise ValueError("report has candidates but no source links")
 
 
+def drop_unsupported_links(report: str, user: str) -> str:
+    """Unlink invented *secondary* URLs so one of them does not cost the whole edition.
+
+    On 2026-12-22 a sound digest was refused for a single made-up "weights" link. A link
+    after a ` · ` separator is removed; one inside a sentence keeps its words. A link that
+    leads its line identifies the story itself, so an unsupported one is left in place for
+    `validate_report` to reject: a story without a real source must not be published.
+    """
+    allowed = {reference_key(url) for url in re.findall(r'https?://[^\s<>"\\\[\]]+', user)}
+
+    def fix(match: re.Match) -> str:
+        if reference_key(match["url"]) in allowed:
+            return match[0]
+        before = report[report.rfind("\n", 0, match.start()) + 1 : match.start()]
+        if not match["sep"] and not re.search(r"\w", re.sub(r"^[\s#*-]*\d+\.", "", before)):
+            return match[0]
+        print(f"[distill] removed unsupported link: {match['url']}", file=sys.stderr)
+        return "" if match["sep"] else match["text"]
+
+    return re.sub(
+        r"(?P<sep>[ \t]*·[ \t]*)?\[(?P<text>[^\]\n]+)\]\((?P<url>[^\s()]+(?:\([^\s()]*\)[^\s()]*)*)\)",
+        fix,
+        report,
+    )
+
+
 def main() -> Path:
     if BACKEND not in {"openai", "anthropic", "ollama", "template", "dryrun"}:
         raise ValueError(f"unknown model backend: {BACKEND}")
@@ -945,6 +951,7 @@ def main() -> Path:
     if BACKEND in _MODEL_BACKENDS:
         report = synthesize_with_fallback(items, system, user, n_cand)
         system, user, n_cand = _LAST_REQUEST
+        report = drop_unsupported_links(report, user)
     elif BACKEND == "template":
         report = call_template(system, user)
     else:

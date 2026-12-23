@@ -133,7 +133,7 @@ def test_template_fallback_routes_lab_releases_like_the_model_does():
         },
     ]
     report = synthesize.call_template("", "CANDIDATES_JSON\n" + json.dumps(rows))
-    main, watch = report.split("**Watch-list**")
+    main, watch = report.split("## Watch-list")
     assert "Lab ships model" in main
     assert "Press piece" in watch and "Lab ships model" not in watch
 
