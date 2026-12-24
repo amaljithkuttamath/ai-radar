@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-24",
   "mode": "deterministic",
   "grader_model": "",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
-  "digest_commit_time_utc": "2026-12-19T15:45:32Z",
+  "digest_commit_time_utc": "2026-12-24T17:31:17Z",
   "age_hours_at_eval": 0.01,
   "tier0": {
     "module_hash": "b9d5d0f52167",
     "metrics": {
       "age_h": 0.01,
-      "links_total": 43,
+      "links_total": 7,
       "links_broken": 0,
-      "links_unverified": 2,
-      "main_items": 0,
-      "main_score_mean": null,
-      "sections_present": 6,
-      "expected_sections": 4,
+      "links_unverified": 0,
+      "main_items": 5,
+      "main_score_mean": 3.0,
+      "sections_present": 2,
+      "expected_sections": 2,
       "tracked_items": 60,
       "reobservation_rate": 0.983,
-      "traction_observations": 44,
-      "degraded_synthesis": false,
+      "traction_observations": 40,
+      "degraded_synthesis": true,
       "forecast_accuracy": 0.583,
-      "claims_open": 1
+      "claims_open": 0
     },
     "checks": [
       {
         "key": "structure",
         "ok": true,
-        "detail": "title and 6 section(s); 4/7 of the prompt's sections present"
+        "detail": "title and 2 section(s); 2/7 of the prompt's sections present"
       },
       {
         "key": "main_list_nonempty",
-        "ok": null,
-        "detail": "main list has content (25 link(s), 4889 chars) in a shape this checker does not recognise — not read as empty"
+        "ok": true,
+        "detail": "5 main-list item(s)"
       },
       {
         "key": "links_resolve",
         "ok": true,
-        "detail": "no dead links; 2/43 declined to answer"
+        "detail": "every link answered 2xx"
       },
       {
         "key": "synthesis_present",
-        "ok": true,
-        "detail": "digest carries model synthesis"
+        "ok": false,
+        "detail": "degraded run — assembled without a model"
       },
       {
         "key": "traction_observed",
@@ -50,17 +50,19 @@
         "detail": "re-observed 98% of 60 tracked items"
       }
     ],
-    "failed": []
+    "failed": [
+      "synthesis_present"
+    ]
   },
   "revs": {
-    "prompt_rev": "6efe309",
-    "config_rev": "ca1958e",
+    "prompt_rev": "ebb325e",
+    "config_rev": "ebb325e",
     "files": {
-      "distill/digest.md": "6efe309",
+      "distill/digest.md": "ebb325e",
       "distill/brief_spec.md": "3ed73c5",
       "config/profile.yaml": "48361eb",
       "config/sources.yaml": "2121db5",
-      "config/routines.yaml": "2121db5",
+      "config/routines.yaml": "ebb325e",
       "config/broken_sources.yaml": "ca1958e"
     }
   },
@@ -68,16 +70,7 @@
     "reobservation_rate": 0.983,
     "forecast_accuracy": 0.583
   },
-  "broken_urls": [
-    {
-      "url": "https://news.ycombinator.com/item?id=50956530",
-      "status": 405
-    },
-    {
-      "url": "https://news.ycombinator.com/item?id=50953345",
-      "status": 405
-    }
-  ],
+  "broken_urls": [],
   "missed_stories": [],
   "degraded_reason": "--tier0-only: model call skipped by request"
 }
