@@ -1,43 +1,43 @@
 {
-  "generated": "2026-12-23T20:56:48.512966+00:00",
+  "generated": "2026-12-24T20:54:39.528034+00:00",
   "repo": "amaljithkuttamath/ai-radar",
-  "status": "down",
+  "status": "warn",
   "signals": [
     {
       "key": "digest",
       "label": "Daily digest",
-      "status": "down",
-      "age_h": 101.2,
+      "status": "ok",
+      "age_h": 3.4,
       "threshold_h": 48,
-      "detail": "last digest committed 4d ago",
+      "detail": "last digest committed 3h ago",
       "url": "https://github.com/amaljithkuttamath/ai-radar/blob/main/reports/latest.md"
     },
     {
       "key": "synthesis",
       "label": "Model synthesis",
-      "status": "ok",
+      "status": "warn",
       "age_h": null,
       "threshold_h": null,
-      "detail": "latest digest carries model synthesis",
+      "detail": "latest digest was assembled without a model (no key, or the backend failed)",
       "url": "https://github.com/amaljithkuttamath/ai-radar/blob/main/reports/latest.md"
     },
     {
       "key": "evals",
       "label": "Eval loop",
-      "status": "down",
-      "age_h": 101.2,
+      "status": "warn",
+      "age_h": 3.4,
       "threshold_h": 48,
-      "detail": "grader last committed 4d ago \u00b7 tier 0 only, no model judgement",
+      "detail": "grader last committed 3h ago \u00b7 tier 0 only, no model judgement",
       "url": "https://github.com/amaljithkuttamath/ai-radar/blob/main/evals/latest.json"
     },
     {
       "key": "loop",
       "label": "Self-healing loop",
-      "status": "warn",
-      "age_h": 46.6,
+      "status": "ok",
+      "age_h": null,
       "threshold_h": 72,
-      "open_alarms": 1,
-      "detail": "alarm #52 open 46h",
+      "open_alarms": 0,
+      "detail": "no unanswered alarms",
       "url": "https://github.com/amaljithkuttamath/ai-radar/issues?q=is%3Aissue+is%3Aopen+label%3Awatchdog"
     }
   ],
@@ -48,28 +48,28 @@
       "status": "ok",
       "conclusion": "success",
       "fail_streak": 0,
-      "last_run_at": "2026-12-23T17:41:30Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/51397143680",
+      "last_run_at": "2026-12-24T17:30:26Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/51634738353",
       "observed": true
     },
     {
       "key": "distill",
       "label": "Distill digest",
-      "status": "down",
-      "conclusion": "cancelled",
-      "fail_streak": 3,
-      "last_run_at": "2026-12-23T18:02:10Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/51397311149",
+      "status": "ok",
+      "conclusion": "success",
+      "fail_streak": 0,
+      "last_run_at": "2026-12-24T17:31:24Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/51634879142",
       "observed": true
     },
     {
       "key": "watchdog",
       "label": "Watchdog",
-      "status": "warn",
-      "conclusion": "failure",
-      "fail_streak": 3,
-      "last_run_at": "2026-12-23T20:24:35Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/51430089297",
+      "status": "ok",
+      "conclusion": "success",
+      "fail_streak": 0,
+      "last_run_at": "2026-12-24T20:26:32Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/51661343241",
       "observed": true
     }
   ]
