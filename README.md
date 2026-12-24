@@ -9,13 +9,16 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sat 19 Dec
+### New in the last two days · Thu 24 Dec
 
-> Three new benchmarks — AutoCV-Bench, WorldAtlas, and PEAR-Go — arrived together with open repositories and human-expert baselines, signaling a push to evaluate frontier models as autonomous engineers rather than predictors. At the same time, ESPA and chonk.cpp demonstrate trillion-parameter inference on consumer hardware, and Anthropic’s Rattle language offers an agent-native programming surface.
+> Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
 
-_A quiet day: nothing new cleared the bar. Still unfolding is below._
+- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766)** Can AI agents rebuild a website simply by interacting with it?
+- **[Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://arxiv.org/abs/2612.39625)** As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging.
+- **[See2Work: Benchmarking Working Agents in Realistic Visual Workspaces](https://arxiv.org/abs/2612.39200)** AGI holds the promise of freeing people from the burden of work.
+- **[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)** OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
 
-[Read the full briefing](reports/2026-12-19-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-24-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
