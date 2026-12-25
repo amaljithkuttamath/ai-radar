@@ -1,50 +1,49 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-19](2026-12-19-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-24](2026-12-24-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
 > **Degraded run — no model synthesis.** The `openai` model did not give a usable answer (HTTP 404 Not Found), so nobody has summarized today's stories. The ranking and the numbers are real; the descriptions are quoted from the sources.
 
-# AI Radar — 2026-12-24
+# AI Radar — 2026-12-25
 
 Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
 
 ## Main list
 
-### [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766) · 5/5
+### [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) · 4/5
 
-Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a…
+Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those…
 
-From arXiv cs.CL · 135 HF upvotes (observed 2026-12-24T17:29:54.258185+00:00)
+From arXiv cs.CL · 24 HF upvotes (observed 2026-12-25T17:27:23.148320+00:00)
 
-### [Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://arxiv.org/abs/2612.39625) · 4/5
+### [3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291) · 4/5
 
-As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment…
+Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing…
 
-From arXiv cs.CL · 51 HF upvotes (observed 2026-12-24T17:29:54.258236+00:00)
+From arXiv cs.AI · 91 HF upvotes (observed 2026-12-25T17:27:23.682341+00:00)
 
-### [See2Work: Benchmarking Working Agents in Realistic Visual Workspaces](https://arxiv.org/abs/2612.39200) · 3/5
+### [Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967) · 4/5
 
-AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple…
+Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single…
 
-From arXiv cs.AI · 22 HF upvotes (observed 2026-12-24T17:29:55.042428+00:00)
+From HF Daily Papers · 77 HF upvotes (observed 2026-12-25T17:27:21.675133+00:00)
 
-### [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1) · 1/5
+### [PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443) · 3/5
 
-OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference…
 
-From OpenAI Blog
+From arXiv cs.CV · 24 HF upvotes (observed 2026-12-25T17:27:24.628244+00:00)
 
-### [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems \[METR Mid-Oct to Early Dec\]](https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and) · 2/5
+### [RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368) · 3/5
 
-Authors: David Rein , Asa Cooper Stickland , and Hjalmar Wijk Primary assessment window:
+Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in…
 
-From AI Alignment Forum
+From arXiv cs.AI · 30 HF upvotes (observed 2026-12-25T17:27:23.682237+00:00)
 
 ## Watch-list
 
-- [My personal takes on METR’s alignment assessment of Anthropic models](https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of) · AI Alignment Forum
-- [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) · Simon Willison
-- [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) · Simon Willison
+- [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) · Simon Willison
+- [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/) · Simon Willison
 
 ---
 

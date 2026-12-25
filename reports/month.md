@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Wed 25 Nov to Thu 24 Dec
+## The last 30 days · Thu 26 Nov to Fri 25 Dec
 
 ### Stories with staying power
 
@@ -17,25 +17,25 @@ What changed in AI, in plain words.
 
 ### Where attention moved
 
-How often each topic came up per daily edition, this month against the month before (21 editions against 28). Counted from the digests' wording, so read it as direction, not exact size.
+How often each topic came up per daily edition, this month against the month before (21 editions against 29). Counted from the digests' wording, so read it as direction, not exact size.
 
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
-| Open-weight models | 0.2 | 1.3 | Down 76% |
-| Retrieval and RAG | 0.7 | 2.3 | Down 68% |
-| Diffusion models | 2.4 | 1.1 | Up 2.0x |
+| Open-weight models | 0.2 | 1.2 | Down 75% |
+| Retrieval and RAG | 0.7 | 2.2 | Down 67% |
+| Reasoning | 1.0 | 2.4 | Down 57% |
 | Coding agents | 1.4 | 0.7 | Up 1.9x |
-| Reasoning | 1.2 | 2.4 | Down 46% |
-| Benchmarks and evaluation | 10.3 | 6.9 | Steady |
-| Long context and memory | 1.6 | 1.1 | Steady |
-| Safety and security | 1.4 | 1.7 | Steady |
+| Diffusion models | 2.2 | 1.2 | Up 1.7x |
+| Long context and memory | 1.7 | 1.0 | Up 1.6x |
+| Robotics | 2.3 | 3.3 | Steady |
+| Benchmarks and evaluation | 9.6 | 7.2 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Benchmarks and evaluation", "Diffusion models", "Long context and memory", "Coding agents", "Safety and security", "Reasoning", "Retrieval and RAG", "Open-weight models"]
+    x-axis ["Benchmarks and evaluation", "Robotics", "Diffusion models", "Long context and memory", "Coding agents", "Reasoning", "Retrieval and RAG", "Open-weight models"]
     y-axis "Mentions"
-    bar [10.3, 2.4, 1.6, 1.4, 1.4, 1.2, 0.7, 0.2]
+    bar [9.6, 2.3, 2.2, 1.7, 1.4, 1.0, 0.7, 0.2]
 ```
 
 [All 21 editions this month, and every one before](README.md)

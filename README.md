@@ -9,16 +9,17 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Thu 24 Dec
+### New in the last two days · Fri 25 Dec
 
 > Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
 
-- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766)** Can AI agents rebuild a website simply by interacting with it?
-- **[Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence](https://arxiv.org/abs/2612.39625)** As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging.
-- **[See2Work: Benchmarking Working Agents in Realistic Visual Workspaces](https://arxiv.org/abs/2612.39200)** AGI holds the promise of freeing people from the burden of work.
-- **[A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)** OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
+- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)** Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.
+- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)** Coding agents can now turn natural language descriptions into playable 3D games.
+- **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)** Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles,…
+- **[PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443)** Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video.
+- **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368)** Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tool…
 
-[Read the full briefing](reports/2026-12-24-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-25-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
