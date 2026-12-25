@@ -21,16 +21,16 @@
         }
       },
       "after": {
-        "n": 1,
+        "n": 2,
         "n_judged": 0,
         "rubric": null,
         "trusted": {
-          "reobservation_rate": 0.983,
-          "forecast_accuracy": 0.583
+          "reobservation_rate": 0.9915,
+          "forecast_accuracy": 0.613
         }
       },
-      "verdict": "inconclusive",
-      "why": "fewer than 2 evals on one side"
+      "verdict": "helped",
+      "why": "forecast_accuracy rose 5%"
     },
     {
       "at": "2026-11-12",

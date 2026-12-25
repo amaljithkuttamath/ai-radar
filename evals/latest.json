@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "mode": "deterministic",
   "grader_model": "",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
-  "digest_commit_time_utc": "2026-12-24T17:31:17Z",
+  "digest_commit_time_utc": "2026-12-25T17:28:29Z",
   "age_hours_at_eval": 0.01,
   "tier0": {
     "module_hash": "b9d5d0f52167",
@@ -13,14 +13,14 @@
       "links_broken": 0,
       "links_unverified": 0,
       "main_items": 5,
-      "main_score_mean": 3.0,
+      "main_score_mean": 3.6,
       "sections_present": 2,
       "expected_sections": 2,
       "tracked_items": 60,
-      "reobservation_rate": 0.983,
-      "traction_observations": 40,
+      "reobservation_rate": 1.0,
+      "traction_observations": 52,
       "degraded_synthesis": true,
-      "forecast_accuracy": 0.583,
+      "forecast_accuracy": 0.643,
       "claims_open": 0
     },
     "checks": [
@@ -47,7 +47,7 @@
       {
         "key": "traction_observed",
         "ok": true,
-        "detail": "re-observed 98% of 60 tracked items"
+        "detail": "re-observed 100% of 60 tracked items"
       }
     ],
     "failed": [
@@ -67,8 +67,8 @@
     }
   },
   "trusted": {
-    "reobservation_rate": 0.983,
-    "forecast_accuracy": 0.583
+    "reobservation_rate": 1.0,
+    "forecast_accuracy": 0.643
   },
   "broken_urls": [],
   "missed_stories": [],

@@ -8,6 +8,8 @@ Item format:
 
 ## Open — pipeline (ai-radar)
 
+- [ ] 2026-12-25 · Fix tier-0 `synthesis_present` · `distill/digest.md` — degraded run — assembled without a model — triggered by deterministic check synthesis_present
+
 - [ ] 2026-12-24 · Fix tier-0 `synthesis_present` · `distill/digest.md` — degraded run — assembled without a model — triggered by deterministic check synthesis_present
 
 - [ ] 2026-12-02 · Fix tier-0 `links_resolve` · `distill/digest.md` — 1 dead link(s) (404), first https://github.com/Red2076-arch/waifu2x-image-upscaler-windows — triggered by deterministic check links_resolve
