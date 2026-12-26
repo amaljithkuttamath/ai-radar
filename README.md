@@ -9,17 +9,20 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Fri 25 Dec
+### New in the last two days · Sat 26 Dec
 
 > Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
 
-- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)** Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.
-- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)** Coding agents can now turn natural language descriptions into playable 3D games.
+- **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** Hacker News front page: 108 points, 65 comments.
 - **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)** Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles,…
-- **[PixRenderer: VAE-Free Streaming Generative Reference Rendering](https://arxiv.org/abs/2612.41443)** Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video.
-- **[RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents](https://arxiv.org/abs/2612.41368)** Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tool…
+- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)** Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.
+- **[Inference Cooperative](https://docs.inference.coop/)** Hacker News front page: 408 points, 139 comments.
 
-[Read the full briefing](reports/2026-12-25-digest.md) · [Every edition](reports/README.md)
+### Still unfolding
+
+- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766)** · day 3
+
+[Read the full briefing](reports/2026-12-26-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
