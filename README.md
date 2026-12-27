@@ -9,20 +9,20 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sat 26 Dec
+### New in the last two days · Sun 27 Dec
 
 > Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
 
-- **[Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)** Hacker News front page: 108 points, 65 comments.
-- **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)** Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles,…
-- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450)** Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process.
-- **[Inference Cooperative](https://docs.inference.coop/)** Hacker News front page: 408 points, 139 comments.
+- **[Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)** Hacker News front page: 341 points, 199 comments.
+- **[StanislavV01/pdfctx — Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.](https://github.com/StanislavV01/pdfctx)** Document retrieval for AI agents (PDF, Word, PowerPoint, HTML).
 
 ### Still unfolding
 
-- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766)** · day 3
+- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766)** · day 4
+- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)** · day 3
+- **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)** · day 3
 
-[Read the full briefing](reports/2026-12-26-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-27-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

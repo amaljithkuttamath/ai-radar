@@ -2,7 +2,7 @@
 "arxiv:2612.11004": {
 "category": "research",
 "first_seen": "2026-12-16",
-"flat_runs": 1,
+"flat_runs": 0,
 "id": "arxiv:2612.11004",
 "keywords": [
 "AV-DuplexBench",
@@ -14,7 +14,7 @@
 "continuous visual streams",
 "cue modality"
 ],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/SeerRay-Lab/AV-DuplexBench",
 "project": "https://seerray-lab.github.io/AV-DuplexBench/"
@@ -24,17 +24,18 @@
 5.1543,
 5.1543,
 5.1829,
-5.1829
+5.1829,
+5.2099
 ],
 "misses": 0,
-"peak_mag": 5.1829,
+"peak_mag": 5.2099,
 "signals": {
-"gh_stars": 17,
+"gh_stars": 18,
 "hf_comments": 0,
 "hf_upvotes": 41
 },
 "source": "HF Daily Papers",
-"streak": 5,
+"streak": 6,
 "summary": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and pres",
 "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
 "url": "https://arxiv.org/abs/2612.11004"
@@ -45,7 +46,7 @@
 "flat_runs": 0,
 "id": "arxiv:2612.29005",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/CoderChen01/agentic-behavioral-perception",
 "project": "https://junjie-chen.info/agentic-behavioral-perception/"
@@ -54,17 +55,18 @@
 3.7612,
 5.7423,
 5.8103,
-5.8865
+5.8865,
+5.9429
 ],
 "misses": 0,
-"peak_mag": 5.8865,
+"peak_mag": 5.9429,
 "signals": {
-"gh_stars": 66,
+"gh_stars": 74,
 "hf_comments": 0,
 "hf_upvotes": 43
 },
 "source": "arXiv cs.CL",
-"streak": 4,
+"streak": 5,
 "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investiga",
 "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
 "url": "https://arxiv.org/abs/2612.29005"
@@ -84,7 +86,7 @@
 "binary success reward",
 "general-purpose reasoning models"
 ],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/czg1225/PEAR-Go",
 "project": "https://czg1225.github.io/PEAR-Go-Project-Page/"
@@ -93,17 +95,18 @@
 3.7842,
 6.1352,
 6.1412,
-6.1472
+6.1472,
+6.1532
 ],
 "misses": 0,
-"peak_mag": 6.1472,
+"peak_mag": 6.1532,
 "signals": {
-"gh_stars": 83,
+"gh_stars": 84,
 "hf_comments": 0,
 "hf_upvotes": 50
 },
 "source": "arXiv cs.RO",
-"streak": 4,
+"streak": 5,
 "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To addre",
 "title": "PEAR-Go: Learning to Use Robots Efficiently",
 "url": "https://arxiv.org/abs/2612.29072"
@@ -114,7 +117,7 @@
 "flat_runs": 0,
 "id": "arxiv:2612.29132",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/LARK-AI-Lab/Recurva"
 },
@@ -122,17 +125,18 @@
 3.8918,
 6.2216,
 6.238,
-6.2845
+6.2845,
+6.292
 ],
 "misses": 0,
-"peak_mag": 6.2845,
+"peak_mag": 6.292,
 "signals": {
-"gh_stars": 65,
+"gh_stars": 66,
 "hf_comments": 0,
 "hf_upvotes": 65
 },
 "source": "arXiv cs.CL",
-"streak": 4,
+"streak": 5,
 "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed d",
 "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
 "url": "https://arxiv.org/abs/2612.29132"
@@ -152,7 +156,7 @@
 "data movement",
 "decoding"
 ],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/DAGroup-PKU/ESPA",
 "project": "https://dagroup-pku.github.io/ESPAxLUMI.github.io/"
@@ -161,17 +165,18 @@
 4.1744,
 6.0955,
 6.1211,
-6.1335
+6.1335,
+6.191
 ],
 "misses": 0,
-"peak_mag": 6.1335,
+"peak_mag": 6.191,
 "signals": {
-"gh_stars": 40,
+"gh_stars": 45,
 "hf_comments": 0,
 "hf_upvotes": 71
 },
 "source": "arXiv cs.AI",
-"streak": 4,
+"streak": 5,
 "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on me",
 "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
 "url": "https://arxiv.org/abs/2612.29160"
@@ -179,10 +184,10 @@
 "arxiv:2612.29238": {
 "category": "research",
 "first_seen": "2026-12-19",
-"flat_runs": 0,
+"flat_runs": 1,
 "id": "arxiv:2612.29238",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/OpenEnvision/WorldAtlas",
 "project": "https://openenvision.org/WorldAtlas"
@@ -191,6 +196,7 @@
 4.0604,
 6.7156,
 6.7156,
+6.7319,
 6.7319
 ],
 "misses": 0,
@@ -201,7 +207,7 @@
 "hf_upvotes": 61
 },
 "source": "arXiv cs.CV",
-"streak": 4,
+"streak": 5,
 "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visu",
 "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
 "url": "https://arxiv.org/abs/2612.29238"
@@ -209,10 +215,10 @@
 "arxiv:2612.29408": {
 "category": "research",
 "first_seen": "2026-12-19",
-"flat_runs": 1,
+"flat_runs": 0,
 "id": "arxiv:2612.29408",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/mbzuai-oryx/autocv-bench",
 "project": "https://mbzuai-oryx.github.io/autocv-bench/"
@@ -221,17 +227,18 @@
 3.7842,
 5.9172,
 5.9269,
-5.9269
+5.9269,
+5.9457
 ],
 "misses": 0,
-"peak_mag": 5.9269,
+"peak_mag": 5.9457,
 "signals": {
-"gh_stars": 51,
+"gh_stars": 53,
 "hf_comments": 0,
 "hf_upvotes": 51
 },
 "source": "arXiv cs.CV",
-"streak": 4,
+"streak": 5,
 "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual i",
 "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
 "url": "https://arxiv.org/abs/2612.29408"
@@ -251,23 +258,24 @@
 "cost-benefit self-evolution",
 "environment execution"
 ],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/NoetixAI/awesome-org-agi"
 },
 "mag_history": [
 4.3567,
-6.1738
+6.1738,
+6.1903
 ],
 "misses": 0,
-"peak_mag": 6.1738,
+"peak_mag": 6.1903,
 "signals": {
 "gh_stars": 63,
 "hf_comments": 0,
-"hf_upvotes": 59
+"hf_upvotes": 60
 },
 "source": "HF Daily Papers",
-"streak": 2,
+"streak": 3,
 "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with ",
 "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
 "url": "https://arxiv.org/abs/2612.31967"
@@ -278,7 +286,7 @@
 "flat_runs": 0,
 "id": "arxiv:2612.39625",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/inclusionAI/Agent-Venus",
 "project": "https://www.inclusion-ai.org/Agent-Venus/"
@@ -286,17 +294,18 @@
 "mag_history": [
 3.9512,
 6.1528,
-6.2748
+6.2748,
+6.3438
 ],
 "misses": 0,
-"peak_mag": 6.2748,
+"peak_mag": 6.3438,
 "signals": {
-"gh_stars": 80,
+"gh_stars": 92,
 "hf_comments": 0,
 "hf_upvotes": 58
 },
 "source": "arXiv cs.CL",
-"streak": 3,
+"streak": 4,
 "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venu",
 "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
 "url": "https://arxiv.org/abs/2612.39625"
@@ -307,7 +316,7 @@
 "flat_runs": 0,
 "id": "arxiv:2612.39766",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/TIGER-AI-Lab/WebsiteBench",
 "project": "https://website-bench.com/"
@@ -315,17 +324,18 @@
 "mag_history": [
 4.9127,
 8.9751,
-9.0122
+9.0122,
+9.027
 ],
 "misses": 0,
-"peak_mag": 9.0122,
+"peak_mag": 9.027,
 "signals": {
-"gh_stars": 1249,
+"gh_stars": 1254,
 "hf_comments": 0,
-"hf_upvotes": 231
+"hf_upvotes": 234
 },
 "source": "arXiv cs.CL",
-"streak": 3,
+"streak": 4,
 "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access ",
 "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
 "url": "https://arxiv.org/abs/2612.39766"
@@ -336,24 +346,25 @@
 "flat_runs": 0,
 "id": "arxiv:2612.41291",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "github": "https://github.com/suyoumo/3DGameAgentBench",
 "project": "https://3dgameagentbench.github.io/"
 },
 "mag_history": [
 4.5218,
-6.6494
+6.6494,
+7.2525
 ],
 "misses": 0,
-"peak_mag": 6.6494,
+"peak_mag": 7.2525,
 "signals": {
-"gh_stars": 29,
+"gh_stars": 37,
 "hf_comments": 0,
-"hf_upvotes": 140
+"hf_upvotes": 228
 },
 "source": "arXiv cs.AI",
-"streak": 2,
+"streak": 3,
 "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requ",
 "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
 "url": "https://arxiv.org/abs/2612.41291"
@@ -364,22 +375,23 @@
 "flat_runs": 0,
 "id": "arxiv:2612.41368",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {
 "project": "https://rsi-galaxy.github.io/index.html"
 },
 "mag_history": [
 3.434,
-3.4965
+3.4965,
+3.5553
 ],
 "misses": 0,
-"peak_mag": 3.4965,
+"peak_mag": 3.5553,
 "signals": {
 "hf_comments": 0,
-"hf_upvotes": 32
+"hf_upvotes": 34
 },
 "source": "arXiv cs.AI",
-"streak": 2,
+"streak": 3,
 "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invari",
 "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
 "url": "https://arxiv.org/abs/2612.41368"
@@ -390,19 +402,20 @@
 "flat_runs": 0,
 "id": "ghrepo:51bodila/all-uncensored-ai",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
-4.5396
+4.5396,
+4.5439
 ],
 "misses": 0,
-"peak_mag": 4.5396,
+"peak_mag": 4.5439,
 "signals": {
-"gh_forks": 983,
-"gh_stars": 8770
+"gh_forks": 988,
+"gh_stars": 8845
 },
 "source": "GitHub Search",
-"streak": 1,
+"streak": 2,
 "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
 "title": "51bodila/all-uncensored-ai \u2014 Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
 "url": "https://github.com/51bodila/all-uncensored-ai"
@@ -413,21 +426,22 @@
 "flat_runs": 0,
 "id": "ghrepo:Bndrwe/bob",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.1198,
 4.1519,
-4.1772
+4.1772,
+4.1903
 ],
 "misses": 0,
-"peak_mag": 4.1772,
+"peak_mag": 4.1903,
 "signals": {
-"gh_forks": 383,
-"gh_stars": 4248
+"gh_forks": 401,
+"gh_stars": 4361
 },
 "source": "GitHub Search",
-"streak": 3,
+"streak": 4,
 "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
 "title": "Bndrwe/bob \u2014 A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
 "url": "https://github.com/Bndrwe/bob"
@@ -438,22 +452,23 @@
 "flat_runs": 0,
 "id": "ghrepo:Gradiated/grad",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.6599,
 3.7133,
 3.7142,
-3.7183
+3.7183,
+3.7245
 ],
 "misses": 0,
-"peak_mag": 3.7183,
+"peak_mag": 3.7245,
 "signals": {
-"gh_forks": 103,
-"gh_stars": 1696
+"gh_forks": 106,
+"gh_stars": 1717
 },
 "source": "GitHub Search",
-"streak": 4,
+"streak": 5,
 "summary": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
 "title": "Gradiated/grad \u2014 Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
 "url": "https://github.com/Gradiated/grad"
@@ -464,21 +479,22 @@
 "flat_runs": 0,
 "id": "ghrepo:HKUDS/Game-Anything",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.5676,
 4.5742,
-4.5814
+4.5814,
+4.5891
 ],
 "misses": 0,
-"peak_mag": 4.5814,
+"peak_mag": 4.5891,
 "signals": {
-"gh_forks": 947,
-"gh_stars": 9535
+"gh_forks": 963,
+"gh_stars": 9682
 },
 "source": "GitHub Search",
-"streak": 3,
+"streak": 4,
 "summary": "Game-Anything: Play Games. Learn Anything",
 "title": "HKUDS/Game-Anything \u2014 Game-Anything: Play Games. Learn Anything",
 "url": "https://github.com/HKUDS/Game-Anything"
@@ -489,22 +505,23 @@
 "flat_runs": 0,
 "id": "ghrepo:NVlabs/nanolize",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.6576,
 3.891,
 3.9941,
-4.0767
+4.0767,
+4.1465
 ],
 "misses": 0,
-"peak_mag": 4.0767,
+"peak_mag": 4.1465,
 "signals": {
-"gh_forks": 259,
-"gh_stars": 3474
+"gh_forks": 303,
+"gh_stars": 3995
 },
 "source": "GitHub Search",
-"streak": 4,
+"streak": 5,
 "summary": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
 "title": "NVlabs/nanolize \u2014 Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
 "url": "https://github.com/NVlabs/nanolize"
@@ -512,22 +529,23 @@
 "ghrepo:StanislavV01/pdfctx": {
 "category": "releases",
 "first_seen": "2026-12-26",
-"flat_runs": 0,
+"flat_runs": 1,
 "id": "ghrepo:StanislavV01/pdfctx",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
-3.5553
+3.5553,
+3.5537
 ],
 "misses": 0,
 "peak_mag": 3.5553,
 "signals": {
-"gh_forks": 15,
-"gh_stars": 1224
+"gh_forks": 16,
+"gh_stars": 1220
 },
 "source": "GitHub Search",
-"streak": 1,
+"streak": 2,
 "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
 "title": "StanislavV01/pdfctx \u2014 Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
 "url": "https://github.com/StanislavV01/pdfctx"
@@ -538,70 +556,25 @@
 "flat_runs": 0,
 "id": "ghrepo:Sudhendra/pretrain-index",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.7464,
 3.7494,
-3.7527
+3.7527,
+3.7547
 ],
 "misses": 0,
-"peak_mag": 3.7527,
+"peak_mag": 3.7547,
 "signals": {
-"gh_forks": 473,
-"gh_stars": 1817
+"gh_forks": 474,
+"gh_stars": 1824
 },
 "source": "GitHub Search",
-"streak": 3,
+"streak": 4,
 "summary": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
 "title": "Sudhendra/pretrain-index \u2014 Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
 "url": "https://github.com/Sudhendra/pretrain-index"
-},
-"ghrepo:clipy-recorder/claude-watch-video": {
-"category": "releases",
-"first_seen": "2026-12-26",
-"flat_runs": 0,
-"id": "ghrepo:clipy-recorder/claude-watch-video",
-"keywords": [],
-"last_seen": "2026-12-26",
-"links": {},
-"mag_history": [
-3.4458
-],
-"misses": 0,
-"peak_mag": 3.4458,
-"signals": {
-"gh_forks": 3,
-"gh_stars": 983
-},
-"source": "GitHub Search",
-"streak": 1,
-"summary": "Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.",
-"title": "clipy-recorder/claude-watch-video \u2014 Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.",
-"url": "https://github.com/clipy-recorder/claude-watch-video"
-},
-"ghrepo:clipy-recorder/video-to-markdown": {
-"category": "releases",
-"first_seen": "2026-12-26",
-"flat_runs": 0,
-"id": "ghrepo:clipy-recorder/video-to-markdown",
-"keywords": [],
-"last_seen": "2026-12-26",
-"links": {},
-"mag_history": [
-3.4657
-],
-"misses": 0,
-"peak_mag": 3.4657,
-"signals": {
-"gh_forks": 816,
-"gh_stars": 1023
-},
-"source": "GitHub Search",
-"streak": 1,
-"summary": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no account.",
-"title": "clipy-recorder/video-to-markdown \u2014 Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no account.",
-"url": "https://github.com/clipy-recorder/video-to-markdown"
 },
 "ghrepo:codeWithNitish01/OpenUltron": {
 "category": "releases",
@@ -609,53 +582,46 @@
 "flat_runs": 0,
 "id": "ghrepo:codeWithNitish01/OpenUltron",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.7508,
 4.1148,
 4.1785,
-4.2306
+4.2306,
+4.2871
 ],
 "misses": 0,
-"peak_mag": 4.2306,
+"peak_mag": 4.2871,
 "signals": {
-"gh_forks": 749,
-"gh_stars": 4727
+"gh_forks": 833,
+"gh_stars": 5292
 },
 "source": "GitHub Search",
-"streak": 4,
+"streak": 5,
 "summary": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
 "title": "codeWithNitish01/OpenUltron \u2014 Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
 "url": "https://github.com/codeWithNitish01/OpenUltron"
 },
 "ghrepo:erkamyaman/sleepytoken": {
 "category": "releases",
-"first_seen": "2026-12-12",
+"first_seen": "2026-12-27",
 "flat_runs": 0,
 "id": "ghrepo:erkamyaman/sleepytoken",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
-3.4303,
-3.4919,
-3.5545,
-3.6954,
-3.7666,
-3.8618,
-3.9444,
-3.9579,
-3.968
+3.9786
 ],
 "misses": 0,
-"peak_mag": 3.968,
+"peak_mag": 3.9786,
 "signals": {
-"gh_forks": 259,
-"gh_stars": 2795
+"gh_forks": 264,
+"gh_stars": 2855
 },
 "source": "GitHub Search",
-"streak": 9,
+"streak": 1,
 "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
 "title": "erkamyaman/sleepytoken \u2014 Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
 "url": "https://github.com/erkamyaman/sleepytoken"
@@ -666,21 +632,22 @@
 "flat_runs": 0,
 "id": "ghrepo:gogoymh/ontology-anything",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.766,
 3.773,
-3.779
+3.779,
+3.7834
 ],
 "misses": 0,
-"peak_mag": 3.779,
+"peak_mag": 3.7834,
 "signals": {
-"gh_forks": 214,
-"gh_stars": 1915
+"gh_forks": 216,
+"gh_stars": 1932
 },
 "source": "GitHub Search",
-"streak": 3,
+"streak": 4,
 "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance \u2014 stateless Rust CLI, HTTP & gRPC engine.",
 "title": "gogoymh/ontology-anything \u2014 Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance \u2014 stateless Rust CLI, HTTP & gRPC engine.",
 "url": "https://github.com/gogoymh/ontology-anything"
@@ -691,20 +658,21 @@
 "flat_runs": 0,
 "id": "ghrepo:mirabase/mirabase",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.6957,
-3.7212
+3.7212,
+3.7441
 ],
 "misses": 0,
-"peak_mag": 3.7212,
+"peak_mag": 3.7441,
 "signals": {
-"gh_forks": 114,
-"gh_stars": 1706
+"gh_forks": 131,
+"gh_stars": 1786
 },
 "source": "GitHub Search",
-"streak": 2,
+"streak": 3,
 "summary": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
 "title": "mirabase/mirabase \u2014 Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
 "url": "https://github.com/mirabase/mirabase"
@@ -715,20 +683,21 @@
 "flat_runs": 0,
 "id": "ghrepo:sfumato-ai/seppia",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.5311,
-3.545
+3.545,
+3.559
 ],
 "misses": 0,
-"peak_mag": 3.545,
+"peak_mag": 3.559,
 "signals": {
-"gh_forks": 145,
-"gh_stars": 1199
+"gh_forks": 151,
+"gh_stars": 1233
 },
 "source": "GitHub Search",
-"streak": 2,
+"streak": 3,
 "summary": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini \u2014 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
 "title": "sfumato-ai/seppia \u2014 Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini \u2014 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
 "url": "https://github.com/sfumato-ai/seppia"
@@ -739,21 +708,22 @@
 "flat_runs": 0,
 "id": "ghrepo:sfumato-ai/tela",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.9939,
 4.0096,
-4.0193
+4.0193,
+4.0303
 ],
 "misses": 0,
-"peak_mag": 4.0193,
+"peak_mag": 4.0303,
 "signals": {
-"gh_forks": 346,
-"gh_stars": 3097
+"gh_forks": 352,
+"gh_stars": 3166
 },
 "source": "GitHub Search",
-"streak": 3,
+"streak": 4,
 "summary": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 \u2014 +81% faster than ComfyUI, 3 GB VRAM streaming, native 4\u201316 MP stills, FL2VA & decoder-free pi-H3 1.5",
 "title": "sfumato-ai/tela \u2014 Bare-metal C++20/CUDA inference engine for MiniMax-H3 \u2014 +81% faster than ComfyUI, 3 GB VRAM streaming, native 4\u201316 MP stills, FL2VA & decoder-free pi-H3 1.5",
 "url": "https://github.com/sfumato-ai/tela"
@@ -764,23 +734,24 @@
 "flat_runs": 0,
 "id": "ghrepo:walidboulanouar/freefall",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.5596,
 5.1998,
 5.3288,
 5.34,
-5.3487
+5.3487,
+5.3594
 ],
 "misses": 0,
-"peak_mag": 5.3487,
+"peak_mag": 5.3594,
 "signals": {
-"gh_forks": 7334,
-"gh_stars": 44238
+"gh_forks": 7455,
+"gh_stars": 45200
 },
 "source": "GitHub Search",
-"streak": 5,
+"streak": 6,
 "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
 "title": "walidboulanouar/freefall \u2014 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
 "url": "https://github.com/walidboulanouar/freefall"
@@ -791,21 +762,22 @@
 "flat_runs": 0,
 "id": "ghrepo:yushu-ing/MacOverseas",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.7109,
 3.7636,
-3.7839
+3.7839,
+3.7914
 ],
 "misses": 0,
-"peak_mag": 3.7839,
+"peak_mag": 3.7914,
 "signals": {
 "gh_forks": 135,
-"gh_stars": 1934
+"gh_stars": 1963
 },
 "source": "GitHub Search",
-"streak": 3,
+"streak": 4,
 "summary": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass \u00b7 \u4e2d\u6587/\u65e5\u672c\u8a9e/EN)",
 "title": "yushu-ing/MacOverseas \u2014 \u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass \u00b7 \u4e2d\u6587/\u65e5\u672c\u8a9e/EN)",
 "url": "https://github.com/yushu-ing/MacOverseas"
@@ -813,25 +785,26 @@
 "hfdataset:ArnieRamesh/CounterStrike-Dataset": {
 "category": "releases",
 "first_seen": "2026-12-24",
-"flat_runs": 1,
+"flat_runs": 0,
 "id": "hfdataset:ArnieRamesh/CounterStrike-Dataset",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.6228,
 4.6415,
-4.6415
+4.6415,
+4.6615
 ],
 "misses": 0,
-"peak_mag": 4.6415,
+"peak_mag": 4.6615,
 "signals": {
-"hf_downloads": 107742,
-"hf_likes": 757,
+"hf_downloads": 110773,
+"hf_likes": 779,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: task_categories:reinforcement-learning, task_categories:image-segmentation, task_categories:depth-estimation, task_categories:object-detection, license:cc-by-nc-4.0, size_categories:100K<n<1M",
 "title": "ArnieRamesh/CounterStrike-Dataset (HF Dataset)",
 "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset"
@@ -839,10 +812,10 @@
 "hfdataset:AxiomicLabs/DCLM-X": {
 "category": "releases",
 "first_seen": "2026-12-14",
-"flat_runs": 2,
+"flat_runs": 3,
 "id": "hfdataset:AxiomicLabs/DCLM-X",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.5784,
@@ -851,17 +824,18 @@
 3.9292,
 3.9317,
 3.9317,
+3.9317,
 3.9317
 ],
 "misses": 0,
 "peak_mag": 3.9317,
 "signals": {
-"hf_downloads": 4718,
+"hf_downloads": 4921,
 "hf_likes": 274,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 7,
+"streak": 8,
 "summary": "\u00b7 tags: language:en, license:other, size_categories:10M<n<100M, format:parquet, modality:tabular, modality:text",
 "title": "AxiomicLabs/DCLM-X (HF Dataset)",
 "url": "https://huggingface.co/datasets/AxiomicLabs/DCLM-X"
@@ -872,23 +846,24 @@
 "flat_runs": 0,
 "id": "hfdataset:DSFFGFG456/fable-5-coding-and-debugging-traces",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.8276,
 4.2381,
 4.2873,
-4.2934
+4.2934,
+4.3347
 ],
 "misses": 0,
-"peak_mag": 4.2934,
+"peak_mag": 4.3347,
 "signals": {
-"hf_downloads": 13014,
-"hf_likes": 460,
+"hf_downloads": 13307,
+"hf_likes": 488,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 4,
+"streak": 5,
 "summary": "\u00b7 tags: task_categories:text-generation, annotations_creators:machine-generated, language:en, license:cc-by-4.0, size_categories:10K<n<100K, format:parquet",
 "title": "DSFFGFG456/fable-5-coding-and-debugging-traces (HF Dataset)",
 "url": "https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces"
@@ -899,23 +874,24 @@
 "flat_runs": 0,
 "id": "hfdataset:HuggingFaceFW/fineweb",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 5.7861,
 5.8037,
 5.8092,
-5.8093
+5.8093,
+5.8135
 ],
 "misses": 0,
-"peak_mag": 5.8093,
+"peak_mag": 5.8135,
 "signals": {
-"hf_downloads": 523436,
-"hf_likes": 4019,
+"hf_downloads": 543208,
+"hf_likes": 4043,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 4,
+"streak": 5,
 "summary": "\u00b7 tags: task_categories:text-generation, language:en, license:odc-by, size_categories:10B<n<100B, format:parquet, modality:tabular",
 "title": "HuggingFaceFW/fineweb (HF Dataset)",
 "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb"
@@ -926,22 +902,23 @@
 "flat_runs": 0,
 "id": "hfdataset:ILSVRC/imagenet-1k",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 5.2438,
 5.2542,
-5.2562
+5.2562,
+5.2683
 ],
 "misses": 0,
-"peak_mag": 5.2562,
+"peak_mag": 5.2683,
 "signals": {
-"hf_downloads": 93649,
-"hf_likes": 1823,
+"hf_downloads": 94380,
+"hf_likes": 1855,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: task_categories:image-classification, task_ids:multi-class-image-classification, annotations_creators:crowdsourced, language_creators:crowdsourced, multilinguality:monolingual, source_datasets:original",
 "title": "ILSVRC/imagenet-1k (HF Dataset)",
 "url": "https://huggingface.co/datasets/ILSVRC/imagenet-1k"
@@ -949,25 +926,26 @@
 "hfdataset:MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x": {
 "category": "releases",
 "first_seen": "2026-12-24",
-"flat_runs": 1,
+"flat_runs": 0,
 "id": "hfdataset:MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.9339,
 4.9483,
-4.9483
+4.9483,
+4.9572
 ],
 "misses": 0,
-"peak_mag": 4.9483,
+"peak_mag": 4.9572,
 "signals": {
-"hf_downloads": 5313,
-"hf_likes": 1174,
+"hf_downloads": 5372,
+"hf_likes": 1189,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: task_categories:text-generation, task_categories:question-answering, language:en, license:apache-2.0, size_categories:10K<n<100K, format:json",
 "title": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x (HF Dataset)",
 "url": "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x"
@@ -975,10 +953,10 @@
 "hfdataset:RSI-Exam/RSI-Exam-1.0": {
 "category": "releases",
 "first_seen": "2026-12-14",
-"flat_runs": 3,
+"flat_runs": 4,
 "id": "hfdataset:RSI-Exam/RSI-Exam-1.0",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.6312,
@@ -987,17 +965,18 @@
 4.0334,
 4.0042,
 4.0042,
+4.0042,
 4.0042
 ],
 "misses": 0,
 "peak_mag": 4.0334,
 "signals": {
-"hf_downloads": 7488,
+"hf_downloads": 7646,
 "hf_likes": 304,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 7,
+"streak": 8,
 "summary": "\u00b7 tags: task_categories:other, language:en, license:mit, size_categories:n<1K, arxiv:2612.12838, region:us",
 "title": "RSI-Exam/RSI-Exam-1.0 (HF Dataset)",
 "url": "https://huggingface.co/datasets/RSI-Exam/RSI-Exam-1.0"
@@ -1008,24 +987,25 @@
 "flat_runs": 0,
 "id": "hfdataset:Spawning/PD12M",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.8187,
 4.0312,
 4.2811,
 4.3173,
-4.3187
+4.3187,
+4.3502
 ],
 "misses": 0,
-"peak_mag": 4.3187,
+"peak_mag": 4.3502,
 "signals": {
-"hf_downloads": 90528,
-"hf_likes": 477,
+"hf_downloads": 108015,
+"hf_likes": 499,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 5,
+"streak": 6,
 "summary": "\u00b7 tags: language:en, license:cdla-permissive-2.0, size_categories:10M<n<100M, format:parquet, modality:image, modality:tabular",
 "title": "Spawning/PD12M (HF Dataset)",
 "url": "https://huggingface.co/datasets/Spawning/PD12M"
@@ -1036,22 +1016,23 @@
 "flat_runs": 0,
 "id": "hfdataset:TheAgenticDataCompany/open-yap-1k",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.7307,
 4.7491,
-4.7499
+4.7499,
+4.7771
 ],
 "misses": 0,
-"peak_mag": 4.7499,
+"peak_mag": 4.7771,
 "signals": {
-"hf_downloads": 10374,
-"hf_likes": 884,
+"hf_downloads": 10329,
+"hf_likes": 919,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: task_categories:audio-to-audio, task_categories:automatic-speech-recognition, task_categories:text-to-speech, annotations_creators:machine-generated, language_creators:crowdsourced, language:en",
 "title": "TheAgenticDataCompany/open-yap-1k (HF Dataset)",
 "url": "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k"
@@ -1059,24 +1040,25 @@
 "hfdataset:TinyNX/GroundInstruct": {
 "category": "releases",
 "first_seen": "2026-12-25",
-"flat_runs": 1,
+"flat_runs": 0,
 "id": "hfdataset:TinyNX/GroundInstruct",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.4837,
-3.4837
+3.4837,
+3.5868
 ],
 "misses": 0,
-"peak_mag": 3.4837,
+"peak_mag": 3.5868,
 "signals": {
-"hf_downloads": 931,
-"hf_likes": 144,
+"hf_downloads": 1106,
+"hf_likes": 167,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 2,
+"streak": 3,
 "summary": "\u00b7 tags: task_categories:text-generation, language:en, license:cc-by-sa-4.0, size_categories:10K<n<100K, format:json, modality:text",
 "title": "TinyNX/GroundInstruct (HF Dataset)",
 "url": "https://huggingface.co/datasets/TinyNX/GroundInstruct"
@@ -1087,24 +1069,25 @@
 "flat_runs": 0,
 "id": "hfdataset:WhitzardAgent/CyberSecurity-1M",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.04,
 4.194,
 4.4395,
 4.4696,
-4.472
+4.472,
+4.4985
 ],
 "misses": 0,
-"peak_mag": 4.472,
+"peak_mag": 4.4985,
 "signals": {
-"hf_downloads": 3662,
-"hf_likes": 594,
+"hf_downloads": 3887,
+"hf_likes": 617,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 5,
+"streak": 6,
 "summary": "\u00b7 tags: task_categories:text-generation, task_categories:summarization, task_categories:question-answering, task_categories:text-classification, task_ids:language-modeling, task_ids:news-articles-summarization",
 "title": "WhitzardAgent/CyberSecurity-1M (HF Dataset)",
 "url": "https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M"
@@ -1115,22 +1098,23 @@
 "flat_runs": 0,
 "id": "hfdataset:aimar00/OpenFrontier-10K",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.8067,
 4.3024,
-4.4208
+4.4208,
+4.5087
 ],
 "misses": 0,
-"peak_mag": 4.4208,
+"peak_mag": 4.5087,
 "signals": {
-"hf_downloads": 3040,
-"hf_likes": 552,
+"hf_downloads": 4090,
+"hf_likes": 626,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: task_categories:text-generation, task_categories:question-answering, language:en, license:mit, size_categories:10K<n<100K, format:parquet",
 "title": "aimar00/OpenFrontier-10K (HF Dataset)",
 "url": "https://huggingface.co/datasets/aimar00/OpenFrontier-10K"
@@ -1138,26 +1122,27 @@
 "hfdataset:biglam/historical-newspaper-photographs": {
 "category": "releases",
 "first_seen": "2026-12-19",
-"flat_runs": 1,
+"flat_runs": 2,
 "id": "hfdataset:biglam/historical-newspaper-photographs",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.865,
 4.1888,
+4.243,
 4.243,
 4.243
 ],
 "misses": 0,
 "peak_mag": 4.243,
 "signals": {
-"hf_downloads": 7898,
+"hf_downloads": 8077,
 "hf_likes": 428,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 4,
+"streak": 5,
 "summary": "\u00b7 tags: task_categories:image-feature-extraction, task_categories:zero-shot-image-classification, task_categories:image-to-text, multilinguality:multilingual, source_datasets:biglam/europeana_newspapers_images, source_datasets:biglam/europeana_newspapers",
 "title": "biglam/historical-newspaper-photographs (HF Dataset)",
 "url": "https://huggingface.co/datasets/biglam/historical-newspaper-photographs"
@@ -1168,22 +1153,23 @@
 "flat_runs": 0,
 "id": "hfdataset:bones-studio/seed",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.9351,
 4.9513,
-4.9537
+4.9537,
+4.9717
 ],
 "misses": 0,
-"peak_mag": 4.9537,
+"peak_mag": 4.9717,
 "signals": {
-"hf_downloads": 24606,
-"hf_likes": 1183,
+"hf_downloads": 24793,
+"hf_likes": 1214,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: task_categories:robotics, task_categories:text-to-video, task_categories:video-text-to-text, language:en, license:other, size_categories:100K<n<1M",
 "title": "bones-studio/seed (HF Dataset)",
 "url": "https://huggingface.co/datasets/bones-studio/seed"
@@ -1191,25 +1177,26 @@
 "hfdataset:cyberplayground-bench/cyberplayground": {
 "category": "releases",
 "first_seen": "2026-12-24",
-"flat_runs": 1,
+"flat_runs": 0,
 "id": "hfdataset:cyberplayground-bench/cyberplayground",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.9616,
 4.0334,
-3.9592
+3.9592,
+4.1183
 ],
 "misses": 0,
-"peak_mag": 4.0334,
+"peak_mag": 4.1183,
 "signals": {
-"hf_downloads": 18135,
-"hf_likes": 285,
+"hf_downloads": 19677,
+"hf_likes": 358,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: language:en, license:other, size_categories:n<1K, format:json, modality:tabular, modality:text",
 "title": "cyberplayground-bench/cyberplayground (HF Dataset)",
 "url": "https://huggingface.co/datasets/cyberplayground-bench/cyberplayground"
@@ -1217,26 +1204,27 @@
 "hfdataset:gaia-benchmark/GAIA": {
 "category": "releases",
 "first_seen": "2026-12-19",
-"flat_runs": 1,
+"flat_runs": 0,
 "id": "hfdataset:gaia-benchmark/GAIA",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 5.0629,
 5.1276,
 5.1386,
-5.1386
+5.1386,
+5.1503
 ],
 "misses": 0,
-"peak_mag": 5.1386,
+"peak_mag": 5.1503,
 "signals": {
-"hf_downloads": 29958,
-"hf_likes": 1541,
+"hf_downloads": 28965,
+"hf_likes": 1567,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 4,
+"streak": 5,
 "summary": "\u00b7 tags: language:en, size_categories:n<1K, format:parquet, modality:audio, modality:document, modality:image",
 "title": "gaia-benchmark/GAIA (HF Dataset)",
 "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA"
@@ -1247,22 +1235,23 @@
 "flat_runs": 0,
 "id": "hfdataset:google/physical-engineerings-last-exam",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.6433,
 4.6757,
-4.6853
+4.6853,
+4.7217
 ],
 "misses": 0,
-"peak_mag": 4.6853,
+"peak_mag": 4.7217,
 "signals": {
-"hf_downloads": 786191,
-"hf_likes": 806,
+"hf_downloads": 825788,
+"hf_likes": 849,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: benchmark:official, benchmark:eval-yaml, task_categories:text-generation, task_categories:question-answering, language:en, license:cc-by-4.0",
 "title": "google/physical-engineerings-last-exam (HF Dataset)",
 "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam"
@@ -1273,20 +1262,21 @@
 "flat_runs": 0,
 "id": "hfdataset:harness-hub/UltraCyber",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
-4.4541
+4.4541,
+4.4825
 ],
 "misses": 0,
-"peak_mag": 4.4541,
+"peak_mag": 4.4825,
 "signals": {
-"hf_downloads": 8304,
-"hf_likes": 579,
-"hf_trending": 16
+"hf_downloads": 8826,
+"hf_likes": 603,
+"hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 1,
+"streak": 2,
 "summary": "\u00b7 tags: language:en, license:mit, size_categories:1K<n<10K, format:json, modality:tabular, modality:text",
 "title": "harness-hub/UltraCyber (HF Dataset)",
 "url": "https://huggingface.co/datasets/harness-hub/UltraCyber"
@@ -1297,22 +1287,23 @@
 "flat_runs": 0,
 "id": "hfdataset:harness-hub/UltraTerminal",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.7755,
 4.801,
-4.8032
+4.8032,
+4.8284
 ],
 "misses": 0,
-"peak_mag": 4.8032,
+"peak_mag": 4.8284,
 "signals": {
-"hf_downloads": 98272,
-"hf_likes": 954,
+"hf_downloads": 100182,
+"hf_likes": 989,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: language:en, license:other, size_categories:1K<n<10K, format:json, modality:text, library:datasets",
 "title": "harness-hub/UltraTerminal (HF Dataset)",
 "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal"
@@ -1323,20 +1314,21 @@
 "flat_runs": 0,
 "id": "hfdataset:lllab/LLScenes",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
-3.4389
+3.4389,
+3.6032
 ],
 "misses": 0,
-"peak_mag": 3.4389,
+"peak_mag": 3.6032,
 "signals": {
-"hf_downloads": 21783,
-"hf_likes": 135,
-"hf_trending": 34
+"hf_downloads": 24742,
+"hf_likes": 171,
+"hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 1,
+"streak": 2,
 "summary": "\u00b7 tags: license:other, modality:3d, modality:video, arxiv:2612.34577, region:us",
 "title": "lllab/LLScenes (HF Dataset)",
 "url": "https://huggingface.co/datasets/lllab/LLScenes"
@@ -1347,54 +1339,71 @@
 "flat_runs": 0,
 "id": "hfdataset:maurienne-ai/annas_archive_index_2026-02-08_parquet",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 3.9215,
 4.0487,
-4.0741
+4.0741,
+4.1581
 ],
 "misses": 0,
-"peak_mag": 4.0741,
+"peak_mag": 4.1581,
 "signals": {
-"hf_downloads": 30471,
-"hf_likes": 336,
+"hf_downloads": 32858,
+"hf_likes": 379,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 3,
+"streak": 4,
 "summary": "\u00b7 tags: license:other, size_categories:1B<n<10B, format:parquet, modality:image, modality:tabular, modality:text",
 "title": "maurienne-ai/annas_archive_index_2026-02-08_parquet (HF Dataset)",
 "url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet"
 },
+"hfdataset:maurienne-ai/annas_archive_index_2026-02-08_raw": {
+"category": "releases",
+"first_seen": "2026-12-27",
+"flat_runs": 0,
+"id": "hfdataset:maurienne-ai/annas_archive_index_2026-02-08_raw",
+"keywords": [],
+"last_seen": "2026-12-27",
+"links": {},
+"mag_history": [
+3.4789
+],
+"misses": 0,
+"peak_mag": 3.4789,
+"signals": {
+"hf_downloads": 3701,
+"hf_likes": 143,
+"hf_trending": 28
+},
+"source": "HF Trending Datasets",
+"streak": 1,
+"summary": "\u00b7 tags: license:other, region:us, bibliography, digital-preservation, metadata, digital-humanities",
+"title": "maurienne-ai/annas_archive_index_2026-02-08_raw (HF Dataset)",
+"url": "https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw"
+},
 "hfdataset:nvidia/simready-assets": {
 "category": "releases",
-"first_seen": "2026-12-12",
+"first_seen": "2026-12-27",
 "flat_runs": 0,
 "id": "hfdataset:nvidia/simready-assets",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
-5.4148,
-5.4163,
-5.4269,
-5.44,
-5.4494,
-5.4712,
-5.5054,
-5.5126,
-5.539
+5.5858
 ],
 "misses": 0,
-"peak_mag": 5.539,
+"peak_mag": 5.5858,
 "signals": {
-"hf_downloads": 2620507,
-"hf_likes": 2731,
-"hf_trending": 0
+"hf_downloads": 2873734,
+"hf_likes": 2920,
+"hf_trending": 231
 },
 "source": "HF Trending Datasets",
-"streak": 9,
+"streak": 1,
 "summary": "\u00b7 tags: license:cc-by-4.0, region:us, simready",
 "title": "nvidia/simready-assets (HF Dataset)",
 "url": "https://huggingface.co/datasets/nvidia/simready-assets"
@@ -1405,24 +1414,49 @@
 "flat_runs": 0,
 "id": "hfdataset:r3nzsec/air-ds-2026-001-artex-mizan-chain",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.5624,
-4.5655
+4.5655,
+4.5897
 ],
 "misses": 0,
-"peak_mag": 4.5655,
+"peak_mag": 4.5897,
 "signals": {
-"hf_downloads": 15845,
-"hf_likes": 679,
+"hf_downloads": 16984,
+"hf_likes": 703,
 "hf_trending": 0
 },
 "source": "HF Trending Datasets",
-"streak": 2,
+"streak": 3,
 "summary": "\u00b7 tags: language:en, license:cc-by-nc-4.0, region:us, cybersecurity, dfir, digital-forensics",
 "title": "r3nzsec/air-ds-2026-001-artex-mizan-chain (HF Dataset)",
 "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain"
+},
+"hfdataset:uchicagobooth/SWE-Decision": {
+"category": "releases",
+"first_seen": "2026-12-27",
+"flat_runs": 0,
+"id": "hfdataset:uchicagobooth/SWE-Decision",
+"keywords": [],
+"last_seen": "2026-12-27",
+"links": {},
+"mag_history": [
+3.5394
+],
+"misses": 0,
+"peak_mag": 3.5394,
+"signals": {
+"hf_downloads": 4967,
+"hf_likes": 156,
+"hf_trending": 67
+},
+"source": "HF Trending Datasets",
+"streak": 1,
+"summary": "\u00b7 tags: task_categories:text-classification, language:en, license:apache-2.0, size_categories:10M<n<100M, format:parquet, modality:text",
+"title": "uchicagobooth/SWE-Decision (HF Dataset)",
+"url": "https://huggingface.co/datasets/uchicagobooth/SWE-Decision"
 },
 "hfmodel:Qwen/Qwen4-35B-A3B": {
 "category": "releases",
@@ -1430,23 +1464,24 @@
 "flat_runs": 0,
 "id": "hfmodel:Qwen/Qwen4-35B-A3B",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 6.4932,
 6.5494,
 6.5569,
-6.562
+6.562,
+6.5703
 ],
 "misses": 0,
-"peak_mag": 6.562,
+"peak_mag": 6.5703,
 "signals": {
-"hf_downloads": 552260,
-"hf_likes": 11780,
+"hf_downloads": 567520,
+"hf_likes": 11921,
 "hf_trending": 0
 },
 "source": "HF Trending Models",
-"streak": 4,
+"streak": 5,
 "summary": "image-text-to-text \u00b7 tags: transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results",
 "title": "Qwen/Qwen4-35B-A3B (HF Model)",
 "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
@@ -1457,23 +1492,24 @@
 "flat_runs": 0,
 "id": "hfmodel:apple/FLiTo",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.3375,
 4.817,
 4.8486,
-4.8629
+4.8629,
+4.8899
 ],
 "misses": 0,
-"peak_mag": 4.8629,
+"peak_mag": 4.8899,
 "signals": {
-"hf_downloads": 97569,
-"hf_likes": 1039,
+"hf_downloads": 102513,
+"hf_likes": 1080,
 "hf_trending": 0
 },
 "source": "HF Trending Models",
-"streak": 4,
+"streak": 5,
 "summary": "image-to-3d \u00b7 tags: ml-flito, 3d, gaussian-splatting, image-to-3d, mlx, dataset:allenai/objaverse",
 "title": "apple/FLiTo (HF Model)",
 "url": "https://huggingface.co/apple/FLiTo"
@@ -1484,7 +1520,7 @@
 "flat_runs": 0,
 "id": "hfmodel:deepseek-ai/DeepSeek-V4.1-Flash-1214",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 5.4433,
@@ -1492,17 +1528,18 @@
 5.8011,
 5.9549,
 5.9741,
-5.9846
+5.9846,
+6.0
 ],
 "misses": 0,
-"peak_mag": 5.9846,
+"peak_mag": 6.0,
 "signals": {
-"hf_downloads": 222338,
-"hf_likes": 5163,
+"hf_downloads": 235891,
+"hf_likes": 5278,
 "hf_trending": 0
 },
 "source": "HF Trending Models",
-"streak": 6,
+"streak": 7,
 "summary": "image-text-to-text \u00b7 tags: transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational",
 "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (HF Model)",
 "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
@@ -1510,10 +1547,10 @@
 "hfmodel:google/magenta-realtime-3": {
 "category": "releases",
 "first_seen": "2026-12-13",
-"flat_runs": 1,
+"flat_runs": 0,
 "id": "hfmodel:google/magenta-realtime-3",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.194,
@@ -1523,17 +1560,18 @@
 4.5572,
 4.6142,
 4.6151,
-4.6151
+4.6151,
+4.6161
 ],
 "misses": 0,
-"peak_mag": 4.6151,
+"peak_mag": 4.6161,
 "signals": {
-"hf_downloads": 70635,
-"hf_likes": 729,
+"hf_downloads": 73139,
+"hf_likes": 730,
 "hf_trending": 0
 },
 "source": "HF Trending Models",
-"streak": 8,
+"streak": 9,
 "summary": "audio-to-audio \u00b7 tags: magenta-realtime-3, tflite, text-to-audio, audio-to-audio, arxiv:2508.04651, arxiv:2508.05207",
 "title": "google/magenta-realtime-3 (HF Model)",
 "url": "https://huggingface.co/google/magenta-realtime-3"
@@ -1544,23 +1582,24 @@
 "flat_runs": 0,
 "id": "hfmodel:meta-models/Muse-Glimmer-1.5-30B",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.486,
 5.2268,
 5.2807,
-5.3168
+5.3168,
+5.3624
 ],
 "misses": 0,
-"peak_mag": 5.3168,
+"peak_mag": 5.3624,
 "signals": {
-"hf_downloads": 74938,
-"hf_likes": 1988,
+"hf_downloads": 83905,
+"hf_likes": 2122,
 "hf_trending": 0
 },
 "source": "HF Trending Models",
-"streak": 4,
+"streak": 5,
 "summary": "image-text-to-text \u00b7 tags: transformers, safetensors, muse_glimmer, image-text-to-text, conversational, arxiv:2504.13181",
 "title": "meta-models/Muse-Glimmer-1.5-30B (HF Model)",
 "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
@@ -1571,22 +1610,23 @@
 "flat_runs": 0,
 "id": "hfmodel:meta-models/Muse-Glimmer-1.5-30B-GGUF",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.3024,
 4.36,
-4.3723
+4.3723,
+4.4157
 ],
 "misses": 0,
-"peak_mag": 4.3723,
+"peak_mag": 4.4157,
 "signals": {
-"hf_downloads": 1864719,
-"hf_likes": 515,
+"hf_downloads": 2027049,
+"hf_likes": 548,
 "hf_trending": 0
 },
 "source": "HF Trending Models",
-"streak": 3,
+"streak": 4,
 "summary": "image-text-to-text \u00b7 tags: gguf, image-text-to-text, arxiv:2504.13181, arxiv:2609.19969, base_model:meta-models/Muse-Glimmer-1.5-30B, base_model:quantized:meta-models/Muse-Glimmer-1.5-30B",
 "title": "meta-models/Muse-Glimmer-1.5-30B-GGUF (HF Model)",
 "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
@@ -1597,21 +1637,22 @@
 "flat_runs": 0,
 "id": "hfmodel:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.0201,
-4.1203
+4.1203,
+4.2414
 ],
 "misses": 0,
-"peak_mag": 4.1203,
+"peak_mag": 4.2414,
 "signals": {
-"hf_downloads": 83656,
-"hf_likes": 359,
+"hf_downloads": 122439,
+"hf_likes": 427,
 "hf_trending": 0
 },
 "source": "HF Trending Models",
-"streak": 2,
+"streak": 3,
 "summary": "text-generation \u00b7 tags: llama.cpp, gguf, nvidia, nemotron-labs, dory, text-generation",
 "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF (HF Model)",
 "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
@@ -1622,22 +1663,23 @@
 "flat_runs": 0,
 "id": "hfmodel:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
 "keywords": [],
-"last_seen": "2026-12-26",
+"last_seen": "2026-12-27",
 "links": {},
 "mag_history": [
 4.8319,
 4.8887,
-4.9085
+4.9085,
+4.9595
 ],
 "misses": 0,
-"peak_mag": 4.9085,
+"peak_mag": 4.9595,
 "signals": {
-"hf_downloads": 20602,
-"hf_likes": 1109,
+"hf_downloads": 22136,
+"hf_likes": 1193,
 "hf_trending": 0
 },
 "source": "HF Trending Models",
-"streak": 3,
+"streak": 4,
 "summary": "text-generation \u00b7 tags: transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron-labs-cascade-3",
 "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (HF Model)",
 "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
