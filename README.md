@@ -9,20 +9,20 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Sun 27 Dec
+### New in the last two days · Mon 28 Dec
 
 > Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
 
-- **[Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)** Hacker News front page: 341 points, 199 comments.
-- **[StanislavV01/pdfctx — Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.](https://github.com/StanislavV01/pdfctx)** Document retrieval for AI agents (PDF, Word, PowerPoint, HTML).
+- **[6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)** Animation with varying color backgrounds and "2027".
+- **[Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)** Hacker News front page: 92 points, 13 comments.
+- **[Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)** Hacker News front page: 1544 points, 475 comments.
+- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** From Google DeepMind
 
 ### Still unfolding
 
-- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://arxiv.org/abs/2612.39766)** · day 4
-- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)** · day 3
-- **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://arxiv.org/abs/2612.31967)** · day 3
+- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)** · day 4
 
-[Read the full briefing](reports/2026-12-27-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-28-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
