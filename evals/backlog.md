@@ -8,6 +8,8 @@ Item format:
 
 ## Open — pipeline (ai-radar)
 
+- [ ] 2026-12-29 · Fix tier-0 `synthesis_present` · `distill/digest.md` — degraded run — assembled without a model — triggered by deterministic check synthesis_present
+
 - [ ] 2026-12-28 · Fix tier-0 `synthesis_present` · `distill/digest.md` — degraded run — assembled without a model — triggered by deterministic check synthesis_present
 
 - [ ] 2026-12-27 · Fix tier-0 `synthesis_present` · `distill/digest.md` — degraded run — assembled without a model — triggered by deterministic check synthesis_present
