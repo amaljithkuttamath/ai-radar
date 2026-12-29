@@ -9,20 +9,17 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Mon 28 Dec
+### New in the last two days · Tue 29 Dec
 
 > Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
 
-- **[6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)** Animation with varying color backgrounds and "2027".
-- **[Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)** Hacker News front page: 92 points, 13 comments.
-- **[Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)** Hacker News front page: 1544 points, 475 comments.
-- **[Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)** From Google DeepMind
+- **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721)** We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B acti…
+- **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** Hacker News front page: 223 points, 64 comments.
+- **[Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387)** Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations.
+- **[CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/abs/2612.45386)** Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots.
+- **[LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385)** Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs.
 
-### Still unfolding
-
-- **[3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements](https://arxiv.org/abs/2612.41291)** · day 4
-
-[Read the full briefing](reports/2026-12-28-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-29-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
