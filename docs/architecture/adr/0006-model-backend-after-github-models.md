@@ -56,6 +56,8 @@ Both stages now share one provider through [`llm.py`](../../../llm.py): `RADAR_L
 
 The caveat is worth recording: a single-family provider cannot satisfy the fence alone. Perplexity serves only `sonar`; Groq and Google AI Studio are effectively one family each. Their profiles leave the grader role empty so the run escalates with a message naming the fix, rather than quietly grading a model with its sibling.
 
+**Amended 2026-12-30.** From 2026-12-24 to 12-29 every digest shipped degraded: the single free endpoint behind the configured model was down and answered `404`, while other free models on the same account were working. Degrading at once was right when a permanent failure meant the provider had gone; behind a gateway it usually means one model has. Synthesis now tries the free stand-ins in `llm.py` before degrading, and before raising on `429`/`5xx`. The digest names a stand-in when one wrote it. A rejected key (`401`, `403`) still degrades at once. The stand-ins are limited to models that cannot collide with the grader's separation fence, which only sees the configured model. Calls also gained a wall-clock limit, because on 2026-12-23 a hung call held the job until it was cancelled and no digest was published.
+
 **Rejected.**
 
 - *Microsoft Foundry / Azure AI*, the migration path GitHub pointed at. It needs an Azure subscription and resource provisioning; the free, cardless property that made GitHub Models the right default does not survive the move, so it buys complexity without buying back the original benefit.

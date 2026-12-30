@@ -37,10 +37,17 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
 TIMEOUT = int(os.environ.get("RADAR_LLM_TIMEOUT", "180"))
+
+# Wall clock for one whole call. `TIMEOUT` only bounds the silence between two reads, and a
+# gateway that sends keep-alive bytes while its upstream hangs never goes silent: on
+# 2026-12-23 one call sat for twenty minutes until the job was cancelled. Successful calls
+# have taken 89 to 313 seconds.
+DEADLINE = int(os.environ.get("RADAR_LLM_DEADLINE", "360"))
 
 # The output ceiling. 4000 was sized for a model that answers directly, and the pipeline
 # now runs on whatever the catalogue offers — which is increasingly a reasoning model that
@@ -272,6 +279,39 @@ def auto_model(role: str, env: dict | None = None, timeout: int = 15) -> str:
     return chosen
 
 
+# Stand-ins for a synthesis model that has stopped answering, best first. Unlike a default
+# these are only ever tried after the chosen model has failed, and only while the live
+# catalogue lists them as free, so a stale id here is skipped rather than called.
+#
+# Order and membership both respect the grader's separation fence, which reads the
+# *configured* synthesis model and cannot see that a stand-in wrote the day's digest. The
+# first shares the usual model's family (nvidia), so the fence's answer stays right. The
+# second has no entry in `_FAMILY_HINTS`, which means it can never be chosen as a grader.
+# Do not add a model whose family the grader could resolve to.
+SYNTHESIS_STANDINS = ("nvidia/nemotron-3.5-super-vl:free", "z-ai/glm-5.3:free")
+
+
+def synthesis_standins(env: dict | None = None, timeout: int = 15) -> list[str]:
+    """Free models to try when the configured synthesis model is down, or [].
+
+    Set `RADAR_SYNTHESIS_STANDINS` to a comma-separated list to choose others, or
+    `RADAR_AUTO_MODEL=0` to switch this off. Metered models are dropped whatever the list
+    says: an outage must not start a bill.
+    """
+    env = os.environ if env is None else env
+    if env.get("RADAR_AUTO_MODEL", "1") == "0" or not configured(env):
+        return []
+    named = env.get("RADAR_SYNTHESIS_STANDINS") or ",".join(SYNTHESIS_STANDINS)
+    wanted = [m.strip() for m in named.split(",") if m.strip()]
+    try:
+        free = {m.get("id", "") for m in catalog(env, timeout=timeout) if is_free(m)}
+    except LLMError as ex:
+        print(f"[llm] no stand-in models: {ex}", file=sys.stderr)
+        return []
+    usual = pinned_model(SYNTHESIS, env)
+    return [m for m in wanted if m in free and m != usual]
+
+
 def model_for(role: str, env: dict | None = None) -> str:
     """The model id for a role: explicit override, then the provider's default pair, then
     the live catalogue, then empty.
@@ -329,8 +369,33 @@ class EmptyResponse(LLMError):
     """
 
 
-def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS) -> str:
-    """One OpenAI-compatible chat completion.
+def _read_by(response, deadline: float) -> bytes:
+    """The whole body, or `LLMError` once `deadline` (monotonic) passes."""
+    read1 = getattr(response, "read1", None)
+    if read1 is None:
+        return response.read()
+    chunks = []
+    while chunk := read1(65536):
+        chunks.append(chunk)
+        if time.monotonic() > deadline:
+            raise LLMError("no complete answer before the deadline")
+    return b"".join(chunks)
+
+
+def _error_detail(ex: urllib.error.HTTPError) -> str:
+    """The provider's own words for a failure. The status line alone cost a week in
+    2026-12: "404 Not Found" reads like a wrong id, and the id was right."""
+    try:
+        error = json.loads(ex.read(4096)).get("error")
+        message = error.get("message") if isinstance(error, dict) else error
+        return " ".join(str(message or "").split())[:200]
+    except Exception:  # noqa: BLE001 - diagnostics must never replace the real error
+        return ""
+
+
+def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS,
+         deadline: float | None = None) -> str:
+    """One OpenAI-compatible chat completion, given `deadline` seconds (default DEADLINE).
 
     Every provider worth using speaks this shape, which is exactly why the pipeline
     can have one caller instead of one per vendor. Anthropic's native Messages API is
@@ -356,13 +421,18 @@ def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS) ->
         f"{base_url()}/chat/completions", data=body,
         headers={"Authorization": f"Bearer {api_key()}",
                  "Content-Type": "application/json"})
+    allowed = DEADLINE if deadline is None else deadline
+    stop = time.monotonic() + allowed
     try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-            data = json.loads(r.read())
-    except urllib.error.HTTPError:
+        with urllib.request.urlopen(req, timeout=max(1, min(TIMEOUT, allowed))) as r:
+            data = json.loads(_read_by(r, stop))
+    except urllib.error.HTTPError as ex:
+        print(f"[llm] {model}: HTTP {ex.code} {_error_detail(ex)}".rstrip(), file=sys.stderr)
         raise                      # status code is meaningful — let the caller classify
     except (urllib.error.URLError, OSError) as ex:
         raise LLMError(f"{base_url()} unreachable: {ex}") from ex
+    except ValueError as ex:
+        raise LLMError(f"{base_url()} sent a body that is not JSON") from ex
     try:
         choice = data["choices"][0]
         content = choice["message"]["content"]

@@ -57,7 +57,9 @@ def write_json(path: Path, value: dict) -> None:
     path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def capture_case(root: Path, system: str, user: str, report: str, backend: str) -> Path:
+def capture_case(
+    root: Path, system: str, user: str, report: str, backend: str, model: str | None = None
+) -> Path:
     """Freeze the actual model request: includes date, candidates, briefs, and movers."""
     case = {
         "version": 1,
@@ -65,7 +67,7 @@ def capture_case(root: Path, system: str, user: str, report: str, backend: str) 
         "user": user,
         "report": report,
         "backend": backend,
-        "model": model_name(backend),
+        "model": model or model_name(backend),
     }
     case_id = fingerprint(json.dumps(case, sort_keys=True))
     directory = root / "data" / "evolution" / "cases"

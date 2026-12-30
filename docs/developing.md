@@ -52,6 +52,13 @@ Set `RADAR_LLM_BASE_URL`, `RADAR_LLM_API_KEY`, and optionally
 `RADAR_SYNTHESIS_MODEL`; the shared `llm.py` also serves the independent grader
 with a different model family. Explicit `openai`, `anthropic`, and `ollama`
 backends remain available. The retired `github` alias redirects to `auto`.
+
+If the synthesis model stops answering, distillation tries the free stand-ins in
+`llm.py:SYNTHESIS_STANDINS` on the same provider before it falls back to the
+deterministic digest, and the digest names the model that wrote it. Metered models are
+never used this way. `RADAR_SYNTHESIS_STANDINS` replaces the list and
+`RADAR_AUTO_MODEL=0` turns it off.
+
 Local runs default to `dryrun`; scheduled CI selects `auto`.
 
 Explicit `template` and `dryrun` always write under `data/previews/`. They never update

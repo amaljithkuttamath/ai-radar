@@ -41,6 +41,7 @@ import os
 import re
 import sys
 import json
+import time
 import urllib.request
 import urllib.error
 import urllib.parse
@@ -458,7 +459,9 @@ def call_anthropic(system: str, user: str, model: str | None = None) -> str:
     return "".join(b.get("text", "") for b in data.get("content", []))
 
 
-def call_openai_compat(system: str, user: str, model: str | None = None) -> str:
+def call_openai_compat(
+    system: str, user: str, model: str | None = None, deadline: float | None = None
+) -> str:
     """The shared provider path — see `llm.py`.
 
     This used to carry its own base-URL/key/model env vars, mirroring a near-identical
@@ -466,7 +469,7 @@ def call_openai_compat(system: str, user: str, model: str | None = None) -> str:
     read one `RADAR_LLM_BASE_URL` + `RADAR_LLM_API_KEY` and differ only in which model
     they name, which is the thing the separation fence actually cares about.
     """
-    return llm.chat(system, user, model or llm.model_for(llm.SYNTHESIS))
+    return llm.chat(system, user, model or llm.model_for(llm.SYNTHESIS), deadline=deadline)
 
 
 # `call_github` lived here until 2026-08. GitHub Models was retired on 2026-07-30 and
@@ -767,8 +770,57 @@ def ground_story_arcs(report: str, user: str) -> str:
     return usable_digest(_ARC_SECTION.sub(replace, report))
 
 
+# Seconds for the whole synthesis step, all models together. distill.yml stops the job at
+# twenty minutes, and a job killed there publishes nothing at all.
+SYNTHESIS_BUDGET = int(os.environ.get("RADAR_SYNTHESIS_BUDGET", "840"))
+
+# A rejected key fails the same way for every model behind it.
+_KEY_FAULTS = frozenset({401, 403})
+
+# Set to the model id when a stand-in wrote the digest, so the replay case names its author.
+_STANDIN: str | None = None
+
+
+def try_standins(system: str, user: str, n_cand: int, started: float) -> str | None:
+    """A digest from the first free stand-in that produces a publishable one, or None.
+
+    Added after 2026-12-23, when the one free endpoint behind the configured model went
+    down and six digests in a row shipped without summaries while other free models on the
+    same account were answering.
+
+    A stand-in has not earned the trust the usual model has, so its report must pass the
+    publication check here. Failing it later would cost the day's edition, not just its prose.
+    """
+    global _STANDIN
+    if BACKEND != "openai":
+        return None
+    for model in llm.synthesis_standins():
+        left = SYNTHESIS_BUDGET - (time.monotonic() - started)
+        if left < 60:
+            print("[distill] no time left for another model", file=sys.stderr)
+            return None
+        print(f"[distill] trying stand-in model {model}", file=sys.stderr)
+        try:
+            raw = call_openai_compat(system, user, model=model, deadline=min(left, llm.DEADLINE))
+            report = drop_unsupported_links(ground_story_arcs(usable_digest(raw), user), user)
+            validate_report(report, user, n_cand)
+        except (llm.LLMError, urllib.error.URLError, NotADigest, ValueError) as ex:
+            print(f"[distill] {model} gave no publishable digest ({ex})", file=sys.stderr)
+            continue
+        _STANDIN = model
+        title, _, body = report.partition("\n")
+        return (
+            f"{title}\n\n> Written by `{plain_text(model)}` because the usual model "
+            f"was unavailable.\n\n{body.lstrip()}"
+        )
+    return None
+
+
 def synthesize_with_fallback(items: list[dict], system: str, user: str, n_cand: int) -> str:
-    """Call the configured backend; degrade to the template digest on a permanent failure.
+    """Call the configured backend, then free stand-ins, then the template digest.
+
+    Every failure except a rejected key tries `try_standins` first. What happens when no
+    stand-in helps is unchanged: permanent failures degrade, transient ones raise.
 
     The shrink ladder handles 413 (payload too large) by rebuilding a smaller prompt.
     That was the only error class the old code handled, and every other HTTP error
@@ -782,7 +834,15 @@ def synthesize_with_fallback(items: list[dict], system: str, user: str, n_cand: 
         dict(_strip_briefs=True, max_candidates=12, summary_chars=180),
         dict(_strip_briefs=True, max_candidates=max(MAX_ITEMS, 8), summary_chars=120),
     ]
-    global _LAST_REQUEST
+    global _LAST_REQUEST, _STANDIN
+    _STANDIN = None
+    started = time.monotonic()
+
+    def degrade(reason: str) -> str:
+        return try_standins(system, user, n_cand, started) or (
+            degraded_banner(BACKEND, reason) + call_template(system, user)
+        )
+
     caller = {"anthropic": call_anthropic, "openai": call_openai_compat, "ollama": call_ollama}[BACKEND]
 
     for n, kw in enumerate(attempts):
@@ -811,37 +871,43 @@ def synthesize_with_fallback(items: list[dict], system: str, user: str, n_cand: 
                 return ground_story_arcs(usable_digest(ex.partial), user)
             except NotADigest as why:
                 print(
-                    f"[distill] truncated output is not a digest ({why}); degrading to the template digest",
+                    f"[distill] truncated output is not a digest ({why}); trying stand-ins, then the template digest",
                     file=sys.stderr,
                 )
-                return degraded_banner(BACKEND, f"response truncated — {why}") + call_template(system, user)
+                return degrade(f"response truncated — {why}")
         except llm.LLMError as ex:
             # No usable answer (empty twice, malformed, or no model). The corpus is still
             # good, so publish the honest template edition rather than lose the day.
             print(
-                f"[distill] {BACKEND} backend gave no usable answer ({ex}); degrading to the template digest",
+                f"[distill] {BACKEND} backend gave no usable answer ({ex}); trying stand-ins, then the template digest",
                 file=sys.stderr,
             )
-            return degraded_banner(BACKEND, str(ex)) + call_template(system, user)
+            return degrade(str(ex))
         except urllib.error.HTTPError as ex:
             if ex.code == 413:
                 continue
             if ex.code in PERMANENT_HTTP:
                 print(
                     f"[distill] {BACKEND} backend failed permanently (HTTP {ex.code} "
-                    f"{ex.reason}); degrading to the template digest",
+                    f"{ex.reason}); trying stand-ins, then the template digest",
                     file=sys.stderr,
                 )
-                return degraded_banner(BACKEND, f"HTTP {ex.code} {ex.reason}") + call_template(system, user)
+                reason = f"HTTP {ex.code} {ex.reason}"
+                if ex.code in _KEY_FAULTS:
+                    return degraded_banner(BACKEND, reason) + call_template(system, user)
+                return degrade(reason)
+            print(f"[distill] {BACKEND} backend failed (HTTP {ex.code})", file=sys.stderr)
+            if report := try_standins(system, user, n_cand, started):
+                return report
             raise
         except urllib.error.URLError as ex:
             # DNS failure / refused connection / TLS error. Indistinguishable from a
             # retired host at this layer, and equally not worth losing the digest over.
             print(
-                f"[distill] {BACKEND} backend unreachable ({ex.reason}); degrading to the template digest",
+                f"[distill] {BACKEND} backend unreachable ({ex.reason}); trying stand-ins, then the template digest",
                 file=sys.stderr,
             )
-            return degraded_banner(BACKEND, str(ex.reason)) + call_template(system, user)
+            return degrade(str(ex.reason))
 
         # A 200 is not yet a digest. Everything above this line asks whether the *request*
         # succeeded; this asks whether the *answer* did, which is the question nobody was
@@ -850,15 +916,13 @@ def synthesize_with_fallback(items: list[dict], system: str, user: str, n_cand: 
             return ground_story_arcs(usable_digest(raw), user)
         except NotADigest as why:
             print(
-                f"[distill] model returned 200 but not a digest ({why}); degrading to the template digest",
+                f"[distill] model returned 200 but not a digest ({why}); trying stand-ins, then the template digest",
                 file=sys.stderr,
             )
-            return degraded_banner(BACKEND, str(why)) + call_template(system, user)
+            return degrade(str(why))
 
     print("[distill] still 413 after shrinking to the floor; degrading to template", file=sys.stderr)
-    return degraded_banner(BACKEND, f"HTTP 413 after {len(attempts)} shrink attempts") + call_template(
-        system, user
-    )
+    return degrade(f"HTTP 413 after {len(attempts)} shrink attempts")
 
 
 def markdown_text(value: str) -> str:
@@ -994,7 +1058,7 @@ def main() -> Path:
         try:
             from distill.evolution import capture_case
 
-            capture_case(ROOT, system, user, report, BACKEND)
+            capture_case(ROOT, system, user, report, BACKEND, model=_STANDIN)
         except Exception as exc:
             print(f"[distill] replay capture skipped: {exc}", file=sys.stderr)
     print(f"[distill] wrote {out}  (backend={BACKEND}, {len(items)} scored items)")
