@@ -9,17 +9,17 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Tue 29 Dec
+### New in the last two days · Wed 30 Dec
 
-> Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
+> NAVER's HyperCLOVA X OMNI demonstrates a multimodal agent that completes 88% of web tasks on live Korean sites at under half a cent per task. The model mixes experts to handle text, images, video, and audio while calling tools.
 
-- **[LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721)** We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B acti…
-- **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)** Hacker News front page: 223 points, 64 comments.
-- **[Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387)** Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations.
-- **[CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/abs/2612.45386)** Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots.
-- **[LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385)** Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs.
+- **[NAVER releases HyperCLOVA X OMNI multimodal agent for real-world services](https://arxiv.org/abs/2612.43893)** NAVER's Clova AI team built HyperCLOVA X OMNI, a multimodal model that acts as an agent on live services.
+- **[Developer shows code beating neural networks on benchmark tasks](https://trinkle23897.github.io/beating-neural-nets/)** A developer published an interactive demo showing hand-written code outperforming neural networks on several benchmark tasks.
+- **[Sphere AI Lab introduces PixelWorld for code-driven video generation](https://arxiv.org/abs/2612.47147)** Sphere AI Lab created PixelWorld, a training-free system where a language model writes code that directly outputs video frames.
+- **[AI accelerates semiconductor fab investigations but engineers still diagnose root causes](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations)** IEEE Spectrum reports that AI tools now speed up root-cause analysis in chip fabrication plants, though human engineers remain essential for final diagnosis.
+- **[Researchers propose selection regret audit for robot policy evaluators](https://arxiv.org/abs/2612.47170)** Researchers introduced a decision-level audit for automatic evaluators that choose robot policies.
 
-[Read the full briefing](reports/2026-12-29-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2026-12-30-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 

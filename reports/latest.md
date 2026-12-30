@@ -1,50 +1,69 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-28](2026-12-28-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-29](2026-12-29-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-> **Degraded run — no model synthesis.** The `openai` model did not give a usable answer (HTTP 404 Not Found), so nobody has summarized today's stories. The ranking and the numbers are real; the descriptions are quoted from the sources.
+# AI Radar — 2026-12-30
 
-# AI Radar — 2026-12-29
-
-Today's top 5 stories, in ranked order. No model was available to explain them, so the descriptions are quoted from the sources.
+NAVER's HyperCLOVA X OMNI demonstrates a multimodal agent that completes 88% of web tasks on live Korean sites at under half a cent per task. The model mixes experts to handle text, images, video, and audio while calling tools.
 
 ## Main list
 
-### [LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex](https://arxiv.org/abs/2612.44721) · 4/5
+### [NAVER releases HyperCLOVA X OMNI multimodal agent for real-world services](https://arxiv.org/abs/2612.43893) · 3/5
 
-We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker).…
+NAVER's Clova AI team built HyperCLOVA X OMNI, a multimodal model that acts as an agent on live services. It processes text, images, video, and audio, replies with text and tool calls, and uses a mixture-of-experts architecture to keep costs low.
 
-From arXiv cs.AI · 59 HF upvotes (observed 2026-12-29T18:26:23.497635+00:00)
+**Why it matters:** Engineers can now deploy a single model that handles multiple modalities and tool use at a fraction of typical API costs.
 
-### [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) · 3/5
+[Paper on arXiv](https://arxiv.org/abs/2612.43893) · [Project page](https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team)
 
-Hacker News front page: 223 points, 64 comments.
+### [Developer shows code beating neural networks on benchmark tasks](https://trinkle23897.github.io/beating-neural-nets/) · 3/5
 
-From Hacker News · 223 HN points (observed 2026-12-29T18:26:40.231441+00:00)
+A developer published an interactive demo showing hand-written code outperforming neural networks on several benchmark tasks. The project gained 261 points on Hacker News.
 
-### [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387) · 3/5
+**Why it matters:** It reminds engineers that structured code can still exceed learned models on well-defined problems, offering a cheaper and more predictable alternative.
 
-Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but…
+[Demo on GitHub](https://trinkle23897.github.io/beating-neural-nets/) · [Hacker News discussion](https://news.ycombinator.com/item?id=51115249)
 
-From arXiv cs.LG · 29 HF upvotes (observed 2026-12-29T18:26:22.269434+00:00)
+### [Sphere AI Lab introduces PixelWorld for code-driven video generation](https://arxiv.org/abs/2612.47147) · 3/5
 
-### [CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images](https://arxiv.org/abs/2612.45386) · 2/5
+Sphere AI Lab created PixelWorld, a training-free system where a language model writes code that directly outputs video frames. The approach models physics through code instead of learning it from data.
 
-Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over…
+**Why it matters:** Video generation gains physical consistency without additional training, letting developers simulate scenes by describing them in code.
 
-From arXiv cs.CV
+[Paper on arXiv](https://arxiv.org/abs/2612.47147) · [GitHub repo](https://github.com/Sphere-AI-Lab/PixelWorld) · [Project page](https://spherelab.ai/PixelWorld/)
 
-### [LexA: Scaling Language Model Adaptation Beyond GPU Memory](https://arxiv.org/abs/2612.45385) · 2/5
+### [AI accelerates semiconductor fab investigations but engineers still diagnose root causes](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations) · 2/5
 
-Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training…
+IEEE Spectrum reports that AI tools now speed up root-cause analysis in chip fabrication plants, though human engineers remain essential for final diagnosis. Containment is automated but interpretation is not.
 
-From arXiv cs.CL
+**Why it matters:** Fab operators can reduce investigation time with AI assistance while retaining expert judgment for critical decisions.
+
+[Article on IEEE Spectrum](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations)
+
+### [Researchers propose selection regret audit for robot policy evaluators](https://arxiv.org/abs/2612.47170) · 2/5
+
+Researchers introduced a decision-level audit for automatic evaluators that choose robot policies. The method reports selection regret—how much worse the chosen policy is than the best option—along with uncertainty estimates.
+
+**Why it matters:** Robotics teams can now quantify the cost of trusting an automatic evaluator's top pick instead of relying on rank correlation alone.
+
+[Paper on arXiv](https://arxiv.org/abs/2612.47170)
+
+## What changed
+
+**Cooled**
+- [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387) — multi-robot manipulation framework
+
+## Still developing
+
+- [LLaDA3.0-Live full-duplex speech model](https://arxiv.org/abs/2612.44721) (day 2)
+- [OpenFrontier-10K reasoning dataset](https://huggingface.co/datasets/aimar00/OpenFrontier-10K) (day 7)
+- [Mistral 5 Nano and Flash models](https://mistral.ai/news/mistral-5/) (day 12)
 
 ## Watch-list
 
-- [The Top 5 AI Stories of 2026](https://spectrum.ieee.org/top-ai-news-2026) · IEEE Spectrum AI
-- [OMNIVIA Technical Report](https://arxiv.org/abs/2612.45296) · HF Daily Papers
-- [Brain-Like Computing Is Coming to Consumers in 2027](https://spectrum.ieee.org/neuromorphic-gadgets) · IEEE Spectrum AI
+- [ZeroLattice runs 95B model on single consumer GPU](https://arxiv.org/abs/2612.47041)
+- [Instant-RUA reuses robot skills for 8x speedups](https://arxiv.org/abs/2612.46283)
+- [MiniCPM-o-5_5 multimodal model trending on Hugging Face](https://huggingface.co/openbmb/MiniCPM-o-5_5)
 
 ---
 
