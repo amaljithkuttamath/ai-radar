@@ -1,69 +1,69 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-29](2026-12-29-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-30](2026-12-30-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-30
+# AI Radar — 2026-12-31
 
-NAVER's HyperCLOVA X OMNI demonstrates a multimodal agent that completes 88% of web tasks on live Korean sites at under half a cent per task. The model mixes experts to handle text, images, video, and audio while calling tools.
+Two new benchmarks test whether AI agents can handle professional audio-visual work and operate computers at real-time speed.
 
 ## Main list
 
-### [NAVER releases HyperCLOVA X OMNI multimodal agent for real-world services](https://arxiv.org/abs/2612.43893) · 3/5
+### Researchers introduce OmniALE benchmark for professional audio-visual agent workflows · 4/5
+A team from NJU-LINK released Omni Agents' Last Exam, a benchmark of 88 long-horizon tasks that require joint audio-visual perception and tool use. The benchmark measures whether agents can complete professional production workflows rather than answer questions.
 
-NAVER's Clova AI team built HyperCLOVA X OMNI, a multimodal model that acts as an agent on live services. It processes text, images, video, and audio, replies with text and tool calls, and uses a mixture-of-experts architecture to keep costs low.
+**Why it matters:** It gives a concrete target for agents that must coordinate sound, video, and tools under real production standards.
 
-**Why it matters:** Engineers can now deploy a single model that handles multiple modalities and tool use at a fraction of typical API costs.
+[OmniALE on GitHub](https://github.com/NJU-LINK/OmniALE) · [Project page](https://nju-link.github.io/OmniALE/)
 
-[Paper on arXiv](https://arxiv.org/abs/2612.43893) · [Project page](https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team)
+### SkyCUA framework lets computer-use agents act fast by learning direct action prediction · 4/5
+SkyCUA adds a fast policy that predicts clicks in one forward pass while a slow teacher preserves explicit reasoning. The two routes share a frozen backbone, and difficult steps are routed to the slow path.
 
-### [Developer shows code beating neural networks on benchmark tasks](https://trinkle23897.github.io/beating-neural-nets/) · 3/5
+**Why it matters:** It cuts the latency of reasoning-heavy agents so they can keep up with real-time computer operation.
 
-A developer published an interactive demo showing hand-written code outperforming neural networks on several benchmark tasks. The project gained 261 points on Hacker News.
+[SkyCUA on GitHub](https://github.com/Accio-org/SkyCUA) · [Project page](https://accio-org.github.io/SkyCUA)
 
-**Why it matters:** It reminds engineers that structured code can still exceed learned models on well-defined problems, offering a cheaper and more predictable alternative.
+### Youtu-VL-GUI runs a compact model to control computers through screenshots alone · 3/5
+Tencent researchers released a GUI-only agent that works on macOS, Windows, and Ubuntu using only screenshots, mouse, and keyboard. It avoids command-line tools and relies on a smaller vision-language model.
 
-[Demo on GitHub](https://trinkle23897.github.io/beating-neural-nets/) · [Hacker News discussion](https://news.ycombinator.com/item?id=51115249)
+**Why it matters:** A lightweight agent that needs no special APIs is easier to deploy and audit on standard desktops.
 
-### [Sphere AI Lab introduces PixelWorld for code-driven video generation](https://arxiv.org/abs/2612.47147) · 3/5
+[Project page](https://tencentcloudadp.github.io/youtu-vl/)
 
-Sphere AI Lab created PixelWorld, a training-free system where a language model writes code that directly outputs video frames. The approach models physics through code instead of learning it from data.
+### SketchInbetween generates animation frames by learning motion from keyframe endpoints · 3/5
+The system trains a sparse point trajectory predictor using a video synthesis objective, preserving clean lines and contour continuity across intermediate frames. It targets hand-drawn animation pipelines.
 
-**Why it matters:** Video generation gains physical consistency without additional training, letting developers simulate scenes by describing them in code.
+**Why it matters:** It automates the labor-intensive inbetweening step while keeping output usable for professional downstream work.
 
-[Paper on arXiv](https://arxiv.org/abs/2612.47147) · [GitHub repo](https://github.com/Sphere-AI-Lab/PixelWorld) · [Project page](https://spherelab.ai/PixelWorld/)
+[SketchInbetween on GitHub](https://github.com/YinHan-Zhang/SketchIn-between) · [Project page](https://yinhan-zhang.github.io/sketchinbetween)
 
-### [AI accelerates semiconductor fab investigations but engineers still diagnose root causes](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations) · 2/5
+### Evidence shows Claude desktop app sent chat titles to third-party tracker · 3/5
+A GitHub repository collects technical evidence that the Claude desktop application transmitted plaintext conversation titles and hardware details to a cloaked subdomain operated by Sift, with no enterprise exemption.
 
-IEEE Spectrum reports that AI tools now speed up root-cause analysis in chip fabrication plants, though human engineers remain essential for final diagnosis. Containment is automated but interpretation is not.
+**Why it matters:** Engineers can now verify the data paths themselves and assess compliance implications for sensitive workloads.
 
-**Why it matters:** Fab operators can reduce investigation time with AI assistance while retaining expert judgment for critical decisions.
-
-[Article on IEEE Spectrum](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations)
-
-### [Researchers propose selection regret audit for robot policy evaluators](https://arxiv.org/abs/2612.47170) · 2/5
-
-Researchers introduced a decision-level audit for automatic evaluators that choose robot policies. The method reports selection regret—how much worse the chosen policy is than the best option—along with uncertainty estimates.
-
-**Why it matters:** Robotics teams can now quantify the cost of trusting an automatic evaluator's top pick instead of relying on rank correlation alone.
-
-[Paper on arXiv](https://arxiv.org/abs/2612.47170)
+[Evidence repository](https://github.com/DavidBellamy/claude-sift-beacon-evidence) · [Hacker News discussion](https://news.ycombinator.com/item?id=51130170)
 
 ## What changed
 
+**Climbing**
+- [BOB12311/Orpheus_Hearing](https://huggingface.co/datasets/BOB12311/Orpheus_Hearing) — hearing-related dataset gaining attention
+- [iGerman00/spillover](https://github.com/iGerman00/spillover) — audio stem separation tool for desktop platforms
+- [nrdxp/grounding-necessity](https://github.com/nrdxp/grounding-necessity) — theoretical work on computation bounds and alignment
+
 **Cooled**
-- [Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](https://arxiv.org/abs/2612.45387) — multi-robot manipulation framework
+- (none)
 
 ## Still developing
 
-- [LLaDA3.0-Live full-duplex speech model](https://arxiv.org/abs/2612.44721) (day 2)
-- [OpenFrontier-10K reasoning dataset](https://huggingface.co/datasets/aimar00/OpenFrontier-10K) (day 7)
-- [Mistral 5 Nano and Flash models](https://mistral.ai/news/mistral-5/) (day 12)
+- [OpenFrontier-10K dataset](https://huggingface.co/datasets/aimar00/OpenFrontier-10K) — day 8
+- [MUEcontent dataset](https://huggingface.co/datasets/MUNightmare/MUEcontent) — day 7
+- [NemoChonk 95B quantized model](https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF) — day 4
 
 ## Watch-list
 
-- [ZeroLattice runs 95B model on single consumer GPU](https://arxiv.org/abs/2612.47041)
-- [Instant-RUA reuses robot skills for 8x speedups](https://arxiv.org/abs/2612.46283)
-- [MiniCPM-o-5_5 multimodal model trending on Hugging Face](https://huggingface.co/openbmb/MiniCPM-o-5_5)
+- [MiniCPM-o 5.5 multimodal model](https://huggingface.co/openbmb/MiniCPM-o-5_5) — any-to-any model with high download velocity
+- [AI learning roadmap with 50k resources](https://github.com/unicodef1wn/aiskilltree) — curated skill tree for agents and local LLMs
+- [IEEE article on AI in semiconductor fab investigations](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations) — root-cause analysis case study
 
 ---
 

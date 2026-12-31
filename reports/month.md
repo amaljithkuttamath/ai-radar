@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Tue 1 Dec to Wed 30 Dec
+## The last 30 days · Wed 2 Dec to Thu 31 Dec
 
 ### Stories with staying power
 
@@ -17,25 +17,25 @@ What changed in AI, in plain words.
 
 ### Where attention moved
 
-How often each topic came up per daily edition, this month against the month before (21 editions against 29). Counted from the digests' wording, so read it as direction, not exact size.
+How often each topic came up per daily edition, this month against the month before (22 editions against 28). Counted from the digests' wording, so read it as direction, not exact size.
 
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
-| Retrieval and RAG | 0.4 | 2.2 | Down 79% |
+| Retrieval and RAG | 0.4 | 2.2 | Down 80% |
 | Open-weight models | 0.2 | 1.0 | Down 74% |
-| Multimodal and vision | 5.5 | 13.9 | Down 60% |
-| Diffusion models | 2.2 | 0.9 | Up 2.3x |
-| Reasoning | 1.1 | 2.3 | Down 50% |
-| Coding agents | 1.4 | 0.8 | Up 1.7x |
-| Long context and memory | 1.0 | 1.6 | Down 39% |
-| Inference cost and speed | 2.3 | 3.3 | Steady |
+| Multimodal and vision | 5.4 | 13.9 | Down 61% |
+| Diffusion models | 2.1 | 0.9 | Up 2.2x |
+| Reasoning | 1.1 | 2.4 | Down 50% |
+| Long context and memory | 0.9 | 1.7 | Down 43% |
+| Coding agents | 1.3 | 0.8 | Up 1.6x |
+| Safety and security | 1.2 | 1.8 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Multimodal and vision", "Inference cost and speed", "Diffusion models", "Coding agents", "Reasoning", "Long context and memory", "Retrieval and RAG", "Open-weight models"]
+    x-axis ["Multimodal and vision", "Diffusion models", "Coding agents", "Safety and security", "Reasoning", "Long context and memory", "Retrieval and RAG", "Open-weight models"]
     y-axis "Mentions"
-    bar [5.5, 2.3, 2.2, 1.4, 1.1, 1.0, 0.4, 0.2]
+    bar [5.4, 2.1, 1.3, 1.2, 1.1, 0.9, 0.4, 0.2]
 ```
 
-[All 21 editions this month, and every one before](README.md)
+[All 22 editions this month, and every one before](README.md)
