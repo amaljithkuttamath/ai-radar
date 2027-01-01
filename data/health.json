@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:36:15.495557+00:00",
+  "generated": "2027-01-01T21:52:00.562193+00:00",
   "repo": "amaljithkuttamath/ai-radar",
   "status": "warn",
   "signals": [
@@ -7,7 +7,7 @@
       "key": "digest",
       "label": "Daily digest",
       "status": "ok",
-      "age_h": 3.2,
+      "age_h": 3.1,
       "threshold_h": 48,
       "detail": "last digest committed 3h ago",
       "url": "https://github.com/amaljithkuttamath/ai-radar/blob/main/reports/latest.md"
@@ -25,7 +25,7 @@
       "key": "evals",
       "label": "Eval loop",
       "status": "warn",
-      "age_h": 3.2,
+      "age_h": 3.1,
       "threshold_h": 48,
       "detail": "grader last committed 3h ago \u00b7 tier 0 only, no model judgement",
       "url": "https://github.com/amaljithkuttamath/ai-radar/blob/main/evals/latest.json"
@@ -48,8 +48,8 @@
       "status": "ok",
       "conclusion": "success",
       "fail_streak": 0,
-      "last_run_at": "2026-12-31T18:20:32Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/53015869460",
+      "last_run_at": "2027-01-01T18:40:44Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/53182085719",
       "observed": true
     },
     {
@@ -58,8 +58,8 @@
       "status": "ok",
       "conclusion": "success",
       "fail_streak": 0,
-      "last_run_at": "2026-12-31T18:21:35Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/53015966276",
+      "last_run_at": "2027-01-01T18:43:50Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/53182167389",
       "observed": true
     },
     {
@@ -68,9 +68,19 @@
       "status": "ok",
       "conclusion": "success",
       "fail_streak": 0,
-      "last_run_at": "2026-12-31T21:10:24Z",
-      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/53038773653",
+      "last_run_at": "2027-01-01T21:32:57Z",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/runs/53202859781",
       "observed": true
+    },
+    {
+      "key": "eval-judged",
+      "label": "Independent model review",
+      "status": "unknown",
+      "conclusion": null,
+      "fail_streak": 0,
+      "last_run_at": null,
+      "url": "https://github.com/amaljithkuttamath/ai-radar/actions/workflows/eval-judged.yml",
+      "observed": false
     }
   ]
 }
