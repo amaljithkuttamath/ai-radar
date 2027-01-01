@@ -1,69 +1,61 @@
 <!-- radar:nav -->
-`radar`  ·  [← 2026-12-30](2026-12-30-digest.md)  ·  [index](README.md)  ·  _newest_ →
+`radar`  ·  [← 2026-12-31](2026-12-31-digest.md)  ·  [index](README.md)  ·  _newest_ →
 <!-- /radar:nav -->
 
-# AI Radar — 2026-12-31
+# AI Radar — 2027-01-01
 
-Two new benchmarks test whether AI agents can handle professional audio-visual work and operate computers at real-time speed.
+Researchers released a benchmark testing whether AI agents can handle real-world audio-visual professional workflows, not just answer questions. The suite includes code and a project page.
 
 ## Main list
 
-### Researchers introduce OmniALE benchmark for professional audio-visual agent workflows · 4/5
-A team from NJU-LINK released Omni Agents' Last Exam, a benchmark of 88 long-horizon tasks that require joint audio-visual perception and tool use. The benchmark measures whether agents can complete professional production workflows rather than answer questions.
+### [Researchers benchmark AI agents on real-world audio-visual workflows](https://arxiv.org/abs/2612.48994) · 4/5
 
-**Why it matters:** It gives a concrete target for agents that must coordinate sound, video, and tools under real production standards.
+Nanjing University researchers introduced OmniALE, a benchmark evaluating whether multimodal agents can independently complete professional audio-visual tasks like video editing and sound design. The suite includes a GitHub repository and project page.
+
+**Why it matters:** It shifts evaluation from question-answering to measurable workflow completion, giving developers a concrete target for agent capabilities.
 
 [OmniALE on GitHub](https://github.com/NJU-LINK/OmniALE) · [Project page](https://nju-link.github.io/OmniALE/)
 
-### SkyCUA framework lets computer-use agents act fast by learning direct action prediction · 4/5
-SkyCUA adds a fast policy that predicts clicks in one forward pass while a slow teacher preserves explicit reasoning. The two routes share a frozen backbone, and difficult steps are routed to the slow path.
+### [SkyCUA speeds up computer-use agents with dual-speed reasoning](https://arxiv.org/abs/2612.48821) · 3/5
 
-**Why it matters:** It cuts the latency of reasoning-heavy agents so they can keep up with real-time computer operation.
+Accio-org released SkyCUA, a framework that lets vision-language models predict clicks in one forward pass while preserving explicit reasoning on a shared backbone. The code and demo are on GitHub.
+
+**Why it matters:** It cuts the latency of computer-use agents by avoiding step-by-step reasoning traces for every action.
 
 [SkyCUA on GitHub](https://github.com/Accio-org/SkyCUA) · [Project page](https://accio-org.github.io/SkyCUA)
 
-### Youtu-VL-GUI runs a compact model to control computers through screenshots alone · 3/5
-Tencent researchers released a GUI-only agent that works on macOS, Windows, and Ubuntu using only screenshots, mouse, and keyboard. It avoids command-line tools and relies on a smaller vision-language model.
+### [LEGO SAM segments 3D LEGO models by disassembly](https://arxiv.org/abs/2612.51139) · 2/5
 
-**Why it matters:** A lightweight agent that needs no special APIs is easier to deploy and audit on standard desktops.
+A new method segments LEGO models into semantic parts by atomizing bricks and iteratively removing well-segmented pieces using a 2D multimodal model and 3D priors. No training required.
 
-[Project page](https://tencentcloudadp.github.io/youtu-vl/)
+**Why it matters:** It provides a training-free way to parse complex 3D assemblies into meaningful components for robotics or design tools.
 
-### SketchInbetween generates animation frames by learning motion from keyframe endpoints · 3/5
-The system trains a sparse point trajectory predictor using a video synthesis objective, preserving clean lines and contour continuity across intermediate frames. It targets hand-drawn animation pipelines.
+### [ARM-FAT defends federated learning against adversarial attacks](https://arxiv.org/abs/2612.51060) · 2/5
 
-**Why it matters:** It automates the labor-intensive inbetweening step while keeping output usable for professional downstream work.
+Researchers proposed Adaptive veRtex Mixup Federated Adversarial Training, a defense that mixes clean data representations with adversarial examples to harden distributed models. Code is on GitHub.
 
-[SketchInbetween on GitHub](https://github.com/YinHan-Zhang/SketchIn-between) · [Project page](https://yinhan-zhang.github.io/sketchinbetween)
+**Why it matters:** It addresses a key vulnerability in federated learning where distributed data makes models susceptible to poisoning.
 
-### Evidence shows Claude desktop app sent chat titles to third-party tracker · 3/5
-A GitHub repository collects technical evidence that the Claude desktop application transmitted plaintext conversation titles and hardware details to a cloaked subdomain operated by Sift, with no enterprise exemption.
+[ARM-FAT on GitHub](https://github.com/Skyress1/ARM-FAT)
 
-**Why it matters:** Engineers can now verify the data paths themselves and assess compliance implications for sensitive workloads.
+### [SpaceXSI and RiverAI release new frontier models](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) · 2/5
 
-[Evidence repository](https://github.com/DavidBellamy/claude-sift-beacon-evidence) · [Hacker News discussion](https://news.ycombinator.com/item?id=51130170)
+Simon Willison reports that SpaceXSI announced Grok 5 with internal benchmarks claiming top rankings, while RiverAI released River-1-Base on Hugging Face. Both appeared on December 31.
+
+**Why it matters:** It gives developers new options for reasoning and knowledge-work tasks from two labs pushing year-end updates.
+
+[River-1-Base on Hugging Face](https://huggingface.co/riverai-org/River-1-Base) · [Agnes-3.1-Flash on Hugging Face](https://huggingface.co/Agnes-AI/Agnes-3.1-Flash)
 
 ## What changed
 
 **Climbing**
-- [BOB12311/Orpheus_Hearing](https://huggingface.co/datasets/BOB12311/Orpheus_Hearing) — hearing-related dataset gaining attention
-- [iGerman00/spillover](https://github.com/iGerman00/spillover) — audio stem separation tool for desktop platforms
-- [nrdxp/grounding-necessity](https://github.com/nrdxp/grounding-necessity) — theoretical work on computation bounds and alignment
-
-**Cooled**
-- (none)
-
-## Still developing
-
-- [OpenFrontier-10K dataset](https://huggingface.co/datasets/aimar00/OpenFrontier-10K) — day 8
-- [MUEcontent dataset](https://huggingface.co/datasets/MUNightmare/MUEcontent) — day 7
-- [NemoChonk 95B quantized model](https://huggingface.co/ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF) — day 4
+- [unicodef1wn/aiskilltree](https://github.com/unicodef1wn/aiskilltree) — AI learning roadmap with 53k resources
 
 ## Watch-list
 
-- [MiniCPM-o 5.5 multimodal model](https://huggingface.co/openbmb/MiniCPM-o-5_5) — any-to-any model with high download velocity
-- [AI learning roadmap with 50k resources](https://github.com/unicodef1wn/aiskilltree) — curated skill tree for agents and local LLMs
-- [IEEE article on AI in semiconductor fab investigations](https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations) — root-cause analysis case study
+- [Same Procedure, Different Rules](https://arxiv.org/abs/2612.51092) — agents that adapt repairs across organizational contexts
+- [shaunikm/tiny-handwriting-diffusion](https://github.com/shaunikm/tiny-handwriting-diffusion) — handwriting diffusion model in 3.7 KB
+- [riverai-org/River-1-Base](https://huggingface.co/riverai-org/River-1-Base) — new text-generation model on Hugging Face
 
 ---
 

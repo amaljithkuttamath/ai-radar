@@ -4,7 +4,7 @@ What changed in AI, in plain words.
 
 [Yesterday](../README.md) · [This week](week.md) · **This month**
 
-## The last 30 days · Wed 2 Dec to Thu 31 Dec
+## The last 30 days · Thu 3 Dec to Fri 1 Jan
 
 ### Stories with staying power
 
@@ -21,21 +21,21 @@ How often each topic came up per daily edition, this month against the month bef
 
 | Topic | Last 30 days | Before | Trend |
 |---|---:|---:|---|
-| Retrieval and RAG | 0.4 | 2.2 | Down 80% |
-| Open-weight models | 0.2 | 1.0 | Down 74% |
-| Multimodal and vision | 5.4 | 13.9 | Down 61% |
-| Diffusion models | 2.1 | 0.9 | Up 2.2x |
-| Reasoning | 1.1 | 2.4 | Down 50% |
-| Long context and memory | 0.9 | 1.7 | Down 43% |
-| Coding agents | 1.3 | 0.8 | Up 1.6x |
-| Safety and security | 1.2 | 1.8 | Steady |
+| Retrieval and RAG | 0.4 | 1.9 | Down 77% |
+| Long context and memory | 0.6 | 1.9 | Down 63% |
+| Multimodal and vision | 5.2 | 13.8 | Down 62% |
+| Diffusion models | 2.2 | 0.9 | Up 2.3x |
+| Safety and security | 1.0 | 2.0 | Down 45% |
+| Reasoning | 1.3 | 2.2 | Down 40% |
+| Inference cost and speed | 2.3 | 3.4 | Steady |
+| AI for science | 1.9 | 2.8 | Steady |
 
 ```mermaid
 xychart-beta
     title "Mentions per edition, last 30 days"
-    x-axis ["Multimodal and vision", "Diffusion models", "Coding agents", "Safety and security", "Reasoning", "Long context and memory", "Retrieval and RAG", "Open-weight models"]
+    x-axis ["Multimodal and vision", "Inference cost and speed", "Diffusion models", "AI for science", "Reasoning", "Safety and security", "Long context and memory", "Retrieval and RAG"]
     y-axis "Mentions"
-    bar [5.4, 2.1, 1.3, 1.2, 1.1, 0.9, 0.4, 0.2]
+    bar [5.2, 2.3, 2.2, 1.9, 1.3, 1.0, 0.6, 0.4]
 ```
 
 [All 22 editions this month, and every one before](README.md)

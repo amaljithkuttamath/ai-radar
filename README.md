@@ -9,13 +9,17 @@ what matters, with every link checked against its source.
 
 **Yesterday** · [This week](reports/week.md) · [This month](reports/month.md)
 
-### New in the last two days · Thu 31 Dec
+### New in the last two days · Fri 1 Jan
 
-> Two new benchmarks test whether AI agents can handle professional audio-visual work and operate computers at real-time speed.
+> Researchers released a benchmark testing whether AI agents can handle real-world audio-visual professional workflows, not just answer questions. The suite includes code and a project page.
 
-_A quiet day: nothing new cleared the bar. Still unfolding is below._
+- **[Researchers benchmark AI agents on real-world audio-visual workflows](https://arxiv.org/abs/2612.48994)** Nanjing University researchers introduced OmniALE, a benchmark evaluating whether multimodal agents can independently complete professional audio-visual tasks like video editing a…
+- **[SkyCUA speeds up computer-use agents with dual-speed reasoning](https://arxiv.org/abs/2612.48821)** Accio-org released SkyCUA, a framework that lets vision-language models predict clicks in one forward pass while preserving explicit reasoning on a shared backbone.
+- **[LEGO SAM segments 3D LEGO models by disassembly](https://arxiv.org/abs/2612.51139)** A new method segments LEGO models into semantic parts by atomizing bricks and iteratively removing well-segmented pieces using a 2D multimodal model and 3D priors.
+- **[ARM-FAT defends federated learning against adversarial attacks](https://arxiv.org/abs/2612.51060)** Researchers proposed Adaptive veRtex Mixup Federated Adversarial Training, a defense that mixes clean data representations with adversarial examples to harden distributed models.
+- **[SpaceXSI and RiverAI release new frontier models](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)** Simon Willison reports that SpaceXSI announced Grok 5 with internal benchmarks claiming top rankings, while RiverAI released River-1-Base on Hugging Face.
 
-[Read the full briefing](reports/2026-12-31-digest.md) · [Every edition](reports/README.md)
+[Read the full briefing](reports/2027-01-01-digest.md) · [Every edition](reports/README.md)
 
 <!-- frontpage:end -->
 
