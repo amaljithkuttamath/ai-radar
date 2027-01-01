@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "mode": "deterministic",
   "grader_model": "",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
-  "digest_commit_time_utc": "2026-12-31T18:21:29Z",
+  "digest_commit_time_utc": "2027-01-01T18:43:43Z",
   "age_hours_at_eval": 0.0,
   "tier0": {
     "module_hash": "b9d5d0f52167",
     "metrics": {
       "age_h": 0.0,
-      "links_total": 18,
+      "links_total": 15,
       "links_broken": 0,
-      "links_unverified": 1,
+      "links_unverified": 0,
       "main_items": 5,
-      "main_score_mean": 3.4,
-      "sections_present": 6,
-      "expected_sections": 4,
+      "main_score_mean": 2.6,
+      "sections_present": 4,
+      "expected_sections": 3,
       "tracked_items": 60,
       "reobservation_rate": 1.0,
-      "traction_observations": 54,
+      "traction_observations": 59,
       "degraded_synthesis": false,
       "forecast_accuracy": 0.643,
       "claims_open": 0
@@ -27,7 +27,7 @@
       {
         "key": "structure",
         "ok": true,
-        "detail": "title and 6 section(s); 4/7 of the prompt's sections present"
+        "detail": "title and 4 section(s); 3/7 of the prompt's sections present"
       },
       {
         "key": "main_list_nonempty",
@@ -37,7 +37,7 @@
       {
         "key": "links_resolve",
         "ok": true,
-        "detail": "no dead links; 1/18 declined to answer"
+        "detail": "every link answered 2xx"
       },
       {
         "key": "synthesis_present",
@@ -68,12 +68,7 @@
     "reobservation_rate": 1.0,
     "forecast_accuracy": 0.643
   },
-  "broken_urls": [
-    {
-      "url": "https://news.ycombinator.com/item?id=51130170",
-      "status": 405
-    }
-  ],
+  "broken_urls": [],
   "missed_stories": [],
   "degraded_reason": "--tier0-only: model call skipped by request"
 }
