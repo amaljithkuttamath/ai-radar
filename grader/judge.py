@@ -311,7 +311,7 @@ def judge(digest: str, rubric: str, age_h: float, broken: list[dict],
         try:
             raw = llm.chat(system, user, model)
         except urllib.error.HTTPError as ex:
-            if ex.code in llm.RETRYABLE_STATUS and attempt < len(candidates) - 1:
+            if (ex.code in llm.RETRYABLE_STATUS or (ex.code == 404 and not only_candidate)) and attempt < len(candidates) - 1:
                 print(f"[grader] {model} unavailable ({ex.code}); trying the next family",
                       file=sys.stderr)
                 refusals.append(f"{model}: HTTP {ex.code}")

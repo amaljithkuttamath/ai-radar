@@ -77,6 +77,8 @@ _FAMILY_HINTS = {
     "command": "cohere", "cohere": "cohere",
     "nova": "amazon",
     "phi-": "microsoft",
+    # Z.ai is the GLM model family (OpenRouter Z.ai catalog and first-party model card).
+    "z-ai": "zhipu", "zhipu": "zhipu", "glm-": "zhipu",
 }
 
 
@@ -232,21 +234,29 @@ def auto_candidates(role: str, env: dict | None = None, timeout: int = 15,
 
     out: list[str] = []
     seen: set[str] = set()
+    alternates: list[str] = []
+    strict = env.get("RADAR_STRICT_FREE", "0") == "1"
     for m in ranked:
         mid = m.get("id", "")
         fam = family(mid)
         # An unrecognised family is skipped, not chosen. The fence would refuse it anyway
         # (ADR-0007), and picking one would produce a confusing refusal about a model
         # nobody selected.
-        if env.get("RADAR_STRICT_FREE", "0") == "1" and not mid.endswith(":free"):
+        if strict and (not mid.endswith(":free") or mid.startswith("~")):
             continue
-        if not fam or fam in avoid or fam in seen:
+        if not fam or fam in avoid:
+            continue
+        if fam in seen:
+            if strict:
+                alternates.append(mid)
             continue
         out.append(mid)
         seen.add(fam)
         if len(out) >= limit:
             break
-    return out
+    # Strict free runner: prefer distinct families, then bounded same-family alternatives
+    # outside the author family when the catalog has very few independent families.
+    return (out + alternates)[:limit] if strict else out
 
 
 def auto_model(role: str, env: dict | None = None, timeout: int = 15) -> str:

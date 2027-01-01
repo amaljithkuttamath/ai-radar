@@ -142,3 +142,30 @@ def test_runner_rejects_requested_only_or_wrong_hash(tmp_path, monkeypatch):
     assert run_judged.main() == 1
     ev["partial_judgment"]["digest_sha256"] = receipt["sha256"]
     assert run_judged.main() == 0
+
+
+def test_live_catalog_glm_and_alternate_gemma_routes(monkeypatch):
+    model_ids = [
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "~z-ai/glm-latest:free",
+        "z-ai/glm-5.3:free",
+        "google/gemma-4-26b-a4b-it:free",
+        "google/gemma-4-31b-it:free",
+    ]
+    models = [
+        {
+            "id": name,
+            "pricing": {"prompt": "0", "completion": "0"},
+            "context_length": 100 if "gemma" in name else 1000,
+        }
+        for name in model_ids
+    ]
+    monkeypatch.setattr(llm, "catalog", lambda *a, **kw: models)
+    env = {
+        "RADAR_LLM_API_KEY": "fixture",
+        "RADAR_LLM_BASE_URL": "https://openrouter.ai/api/v1",
+        "RADAR_SYNTHESIS_MODEL": model_ids[0],
+        "RADAR_STRICT_FREE": "1",
+    }
+    assert llm.family("z-ai/glm-5.3:free") == "zhipu"
+    assert llm.auto_candidates(llm.GRADER, env) == model_ids[2:]
