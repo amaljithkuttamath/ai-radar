@@ -1,0 +1,79 @@
+name: eval-judged
+
+# An independent, clock-triggered runner, not a downstream success of distill.
+# Model calls run on schedule or explicit dispatch, never on PR events.
+on:
+  schedule:
+    - cron: "30 22 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Read-only model test (no Git writes)"
+        type: boolean
+        default: true
+      legacy_author:
+        description: "Legacy model explicitly verified from a historical run (optional)"
+        type: string
+        default: ""
+      legacy_sha:
+        description: "Exact publication SHA-256 that the legacy author applies to"
+        type: string
+        default: ""
+
+# Share the tier-zero writer's lock; the scheduled job has its own clock.
+concurrency:
+  group: eval-deterministic
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Evaluate the committed publication with a different model family
+        id: grade
+        env:
+          RADAR_LLM_API_KEY: ${{ secrets.RADAR_LLM_API_KEY }}
+          RADAR_LLM_BASE_URL: https://openrouter.ai/api/v1
+          RADAR_LLM_TIMEOUT: "75"
+          RADAR_LLM_MAX_TOKENS: "8000"
+          DRY_RUN: ${{ inputs.dry_run }}
+          LEGACY_AUTHOR: ${{ inputs.legacy_author }}
+          LEGACY_SHA: ${{ inputs.legacy_sha }}
+        run: |
+          set -euo pipefail
+          sha256sum reports/latest.md | cut -d' ' -f1 > /tmp/graded-digest-sha
+          args=()
+          [[ "$DRY_RUN" != true ]] || args+=(--dry-run)
+          python -m grader.run_judged "${args[@]}" --legacy-author "$LEGACY_AUTHOR" --legacy-sha "$LEGACY_SHA"
+
+      - name: Commit evaluation artifacts without publishing over a newer edition
+        if: always() && inputs.dry_run != true && steps.grade.outcome != 'skipped'
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          expected=$(cat /tmp/graded-digest-sha)
+          observed=$(git show origin/main:reports/latest.md | sha256sum | cut -d' ' -f1)
+          if [[ "$expected" != "$observed" ]]; then
+            echo "::error::Digest changed since evaluation; refusing to publish an older eval"
+            exit 1
+          fi
+          git config user.name "radar-eval-bot"
+          git config user.email "radar-eval-bot@users.noreply.github.com"
+          git add evals/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "evals: independent quality review and attempt receipt"
+          git rebase origin/main
+          git push origin HEAD:main

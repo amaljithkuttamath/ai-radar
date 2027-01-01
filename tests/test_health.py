@@ -44,6 +44,8 @@ from health import (  # noqa: E402
 from health import (  # noqa: E402
     fetch_open_alarms as real_fetch_open_alarms,
     latest_eval_is_unjudged as real_latest_eval_is_unjudged,
+    latest_eval_is_partial as real_latest_eval_is_partial,
+    digest_is_degraded as real_digest_is_degraded,
 )
 
 NOW = datetime(2026, 9, 20, 12, 0, tzinfo=timezone.utc)
@@ -64,6 +66,8 @@ def _no_network_and_full_history(monkeypatch):
     # depends on whether a grader run happened to leave a deterministic eval there —
     # which is exactly what it did, once. Tests must not read live pipeline state.
     monkeypatch.setattr(h, "latest_eval_is_unjudged", lambda *a, **kw: False)
+    monkeypatch.setattr(h, "latest_eval_is_partial", lambda *a, **kw: False)
+    monkeypatch.setattr(h, "digest_is_degraded", lambda *a, **kw: False)
 
 
 # --- age classification ----------------------------------------------------
@@ -318,26 +322,23 @@ def test_degraded_marker_matches_the_string_synthesize_actually_writes():
 
 
 def test_degraded_digest_is_detected(tmp_path):
-    import health as h
     from distill import synthesize
 
     d = tmp_path / "latest.md"
     d.write_text(synthesize.degraded_banner("anthropic", "HTTP 410 Gone") + "# AI Radar\n")
-    assert h.digest_is_degraded(d) is True
+    assert real_digest_is_degraded(d) is True
 
 
 def test_synthesized_digest_is_not_flagged(tmp_path):
-    import health as h
 
     d = tmp_path / "latest.md"
     d.write_text("# AI Radar — 2026-08-09\n\n**Top-line** — a real synthesized read.\n")
-    assert h.digest_is_degraded(d) is False
+    assert real_digest_is_degraded(d) is False
 
 
 def test_missing_digest_is_unknown_not_healthy(tmp_path):
-    import health as h
 
-    assert h.digest_is_degraded(tmp_path / "nope.md") is None
+    assert real_digest_is_degraded(tmp_path / "nope.md") is None
 
 
 def test_degraded_digest_warns_without_escalating(monkeypatch):
@@ -709,3 +710,19 @@ def test_excluding_one_signal_does_not_hide_the_others():
     }
     lines = reason_lines(health, exclude=h.ESCALATION_EXCLUDED)
     assert len(lines) == 1 and "Eval loop" in lines[0]
+
+
+def test_partial_model_review_is_not_full_rubric_ok(tmp_path, monkeypatch):
+    import health as h
+
+    p = tmp_path / "latest.json"
+    p.write_text('{"mode":"partial","grader_model":"google/gemma:free"}')
+    assert real_latest_eval_is_partial(p) is True
+    assert real_latest_eval_is_unjudged(p) is False
+    monkeypatch.setattr(h, "fetch_runs", lambda *a, **kw: [])
+    monkeypatch.setattr(h, "git_age_hours", lambda *a, **kw: 1.0)
+    monkeypatch.setattr(h, "latest_eval_is_partial", lambda: True)
+    evals = next(signal for signal in h.build_health()["signals"] if signal["key"] == "evals")
+    assert evals["status"] == WARN
+    assert "scoped model review" in evals["detail"]
+    assert "no model judgement" not in evals["detail"]

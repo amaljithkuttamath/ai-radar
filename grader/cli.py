@@ -48,9 +48,19 @@ def _read(path: Path) -> str | None:
 def previous_digest(reports: Path, current: Path) -> str | None:
     """The digest before today's, for A4. OPTIONAL per grader.md: absent is a valid state
     on a first run, and A4 falls back to scoring today's internal consistency."""
+    body = _read(current)
+    day = freshness.h1_date(body or "")
+    if day is None:
+        return None  # the comparator is optional, and a guessed date is not evidence
+    cutoff = day.strftime("%Y-%m-%d")
     dated = sorted(reports.glob("[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]-digest.md"))
-    dated = [p for p in dated if p.resolve() != current.resolve()]
-    return _read(dated[-1]) if dated else None
+    for path in reversed(dated):
+        if path.name[:10] < cutoff:
+            previous = _read(path)
+            previous_day = freshness.h1_date(previous or "")
+            if previous_day is not None and previous_day < day:
+                return previous
+    return None
 
 
 def run(argv: list[str] | None = None) -> int:
@@ -161,6 +171,8 @@ def run(argv: list[str] | None = None) -> int:
     # malformed verdict — so the reason is carried into the eval and the attempt log
     # rather than collapsed into "the grader didn't run".
     verdict, model, degraded_reason = None, "", ""
+    previous = previous_digest(reports, digest_path)
+    profile = _read(ROOT / "config" / "profile.yaml")
     if args.tier0_only:
         degraded_reason = "--tier0-only: model call skipped by request"
     else:
@@ -172,8 +184,8 @@ def run(argv: list[str] | None = None) -> int:
             print("[grader] rubric.md missing; using embedded anchors", file=sys.stderr)
         try:
             verdict, model = judge.judge(
-                digest, rubric, age_h, broken,
-                previous_digest(reports, digest_path))
+                digest, rubric, age_h, broken, previous,
+                editorial=True, profile=profile)
         except SeparationViolation as ex:
             # Still not an escalation, and emphatically not a reason to grade anyway: the
             # fence refusing is the fence working (I-08). Panickssery et al. (2024) measured
@@ -193,11 +205,14 @@ def run(argv: list[str] | None = None) -> int:
             age_h=age_h, broken=broken, tier0=tier0, revs=revs,
             reason=degraded_reason, trusted=trusted_reading)
     else:
-        ev = artifacts.assemble(
-            date=date, mode=args.mode, grader_model=model,
-            digest_commit_time=published, age_h=age_h, verdict=verdict,
-            x3=freshness.x3_score(age_h), a2_ceiling=ceiling, broken=broken,
-            tier0=tier0, revs=revs, trusted=trusted_reading)
+        unassessed = dict(judge.UNASSESSED)
+        if not profile:
+            unassessed["A3"] = "Current interest profile unavailable."
+        ev = artifacts.assemble_partial(
+            date=date, grader_model=model, digest_commit_time=published,
+            age_h=age_h, verdict=verdict, a2_ceiling=ceiling, broken=broken,
+            receipt=judge.editorial_receipt(digest, previous, profile),
+            unassessed=unassessed, tier0=tier0, revs=revs, trusted=trusted_reading)
 
     try:
         artifacts.validate(ev)
@@ -210,6 +225,8 @@ def run(argv: list[str] | None = None) -> int:
         print(f"[grader] quality={ev['quality']['overall']} "
               f"experience={ev['experience']['overall']} overall={ev['overall']} "
               f"(grader_model={model})")
+    elif ev.get("mode") == artifacts.PARTIAL:
+        print(f"[grader] scoped editorial model review (grader_model={model}); no full-rubric aggregate")
     else:
         print(f"[grader] deterministic eval (no model judgement): {degraded_reason}")
 
@@ -248,8 +265,9 @@ def run(argv: list[str] | None = None) -> int:
             with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
                 fh.write(f"goodhart={finding['metric']}\n")
 
-    _log_attempt(outcome="judged" if artifacts.is_judged(ev) else "deterministic",
-                 reason=degraded_reason, grader_model=model, tier0=tier0)
+    outcome = ("judged" if artifacts.is_judged(ev) else
+               "partial" if ev.get("mode") == artifacts.PARTIAL else "deterministic")
+    _log_attempt(outcome=outcome, reason=degraded_reason, grader_model=model, tier0=tier0)
     prior = attempts.load()
     if prior:
         print(f"[grader] {attempts.summary(prior)}")

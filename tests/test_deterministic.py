@@ -498,15 +498,18 @@ def test_the_checker_raises_no_false_alarms_on_any_committed_digest():
 
     A digest is allowed to fail `structure` (four genuinely are: three shipped the model's
     reasoning transcript, one shipped six lines). Nothing else may fail, because nothing
-    else is actually wrong with the other 85.
+    else is actually wrong, except a labeled fallback lacking model synthesis.
     """
     digests = _committed_digests()
     assert len(digests) > 50, "corpus too small for this test to mean anything"
 
     unexpected = []
     for path in digests:
-        result = deterministic.evaluate(path.read_text(), age_h=1.0, broken=[], link_count=5, tracked={})
+        text = path.read_text()
+        result = deterministic.evaluate(text, age_h=1.0, broken=[], link_count=5, tracked={})
         for key in result["failed"]:
+            if key == "synthesis_present" and deterministic.DEGRADED_MARKER in text:
+                continue  # labeled fallback is valid publication, not successful synthesis
             if key != "structure":
                 unexpected.append(f"{path.name}: {key}")
     assert unexpected == []

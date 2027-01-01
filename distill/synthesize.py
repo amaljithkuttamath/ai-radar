@@ -431,10 +431,17 @@ def _compact_delta(delta: dict, top: int = MOVERS_TOP) -> dict:
     return out
 
 
+_LAST_AUTHOR: str | None = None
+_LAST_REQUESTED_MODEL: str | None = None
+
+
 def call_anthropic(system: str, user: str, model: str | None = None) -> str:
+    global _LAST_AUTHOR, _LAST_REQUESTED_MODEL
+    _LAST_AUTHOR = None
+    _LAST_REQUESTED_MODEL = model or os.environ.get("RADAR_ANTHROPIC_MODEL", "claude-opus-4-8")
     body = json.dumps(
         {
-            "model": model or os.environ.get("RADAR_ANTHROPIC_MODEL", "claude-opus-4-8"),
+            "model": _LAST_REQUESTED_MODEL,
             # Matches llm.MAX_TOKENS. The native Anthropic path does not go through llm.chat,
             # so the two ceilings are set separately and a test asserts they agree — a digest
             # budget that depends on which caller you took is a bug waiting for a provider
@@ -455,6 +462,7 @@ def call_anthropic(system: str, user: str, model: str | None = None) -> str:
     )
     with urllib.request.urlopen(req, timeout=120) as r:
         data = json.loads(r.read())
+    _LAST_AUTHOR = data.get("model") or None
     return "".join(b.get("text", "") for b in data.get("content", []))
 
 
@@ -466,7 +474,14 @@ def call_openai_compat(system: str, user: str, model: str | None = None) -> str:
     read one `RADAR_LLM_BASE_URL` + `RADAR_LLM_API_KEY` and differ only in which model
     they name, which is the thing the separation fence actually cares about.
     """
-    return llm.chat(system, user, model or llm.model_for(llm.SYNTHESIS))
+    global _LAST_AUTHOR, _LAST_REQUESTED_MODEL
+    _LAST_AUTHOR = None
+    _LAST_REQUESTED_MODEL = model or llm.model_for(llm.SYNTHESIS)
+    llm.reset_response_model()
+    try:
+        return llm.chat(system, user, _LAST_REQUESTED_MODEL)
+    finally:
+        _LAST_AUTHOR = llm.last_response_model()
 
 
 # `call_github` lived here until 2026-08. GitHub Models was retired on 2026-07-30 and
@@ -477,9 +492,12 @@ def call_openai_compat(system: str, user: str, model: str | None = None) -> str:
 
 
 def call_ollama(system: str, user: str, model: str | None = None) -> str:
+    global _LAST_AUTHOR, _LAST_REQUESTED_MODEL
+    _LAST_AUTHOR = None
+    _LAST_REQUESTED_MODEL = model or os.environ.get("RADAR_OLLAMA_MODEL", "qwen3:4b")
     body = json.dumps(
         {
-            "model": model or os.environ.get("RADAR_OLLAMA_MODEL", "qwen3:4b"),
+            "model": _LAST_REQUESTED_MODEL,
             "system": system,
             "prompt": user,
             "stream": False,
@@ -489,7 +507,9 @@ def call_ollama(system: str, user: str, model: str | None = None) -> str:
         "http://localhost:11434/api/generate", data=body, headers={"content-type": "application/json"}
     )
     with urllib.request.urlopen(req, timeout=300) as r:
-        return json.loads(r.read()).get("response", "")
+        data = json.loads(r.read())
+    _LAST_AUTHOR = data.get("model") or None
+    return data.get("response", "")
 
 
 _DECODER = json.JSONDecoder()
@@ -936,7 +956,19 @@ def drop_unsupported_links(report: str, user: str) -> str:
     )
 
 
+def author_receipt(report: str) -> dict:
+    """Record the author of the output that will actually publish, not today's config."""
+    deterministic = BACKEND == "template" or "Degraded run — no model synthesis" in report
+    return {
+        "synthesis_kind": "deterministic" if deterministic else "model",
+        "synthesis_model": None if deterministic else _LAST_AUTHOR,
+        "synthesis_requested_model": None if deterministic else _LAST_REQUESTED_MODEL,
+    }
+
+
 def main() -> Path:
+    global _LAST_AUTHOR, _LAST_REQUESTED_MODEL
+    _LAST_AUTHOR = _LAST_REQUESTED_MODEL = None
     if BACKEND not in {"openai", "anthropic", "ollama", "template", "dryrun"}:
         raise ValueError(f"unknown model backend: {BACKEND}")
     if MAX_ITEMS <= 0 or MAX_CANDIDATES <= 0 or SUMMARY_CHARS <= 0 or not 1 <= THRESHOLD <= 5:

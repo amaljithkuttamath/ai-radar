@@ -77,6 +77,8 @@ _FAMILY_HINTS = {
     "command": "cohere", "cohere": "cohere",
     "nova": "amazon",
     "phi-": "microsoft",
+    # Z.ai is the GLM model family (OpenRouter Z.ai catalog and first-party model card).
+    "z-ai": "zhipu", "zhipu": "zhipu", "glm-": "zhipu",
 }
 
 
@@ -232,19 +234,29 @@ def auto_candidates(role: str, env: dict | None = None, timeout: int = 15,
 
     out: list[str] = []
     seen: set[str] = set()
+    alternates: list[str] = []
+    strict = env.get("RADAR_STRICT_FREE", "0") == "1"
     for m in ranked:
         mid = m.get("id", "")
         fam = family(mid)
         # An unrecognised family is skipped, not chosen. The fence would refuse it anyway
         # (ADR-0007), and picking one would produce a confusing refusal about a model
         # nobody selected.
-        if not fam or fam in avoid or fam in seen:
+        if strict and (not mid.endswith(":free") or mid.startswith("~")):
+            continue
+        if not fam or fam in avoid:
+            continue
+        if fam in seen:
+            if strict:
+                alternates.append(mid)
             continue
         out.append(mid)
         seen.add(fam)
         if len(out) >= limit:
             break
-    return out
+    # Strict free runner: prefer distinct families, then bounded same-family alternatives
+    # outside the author family when the catalog has very few independent families.
+    return (out + alternates)[:limit] if strict else out
 
 
 def auto_model(role: str, env: dict | None = None, timeout: int = 15) -> str:
@@ -329,6 +341,19 @@ class EmptyResponse(LLMError):
     """
 
 
+_LAST_RESPONSE_MODEL: str | None = None
+
+
+def last_response_model() -> str | None:
+    """Provider-reported model for the last response, not inferred from config."""
+    return _LAST_RESPONSE_MODEL
+
+
+def reset_response_model() -> None:
+    global _LAST_RESPONSE_MODEL
+    _LAST_RESPONSE_MODEL = None
+
+
 def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS) -> str:
     """One OpenAI-compatible chat completion.
 
@@ -338,6 +363,7 @@ def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS) ->
     so the native client stays available in `distill` for direct-key users, but it is
     no longer the thing a second stage has to duplicate.
     """
+    reset_response_model()
     if not model:
         raise LLMError(
             f"no model configured for this role. Set RADAR_<ROLE>_MODEL, or point "
@@ -363,6 +389,10 @@ def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS) ->
         raise                      # status code is meaningful — let the caller classify
     except (urllib.error.URLError, OSError) as ex:
         raise LLMError(f"{base_url()} unreachable: {ex}") from ex
+    global _LAST_RESPONSE_MODEL
+    response_model = data.get("model") if isinstance(data, dict) else None
+    if isinstance(response_model, str) and response_model.strip():
+        _LAST_RESPONSE_MODEL = response_model.strip()
     try:
         choice = data["choices"][0]
         content = choice["message"]["content"]
