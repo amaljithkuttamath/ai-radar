@@ -43,3 +43,18 @@ on labeled fallback reports. Do not call the self-evolution loop operational
 until a proposed improvement beats a held-out, independent evaluation and its
 result is recorded; changes outside the existing automatic approval class
 require owner review.
+
+The temporary PR-only read-only smoke test verified control flow with the
+existing credential but did not produce a judgment: runs 53155053580 and
+53155250020 returned HTTP 429 for all attempted eligible models. The proposed
+production workflow therefore has no PR trigger. On a strict-free 429, the
+runner logs only allowlisted limit source and retry hints and stops on
+unknown/shared/explicit wait limits; it may try another eligible model only
+on a confirmed upstream shared-pool limit without a wait hint. No paid route
+is selected. See [OpenRouter rate limits](https://openrouter.ai/docs/api_reference/limits).
+The next verification must be a separately authorized invocation or a later
+scheduled run, not an immediate repeated request. This remains pending.
+
+The first [quality and taste development case](../../quality-and-taste.md)
+uses source-checked structured claims and actual reader task observations.
+It does not replace the independent model review or prove generalization.

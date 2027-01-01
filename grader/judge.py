@@ -75,6 +75,31 @@ EDITORIAL_SCOPE = "editorial-text-v1"
 _LAST_MODEL_IDENTITY: dict[str, str | None] = {}
 
 
+def rate_limit_details(error: urllib.error.HTTPError) -> dict:
+    """Log only allowlisted diagnostics, never raw provider error text/headers."""
+    source = "unknown"
+    allowed = {
+        "openrouter_guardrail_rate_limit", "openrouter_free_tier_per_minute",
+        "openrouter_free_tier_daily", "openrouter_new_account",
+        "upstream_provider_shared_pool",
+    }
+    try:
+        body = json.loads(error.read(4096))
+        candidate = body["error"]["metadata"]["limit_source"]
+        if isinstance(candidate, str) and candidate in allowed:
+            source = candidate
+    except (AttributeError, OSError, TypeError, ValueError, KeyError):
+        pass
+    headers = error.headers or {}
+    retry = headers.get("Retry-After", "")
+    # A nonnumeric/date hint still means stop rather than resend.
+    retry_after = int(retry) if retry.isascii() and retry.isdecimal() and len(retry) <= 9 else (
+        "present" if retry else None)
+    should_retry = headers.get("X-Should-Retry", "").lower()
+    return {"limit_source": source, "retry_after": retry_after,
+            "should_retry": {"true": True, "false": False}.get(should_retry)}
+
+
 def last_model_identity() -> dict[str, str | None]:
     """Requested and provider-reported IDs for the last successful judge call.
     A requested pin alone must not be described as a verified actual model."""
@@ -311,6 +336,15 @@ def judge(digest: str, rubric: str, age_h: float, broken: list[dict],
         try:
             raw = llm.chat(system, user, model)
         except urllib.error.HTTPError as ex:
+            if ex.code == 429 and (os.environ if env is None else env).get("RADAR_STRICT_FREE") == "1":
+                detail = rate_limit_details(ex)
+                print(f"[grader] free limit: {detail}", file=sys.stderr)
+                # Only a confirmed provider-local limit with no wait hint can
+                # justify an alternate free route. Unknown/global limits stop.
+                if (detail["limit_source"] != "upstream_provider_shared_pool"
+                        or detail["retry_after"] is not None
+                        or detail["should_retry"] is False):
+                    raise JudgeError(f"free model rate limited: {detail}") from ex
             if (ex.code in llm.RETRYABLE_STATUS or (ex.code == 404 and not only_candidate)) and attempt < len(candidates) - 1:
                 print(f"[grader] {model} unavailable ({ex.code}); trying the next family",
                       file=sys.stderr)

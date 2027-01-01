@@ -1,0 +1,55 @@
+{
+  "edition": "2026-12-31",
+  "scope": "open development example; not a held-out benchmark",
+  "edition_url": "https://github.com/amaljithkuttamath/ai-radar/blob/main/reports/2026-12-31-digest.md",
+  "evidence": {
+    "skycua_kind": {
+      "source": "https://arxiv.org/abs/2612.48821",
+      "locator": "Abstract, description of dual-speed framework",
+      "value": "framework"
+    },
+    "skycua_osworld_accuracy_delta_pp": {
+      "source": "https://arxiv.org/abs/2612.48821",
+      "locator": "OSWorld baseline 57.62%, SkyCUA 65.62%",
+      "value": "8.00"
+    },
+    "skycua_osworld_model_time_seconds": {
+      "source": "https://arxiv.org/abs/2612.48821",
+      "locator": "OSWorld model time baseline 307.1s, SkyCUA 75.9s",
+      "value": "75.9"
+    },
+    "skycua_webgames_accuracy_delta_pp": {
+      "source": "https://arxiv.org/abs/2612.48821",
+      "locator": "WebGames baseline 63.64%, SkyCUA 54.55%",
+      "value": "-9.09"
+    },
+    "omniale_task_count": {
+      "source": "https://github.com/NJU-LINK/OmniALE",
+      "locator": "Benchmark overview, 88 tasks",
+      "value": "88"
+    }
+  },
+  "published_lead": "Two new benchmarks test whether AI agents can handle professional audio-visual work and operate computers at real-time speed.",
+  "candidate_lead": "OmniALE tests agents on 88 professional audio-visual tasks. SkyCUA takes a different approach: it cuts OSWorld model time from 307.1s to 75.9s and raises accuracy 8 percentage points, but loses 9.09 points on WebGames.",
+  "baseline_claims": {"skycua_kind": "benchmark"},
+  "candidate_claims": {
+    "skycua_kind": "framework",
+    "skycua_osworld_accuracy_delta_pp": "8.00",
+    "skycua_osworld_model_time_seconds": "75.9",
+    "skycua_webgames_accuracy_delta_pp": "-9.09",
+    "omniale_task_count": "88"
+  },
+  "required_context": ["skycua_webgames_accuracy_delta_pp"],
+  "dogfood": {
+    "observed_at": "2027-01-01",
+    "url": "https://amaljithkuttamath.github.io/radar/",
+    "viewport_css_px": [1348, 926],
+    "tasks": [
+      {"task": "read the five current stories", "outcome": "pass_with_friction", "actions": 2, "note": "Read daily briefing; expand full briefing. Large research thread panel appears first."},
+      {"task": "retrieve SkyCUA evidence", "outcome": "pass", "actions": 2, "note": "Evidence tab then search SkyCUA; 1 of 623, direct arXiv source."},
+      {"task": "open Dec 30 and return to latest", "outcome": "pass", "actions": 3, "note": "Archive, select Dec 30, then Back to latest; edition title and digest URL changed correctly."},
+      {"task": "notice missing source collection before reading", "outcome": "fail", "actions": null, "note": "lab_blogs warning appears in expanded briefing footer, not lead."},
+      {"task": "mobile rendering and keyboard flow", "outcome": "unassessed", "actions": null, "note": "No mobile viewport or full keyboard run in observed session."}
+    ]
+  }
+}

@@ -1,9 +1,7 @@
 name: eval-judged
 
 # An independent, clock-triggered runner, not a downstream success of distill.
-# The PR smoke test is read-only and exists only to verify this owner-requested
-# repair against the existing free provider; remove the temporary PR trigger
-# before production promotion. No fork PR executes with the provider secret.
+# Model calls run on schedule or explicit dispatch, never on PR events.
 on:
   schedule:
     - cron: "30 22 * * *"
@@ -21,12 +19,6 @@ on:
         description: "Exact publication SHA-256 that the legacy author applies to"
         type: string
         default: ""
-  pull_request:
-    branches: [main]
-    paths:
-      - .github/workflows/eval-judged.yml
-      - grader/**
-      - llm.py
 
 # Share the tier-zero writer's lock; the scheduled job has its own clock.
 concurrency:
@@ -37,38 +29,7 @@ permissions:
   contents: read
 
 jobs:
-  smoke:
-    if: >-
-      github.event_name == 'pull_request' &&
-      github.event.pull_request.head.repo.full_name == github.repository &&
-      github.event.pull_request.head.ref == 'dot/restore-radar-quality-eval' &&
-      github.event.pull_request.user.login == github.repository_owner
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          fetch-depth: 0
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - name: Read-only free model proof on verified December 31 digest
-        env:
-          RADAR_LLM_API_KEY: ${{ secrets.RADAR_LLM_API_KEY }}
-          RADAR_LLM_BASE_URL: https://openrouter.ai/api/v1
-          RADAR_LLM_TIMEOUT: "75"
-          RADAR_LLM_MAX_TOKENS: "8000"
-        # Actual requested synthesis model and output hash corroborated by
-        # main distill job 164157108202 and the committed publication receipt.
-        run: >-
-          python -m grader.run_judged --dry-run
-          --legacy-author nvidia/nemotron-3-ultra-550b-a55b:free
-          --legacy-sha 7a4c03fbe03adfa2b91399fa0ce292d2fc231d59acf78210c4ed31043356d861
-      - name: Prove no artifacts changed during dry-run
-        run: git diff --exit-code
-
   judge:
-    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     permissions:
