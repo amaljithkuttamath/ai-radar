@@ -238,6 +238,8 @@ def auto_candidates(role: str, env: dict | None = None, timeout: int = 15,
         # An unrecognised family is skipped, not chosen. The fence would refuse it anyway
         # (ADR-0007), and picking one would produce a confusing refusal about a model
         # nobody selected.
+        if env.get("RADAR_STRICT_FREE", "0") == "1" and not mid.endswith(":free"):
+            continue
         if not fam or fam in avoid or fam in seen:
             continue
         out.append(mid)
@@ -329,6 +331,19 @@ class EmptyResponse(LLMError):
     """
 
 
+_LAST_RESPONSE_MODEL: str | None = None
+
+
+def last_response_model() -> str | None:
+    """Provider-reported model for the last response, not inferred from config."""
+    return _LAST_RESPONSE_MODEL
+
+
+def reset_response_model() -> None:
+    global _LAST_RESPONSE_MODEL
+    _LAST_RESPONSE_MODEL = None
+
+
 def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS) -> str:
     """One OpenAI-compatible chat completion.
 
@@ -338,6 +353,7 @@ def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS) ->
     so the native client stays available in `distill` for direct-key users, but it is
     no longer the thing a second stage has to duplicate.
     """
+    reset_response_model()
     if not model:
         raise LLMError(
             f"no model configured for this role. Set RADAR_<ROLE>_MODEL, or point "
@@ -363,6 +379,10 @@ def chat(system: str, user: str, model: str, *, max_tokens: int = MAX_TOKENS) ->
         raise                      # status code is meaningful — let the caller classify
     except (urllib.error.URLError, OSError) as ex:
         raise LLMError(f"{base_url()} unreachable: {ex}") from ex
+    global _LAST_RESPONSE_MODEL
+    response_model = data.get("model") if isinstance(data, dict) else None
+    if isinstance(response_model, str) and response_model.strip():
+        _LAST_RESPONSE_MODEL = response_model.strip()
     try:
         choice = data["choices"][0]
         content = choice["message"]["content"]

@@ -141,6 +141,7 @@ def distill(settings) -> Path:
                 "item_count": len(items),
                 "sha256": hashlib.sha256(report.read_bytes()).hexdigest(),
                 "collection_status": manifest["status"] if manifest else "unverified",
+                **synthesize.author_receipt(report.read_text(encoding="utf-8")),
             },
         )
         return report

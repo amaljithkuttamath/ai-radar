@@ -25,8 +25,9 @@ EXPERIENCE_DIMS = ("X1", "X2", "X3", "X4", "X5")
 # not. It carries metrics and checks and NO judged dimensions. Invariant I-09 — unknown is
 # omitted, never defaulted — is what keeps it out of the quality trend instead of
 # contaminating it with a fabricated score.
-VALID_MODES = ("normal", "recovery", "pre-merge", "demo", "deterministic")
+VALID_MODES = ("normal", "recovery", "pre-merge", "demo", "deterministic", "partial")
 DETERMINISTIC = "deterministic"
+PARTIAL = "partial"
 
 TREND_DAYS = 30
 
@@ -86,10 +87,32 @@ def assemble_deterministic(*, date: str, mode: str, digest_commit_time: datetime
     return ev
 
 
+def assemble_partial(*, date: str, grader_model: str, digest_commit_time: datetime,
+                     age_h: float, verdict: dict, receipt: dict, a2_ceiling: int,
+                     broken: list[dict], tier0: dict, unassessed: dict,
+                     revs: dict | None = None, trusted: dict | None = None) -> dict:
+    """Record an actual model's editorial review without claiming a whole-rubric score.
+    A separate additive object keeps old complete judgments and trend consumers intact."""
+    ev = _envelope(date=date, mode=PARTIAL, grader_model=grader_model, age_h=age_h,
+                   digest_commit_time=digest_commit_time, broken=broken,
+                   tier0=tier0, revs=revs, trusted=trusted)
+    scores = {dim: entry.copy() for dim, entry in verdict.items()}
+    if "A2" in scores:
+        scores["A2"]["score"] = min(scores["A2"]["score"], a2_ceiling)
+    ev["partial_judgment"] = {**receipt, "scores": scores, "unassessed": unassessed}
+    ev["missed_stories"] = []
+    return ev
+
+
+def review_rank(ev: dict) -> int:
+    """Full judgment > partial evidence > deterministic observation."""
+    return 2 if is_judged(ev) else 1 if ev.get("mode") == PARTIAL else 0
+
+
 def is_judged(ev: dict) -> bool:
     """True if a model scored this eval. The one predicate that decides whether an eval may
     enter the quality trend."""
-    return ev.get("mode") != DETERMINISTIC and "quality" in ev
+    return ev.get("mode") not in (DETERMINISTIC, PARTIAL) and "quality" in ev
 
 
 def assemble(*, date: str, mode: str, grader_model: str, digest_commit_time: datetime,
@@ -141,7 +164,7 @@ def validate(ev: dict) -> None:
     common = ("date", "mode", "grader_model", "digest_url", "digest_commit_time_utc",
               "age_hours_at_eval", "tier0", "broken_urls", "missed_stories")
     judged_only = ("overall", "quality", "experience")
-    for field in common + (judged_only if ev.get("mode") != DETERMINISTIC else ()):
+    for field in common + (judged_only if ev.get("mode") not in (DETERMINISTIC, PARTIAL) else ()):
         if field not in ev:
             raise SchemaError(f"missing required field: {field}")
 
@@ -158,6 +181,37 @@ def validate(ev: dict) -> None:
     if not isinstance(ev["tier0"], dict) or not ev["tier0"].get("module_hash"):
         raise SchemaError("tier0.module_hash is required (I-11): an eval must record which "
                           "version of the deterministic checker produced it")
+
+    if ev["mode"] == PARTIAL:
+        if not ev["grader_model"] or any(field in ev for field in judged_only):
+            raise SchemaError("partial eval needs a real grader, but no full-rubric aggregates")
+        review = ev.get("partial_judgment", {})
+        if (not isinstance(review, dict) or review.get("scope") != "editorial-text-v1"
+                or not re.fullmatch(r"[0-9a-f]{64}", str(review.get("digest_sha256")))):
+            raise SchemaError("partial eval must carry its editorial input receipt")
+        scores = review.get("scores", {})
+        expected = {"A1", "A2", "A4"}
+        if review.get("profile_sha256"):
+            expected.add("A3")
+        if not isinstance(scores, dict) or set(scores) != expected:
+            raise SchemaError("partial eval scores must match only the editorial scope")
+        for dim, entry in scores.items():
+            if (not isinstance(entry, dict) or type(entry.get("score")) is not int
+                    or not 0 <= entry["score"] <= 5
+                    or not isinstance(entry.get("why"), str)
+                    or not 1 <= len(entry["why"].split()) <= 15
+                    or not isinstance(entry.get("evidence"), str)
+                    or not 8 <= len(entry["evidence"]) <= 200):
+                raise SchemaError(f"partial eval {dim} requires a valid score, why, and evidence")
+        unknown = review.get("unassessed")
+        expected_unknown = {"A5", "X1", "X2", "X4", "X5"}
+        if "A3" not in expected:
+            expected_unknown.add("A3")
+        if not isinstance(unknown, dict) or set(unknown) != expected_unknown:
+            raise SchemaError("partial eval must explicitly record unassessed dimensions")
+        if ev["missed_stories"] != [] or not isinstance(ev["broken_urls"], list):
+            raise SchemaError("partial eval cannot report invented coverage misses")
+        return
 
     if ev["mode"] == DETERMINISTIC:
         if ev["grader_model"]:
@@ -226,15 +280,15 @@ def write_eval(ev: dict, evals_dir: Path | None = None) -> list[Path]:
     d.mkdir(parents=True, exist_ok=True)
 
     dated = d / f"{ev['date']}.json"
-    if not is_judged(ev) and dated.exists():
+    if review_rank(ev) < 2 and dated.exists():
         try:
             existing = json.loads(dated.read_text())
         except (OSError, json.JSONDecodeError):
             existing = {}
-        if is_judged(existing):
+        if review_rank(existing) > review_rank(ev):
             raise Downgrade(
-                f"{dated.name} already holds a judged eval; refusing to overwrite it with "
-                "a deterministic one. Information only increases (ADR-0009 ratchet).")
+                f"{dated.name} already holds a judged eval or higher-scope review; refusing "
+                "to overwrite it with a lower-scope one. Information only increases (ADR-0009 ratchet).")
 
     body = json.dumps(ev, indent=2, ensure_ascii=False) + "\n"
     written = []
@@ -271,6 +325,11 @@ def render_readme(history: list[dict]) -> str:
             rows.append(f"| {ev.get('date','?')} | {ev.get('quality',{}).get('overall','?')} "
                         f"| {ev.get('experience',{}).get('overall','?')} "
                         f"| {ev.get('overall','?')} | {ev.get('mode','?')} |")
+        elif ev.get("mode") == PARTIAL:
+            scores = ev.get("partial_judgment", {}).get("scores", {})
+            note = "editorial-only (unassessed dims; no aggregate): " + ", ".join(
+                f"{dim}={entry['score']}" for dim, entry in sorted(scores.items()))
+            rows.append(f"| {ev.get('date','?')} | — | — | — | {note} |")
         else:
             # An em dash, not a zero. The row exists so the day is visibly accounted for —
             # "the grader ran and could not judge" is different information from a gap in
@@ -280,8 +339,8 @@ def render_readme(history: list[dict]) -> str:
             rows.append(f"| {ev.get('date','?')} | — | — | — | {note} |")
     return (
         "# Evals\n\n"
-        "Daily grader output. Every entry scores today's digest against the 10-dimension "
-        "rubric ([`rubric.md`](rubric.md)). Schema in "
+        "Daily grader output. Full, scoped editorial, and deterministic evaluations have distinct evidence scopes. "
+        "Unassessed dimensions never receive invented scores. Rubric ([`rubric.md`](rubric.md)). Schema in "
         "[`../docs/operating/eval-schema.md`](../docs/operating/eval-schema.md).\n\n"
         f"## {TREND_DAYS}-day trend\n\n" + "\n".join(rows) + "\n\n"
         "Regenerated by `python -m grader` on every run. Do not edit by hand.\n"
@@ -299,9 +358,24 @@ def backlog_items(ev: dict, date: str) -> list[str]:
         # A deterministic eval still has something causal to say. Without this, losing the
         # model emptied the backlog as well as the trend, and the coder woke to an empty
         # queue for 69 days.
-        return [f"- [ ] {date} · Fix tier-0 `{c['key']}` · `distill/digest.md` — "
-                f"{c['detail']} — triggered by deterministic check {c['key']}"
-                for c in ev.get("tier0", {}).get("checks", []) if c.get("ok") is False][:3]
+        mechanical = [f"- [ ] {date} · Fix tier-0 `{c['key']}` · `distill/digest.md` — "
+                      f"{c['detail']} — triggered by deterministic check {c['key']}"
+                      for c in ev.get("tier0", {}).get("checks", []) if c.get("ok") is False][:3]
+        if ev.get("mode") == PARTIAL:
+            review = ev.get("partial_judgment", {})
+            scores = review.get("scores", {})
+            if scores:
+                dim, entry = min(scores.items(), key=lambda pair: (pair[1]["score"], pair[0]))
+                if entry["score"] <= 3:
+                    # A scoped text score is a proposal signal, never an autonomous
+                    # merge authorization. Refer to validated evidence instead of
+                    # inserting untrusted model prose into the coder's task queue.
+                    mechanical.append(
+                        f"- [ ] {date} · [manual] Review scoped {dim} ({entry['score']}/5) · "
+                        f"`distill/digest.md` — reproduce against a reserved corpus before "
+                        f"adopting changes; see [editorial evidence]({date}.json)."
+                    )
+        return mechanical
 
     scored = [(ev["quality"][d]["score"], d, ev["quality"][d]["why"]) for d in QUALITY_DIMS]
     scored += [(ev["experience"][d]["score"], d, ev["experience"][d]["why"])
@@ -327,6 +401,9 @@ def append_backlog(lines: list[str], path: Path | None = None) -> bool:
     try:
         text = p.read_text()
     except OSError:
+        return False
+    lines = [line for line in lines if line not in text.splitlines()]
+    if not lines:
         return False
     marker = "## Open — pipeline (ai-radar)"
     idx = text.find(marker)

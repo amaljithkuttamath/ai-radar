@@ -116,3 +116,24 @@ No versioning field on the object. Consumers duck-type: read what's there, ignor
 ## Example
 
 See `evals/2026-07-12.json` on `main` for the canonical example (both nested schema and terse justifications).
+
+## Scoped editorial reviews (additive)
+
+A model reviewing only digest Markdown, prior digest, current interest profile and
+observed link statuses does not have the evidence to score independent coverage
+(A5), board legibility/presentation (X1/X2) or code/fault-isolation behavior
+(X4/X5). Its artifact uses `mode: partial`, records the true `grader_model`,
+and adds `partial_judgment`: scope `editorial-text-v1`, SHA-256 receipts of
+those exact text inputs, scores for A1/A2/A4 and A3 only when the profile is
+available, and explicit reasons for unassessed dimensions. Each score has a
+short reason and a verified literal excerpt from the current digest. A2 is
+limited to citation presentation and observed link status, not factual source
+verification. X3 remains reflected in the observed `age_hours_at_eval`.
+
+No aggregate quality, experience or overall field is published; the historical
+ten-dimension series, cross-day trend, Goodhart comparison and automatic
+improvement decisions must not treat these provisional scores as full evals.
+No missed-story list can be inferred from the submitted digest itself. A
+partial review is higher information than tier 0 but cannot replace a full
+historical judgment. A literal quotation is a receipt of what was read, not
+proof that a subjective score is correct.

@@ -30,7 +30,7 @@ MAX_RECORDS = 100
 
 # Every terminal state a run can reach. Kept closed so a new branch in cli.py cannot invent
 # an outcome that no consumer knows how to read.
-OUTCOMES = ("judged", "deterministic", "stale", "blocked", "escalated")
+OUTCOMES = ("judged", "partial", "deterministic", "stale", "blocked", "escalated")
 
 
 def record(*, outcome: str, mode: str, reason: str = "", grader_model: str = "",

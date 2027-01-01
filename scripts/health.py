@@ -114,6 +114,7 @@ WORKFLOWS = [
     {"file": "collect-corpus.yml", "label": "Collect corpus", "fatal": True},
     {"file": "distill.yml", "label": "Distill digest", "fatal": True},
     {"file": "watchdog.yml", "label": "Watchdog", "fatal": False},
+    {"file": "eval-judged.yml", "label": "Independent model review", "fatal": False},
 ]
 
 
@@ -259,6 +260,15 @@ def latest_eval_is_unjudged(path: Path | None = None) -> bool:
         return False
 
 
+def latest_eval_is_partial(path: Path | None = None) -> bool:
+    """A model reviewed available text, but a full independent audit is unassessed."""
+    p = path or (ROOT / "evals" / "latest.json")
+    try:
+        return json.loads(p.read_text()).get("mode") == "partial"
+    except (OSError, json.JSONDecodeError, AttributeError):
+        return False
+
+
 def digest_is_degraded(path: Path | None = None) -> bool | None:
     """True if the latest digest was assembled without model synthesis, False if it carries
     synthesis, None if there is no readable digest to judge."""
@@ -393,7 +403,8 @@ def build_health(now: datetime | None = None) -> dict:
     eval_age = git_age_hours("evals/latest.json", now)
     eval_status = age_signal_status(eval_age, EVAL_MAX_AGE_H, shallow)
     unjudged = latest_eval_is_unjudged()
-    if eval_status == OK and unjudged:
+    partial = latest_eval_is_partial()
+    if eval_status == OK and (unjudged or partial):
         eval_status = WARN
     signals.append({
         "key": "evals",
@@ -404,7 +415,8 @@ def build_health(now: datetime | None = None) -> dict:
         # The grader is an external scheduled task (ADR-0003) and appears in no
         # workflow run list, so artifact age is the only signal that exists here.
         "detail": (_age_detail("grader last committed {age}", eval_age, shallow)
-                   + (" · tier 0 only, no model judgement" if unjudged else "")),
+                   + (" · scoped model review; full rubric unassessed" if partial else
+                      " · tier 0 only, no model judgement" if unjudged else "")),
         "url": f"https://github.com/{REPO}/blob/main/evals/latest.json",
     })
 
