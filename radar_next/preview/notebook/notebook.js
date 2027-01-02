@@ -154,6 +154,35 @@ const RadarNotebook=(()=>{
    }
    return cleanProject({...p,imported:true});
  }
+ // Check the entire saved decoded state, not just normalized projects.
+ // Whitespace/object-key order is irrelevant; array order and every field
+ // are exact. Duplicate raw keys are refused before last-wins normalization.
+ function reviewCopySourceMatches(raw,state){
+   if(typeof raw!=="string")return false;
+   function equal(a,b){
+     if(Object.is(a,b))return true;
+     if(a===null||b===null||typeof a!=="object"||typeof b!=="object")return false;
+     if(Array.isArray(a)||Array.isArray(b))return Array.isArray(a)&&Array.isArray(b)&&a.length===b.length&&a.every((v,i)=>equal(v,b[i]));
+     const keys=Object.keys(a);
+     return keys.length===Object.keys(b).length&&keys.every(k=>own(b,k)&&equal(a[k],b[k]));
+   }
+   try{const recorded=JSON.parse(raw);rejectDuplicateKeys(raw);return equal(recorded,state)}catch{return false}
+ }
+ // New local review draft: keep the original and exact historical references.
+ // No adopted decision, private evidence notes, claims or experiment carried.
+ function prepareReviewCopy(state,sourceId,newId){
+   if(!state||!Array.isArray(state.projects)||state.projects.length>=100)throw Error("Notebook project limit reached; export before creating more.");
+   if(state.projects.some(p=>!p||typeof p.id!=="string"||!p.id)||new Set(state.projects.map(p=>p.id)).size!==state.projects.length)throw Error("Saved project identities are invalid or duplicated; no review created.");
+   if(typeof newId!=="string"||!newId||newId.length>100||state.projects.some(p=>p.id===newId))throw Error("Cannot create a unique review identity.");
+   const source=state.projects.find(p=>p.id===sourceId);
+   if(!source||!source.decision||!source.evidence?.length)throw Error("Start a next review from an investigation with a saved decision and pinned evidence.");
+   const reference=e=>({itemId:e.itemId,asOf:e.asOf,before:e.before,after:e.after});
+   const refs=source.evidence.map(reference),prefix="Next review · ";
+   const question=prefix.length+source.question.length<=1000?prefix+source.question:source.question;
+   const copy=cleanProject({id:newId,question,status:"open",evidence:refs,imported:source.imported===true});
+   if(JSON.stringify(copy.evidence.map(reference))!==JSON.stringify(refs))throw Error("Saved capture references cannot be copied exactly; no review created.");
+   return {...state,projects:[...state.projects,copy],active:newId};
+ }
  function prepareImport(state,raw,newId){
    if(state.projects.length>=100)throw Error("Notebook project limit reached. No copy imported.");
    if(typeof newId!=="string"||!newId||newId.length>100||state.projects.some(p=>p.id===newId))throw Error("Cannot create a unique copy identity.");
@@ -286,6 +315,6 @@ const RadarNotebook=(()=>{
    lines.push("## Proposed experiment (not executed)");for(const key of EXPERIMENT)lines.push("- "+key+": "+escapeMD(p.experiment[key]||"—"));
    return lines.join("\n")+"\n";
  }
- return {STATUS,ACTIONS,prepareDecision,clearStaleDecisionPin,decisionPin,CLAIM,EXPERIMENT,itemId,cutoff,load,create,parseImport,prepareImport,scopeAvailable,matchesRef,history,addEvidence,batchIds,parseBatch,prepareBatch,setScope,removeEvidence,removeProject,chooseVersion,diff,markdown};
+ return {STATUS,ACTIONS,prepareDecision,clearStaleDecisionPin,decisionPin,CLAIM,EXPERIMENT,itemId,cutoff,load,create,parseImport,prepareImport,prepareReviewCopy,reviewCopySourceMatches,scopeAvailable,matchesRef,history,addEvidence,batchIds,parseBatch,prepareBatch,setScope,removeEvidence,removeProject,chooseVersion,diff,markdown};
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=RadarNotebook;

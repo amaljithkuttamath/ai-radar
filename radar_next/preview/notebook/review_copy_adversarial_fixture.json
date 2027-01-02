@@ -1,0 +1,10 @@
+{
+  "scope":"Local decoded Notebook state normalization boundary, fabricated adversarial additions to the six frozen revisit tasks.",
+  "cases":[
+    {"id":"R1","mutation":"Raw saved project contains unknown field and duplicate evidence identity with a distinct note; N.load drops both","expected":"refuse copy; exact raw bytes unchanged, no write/fetch"},
+    {"id":"R2","mutation":"Raw saved record omits a defaulted experiment field; N.load adds it","expected":"refuse copy; exact raw bytes unchanged, no write/fetch"},
+    {"id":"R3","mutation":"Raw saved JSON has reordered object keys and whitespace only, no semantic changes","expected":"allow copy; decoded original projects semantically exactly equal; no decision/notes adopted"},
+    {"id":"R4","mutation":"Pure helper given duplicate project IDs, including duplicate source ID", "expected":"reject before making any copy; no mutation"},
+    {"id":"R5","mutation":"Raw JSON duplicate decoded key (including escaped equivalence) or unknown top-level field","expected":"refuse copy; raw bytes unchanged; no last-wins normalization"}
+  ]
+}

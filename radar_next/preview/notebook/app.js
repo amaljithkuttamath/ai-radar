@@ -231,6 +231,44 @@ function downloads(project,format){
  const blob=new Blob([payload],{type:format==="json"?"application/json":"text/markdown;charset=utf-8"});
  const url=URL.createObjectURL(blob),a=el("a");a.href=url;a.download="radar-investigation."+(format==="json"?"json":"md");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
+function nextReviewControl(p){
+ const wrap=el("div",undefined,"next-review");
+ wrap.append(el("p","Keep this decision as history. A next review starts open with the same exact pinned references and cutoffs; choose later evidence yourself. Notes, claim drafts, experiment and decision stay in the original.","sub"));
+ const button=el("button","Start next review as local copy");button.id="next-review-copy";button.type="button";
+ const feedback=el("p",undefined,"status-line");feedback.id="next-review-feedback";feedback.setAttribute("role","status");wrap.append(button,feedback);
+ let busy=false;
+ const current=()=>state.active===p.id&&state.projects.includes(p)&&$("next-review-copy")===button;
+ button.addEventListener("click",()=>{
+   if(busy||!current())return;
+   if(!canSave){message(feedback,"A persistent local review copy cannot be verified. Reload or resolve browser storage first; original unchanged.",true);return;}
+   busy=true;button.disabled=true;
+   try{
+     if(!confirm("Create a new open local review with this question and exact pinned references/cutoffs? The original investigation and its decision remain unchanged. Notes, claims, experiment, rationale and criterion stay only in the original. No later scope, evidence loading, or decision is automatic.")){message(feedback,"Next review canceled. Original unchanged.");return;}
+     if(!current())return;
+     const actual=localStorage.getItem(KEY);if(actual!==lastStored){invalidateExternal(actual);return;}
+     // A legacy/corrupt saved representation may be normalized by load().
+     // The review action must not silently rewrite any original project bytes.
+     if(!RadarNotebook.reviewCopySourceMatches(actual,state)){message(feedback,"Saved state differs from this normalized view. A review copy would change stored records, so nothing changed. Inspect or export the original before any separate correction.",true);return;}
+     let id=typeof crypto.randomUUID==="function"?crypto.randomUUID():"review-"+Date.now();
+     if(state.projects.some(p=>p.id===id)){const base=id;let i=1;while(state.projects.some(p=>p.id===id))id=base+"-"+(i++);}
+     const next=RadarNotebook.prepareReviewCopy(state,p.id,id),payload=JSON.stringify(next);
+     // Keep original view/state until storage write is verified. No session-only
+     // fork on failure; stale external state is authoritative.
+     try{localStorage.setItem(KEY,payload)}catch{
+       canSave=false;storageLine("Next review not confirmed. Original retained in this view; reload to verify browser storage before retrying.");message(feedback,"Could not save a persistent review copy. No copy confirmed.",true);return;
+     }
+     let verified;
+     try{verified=localStorage.getItem(KEY)}catch{canSave=false;storageLine("Could not confirm review copy storage. Original retained in this view; reload before retrying.");message(feedback,"Could not verify persistent storage; no copy confirmed.",true);return;}
+     if(verified!==payload){
+       if(verified!==actual){invalidateExternal(verified);return;}
+       canSave=false;storageLine("Next review not saved. Original investigation is retained. Reload to retry persistent storage.");message(feedback,"Could not verify the review copy write. Original unchanged.",true);return;
+     }
+     state=next;lastStored=payload;selectedItem=null;drawProjects();drawProject();storageLine("Next review saved locally. Original decision retained; this draft has no adopted decision. Choose capture scope explicitly.");
+   }catch(error){if(current())message(feedback,error.message,true)}
+   finally{busy=false;if(current())button.disabled=false;}
+ });
+ return wrap;
+}
 function decisionSection(p){
  const wrap=el("section",undefined,"decision-section section");wrap.id="reader-decision";wrap.tabIndex=-1;wrap.append(el("h3","Your decision · Revisit when…"),el("p","Your judgment, not verified evidence. No automatic monitoring, reminders, or action. Save explicitly; unsaved edits are discarded on navigation.","sub"));
  const d=p.decision,form=el("form"),controls=el("div",undefined,"decision-controls");
@@ -283,7 +321,7 @@ function decisionSection(p){
      drawProject();message($("decision-feedback"),saved?"Decision saved locally. No monitor was created.":"Saved for this session only; export before leaving.");
    }catch(error){message(status,error.message,true)}
  });
- wrap.append(form);return wrap;
+ wrap.append(form);if(d&&p.evidence.length)wrap.append(nextReviewControl(p));return wrap;
 }
 function investigationGuide(p){
  const nav=el("nav",undefined,"investigation-guide");nav.setAttribute("aria-label","Investigation steps");
