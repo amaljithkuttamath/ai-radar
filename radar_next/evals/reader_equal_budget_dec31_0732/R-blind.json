@@ -1,0 +1,39 @@
+{
+  "input_hashes": {
+    "source_sha256": "db47f3fa89206f289fdc60ceb1a70ceb99eecf371ce11b781028ab7c0993de3b",
+    "questions_sha256": "55596be7de6e8bc72219d0aa0cd2b92b8da02f0830ca8c48902b6801f7ed2262"
+  },
+  "answers": [
+    {
+      "id": "D01",
+      "answer": "Yes, benchmark it. WriteAlign ranks sentences using absolute attention-write projections onto the predicted next-token log-probability gradient, summed across heads and layers; scoring needs one prefill per window, neither backpropagation nor decoding. At 1,500 tokens, WriteAlign-4B leads LongBench with two of three readers. With Qwen2.5-7B-Instruct on 4K–32K inputs, authors report 15% lower mean end-to-end TTFT and scores 37.23 vs 36.61 full-context. Reproduce both latency including compression and task quality.",
+      "source_url": "https://arxiv.org/abs/2612.48986"
+    },
+    {
+      "id": "D02",
+      "answer": "Reproduce the effective sampler regime, not just the scoring function: score spread relative to temperature determines near-uniform, tilted, or top-k sampling. Released OPUS approximates uniform; DSIR approximates top-k. QuRating's documented command uses exact top-k, unlike its paper's moderate tilt. With identical scores at 124M parameters, that command yields loss 0.16 nats worse on SlimPajama but 0.12 better on FineWeb-Edu. Compare regimes, matched data budgets and held-out loss across corpora.",
+      "source_url": "https://arxiv.org/abs/2612.47955"
+    },
+    {
+      "id": "D03",
+      "answer": "Try COAL: carry loop states across denoising steps, retain one KV-cache copy per layer, and add loops only when state changes or newly committed-token surprisal indicate unsettled states. For AR-converted models, instead cache the first two loops without carrying states. Deepest-cache reuse can harm noise-restarted tokens. Reproduce sequential depth, storage and actual latency alongside Basil/ALoDLM math/code accuracy (reported −0.9 to +0.5 points) and LDLM per-token loss (change ≤0.003).",
+      "source_url": "https://arxiv.org/abs/2612.48709"
+    },
+    {
+      "id": "D04",
+      "answer": "Yes. TAP aligns independently pretrained class-name embeddings with frozen self-supervised image features using support prototypes, learns a lightweight residual map, and partially moves query and class representations toward each other at inference. Authors report +10.0 points versus linear probing at one-shot ImageNet, gains under distribution shift and across the 11-dataset benchmark, using frozen encoders, one short training run and no validation labels. Compare matched support splits and inference costs.",
+      "source_url": "https://arxiv.org/abs/2612.48575"
+    },
+    {
+      "id": "D05",
+      "answer": "Monitor. The 79× speedup compares tabrun's pretraining records, 3.06 hours versus 139 seconds, not CatBoost inference time: training starts from random weights using synthetic tables and stops at default CatBoost's average error across 98 real classification tasks. Initial hardware: two RTX PRO 6000 GPUs. Benchmark deployment latency, training/fit cost, throughput, memory, calibration and per-task accuracy under matched hardware and data; production superiority is unestablished.",
+      "source_url": "https://arxiv.org/abs/2612.48398"
+    },
+    {
+      "id": "D06",
+      "answer": "FocusBranch 2 accelerates few-pixel branch-and-bound with GPU-vectorized node search, fused bounding kernels and input-box splitting for hard nodes. Same benchmark and GPU type: it verifies all previously verified instances 8.2× faster in total runtime; of 389 previously unresolved, 218 verified and 29 refuted, leaving 142 unresolved. Reproduce matched perturbation budgets, sound certificates and counterexamples, resolved counts, timeouts and runtime on your cases before replacing.",
+      "source_url": "https://arxiv.org/abs/2612.49125"
+    }
+  ],
+  "total_answer_words": 402
+}

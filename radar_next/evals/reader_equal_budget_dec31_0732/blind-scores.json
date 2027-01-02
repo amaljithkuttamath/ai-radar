@@ -1,0 +1,345 @@
+{
+  "scope": "Historical Dec31 open-development blinded equal-budget author comparison, six questions; no prospective or representative inference",
+  "input_hashes": {
+    "questions.json": "55596be7de6e8bc72219d0aa0cd2b92b8da02f0830ca8c48902b6801f7ed2262",
+    "gold.json": "44328b18c4f899b71fa01b02adb40c8023320d9f07f7767cc2814abc53718d9a",
+    "manifest.json": "0cabedb8441597c36f18d08794fbd79786efc587d801d0f52986a64d7620c5e5",
+    "R-blind.json": "925c361e7459a9daf2aa121786bed7bbb6e1b86b273eb0d2de6b8152aa90cf61",
+    "S-blind.json": "30731909fec7aba729c77bb6144d984e49ed6bd344a859289799176e16e53e6d",
+    "source_packet": "db47f3fa89206f289fdc60ceb1a70ceb99eecf371ce11b781028ab7c0993de3b"
+  },
+  "all_gold_body_and_span_hashes_verified": true,
+  "observed_answer_words": {
+    "R": {
+      "per_question": {
+        "D01": 68,
+        "D02": 69,
+        "D03": 68,
+        "D04": 69,
+        "D05": 64,
+        "D06": 64
+      },
+      "total": 402,
+      "within_budget": true
+    },
+    "S": {
+      "per_question": {
+        "D01": 66,
+        "D02": 75,
+        "D03": 77,
+        "D04": 74,
+        "D05": 67,
+        "D06": 72
+      },
+      "total": 431,
+      "within_budget": true
+    }
+  },
+  "rows": [
+    {
+      "id": "D01",
+      "source_url": "https://arxiv.org/abs/2612.48986",
+      "source_body_sha256": "abc9a36b862956a917be1d4f8b03074778d38fe8c4c0e66d57c77731dffeb34c",
+      "citations": [
+        {
+          "offsets": [
+            845,
+            863
+          ],
+          "paraphrase": "LongBench compressed budget."
+        },
+        {
+          "offsets": [
+            909,
+            929
+          ],
+          "paraphrase": "First rank limited to two reader models."
+        },
+        {
+          "offsets": [
+            936,
+            955
+          ],
+          "paraphrase": "Reported latency reader model."
+        },
+        {
+          "offsets": [
+            1014,
+            1034
+          ],
+          "paraphrase": "Mean end-to-end TTFT reduction on the given input lengths."
+        },
+        {
+          "offsets": [
+            1049,
+            1084
+          ],
+          "paraphrase": "Reported score compared against full-context baseline."
+        }
+      ],
+      "R": {
+        "grade": "full",
+        "reason": "All fixed benchmark qualifiers and tradeoff present; absolute projections, one prefill and no backprop/decoding supported. Recommends accounting for compression in TTFT.",
+        "unsupported_claims": []
+      },
+      "S": {
+        "grade": "full",
+        "reason": "All fixed benchmark qualifiers and tradeoff present; training-free, one prefill and no backprop/decoding supported. Hardware/tails genuinely unspecified in packet; own workloads recommended.",
+        "unsupported_claims": []
+      },
+      "usefulness_preference": "S",
+      "preference_reason": "Both actionable, but explicitly identifies missing hardware and tail-latency evidence and proposes own workloads; R offers mechanism details without equally explicit transfer limits."
+    },
+    {
+      "id": "D02",
+      "source_url": "https://arxiv.org/abs/2612.47955",
+      "source_body_sha256": "97c27f1efd52d22c6134bf5fe92065e3110dfa17287577a7ab7718aa665c9546",
+      "citations": [
+        {
+          "offsets": [
+            245,
+            285
+          ],
+          "paraphrase": "Sampling regime depends on score dispersion relative to sampler temperature."
+        },
+        {
+          "offsets": [
+            632,
+            705
+          ],
+          "paraphrase": "QuRating repo command and paper sampler differ."
+        },
+        {
+          "offsets": [
+            707,
+            725
+          ],
+          "paraphrase": "Scale of comparison."
+        },
+        {
+          "offsets": [
+            846,
+            887
+          ],
+          "paraphrase": "Loss was worse on SlimPajama."
+        },
+        {
+          "offsets": [
+            906,
+            937
+          ],
+          "paraphrase": "Direction reverses on second corpus."
+        }
+      ],
+      "R": {
+        "grade": "full",
+        "reason": "Correct regimes, implementation-paper difference, 124M fixed-score scope, and both loss directions; compares matched budgets and corpora.",
+        "unsupported_claims": []
+      },
+      "S": {
+        "grade": "full",
+        "reason": "Correct regime dependence, paper/repo mismatch, 124M fixed scores and both loss directions; held-out loss framing and equal budget recommendation supported.",
+        "unsupported_claims": []
+      },
+      "usefulness_preference": "tie",
+      "preference_reason": "Both pinpoint the confound and opposing corpus results, with comparable experimental guidance; no decisive usefulness difference."
+    },
+    {
+      "id": "D03",
+      "source_url": "https://arxiv.org/abs/2612.48709",
+      "source_body_sha256": "8fadc2360b7e18ab0bcd95730e8acd8a483fbdbc0666e18bdcebc4f99e76777b",
+      "citations": [
+        {
+          "offsets": [
+            573,
+            637
+          ],
+          "paraphrase": "Reuse cross-step states and one layer cache."
+        },
+        {
+          "offsets": [
+            1088,
+            1146
+          ],
+          "paraphrase": "Observed pooled math/code accuracy changes."
+        },
+        {
+          "offsets": [
+            1148,
+            1219
+          ],
+          "paraphrase": "Separate loss check on LDLM."
+        }
+      ],
+      "R": {
+        "grade": "partial",
+        "reason": "Correct COAL mechanism, conversion exception, deepest-cache caveat, metrics and numerical ranges, but Basil/ALoDLM accuracy range omits the explicit pooled-across-settings qualifier required by full gold; no claim that each task achieves that range.",
+        "unsupported_claims": []
+      },
+      "S": {
+        "grade": "full",
+        "reason": "Correct adaptive state reuse/cache and conversion exception, explicitly pooled math/code accuracy and per-token loss, reductions to sequential layers and KV storage. Wall-clock gains unspecified in packet; measure baseline-matched quality and efficiency.",
+        "unsupported_claims": []
+      },
+      "usefulness_preference": "S",
+      "preference_reason": "S better scopes the quality evidence and distinguishes measured structural efficiency from unreported wall-clock gains; R has a useful noise-restart implementation caveat."
+    },
+    {
+      "id": "D04",
+      "source_url": "https://arxiv.org/abs/2612.48575",
+      "source_body_sha256": "a18dbd0673c27e27d1f866342161ec0a4f13689727aeb05298e89ad0ae7f50df",
+      "citations": [
+        {
+          "offsets": [
+            747,
+            817
+          ],
+          "paraphrase": "Align independently trained class-name text embeddings to visual prototypes."
+        },
+        {
+          "offsets": [
+            1295,
+            1328
+          ],
+          "paraphrase": "Reported gain versus linear probe under one-shot setup."
+        },
+        {
+          "offsets": [
+            1406,
+            1480
+          ],
+          "paraphrase": "Conditions of comparison."
+        }
+      ],
+      "R": {
+        "grade": "partial",
+        "reason": "Correct alignment from support prototypes, residual map and partial movement; all reported numerical and experimental conditions supported. Omits closed-form orthogonal qualifier in fixed full criterion; matched encoders not explicit.",
+        "unsupported_claims": []
+      },
+      "S": {
+        "grade": "partial",
+        "reason": "Correct alignment, residual map and partial transport; all reported results and experimental conditions supported. Omits orthogonal qualifier in full criterion; matched encoders not explicit. Variability unspecified in source.",
+        "unsupported_claims": []
+      },
+      "usefulness_preference": "S",
+      "preference_reason": "Repeated support seeds, shifted accuracy and variability caveat make the one-shot benchmark more directly actionable. Both give correct result and conditions."
+    },
+    {
+      "id": "D05",
+      "source_url": "https://arxiv.org/abs/2612.48398",
+      "source_body_sha256": "48e2c0df1d6d2f03fb3017841882a26340c10179e4de443348816a0b93e4aa6b",
+      "citations": [
+        {
+          "offsets": [
+            180,
+            234
+          ],
+          "paraphrase": "Training from scratch on synthetic tables."
+        },
+        {
+          "offsets": [
+            267,
+            344
+          ],
+          "paraphrase": "Stopping threshold is average error across tasks."
+        },
+        {
+          "offsets": [
+            368,
+            403
+          ],
+          "paraphrase": "First time-to-target record and hardware."
+        },
+        {
+          "offsets": [
+            430,
+            467
+          ],
+          "paraphrase": "Current training time-to-target and relative improvement."
+        }
+      ],
+      "R": {
+        "grade": "full",
+        "reason": "Correct training-to-target definition, 98-task average default-CatBoost threshold, scratch synthetic training, first hardware, record comparison, and explicitly no production speed inference. Suggested deployment measures are not asserted results.",
+        "unsupported_claims": []
+      },
+      "S": {
+        "grade": "full",
+        "reason": "Correct in-context synthetic-only scratch classifier, threshold, hardware and 79× record comparison. Separates tabrun record from CatBoost runtime and suggests direct deployment measurements.",
+        "unsupported_claims": []
+      },
+      "usefulness_preference": "R",
+      "preference_reason": "R explicitly asks for matched hardware/data, fit cost, throughput, memory, calibration and per-task accuracy; particularly useful for a production decision. Both reject invalid inference."
+    },
+    {
+      "id": "D06",
+      "source_url": "https://arxiv.org/abs/2612.49125",
+      "source_body_sha256": "f67b27cb464585ba12e8ac61540ed675b6e0b280825214a97a70178ea066dd69",
+      "citations": [
+        {
+          "offsets": [
+            1249,
+            1283
+          ],
+          "paraphrase": "Comparison matched benchmark and GPU type."
+        },
+        {
+          "offsets": [
+            1345,
+            1378
+          ],
+          "paraphrase": "Reported total runtime improvement over FocusBranch."
+        },
+        {
+          "offsets": [
+            1380,
+            1477
+          ],
+          "paraphrase": "Of hard cases, verified and refuted counts are distinct."
+        }
+      ],
+      "R": {
+        "grade": "full",
+        "reason": "Correct GPU-vectorized search, fused bounds, input-box splitting; matching benchmark/GPU-type, total runtime, and distinct outcomes. 142 residual is arithmetic from 389−218−29. Test sound specific verdicts, timeouts, runtime.",
+        "unsupported_claims": []
+      },
+      "S": {
+        "grade": "full",
+        "reason": "Correct vectorized search, Apriori join, fused kernels and splitting reducing solver reliance. Matching benchmark/GPU type, total runtime, outcomes, explicitly arithmetic residual and generalization unknown.",
+        "unsupported_claims": []
+      },
+      "usefulness_preference": "R",
+      "preference_reason": "R explicitly requires both certificates and counterexamples, timeouts and own-case tests, matching the decision about replacing a verifier; S has useful additional algorithmic detail and caveat."
+    }
+  ],
+  "counts": {
+    "R": {
+      "full": 4,
+      "partial": 2,
+      "unsupported": 0,
+      "abstain": 0
+    },
+    "S": {
+      "full": 5,
+      "partial": 1,
+      "unsupported": 0,
+      "abstain": 0
+    }
+  },
+  "preference_counts": {
+    "R": 2,
+    "S": 3,
+    "tie": 1,
+    "neither": 0
+  },
+  "unsupported_claims_counts": {
+    "R": 0,
+    "S": 0
+  },
+  "limitations": [
+    "Strict fixed-gold scoring treats missing technical/scope qualifiers as partial, not unsupported; both D04 omit orthogonality, R D03 omits pooled qualifier. No numerical or scope contradiction found.",
+    "All claims checked against frozen source-only abstracts; no external verification of paper results, availability, or broader effectiveness. Missing information statements refer only to supplied source packet. Suggested experiments are recommendations, not reported results.",
+    "Usefulness reflects a single blinded agent proxy for actionable completeness, calibration, relevance/opportunity cost and readability; not human preference, population estimate, or independent held-out evidence. Equal maximum word budget; observed word counts differ and are not a proxy for taste.",
+    "No mapping seen, no timing comparison, no prospective inference."
+  ]
+}

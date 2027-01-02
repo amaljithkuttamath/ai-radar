@@ -1,0 +1,26 @@
+[
+  {
+    "id": "D01",
+    "question": "Should I benchmark WriteAlign for reducing first-token latency in a long-context assistant, and what reported tradeoff must I reproduce?"
+  },
+  {
+    "id": "D02",
+    "question": "Before adopting a score-based pretraining selector, what implementation detail should I reproduce, and why is a single reported gain an invalid general comparator?"
+  },
+  {
+    "id": "D03",
+    "question": "I am investigating repeated-loop decoding overhead in diffusion language models. What training-free change and quality check should go into my experiment?"
+  },
+  {
+    "id": "D04",
+    "question": "With only one labeled image per class, should I try TAP instead of a linear probe, and what result and conditions justify that test?"
+  },
+  {
+    "id": "D05",
+    "question": "Should I treat tabrun’s reported speedrun as evidence that it is a faster production classifier than CatBoost, or monitor it until I have a different benchmark?"
+  },
+  {
+    "id": "D06",
+    "question": "My few-pixel image robustness verifier leaves hard cases unresolved. What does FocusBranch 2 actually demonstrate, and which outcomes should I reproduce before replacing my verifier?"
+  }
+]

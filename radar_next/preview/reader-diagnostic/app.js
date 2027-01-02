@@ -30,3 +30,19 @@ function showRewrite(d){
  dest.append(el("p",d.limitations,"take"));
 }
 read("rewrite.json").then(showRewrite).catch(()=>{$("rewrite").textContent="Development example is unavailable or unmatched.";});
+function showEqualBudget(d,r,s,q,map){
+ if(d.scope!=="Historical Dec31 open-development blinded equal-budget author comparison, six questions; no prospective or representative inference"||q.length!==6||d.rows.length!==6||map.R.origin!=="A"||map.S.origin!=="B")throw Error("Unexpected equal-budget scope");
+ const box=$("equal-budget");box.textContent="";const cards=el("div",undefined,"cards");
+ for(const [key,label,doc] of [["R","Ordinary answer",r],["S","Decision-first answer",s]]){
+  const count=d.counts[key];if(doc.total_answer_words>450||Object.values(count).reduce((a,b)=>a+b,0)!==6)throw Error("Unexpected score");
+  const mini=el("article",undefined,"mini");mini.append(el("p",label,"eyebrow"),el("strong",count.full+"/6"),el("p","Fully answered"),el("p",count.partial+" partial · "+count.unsupported+" unsupported"),el("p",doc.total_answer_words+"/450 words · "+d.preference_counts[key]+" usefulness choices","meta"));cards.append(mini);
+ }
+ box.append(cards,el("p","Decision-first earned one more full answer and one more usefulness choice; one tie. Both answers had zero unsupported claims. Word counts differ within the same ceiling; this is a small historical signal, not generalized superiority.","take"));
+ for(const question of q){
+  const row=d.rows.find(x=>x.id===question.id),a=r.answers.find(x=>x.id===question.id),b=s.answers.find(x=>x.id===question.id);if(!row||!a||!b)throw Error("Unmatched question");
+  const detail=el("details",undefined,"question");detail.append(el("summary",question.question));
+  for(const [label,n,answer] of [["Ordinary","R",a],["Decision-first","S",b]])detail.append(el("p",label+" · "+row[n].grade,"grade"),el("p",answer.answer),el("p","Judge: "+row[n].reason,"meta"));
+  detail.append(el("p","Blinded preference: "+({R:"Ordinary",S:"Decision-first",tie:"tie",neither:"neither"}[row.usefulness_preference])+" · "+row.preference_reason,"meta"));box.append(detail);
+ }
+}
+Promise.all([read("equal-budget/blind-scores.json"),read("equal-budget/R-blind.json"),read("equal-budget/S-blind.json"),read("equal-budget/questions.json"),read("equal-budget/arm-origins-after-score.json")]).then(x=>showEqualBudget(...x)).catch(()=>{$("equal-budget").textContent="Equal-budget score unavailable or unmatched.";});

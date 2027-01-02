@@ -69,3 +69,9 @@ function showJournal(d){
  dest.append(el("p","Terminal state: nonpublishable candidate. No external dispatch, live provider authentication or autonomous publication.","caveats"));
 }
 read("journal-replay.json").then(showJournal).catch(()=>{document.getElementById("journal").textContent="Durable replay receipt unavailable or unmatched.";});
+function showWorker(d){
+ if(d.publication_eligible!==false||d.actual_provider_calls!==0||d.author_injected_calls!==3||d.review_injected_calls!==3||d.reopened_terminal_no_dispatch!==true||d.all_original_review_check_hashes_exact!==true||d.driver_output.journal_state.phase!=="nonpublishable_candidate")throw Error("Unexpected worker replay");
+ const box=document.getElementById("worker-replay");box.textContent="";
+ box.append(el("p","3 recorded author callbacks · 3 recorded reviewer callbacks · 0 actual provider calls","eyebrow"),el("p","All original review check hashes preserved. Reopened terminal journal without dispatching any more callbacks."),el("p","Terminal head "+d.driver_output.journal_state.head,"small"),el("p","Injected callback labels are not authenticated identities; external timeout cancellation and exactly-once dispatch are not established.","caveats"));
+}
+read("worker-replay.json").then(showWorker).catch(()=>{document.getElementById("worker-replay").textContent="Worker replay receipt unavailable or unmatched.";});

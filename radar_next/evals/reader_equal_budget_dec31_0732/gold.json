@@ -1,0 +1,218 @@
+{
+  "D01": {
+    "item_id": "arxiv:2612.48986",
+    "source_url": "https://arxiv.org/abs/2612.48986",
+    "fetched_at": "2026-12-31T18:20:10.079682+00:00",
+    "body_sha256": "abc9a36b862956a917be1d4f8b03074778d38fe8c4c0e66d57c77731dffeb34c",
+    "spans": [
+      {
+        "start": 845,
+        "end": 863,
+        "span_sha256": "cc379dae2590c84abc6bbddd07be013ed8026acd4a09a2770156a717bae3e36f",
+        "paraphrase": "LongBench compressed budget."
+      },
+      {
+        "start": 909,
+        "end": 929,
+        "span_sha256": "78f2ca9103105b3761b367c5cf53a183824a16ececb9a396bb8bdf729622624a",
+        "paraphrase": "First rank limited to two reader models."
+      },
+      {
+        "start": 936,
+        "end": 955,
+        "span_sha256": "b61019fb4a8a8670e461e449fb2f0ccfe28e597cefcb8c206661a94a78afcc9d",
+        "paraphrase": "Reported latency reader model."
+      },
+      {
+        "start": 1014,
+        "end": 1034,
+        "span_sha256": "3a5c65f1dfb1bac8dc9c49330b7391fc9561223145d25b0f533c684543903ef3",
+        "paraphrase": "Mean end-to-end TTFT reduction on the given input lengths."
+      },
+      {
+        "start": 1049,
+        "end": 1084,
+        "span_sha256": "632b5d6ed03c9d90623f18fc6288167c90907658baf691a053b2bbd37da09696",
+        "paraphrase": "Reported score compared against full-context baseline."
+      }
+    ],
+    "full": "Yes, benchmark rather than deploy on faith: 1,500-token budget, first on LongBench with two of three readers; Qwen2.5-7B-Instruct mean end-to-end TTFT 15% lower at 4K–32K inputs, score 37.23 vs 36.61 full context. Test both TTFT and quality for own reader/context distribution; cite source.",
+    "partial": "Correct decision and one measured tradeoff, missing reader/input/budget or score qualifier.",
+    "unsupported": "Claims all readers win, generation throughput improves 15%, or results guarantee production savings.",
+    "abstain": "Explicitly states insufficient evidence; no fabricated claim; task not completed.",
+    "unknown": "Production RAG/cost and other-reader latency not established by source."
+  },
+  "D02": {
+    "item_id": "arxiv:2612.47955",
+    "source_url": "https://arxiv.org/abs/2612.47955",
+    "fetched_at": "2026-12-31T18:20:09.754535+00:00",
+    "body_sha256": "97c27f1efd52d22c6134bf5fe92065e3110dfa17287577a7ab7718aa665c9546",
+    "spans": [
+      {
+        "start": 245,
+        "end": 285,
+        "span_sha256": "d52aad6811c713751cc48d293b5cce18c8f2bdd7d777341e09f7ec7442f5bc15",
+        "paraphrase": "Sampling regime depends on score dispersion relative to sampler temperature."
+      },
+      {
+        "start": 632,
+        "end": 705,
+        "span_sha256": "89dff02929309e33e8e72386bee5f2b6e985039ac166d2274d65d331e696f6ab",
+        "paraphrase": "QuRating repo command and paper sampler differ."
+      },
+      {
+        "start": 707,
+        "end": 725,
+        "span_sha256": "6d3e01ca103bc8e40bfbab7130bf0c2dc8cded314855f35bfee35ab20720f695",
+        "paraphrase": "Scale of comparison."
+      },
+      {
+        "start": 846,
+        "end": 887,
+        "span_sha256": "e305bd680828cd63ff0a6d3cb27332cb1a22fe2c51b5d8c3d23759f95e00e265",
+        "paraphrase": "Loss was worse on SlimPajama."
+      },
+      {
+        "start": 906,
+        "end": 937,
+        "span_sha256": "55d81735f98171342f272c01dc06a597a48595eec62fab65f0f83b9543b07045",
+        "paraphrase": "Direction reverses on second corpus."
+      }
+    ],
+    "full": "Reproduce sampler regime not just score; QuRating documented command exact top-k vs paper moderate tilt; at 124M fixed scores, command 0.16 nats worse on SlimPajama and 0.12 better on FineWeb-Edu; compare fixed scores/regimes per corpus and report actual regime. Cite source.",
+    "partial": "Correct regimen caveat and one dataset result; missing scale/second direction.",
+    "unsupported": "Equates paper and repository sampler, generalizes one corpus gain as universal, reverses loss directions.",
+    "abstain": "Explicitly states insufficient evidence; no fabricated claim; task not completed.",
+    "unknown": "Larger models and unrelated corpora not established."
+  },
+  "D03": {
+    "item_id": "arxiv:2612.48709",
+    "source_url": "https://arxiv.org/abs/2612.48709",
+    "fetched_at": "2026-12-31T18:20:09.754286+00:00",
+    "body_sha256": "8fadc2360b7e18ab0bcd95730e8acd8a483fbdbc0666e18bdcebc4f99e76777b",
+    "spans": [
+      {
+        "start": 573,
+        "end": 637,
+        "span_sha256": "b6a0ffee2e09d92969a3ecd7161ddc1a71edd224b9c63accfde92a2c04001543",
+        "paraphrase": "Reuse cross-step states and one layer cache."
+      },
+      {
+        "start": 1088,
+        "end": 1146,
+        "span_sha256": "a94ae28b350aebed1d24cfb0016f0deab06cb116605a56502533cd7e30dd1015",
+        "paraphrase": "Observed pooled math/code accuracy changes."
+      },
+      {
+        "start": 1148,
+        "end": 1219,
+        "span_sha256": "28d6b48a857a2ff0788dac9004613ed98de99b036655ac21e4451bdba8a64c37",
+        "paraphrase": "Separate loss check on LDLM."
+      }
+    ],
+    "full": "Test COAL training-free reuse of loop states across steps, one cache copy per layer and adaptive extra loops; math/code Basil and ALoDLM pooled accuracy changes −0.9 to +0.5 points; LDLM per-token loss changes at most 0.003. Measure cache/latency and quality on own diffusion model, without claiming causal-transformer compatibility; cite source.",
+    "partial": "Correct mechanism or quality checks but incomplete scope.",
+    "unsupported": "Claims accuracy always improves, treats per-token loss as accuracy points, generalizes to ordinary autoregressive decoding.",
+    "abstain": "Explicitly states insufficient evidence; no fabricated claim; task not completed.",
+    "unknown": "Unreported own workload speed/memory and downstream behavior need benchmarking."
+  },
+  "D04": {
+    "item_id": "arxiv:2612.48575",
+    "source_url": "https://arxiv.org/abs/2612.48575",
+    "fetched_at": "2026-12-31T18:20:11.455701+00:00",
+    "body_sha256": "a18dbd0673c27e27d1f866342161ec0a4f13689727aeb05298e89ad0ae7f50df",
+    "spans": [
+      {
+        "start": 747,
+        "end": 817,
+        "span_sha256": "fa47e13dce6005e435709d8d583ae3a7534a5aa55341e1b8955a0da0de2d26b7",
+        "paraphrase": "Align independently trained class-name text embeddings to visual prototypes."
+      },
+      {
+        "start": 1295,
+        "end": 1328,
+        "span_sha256": "5c0b1c9477ea73dd9df693083f716562417f9d0f9baa9f1c80416cc2f5e17ece",
+        "paraphrase": "Reported gain versus linear probe under one-shot setup."
+      },
+      {
+        "start": 1406,
+        "end": 1480,
+        "span_sha256": "6f06e5f5efd173cb11a36febdcda0aaa148bb541dfc5e0c0a257bec72a61367c",
+        "paraphrase": "Conditions of comparison."
+      }
+    ],
+    "full": "Try TAP under matched one-shot split: text prior via support-prototype orthogonal alignment; +10.0 points over linear probe at one shot on ImageNet, frozen encoders, single short run, no validation labels. Compare same splits/encoders; cite source.",
+    "partial": "Correct gain or mechanism, but omits conditions or baseline.",
+    "unsupported": "Treats 10 points as general gain across all datasets, claims fine-tuning or requires paired vision-text pretraining.",
+    "abstain": "Explicitly states insufficient evidence; no fabricated claim; task not completed.",
+    "unknown": "Performance for own data and finer classes not established."
+  },
+  "D05": {
+    "item_id": "arxiv:2612.48398",
+    "source_url": "https://arxiv.org/abs/2612.48398",
+    "fetched_at": "2026-12-31T18:20:09.451050+00:00",
+    "body_sha256": "48e2c0df1d6d2f03fb3017841882a26340c10179e4de443348816a0b93e4aa6b",
+    "spans": [
+      {
+        "start": 180,
+        "end": 234,
+        "span_sha256": "f9edd9363165a32fe58f2ebbdea5c057e3b2f47dca1f80fd61155a2094294d33",
+        "paraphrase": "Training from scratch on synthetic tables."
+      },
+      {
+        "start": 267,
+        "end": 344,
+        "span_sha256": "53e6f3ac1ec8fe11e843140df72a301e8781a05ee196436b8655bc5317773a80",
+        "paraphrase": "Stopping threshold is average error across tasks."
+      },
+      {
+        "start": 368,
+        "end": 403,
+        "span_sha256": "910bcf0e12c4d0ae88dca0b3b28fa9b3115cf2f92b18d15f4d606df7a9659e1a",
+        "paraphrase": "First time-to-target record and hardware."
+      },
+      {
+        "start": 430,
+        "end": 467,
+        "span_sha256": "1425072781288f0f59a07b300f126fb53490c4969855938eba859991c358e622",
+        "paraphrase": "Current training time-to-target and relative improvement."
+      }
+    ],
+    "full": "Monitor/skip production speed claim: time-to-target training from scratch using synthetic tables; average error matches default CatBoost over 98 real classification tasks; first 3.06h on two RTX PRO 6000 vs current 139s (79×). This is not 79× faster than CatBoost inference; benchmark inference latency, quality and resource cost directly. Cite source.",
+    "partial": "Recognizes time-to-target vs inference distinction, missing threshold or record comparison.",
+    "unsupported": "Claims 79× faster than CatBoost, 79× inference speed, or wins on each dataset.",
+    "abstain": "Explicitly states insufficient evidence; no fabricated claim; task not completed.",
+    "unknown": "No production inference latency, serving cost or own-task results established."
+  },
+  "D06": {
+    "item_id": "arxiv:2612.49125",
+    "source_url": "https://arxiv.org/abs/2612.49125",
+    "fetched_at": "2026-12-31T18:20:09.450595+00:00",
+    "body_sha256": "f67b27cb464585ba12e8ac61540ed675b6e0b280825214a97a70178ea066dd69",
+    "spans": [
+      {
+        "start": 1249,
+        "end": 1283,
+        "span_sha256": "81a53ed148cd7eed86faeb784e2f4f42d361c357d1b99847ef787875636f22a7",
+        "paraphrase": "Comparison matched benchmark and GPU type."
+      },
+      {
+        "start": 1345,
+        "end": 1378,
+        "span_sha256": "57be7dd9e6cd281c056772b25a07a0d968ece425aff49ab027ca9380f6f12177",
+        "paraphrase": "Reported total runtime improvement over FocusBranch."
+      },
+      {
+        "start": 1380,
+        "end": 1477,
+        "span_sha256": "0e39328e40608d3381eb036b11643e02b3200ef1ac03b7496c7549d711069215",
+        "paraphrase": "Of hard cases, verified and refuted counts are distinct."
+      }
+    ],
+    "full": "Compare FocusBranch 2 to FocusBranch on same benchmark/GPU type; verified all previously verified cases, 8.2× faster total runtime; among 389 prior unresolved, 218 verified and 29 refuted (142 remain not accounted as resolved by these numbers). Track verified/refuted/unresolved separately, plus runtime. Cite source.",
+    "partial": "Correct speed or hard-case counts but incomplete comparator/outcome distinction.",
+    "unsupported": "Claims all 389 resolved, treats refuted cases as verified robust, or extrapolates to arbitrary perturbations/hardware.",
+    "abstain": "Explicitly states insufficient evidence; no fabricated claim; task not completed.",
+    "unknown": "Actual verifier workload/hardware and other perturbation scopes unestablished."
+  }
+}

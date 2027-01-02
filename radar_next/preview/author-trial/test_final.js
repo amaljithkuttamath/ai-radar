@@ -6,7 +6,7 @@ function node(){return {textContent:"",children:[],append(...x){this.children.pu
 const ids={};const document={createElement:node,getElementById:id=>ids[id]??=(node())};
 const fixture={v:read("repair2-validation.json"),l:read("loop.json"),c:read("repair2-review-check.json")};
 const audit={request_sha256:fixture.v.request_sha256,cards:fixture.v.proposal.cards.map(c=>({candidate_id:c.candidate_id,item_id:c.item_id,title:c.item_id}))};
-const src=fs.readFileSync(path.join(__dirname,"app.js"),"utf8").replace(/^Promise\.all\(.*$/gm,"").replace(/^read\("(?:loop\.json|journal-replay\.json)"\).*$/gm,"");
+const src=fs.readFileSync(path.join(__dirname,"app.js"),"utf8").replace(/^Promise\.all\(.*$/gm,"").replace(/^read\("(?:loop\.json|journal-replay\.json|worker-replay\.json)"\).*$/gm,"");
 const env=vm.createContext({document,URL,encodeURIComponent});vm.runInContext(src,env);
 const show=env.showFinal;show(fixture.v,audit,fixture.l,fixture.c);
 assert.equal(ids["final-cards"].children.length,4);
@@ -21,3 +21,8 @@ assert.equal(chain.children.length,7);
 assert.ok(chain.children.some(x=>x.children.some(y=>y.textContent==="3 reported blockers · 5 unknowns retained")));
 assert.throws(()=>env.showJournal({...journal,publication_eligible:true}),/Unexpected journal state/);
 console.log("Actual journal replay receipt view passed");
+const worker=JSON.parse(fs.readFileSync(path.join(__dirname,"../../evals/loop_worker_candidate/dec30-replay.json"),"utf8"));
+env.showWorker(worker);
+assert.ok(ids["worker-replay"].children.some(x=>x.textContent.includes("0 actual provider calls")));
+assert.throws(()=>env.showWorker({...worker,actual_provider_calls:1}),/Unexpected worker replay/);
+console.log("Recorded worker replay receipt view passed");
