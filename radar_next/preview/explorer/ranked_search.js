@@ -7,6 +7,8 @@
  contents cannot affect IDF, average lengths, aliases or the result order.
 */
 const RadarRankedSearch = (() => {
+  const shared=typeof module!=="undefined"&&module.exports?require("./search.js"):RadarSearch;
+  const availability=shared.textAvailability,micros=shared.micros;
   const normalize = v => String(v ?? "").normalize("NFKC").toLowerCase()
     .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   const words = v => normalize(v).split(/\s+/).filter(Boolean);
@@ -25,14 +27,6 @@ const RadarRankedSearch = (() => {
   const HISTORY_FIELDS=["id","item_id","title","source","kind","body_sha","body_status","observed_at",
     "published_at","url","links"];
 
-  // Keep the complete fractional precision of frozen UTC timestamps.
-  function micros(value) {
-    const m=/^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})(?:\.(\d{1,6}))?(Z|[+-]\d{2}:\d{2})$/.exec(String(value));
-    if(!m) throw Error("Timestamp must include timezone and valid microsecond precision");
-    const millis=Date.parse(m[1]+m[3]);
-    if(!Number.isFinite(millis))throw Error("Invalid timestamp");
-    return BigInt(millis)*1000n+BigInt((m[2]||"").padEnd(6,"0"));
-  }
   function freqs(xs) {
     const map=new Map();
     for(const x of xs)map.set(x,(map.get(x)||0)+1);
@@ -48,31 +42,9 @@ const RadarRankedSearch = (() => {
       fields:[freqs(titleWords),freqs(itemWords),freqs(bodyWords)], lengths:[titleWords.length,itemWords.length,bodyWords.length]};
   }
   function index(data) {
-    if(data.schema_version!==1||data.mode!=="private_frozen_full_corpus_search"||
-       data.external_coverage!=="unassessed"||data.semantic_support!=="unassessed")
-      throw Error("Unexpected private corpus contract");
-    const cutoffs=data.snapshots.map(s=>micros(s.completed_at));
-    if(cutoffs.some((time,i)=>i>0&&time<=cutoffs[i-1]))throw Error("Invalid snapshot chronology");
-    const versions=Object.values(data.versions), ids=Object.keys(data.entities);
-    const membership=Array(cutoffs.length).fill(0), rows=[];
-    for(const v of versions) {
-      if(!data.entities[v.item_id]?.includes(v.id)||!Array.isArray(v.captures)||!v.captures.length||
-         new Set(v.captures).size!==v.captures.length||
-         (v.body_status==="captured"&&!(v.body_sha in data.bodies)))throw Error("Invalid observation reference");
-      const observed=micros(v.observed_at);
-      for(const i of v.captures) {
-        if(!Number.isInteger(i)||i<0||i>=cutoffs.length||observed>cutoffs[i])
-          throw Error("Out-of-cutoff observation membership");
-        membership[i]++;
-      }
-      // Never tokenize withheld or empty bodies, even if a matching key exists.
-      const body=v.body_status==="captured"?data.bodies[v.body_sha]:"";
-      if(typeof body!=="string")throw Error("Invalid captured body");
-      rows.push(features(v,body));
-    }
-    if(ids.length!==data.counts.identities||versions.length!==data.counts.unique_observations||
-      membership.reduce((a,b)=>a+b,0)!==data.counts.memberships||
-      membership.some((n,i)=>n!==data.snapshots[i].count))throw Error("Corpus count mismatch");
+    const {versions,cutoffs}=shared.validateMembership(data);
+    // Never tokenize withheld or empty bodies, even if a matching key exists.
+    const rows=versions.map(v=>features(v,availability(data,v).body));
     return {data,cutoffs,rows};
   }
   function scope(index, opts) {

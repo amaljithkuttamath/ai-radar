@@ -2,8 +2,8 @@
 const assert=require("node:assert/strict"), s=require("./search.js");
 const v=(id,item_id,title,source,kind,captures,body_sha,observed_at)=>({id,item_id,title,source,kind,captures,body_sha,observed_at,body_status:"captured",url:"https://example.org/source",links:[]});
 const synthetic={schema_version:1,mode:"private_frozen_full_corpus_search",external_coverage:"unassessed",semantic_support:"unassessed",
- snapshots:[{date:"2026-12-30",count:2,status:"degraded",issues:[{source:"Missing Feed",status:"failed"}]},
- {date:"2026-12-31",count:2,status:"degraded",issues:[{source:"Missing Feed",status:"failed"},{source:"Future Issue",status:"failed"}]}],
+ snapshots:[{id:"s0",date:"2026-12-30",completed_at:"2026-12-30T13:00:00Z",count:2,status:"degraded",issues:[{source:"Missing Feed",status:"failed"}]},
+ {id:"s1",date:"2026-12-31",completed_at:"2026-12-31T13:00:00Z",count:2,status:"degraded",issues:[{source:"Missing Feed",status:"failed"},{source:"Future Issue",status:"failed"}]}],
  entities:{"paper:bluewidget":["a","b"],"repo:bluewidget":["c"],"paper:other":["d"]},
  versions:{a:v("a","paper:bluewidget","BlueWidget: paper","Papers","paper_metadata",[0],"x","2026-12-30T12:00:00Z"),
  b:v("b","paper:bluewidget","BlueWidget: paper","Other Papers","paper_metadata",[1],"y","2026-12-31T12:00:00Z"),

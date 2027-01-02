@@ -1,6 +1,6 @@
 /* Offline Explorer event test: synthetic seven-item corpus, no outside network. */
 const assert=require("node:assert/strict"),fs=require("node:fs"),vm=require("node:vm");
-const snapshots=[{id:"s0",date:"2030-01-01",count:3,status:"degraded",issues:[]},{id:"s1",date:"2030-01-02",count:4,status:"degraded",issues:[]}];
+const snapshots=[{id:"s0",date:"2030-01-01",completed_at:"2030-01-01T13:00:00Z",count:3,status:"degraded",issues:[]},{id:"s1",date:"2030-01-02",completed_at:"2030-01-02T13:00:00Z",count:4,status:"degraded",issues:[]}];
 const data={schema_version:1,mode:"private_frozen_full_corpus_search",external_coverage:"unassessed",semantic_support:"unassessed",snapshots,entities:{},versions:{},bodies:{},counts:{identities:7,unique_observations:7,memberships:7}};
 for(let i=0;i<7;i++){const id="paper:s"+i,ref="o"+i,day=i<3?0:1;data.entities[id]=[ref];data.versions[ref]={id:ref,item_id:id,title:"Synthetic "+i,source:"Paper feed",kind:"paper_metadata",captures:[day],body_sha:ref,observed_at:snapshots[day].date+"T12:00:00Z",body_status:"captured",url:"https://example.org/source",links:[]};data.bodies[ref]="Synthetic captured body "+i}
 const map=new Map();

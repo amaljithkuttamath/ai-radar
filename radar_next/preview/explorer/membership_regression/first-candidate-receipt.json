@@ -1,0 +1,387 @@
+{
+  "scope": "Synthetic structural contract. Gold applies to both lookup and ranked; no actual exposure evidence.",
+  "fixture_sha256": "1f8817fbafb2e33e53e868f91d324fbd6825dabc0d11ce11baf28b6417b97dd0",
+  "case_count": 12,
+  "baseline_matches": {
+    "lookup": 4,
+    "ranked": 11
+  },
+  "candidate_matches": {
+    "lookup": 12,
+    "ranked": 12
+  },
+  "cases": [
+    {
+      "id": "valid_cross_capture",
+      "gold": "accept",
+      "expected_presence": [
+        true,
+        true
+      ],
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "id": "valid_microsecond_boundary",
+      "gold": "accept",
+      "expected_presence": [
+        true,
+        true
+      ],
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "id": "valid_later_only",
+      "gold": "accept",
+      "expected_presence": [
+        false,
+        true
+      ],
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            false,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "presence": [
+            false,
+            true
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            false,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "presence": [
+            false,
+            true
+          ]
+        }
+      }
+    },
+    {
+      "id": "future_by_microsecond",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        }
+      }
+    },
+    {
+      "id": "string_capture_index",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            false,
+            false
+          ]
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        }
+      }
+    },
+    {
+      "id": "duplicate_capture_index",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid observation reference"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Invalid observation reference"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid observation reference"
+        }
+      }
+    },
+    {
+      "id": "capture_index_out_of_range",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Invalid capture reference"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Out-of-cutoff observation membership"
+        }
+      }
+    },
+    {
+      "id": "reversed_cutoffs",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid snapshot chronology"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Invalid snapshot chronology"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid snapshot chronology"
+        }
+      }
+    },
+    {
+      "id": "equal_cutoffs",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid snapshot chronology"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Invalid snapshot chronology"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid snapshot chronology"
+        }
+      }
+    },
+    {
+      "id": "missing_timezone",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Timestamp must include timezone and valid microsecond precision"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Timestamp must include timezone and valid microsecond precision"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Timestamp must include timezone and valid microsecond precision"
+        }
+      }
+    },
+    {
+      "id": "invalid_calendar_day",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            false,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "presence": [
+            false,
+            true
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Invalid timestamp calendar"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid timestamp calendar"
+        }
+      }
+    },
+    {
+      "id": "missing_snapshot_cutoff",
+      "gold": "reject",
+      "expected_presence": null,
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "presence": [
+            true,
+            true
+          ]
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Timestamp must include timezone and valid microsecond precision"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Timestamp must include timezone and valid microsecond precision"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Timestamp must include timezone and valid microsecond precision"
+        }
+      }
+    }
+  ]
+}

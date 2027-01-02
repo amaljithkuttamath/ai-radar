@@ -5,17 +5,95 @@ const RadarSearch = (() => {
   const tokens = text => normalize(text).split(/\s+/).filter(Boolean);
   const whole = (text, phrase) => (" "+text+" ").includes(" "+phrase+" ");
   const compact = value => tokens(value).join("");
-  function index(data) {
+  // Availability is local captured raw_summary text, not a claim or source quality.
+  const TEXT_LABELS={available:"Captured text available",empty:"Metadata only · no captured text",withheld:"Captured text withheld",unknown:"Capture/text availability unknown"};
+  function textAvailability(data,v){
+    const unavailable=(status,reason)=>({status,label:TEXT_LABELS[status],body:"",reason});
+    // Do not inspect the body map at all for withheld/empty/unknown status.
+    if(v?.body_status==="withheld")return unavailable("withheld","withheld_status");
+    if(v?.body_status==="empty")return unavailable("empty","empty_status");
+    if(v?.body_status!=="captured")return unavailable("unknown","unknown_status");
+    if(typeof v.body_sha!=="string"||!data?.bodies||typeof data.bodies!=="object")return unavailable("unknown","invalid_body_reference");
+    // Require an own data property; never use inherited values or a getter.
+    const d=Object.getOwnPropertyDescriptor(data.bodies,v.body_sha);
+    if(!d||!Object.prototype.hasOwnProperty.call(d,"value")||typeof d.value!=="string")return unavailable("unknown","invalid_body_reference");
+    if(!d.value.trim())return unavailable("unknown","blank_captured_text");
+    return {status:"available",label:TEXT_LABELS.available,body:d.value,reason:"readable_captured_text"};
+  }
+  // Shared exact snapshot chronology and membership checks for both search modes.
+  // Fractional precision is preserved; Date.parse's calendar rollover is refused.
+  function micros(value) {
+    const m=typeof value==="string"&&/^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})(?:\.(\d{1,6}))?(Z|[+-]\d{2}:\d{2})$/.exec(value);
+    if(!m)throw Error("Timestamp must include timezone and valid microsecond precision");
+    const [y,month,day]=m[1].slice(0,10).split("-").map(Number);
+    const leap=y%4===0&&(y%100!==0||y%400===0);
+    const last=[31,leap?29:28,31,30,31,30,31,31,30,31,30,31][month-1];
+    if(y<1||!last||day<1||day>last||Number(m[1].slice(11,13))>23||Number(m[1].slice(14,16))>59||Number(m[1].slice(17,19))>59)
+      throw Error("Invalid timestamp calendar");
+    const millis=Date.parse(m[1]+m[3]);
+    if(!Number.isFinite(millis))throw Error("Invalid timestamp");
+    const utcYear=new Date(millis).getUTCFullYear();
+    if(utcYear<1||utcYear>9999)throw Error("Timestamp outside exporter-supported year");
+    return BigInt(millis)*1000n+BigInt((m[2]||"").padEnd(6,"0"));
+  }
+  function validateMembership(data) {
     if (data.schema_version!==1 || data.mode!=="private_frozen_full_corpus_search" || data.external_coverage!=="unassessed" || data.semantic_support!=="unassessed") throw Error("Unexpected corpus contract");
-    const ids=Object.keys(data.entities), versions=Object.values(data.versions);
-    const count=Array(data.snapshots.length).fill(0);
-    for (const v of versions) {
-      if (!data.entities[v.item_id]?.includes(v.id) || v.body_status==="captured" && !(v.body_sha in data.bodies) || !v.captures.length) throw Error("Invalid observation reference");
-      v.captures.forEach(i=>{if(i<0||i>=count.length)throw Error("Invalid capture reference");count[i]++});
+    const own=(obj,key)=>Object.prototype.hasOwnProperty.call(obj,key);
+    const ownData=(obj,key)=>{
+      const d=Object.getOwnPropertyDescriptor(obj,key);
+      if(!d||!own(d,"value"))throw Error("Invalid observation reference: not own data");
+      return d.value;
+    };
+    const nonempty=x=>typeof x==="string"&&!!x.trim();
+    const object=x=>x!==null&&typeof x==="object"&&!Array.isArray(x);
+    if(!Array.isArray(data.snapshots)||!object(data.entities)||!object(data.versions))throw Error("Invalid observation reference");
+    const snapshotIds=new Set();
+    const cutoffs=data.snapshots.map(s=>{
+      const t=micros(s.completed_at);
+      if(!nonempty(s.id)||snapshotIds.has(s.id)||s.date!==new Date(Number(t/1000n-(t<0n&&t%1000n!==0n?1n:0n))).toISOString().slice(0,10))
+        throw Error("Invalid snapshot chronology or identity/date");
+      snapshotIds.add(s.id);
+      return t;
+    });
+    if(cutoffs.some((t,i)=>i>0&&t<=cutoffs[i-1]))throw Error("Invalid snapshot chronology");
+    const ids=Object.keys(data.entities),keys=Object.keys(data.versions);
+    const count=Array(cutoffs.length).fill(0),versions=[],referenced=new Set();
+    // Validate both directions before interpreting any version body.
+    for(const item of ids) {
+      const refs=ownData(data.entities,item);
+      if(!nonempty(item)||!Array.isArray(refs)||!refs.length||new Set(refs).size!==refs.length)throw Error("Invalid observation reference");
+      for(const ref of refs) {
+        if(!nonempty(ref)||referenced.has(ref)||!own(data.versions,ref))throw Error("Invalid observation reference");
+        const v=ownData(data.versions,ref);
+        if(!object(v)||v.id!==ref||v.item_id!==item)throw Error("Invalid observation reference");
+        referenced.add(ref);
+      }
     }
-    if(ids.length!==data.counts.identities || versions.length!==data.counts.unique_observations || count.some((n,i)=>n!==data.snapshots[i].count) || count.reduce((a,b)=>a+b,0)!==data.counts.memberships) throw Error("Corpus count mismatch");
+    const itemCaptures=new Map();
+    for(const key of keys) {
+      const v=ownData(data.versions,key);
+      if(!nonempty(key)||!referenced.has(key)||v.id!==key||!nonempty(v.source)||!Array.isArray(v.captures)||!v.captures.length||
+        new Set(v.captures).size!==v.captures.length||
+        (v.body_status==="captured"&&textAvailability(data,v).reason==="invalid_body_reference"))throw Error("Invalid observation reference");
+      const observed=micros(v.observed_at);
+      const occupied=itemCaptures.get(v.item_id)||new Set();
+      for(const [j,i] of v.captures.entries()) {
+        if(!Number.isInteger(i)||i<0||i>=cutoffs.length||observed>cutoffs[i]||(j>0&&i<=v.captures[j-1])||occupied.has(i))
+          throw Error("Out-of-cutoff observation membership or ambiguous capture");
+        occupied.add(i);
+        count[i]++;
+      }
+      itemCaptures.set(v.item_id,occupied);
+      versions.push(v);
+    }
+    if(ids.length!==data.counts.identities||versions.length!==data.counts.unique_observations||
+      count.some((n,i)=>n!==data.snapshots[i].count)||count.reduce((a,b)=>a+b,0)!==data.counts.memberships)throw Error("Corpus count mismatch");
+    return {versions,cutoffs};
+  }
+  function index(data) {
+    const {versions}=validateMembership(data);
     const searchRows=versions.map(v=>{
-      const body=data.bodies[v.body_sha]||"";
+      const body=textAvailability(data,v).body;
       const plainTitle=normalize(v.title), source=normalize(v.source), item=normalize(v.item_id);
       const bodyWords=normalize(body);
       const leaf=v.item_id.split(":").slice(1).join(":").split("/").filter(Boolean).pop()||"";
@@ -79,16 +157,16 @@ const RadarSearch = (() => {
                        match:!query?"Captured":rawQuery===v.item_id?"Exact identity":row.aliases.has(compact(query))?(aliasIds.size>1?"Matching alias · ambiguous":"Matching alias"):whole(row.plainTitle,query)||whole(row.bodyWords,query)?"Exact phrase":"All terms · not necessarily same phrase",
                        excerpt:excerpts(row.body,[...terms]),body_status:v.body_status};
       const existing=groups.get(v.item_id);
-      if(!existing||candidate.score>existing.score||candidate.score===existing.score&&candidate.observed_at>existing.observed_at)
+      if(!existing||candidate.score>existing.score||candidate.score===existing.score&&micros(candidate.observed_at)>micros(existing.observed_at))
         groups.set(v.item_id,candidate);
     }
-    const sorted=[...groups.values()].sort((a,b)=>b.score-a.score||b.observed_at.localeCompare(a.observed_at)||a.id.localeCompare(b.id));
+    const sorted=[...groups.values()].sort((a,b)=>b.score-a.score||(micros(b.observed_at)>micros(a.observed_at)?1:micros(b.observed_at)<micros(a.observed_at)?-1:0)||a.id.localeCompare(b.id));
     return sorted;
   }
   function history(index,itemId,asOf) {
     return (index.data.entities[itemId]||[]).map(id=>index.data.versions[id])
       .map(v=>({...v,captures:v.captures.filter(i=>i<=asOf)})).filter(v=>v.captures.length)
-      .sort((a,b)=>b.observed_at.localeCompare(a.observed_at)||a.id.localeCompare(b.id));
+      .sort((a,b)=>(micros(b.observed_at)>micros(a.observed_at)?1:micros(b.observed_at)<micros(a.observed_at)?-1:0)||a.id.localeCompare(b.id));
   }
   function sources(index,asOf,date=""){
     const allowed=snapshotFilter(index,asOf,date), bySource=new Map();
@@ -100,6 +178,6 @@ const RadarSearch = (() => {
   function savedCount(index,asOf,saved){
     return [...saved].filter(id=>history(index,id,asOf).length>0).length;
   }
-  return {normalize,tokens,index,coverage,search,history,sources,savedCount};
+  return {normalize,tokens,index,coverage,search,history,sources,savedCount,textAvailability,validateMembership,micros};
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=RadarSearch;

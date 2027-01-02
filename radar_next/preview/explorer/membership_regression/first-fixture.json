@@ -1,0 +1,17 @@
+{
+  "scope":"Synthetic structural contract. Gold applies to both lookup and ranked; no actual exposure evidence.",
+  "cases":[
+    {"id":"valid_cross_capture","captures":[0,1],"observed":"2030-01-01T12:00:00Z","gold":"accept","as_of_presence":[true,true]},
+    {"id":"valid_microsecond_boundary","captures":[0,1],"observed":"2030-01-01T13:00:00.000001Z","gold":"accept","as_of_presence":[true,true]},
+    {"id":"valid_later_only","captures":[1],"observed":"2030-01-02T12:00:00Z","gold":"accept","as_of_presence":[false,true]},
+    {"id":"future_by_microsecond","captures":[0],"observed":"2030-01-01T13:00:00.000002Z","gold":"reject"},
+    {"id":"string_capture_index","captures":["0"],"observed":"2030-01-01T12:00:00Z","gold":"reject"},
+    {"id":"duplicate_capture_index","captures":[0,0],"observed":"2030-01-01T12:00:00Z","gold":"reject"},
+    {"id":"capture_index_out_of_range","captures":[2],"observed":"2030-01-01T12:00:00Z","gold":"reject"},
+    {"id":"reversed_cutoffs","captures":[0],"observed":"2030-01-01T12:00:00Z","cutoffs":["2030-01-02T13:00:00Z","2030-01-01T13:00:00Z"],"gold":"reject"},
+    {"id":"equal_cutoffs","captures":[0],"observed":"2030-01-01T12:00:00Z","cutoffs":["2030-01-01T13:00:00Z","2030-01-01T13:00:00Z"],"gold":"reject"},
+    {"id":"missing_timezone","captures":[0],"observed":"2030-01-01T12:00:00","gold":"reject"},
+    {"id":"invalid_calendar_day","captures":[1],"observed":"2029-02-30T12:00:00Z","gold":"reject"},
+    {"id":"missing_snapshot_cutoff","captures":[0],"observed":"2030-01-01T12:00:00Z","cutoffs":[null,"2030-01-02T13:00:00Z"],"gold":"reject"}
+  ]
+}

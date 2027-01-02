@@ -1,0 +1,1443 @@
+{
+  "scope": "Synthetic exporter relationship/chronology contract only; no observed actual exposure",
+  "fixture_sha256": "eec4e0eee9df8044a1498f48d8e24f2a1c9eb75a47ac1e4d32e9446b69204023",
+  "case_count": 18,
+  "baseline_matches": {
+    "lookup": 4,
+    "ranked": 4
+  },
+  "candidate_matches": {
+    "lookup": 4,
+    "ranked": 4
+  },
+  "cases": [
+    {
+      "id": "valid_two_versions_two_snapshots",
+      "gold": "accept",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "valid_cross_capture",
+      "gold": "accept",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "valid_nonzero_timezone_utc_day",
+      "gold": "accept",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "swapped_version_keys",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "duplicate_inner_version_id",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "entity_cross_item",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "duplicate_entity_reference",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "dangling_entity_reference",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "orphan_version",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Invalid observation reference"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid observation reference"
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "reject",
+          "reason": "Invalid observation reference"
+        },
+        "ranked": {
+          "status": "reject",
+          "reason": "Invalid observation reference"
+        }
+      }
+    },
+    {
+      "id": "empty_entity",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "same_item_same_snapshot",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "unsorted_memberships",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "duplicate_snapshot_id",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "snapshot_date_mismatch",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "year_zero",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "null_source",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "inherited_version_key",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "getter_version_key",
+      "gold": "reject",
+      "baseline": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      },
+      "candidate": {
+        "lookup": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        },
+        "ranked": {
+          "status": "accept",
+          "selection": [
+            [
+              {
+                "version": "a",
+                "date": "2030-01-01",
+                "excerpt": "Synthetic early"
+              }
+            ],
+            [
+              {
+                "version": "b",
+                "date": "2030-01-02",
+                "excerpt": "Synthetic later"
+              }
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

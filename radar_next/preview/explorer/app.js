@@ -62,7 +62,7 @@ function installLenses(){
  });
 }
 // Explicit one-slot checkpoint; never autosave or restore a reader query.
-const RESUME_KEY="radar-next-private-search-checkpoint-v1", SEARCH_CONTRACT="lookup-v1+ranked-leads-v2";
+const RESUME_KEY="radar-next-private-search-checkpoint-v1", SEARCH_CONTRACT="lookup-v4+ranked-leads-v2-membershipgate2";
 let renderedSearchSignature=null;
 function searchSignature(){return JSON.stringify({...opts(),mode:$("search-mode").value,shortlist:$("shortlist-only").checked})}
 function checkpoint(){
@@ -151,7 +151,9 @@ function renderResults(){
  }else{
   for(const r of results.slice(page*PAGE,(page+1)*PAGE)){
    const b=el("button",undefined,"result");b.type="button";b.setAttribute("aria-controls","inspector");b.setAttribute("aria-pressed",String(r.id===selectedItem));
-   b.append(el("span",r.title,"r-title"),el("span",r.date+" · "+r.source+" · "+shortType[r.kind]+" · "+r.match,"r-meta"),el("span",r.excerpt||"No captured body text.","r-excerpt"));
+   const availability=RadarSearch.textAvailability(idx.data,idx.data.versions[r.version]);
+   b.append(el("span",r.title,"r-title"),el("span",r.date+" · "+r.source+" · "+shortType[r.kind]+" · "+r.match+" · "+availability.label,"r-meta"));
+   if(availability.status==="available"&&r.excerpt)b.append(el("span",r.excerpt,"r-excerpt"));
    if(activeLens&&rankedMode()&&Array.isArray(r.matched_terms))b.append(el("span","Indexed query terms: "+(r.matched_terms.join(", ")||"none; name text match")+" · lexical matching only","r-terms"));
    b.addEventListener("click",()=>choose(r.id,r.version,true));
    const row=el("div",undefined,"result-row"),label=el("label",undefined,"batch-select"),check=el("input");
@@ -183,7 +185,9 @@ function renderInspector(){
  v.links.forEach(link=>{const a=href(link.url,({github:"Captured code link",project:"Captured project link",discussion:"Captured discussion link"})[link.kind]||"Captured related link");if(a)urls.append(a)});
  if(urls.children.length)inspector.append(urls);
  inspector.append(el("p","Source links are historical references; current access, release status and source authenticity not verified.","method"));
- inspector.append(el("p","Captured text","label"),el("p",(v.body_status==="captured"?(idx.data.bodies[v.body_sha]||"No source body text captured."):(v.body_status==="withheld"?"Captured body withheld from this export.":"No source body text captured.")),"bodytext"+(v.body_status!=="captured"?" empty":"")));
+ const availability=RadarSearch.textAvailability(idx.data,v);
+ inspector.append(el("p",availability.label,"label"));if(availability.status==="available")inspector.append(el("p",availability.body,"bodytext"));
+ else inspector.append(el("p",availability.status==="withheld"?"Text was withheld from this frozen export.":availability.status==="empty"?"No captured text accompanies this observation.":"Readable text cannot be established for this exact captured observation.","bodytext empty"));
  inspector.append(el("p","Prior captures of exact item ID · "+history.length,"label"));
  inspector.append(el("p",rankedMode()?"Ranked-mode history is limited to the same selected as-of, date, source and evidence type. Clear filters to view additional eligible captures. This is evidence navigation, not a temporal answer.":"History includes all prior captures of this exact item through the chosen as-of cutoff, independently of search filters.","method"));
  history.forEach(h=>{
@@ -192,7 +196,7 @@ function renderInspector(){
    b.append(el("small",h.body_sha===v.body_sha?"Same captured body as selected":"Different captured body; semantic change unassessed"));
    b.addEventListener("click",()=>{selectedVersion=h.id;renderInspector();focusEvidence()});inspector.append(b);
  });
- const proof=el("details",undefined,"inspect-meta");proof.append(el("summary","Captured observation reference"),el("p","Item ID: "+v.item_id+"\nObservation ID: "+v.id+"\nObserved UTC: "+v.observed_at+"\nReferenced body SHA-256 (not recomputed here): "+v.body_sha+"\nSnapshot IDs:\n"+v.captures.map(i=>idx.data.snapshots[i].id).join("\n")));
+ const proof=el("details",undefined,"inspect-meta");proof.append(el("summary","Captured observation reference"),el("p","Item ID: "+v.item_id+"\nObservation ID: "+v.id+"\nObserved timestamp (as recorded): "+v.observed_at+"\nReferenced body SHA-256 (not recomputed here): "+v.body_sha+"\nSnapshot IDs:\n"+v.captures.map(i=>idx.data.snapshots[i].id).join("\n")));
  inspector.append(proof);
 }
 function refresh(){
@@ -240,4 +244,4 @@ async function main(){
  refresh();installCheckpoint();
  if(exact&&results.some(r=>r.id===exact)){const matched=results.find(r=>r.id===exact);choose(matched.id,matched.version,false);}
 }
-main().catch(()=>{$("coverage").textContent="Frozen corpus could not be loaded or failed structural/count checks. Search is not available."; $("results-status").textContent="No structurally validated index";});
+main().catch(()=>{$("coverage").textContent="Capture/text availability unknown. Frozen corpus could not be loaded or failed structural/count checks. Search is not available."; $("results-status").textContent="No structurally validated index";});

@@ -1,0 +1,20 @@
+{"scope":"Synthetic exporter relationship/chronology contract only; no observed actual exposure","cases":[
+{"id":"valid_two_versions_two_snapshots","gold":"accept"},
+{"id":"valid_cross_capture","gold":"accept"},
+{"id":"valid_nonzero_timezone_utc_day","gold":"accept"},
+{"id":"swapped_version_keys","gold":"reject"},
+{"id":"duplicate_inner_version_id","gold":"reject"},
+{"id":"entity_cross_item","gold":"reject"},
+{"id":"duplicate_entity_reference","gold":"reject"},
+{"id":"dangling_entity_reference","gold":"reject"},
+{"id":"orphan_version","gold":"reject"},
+{"id":"empty_entity","gold":"reject"},
+{"id":"same_item_same_snapshot","gold":"reject"},
+{"id":"unsorted_memberships","gold":"reject"},
+{"id":"duplicate_snapshot_id","gold":"reject"},
+{"id":"snapshot_date_mismatch","gold":"reject"},
+{"id":"year_zero","gold":"reject"},
+{"id":"null_source","gold":"reject"},
+{"id":"inherited_version_key","gold":"reject"},
+{"id":"getter_version_key","gold":"reject"}
+]}

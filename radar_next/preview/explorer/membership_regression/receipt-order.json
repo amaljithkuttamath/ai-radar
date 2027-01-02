@@ -1,0 +1,42 @@
+{
+  "scope": "Predeclared valid chronology comparisons, same logical item, equal lexical score",
+  "fixture_sha256": "9f3e17f12256e6a4531007b5e181b78649c486cdda926eb59ba7211d5f35dbac",
+  "cases": [
+    {
+      "id": "offset",
+      "expected": "late",
+      "baseline": {
+        "selected": "early",
+        "history": [
+          "early",
+          "late"
+        ]
+      },
+      "candidate": {
+        "selected": "late",
+        "history": [
+          "late",
+          "early"
+        ]
+      }
+    },
+    {
+      "id": "fraction",
+      "expected": "late",
+      "baseline": {
+        "selected": "early",
+        "history": [
+          "early",
+          "late"
+        ]
+      },
+      "candidate": {
+        "selected": "late",
+        "history": [
+          "late",
+          "early"
+        ]
+      }
+    }
+  ]
+}
