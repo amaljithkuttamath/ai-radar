@@ -38,3 +38,25 @@ function showLoop(d){
  for(const change of d.changes){const block=el("article",undefined,"slot");block.append(el("strong",change.item_id+" · "+change.slot+" · "+change.stage),el("p","Before: "+change.before),el("p","After: "+change.after));diff.append(block);}
 }
 read("loop.json").then(showLoop).catch(()=>{document.getElementById("repair-loop").textContent="Recorded repair receipts unavailable.";});
+
+function showFinal(v,a,l,c){
+ if(v.publication_eligible!==false||c.publication_eligible!==false||!c.structurally_complete||l.publication_eligible!==false)throw Error("Unmatched final state");
+ const stage=l.stages[l.stages.length-1];
+ if(c.report_sha256!==stage.review_sha256||c.check_sha256!==stage.check_sha256||c.challenge_sha256!==stage.challenge_sha256||v.request_sha256!==a.request_sha256||v.validation_sha256!==stage.author_validation_sha256||v.response_sha256!==stage.author_response_sha256||c.reported_verdict_counts.insufficient!==0||c.reported_verdict_counts.contradicted!==0)throw Error("Missing final review receipt");
+ const dest=document.getElementById("final-cards");dest.textContent="";
+ for(const card of v.proposal.cards){
+  const orig=a.cards.find(x=>x.candidate_id===card.candidate_id&&x.item_id===card.item_id);if(!orig)throw Error("Missing captured identity");
+  const box=el("article",undefined,"author-card");box.append(el("p",card.decision+" · SOURCE REPORTED","eyebrow"),el("h2",orig.title));
+  for(const [key,label] of [["scope","What was evaluated"],["finding","What the authors report"],["limit","What could change your decision"],["inference","Experiment idea (not executed)"]]){
+   const slot=card.slots[key]; if(!slot||!slot.text)throw Error("Missing final slot");
+   const row=el("div",undefined,"slot");row.append(el("p",label,"label"),el("p",slot.text));box.append(row);
+  }
+  const unknown=Object.entries(card.slots).filter(([,s])=>s.status==="unknown").map(([k])=>k);
+  const more=el("details"),summary=el("summary","Availability, resources and exact capture");more.append(summary);
+  for(const key of ["availability","cost"]){const slot=card.slots[key];more.append(el("p",key+": "+(slot.text||"Unknown at captured scope."),"small"));}
+  more.append(el("p","Frozen capture: "+v.as_of+" · observation "+card.observation_id+" · body SHA-256 "+card.body_sha256,"small"));const link=el("a","Browse captured identity and version history");link.href="/explorer/?id="+encodeURIComponent(card.item_id);more.append(link);box.append(more);
+  if(unknown.length)box.append(el("p","Unknown: "+unknown.join(", ")+".","small"));
+  dest.append(box);
+ }
+}
+Promise.all([read("final-validation.json"),read("audit.json"),read("loop.json"),read("final-check.json")]).then(args=>showFinal(...args)).catch(()=>{document.getElementById("final-cards").textContent="Final response unavailable: matching frozen receipts required.";});

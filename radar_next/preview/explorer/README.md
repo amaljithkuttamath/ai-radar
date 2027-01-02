@@ -94,3 +94,21 @@ lookup remains available. No promotion to the production pipeline.
 
 For an owner-private preview also copy ranked_search.js and
 ranked_search_v2.js alongside the existing search/app assets.
+
+## Begin an investigation from several captured items
+
+Independent result-row checkboxes select 2–5 exact identities across result
+pages and searches. Selection is transient, not the saved shortlist. The
+visible batch toolbar shows the effective UTC cutoff: selected as-of date or
+an earlier exact capture-date filter. Changing that effective cutoff clears
+the selection. The handoff uses only repeated encoded exact item IDs and the
+explicit cutoff date; current source/type/exact-date filters, search text,
+captured bodies and user notes are not transferred. Notebook can inspect
+all eligible captures through that cutoff after the reader explicitly chooses
+or creates a project and presses Attach selected.
+
+    node radar_next/preview/explorer/test_batch_explorer.js
+
+The test uses an invented seven-item index and actual application event
+handlers in a synthetic DOM: bound checkboxes, remove/clear, search persistence,
+cutoff-change reset, and URL fields. No network or private corpus access.

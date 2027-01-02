@@ -4,10 +4,27 @@ const typeLabel={paper_metadata:"Paper metadata · author-reported, not independ
 const shortType={paper_metadata:"Paper / author claim",community:"Community discussion",unassessed:"Unassessed source"};
 let idx,rankedIdx,rankedState=null, results=[], page=0, selectedItem=null, selectedVersion=null, timer;
 const PAGE=20;
+const batchSelected=new Set();let batchDate=null,batchMessage="";
 const SAVED_KEY="radar-next-private-shortlist-v1";let saved=new Set(),localPersist=true;
 function updateSaved(){ $("saved-count").textContent="("+RadarSearch.savedCount(idx,Number($("as-of").value),saved)+")";try{localStorage.setItem(SAVED_KEY,JSON.stringify([...saved]));}catch{localPersist=false;} $("save-note").textContent=localPersist?"Browser-local only · not synced":"Session-only · browser storage unavailable"; }
 function option(select,value,label){const n=el("option",label);n.value=value;select.append(n)}
 function opts(){return {query:$("search").value,asOf:Number($("as-of").value),date:$("capture-date").value,source:$("source").value,kind:$("kind").value}}
+function syncBatchScope(){
+ const o=opts(), next=RadarInvestigationBatch.cutoff(idx.data.snapshots,o.asOf,o.date);
+ if(batchDate&&batchDate!==next&&batchSelected.size){batchSelected.clear();batchMessage="Selection cleared because the capture cutoff changed."}
+ batchDate=next;
+}
+function updateBatch(){
+ const count=batchSelected.size,go=$("batch-go");$("batch-count").textContent=count+" / 5 selected";
+ $("batch-scope").textContent="Notebook cutoff: "+batchDate+" UTC. All captures through this date; exact-date, source and type filters are not carried.";
+ $("batch-message").textContent=batchMessage;
+ $("batch-clear").disabled=count===0;
+ if(count>=2){go.href=RadarInvestigationBatch.url(batchSelected,batchDate);go.setAttribute("aria-disabled","false");}
+ else{go.removeAttribute("href");go.setAttribute("aria-disabled","true")}
+ const list=$("batch-selected");list.replaceChildren();
+ for(const id of batchSelected){const remove=el("button",id+" ×");remove.type="button";remove.setAttribute("aria-label","Remove "+id+" from investigation selection");remove.addEventListener("click",()=>{batchSelected.delete(id);batchMessage="";updateBatch()});list.append(remove)}
+ $("results-list").querySelectorAll(".batch-check").forEach(check=>{check.checked=batchSelected.has(check.dataset.itemId);check.disabled=!check.checked&&count>=5;});
+}
 function rankedMode(){return $("search-mode").value==="ranked"}
 function activeHistory(item,o=opts()){return rankedMode()&&rankedIdx?RadarRankedResearchLeads.history(rankedIdx,item,{...o,mode:"ranked"}):RadarSearch.history(idx,item,Number(o.asOf));}
 function syncDates(){
@@ -53,12 +70,18 @@ function renderResults(){
   for(const r of results.slice(page*PAGE,(page+1)*PAGE)){
    const b=el("button",undefined,"result");b.type="button";b.setAttribute("aria-controls","inspector");b.setAttribute("aria-pressed",String(r.id===selectedItem));
    b.append(el("span",r.title,"r-title"),el("span",r.date+" · "+r.source+" · "+shortType[r.kind]+" · "+r.match,"r-meta"),el("span",r.excerpt||"No captured body text.","r-excerpt"));
-   b.addEventListener("click",()=>choose(r.id,r.version,true));list.append(b);
+   b.addEventListener("click",()=>choose(r.id,r.version,true));
+   const row=el("div",undefined,"result-row"),label=el("label",undefined,"batch-select"),check=el("input");
+   check.className="batch-check";check.type="checkbox";check.dataset.itemId=r.id;check.setAttribute("aria-label","Select "+r.title+" for investigation");
+   check.checked=batchSelected.has(r.id);check.disabled=!check.checked&&batchSelected.size>=5;
+   check.addEventListener("change",()=>{if(check.checked&&batchSelected.size<5)batchSelected.add(r.id);else if(!check.checked)batchSelected.delete(r.id);batchMessage="";updateBatch()});
+   label.append(check);row.append(label,b);list.append(row);
   }
  }
  $("previous").disabled=page===0;
  $("next").disabled=(page+1)*PAGE>=results.length;
  $("page-label").textContent=results.length?(page*PAGE+1)+"–"+Math.min((page+1)*PAGE,results.length)+" of "+results.length.toLocaleString():"0 results";
+ updateBatch();
 }
 function focusEvidence(){const pane=$("inspector");pane.focus({preventScroll:true});pane.scrollTop=0;if(matchMedia("(max-width:800px)").matches)pane.scrollIntoView({block:"start",behavior:"auto"});}
 function renderInspector(){
@@ -69,7 +92,7 @@ function renderInspector(){
  const back=el("a","Back to results","back-link");back.href="#results-title";inspector.append(back);
  inspector.append(el("p","SELECTED EVIDENCE","eyebrow"),el("h2",v.title),el("p",v.source+" · "+typeLabel[v.kind],"source-context"));
  const save=el("button",saved.has(v.item_id)?"Remove from my shortlist":"Add to my shortlist","save");save.type="button";save.setAttribute("aria-pressed",String(saved.has(v.item_id)));save.addEventListener("click",()=>{if(saved.has(v.item_id))saved.delete(v.item_id);else saved.add(v.item_id);updateSaved();if($("shortlist-only").checked)refresh();else{renderInspector();$("inspector").querySelector(".save")?.focus();}});inspector.append(save);
- const notebook=el("a","Start an investigation","back-link");notebook.href="../notebook/?id="+encodeURIComponent(v.item_id);inspector.append(notebook);
+ const notebook=el("a","Start investigation (choose cutoff in Notebook)","investigate-link");notebook.href="../notebook/?id="+encodeURIComponent(v.item_id);inspector.append(notebook);
  const captures=v.captures.map(i=>idx.data.snapshots[i].date);
  inspector.append(el("p","Captured "+captures.join(", ")+" UTC · Source-reported publication "+(v.published_at?v.published_at.slice(0,10):"unknown"),"source-context"));
  const urls=el("div",undefined,"source-links");
@@ -91,7 +114,7 @@ function renderInspector(){
 }
 function refresh(){
  if(!idx)return;
- syncSources();updateSaved();const o=opts();
+ syncSources();updateSaved();syncBatchScope();const o=opts();
  const note=$("ranked-note");note.hidden=!rankedMode();
  if(rankedMode()){
    try{if(!rankedIdx)rankedIdx=RadarRankedResearchLeads.index(idx.data);rankedState=RadarRankedResearchLeads.search(rankedIdx,{...o,mode:"ranked",limit:2000});results=rankedState.results;note.textContent=rankedState.interpretation+(rankedState.guidance?" "+rankedState.guidance:"");}
@@ -110,6 +133,8 @@ function refresh(){
 async function main(){
  const response=await fetch("corpus.json");if(!response.ok)throw Error("Corpus fetch failed");
  idx=RadarSearch.index(await response.json());
+ $("batch-clear").addEventListener("click",()=>{batchSelected.clear();batchMessage="Selection cleared.";updateBatch()});
+ $("batch-go").addEventListener("click",event=>{if(batchSelected.size<2)event.preventDefault()});
  try{const stored=JSON.parse(localStorage.getItem(SAVED_KEY)||"[]");if(Array.isArray(stored))saved=new Set(stored.filter(id=>typeof id==="string"&&id in idx.data.entities));}catch{localPersist=false;}
  $("shortlist-only").addEventListener("change",refresh);$("search-mode").addEventListener("change",refresh);
  idx.data.snapshots.forEach((s,i)=>option($("as-of"),String(i),s.date));$("as-of").value=String(idx.data.snapshots.length-1);syncDates();

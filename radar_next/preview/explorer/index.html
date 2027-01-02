@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Radar Next — Research Explorer</title><link rel="stylesheet" href="style.css"><script src="search.js" defer></script><script src="ranked_search.js" defer></script><script src="ranked_search_v2.js" defer></script><script src="app.js" defer></script></head>
+<title>Radar Next — Research Explorer</title><link rel="stylesheet" href="style.css"><script src="search.js" defer></script><script src="ranked_search.js" defer></script><script src="ranked_search_v2.js" defer></script><script src="batch.js" defer></script><script src="app.js" defer></script></head>
 <body><a class="skip" href="#search">Skip to research search</a>
 <header class="masthead"><a class="brand" href="../"><span>R</span> RADAR / NEXT</a><nav aria-label="Radar"><a href="../">Brief</a><a href="./" aria-current="page">Explorer</a><a href="../questions/">Questions</a><a href="../trends/">History</a></nav></header>
 <main>
@@ -22,7 +22,7 @@
 </form>
 <div id="workspace" class="workspace">
  <section aria-labelledby="results-title" id="results-section"><div class="results-head"><h2 id="results-title">Results</h2><p id="results-status" aria-live="polite" role="status">Awaiting index</p></div>
- <div id="results-list"></div><nav class="pages" aria-label="Result pages"><button id="previous" type="button">Previous</button><span id="page-label"></span><button id="next" type="button">Next</button></nav></section>
+ <section id="batch-toolbar" class="batch-toolbar" aria-label="Investigation selection"><div><strong id="batch-count">0 selected</strong><p id="batch-scope" class="method">Choose 2–5 captured items for a Notebook investigation.</p><p id="batch-message" role="status" aria-live="polite"></p></div><div class="batch-actions"><a id="batch-go" aria-disabled="true">Investigate selected</a><button id="batch-clear" type="button" disabled>Clear selection</button></div><div id="batch-selected" aria-label="Selected exact item IDs"></div></section><div id="results-list"></div><nav class="pages" aria-label="Result pages"><button id="previous" type="button">Previous</button><span id="page-label"></span><button id="next" type="button">Next</button></nav></section>
  <section class="inspector" id="inspector" tabindex="-1" aria-label="Selected evidence"><p class="empty">Select a captured observation to inspect evidence.</p></section>
 </div>
 <footer>Frozen owner-private research preview · external source coverage and semantic support unassessed. Missing observations are not evidence of deletion or absence. <span id="digest"></span></footer>

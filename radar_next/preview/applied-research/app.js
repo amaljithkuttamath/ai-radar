@@ -22,3 +22,15 @@ function show(d){
  }
 }
 fetch("evidence.json",{mode:"same-origin",redirect:"error"}).then(r=>{if(!r.ok)throw Error("Unavailable");return r.json();}).then(show).catch(()=>{$("method-note").textContent="Research evidence artifact unavailable.";});
+
+function showTrial(d){
+ if(d.scope!=="open_development_synthetic_deterministic_fixture"||d.case_variants!==8||d.unique_base_clusters!==4||d.total_episodes!==16)throw Error("Unexpected fixture scope");
+ const a=d.arms.pass_through,b=d.arms.verifier,box=$("trial-results");box.textContent="";
+ const grid=el("div",undefined,"trial-grid");
+ grid.append(el("span","Outcome","head"),el("span","Baseline","head"),el("span","Verifier","head"));
+ const rows=[["Strict success","strict",8],["Correct answerable","correct_answerable",7],["Wrong / unsupported","wrong_or_unsupported_answer",8],["False abstentions","false_abstain",7],["Correct abstention (missing source)","correct_abstain",1],["Clusters with both variants strict","clusters_with_both_variants_strict",4]];
+ for(const [label,key,n] of rows){for(const arm of [a,b])if(!Number.isInteger(arm[key])||arm[key]<0||arm[key]>n)throw Error("Invalid count");grid.append(el("span",label,"metric"),el("strong",a[key]+"/"+n,"metric"),el("strong",b[key]+"/"+n,"metric"));}
+ box.append(el("p","Four base clusters · eight variants · sixteen arm episodes","meta"),grid,el("p","The verifier refused wrong, unsupported or future-dated claims but could not recover a correct replacement. Three answerable cases became abstentions rather than correct answers.","limit"));
+ const details=el("details",undefined,"proof");details.append(el("summary","Limits and scope"));for(const x of d.limitations)details.append(el("p",x));box.append(details);
+}
+fetch("results.json",{mode:"same-origin",redirect:"error"}).then(r=>{if(!r.ok)throw Error("Unavailable");return r.json();}).then(showTrial).catch(()=>{$("trial-results").textContent="Trial receipt unavailable or unmatched.";});

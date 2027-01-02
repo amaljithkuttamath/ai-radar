@@ -136,3 +136,50 @@ selections are ephemeral, pruned when projects are removed, and cleared
 on Notebook clear or external storage reload. Existing no-fetch-on-load,
 local deletion and cross-tab protection tests still pass. No browser
 preview, private corpus access, real reader performance or deployment tested.
+
+## Batch handoff from Explorer
+
+An Explorer handoff uses repeated exact item IDs and a required UTC capture
+cutoff only. Arrival displays a transient pending list and intended date;
+nothing attaches or fetches automatically. Explicitly choose an existing
+target project (or create a new one), then Attach selected. URL fields are
+cleared after attachment/dismiss/clear, and never include questions, notes
+or captured bodies. Pending IDs are not written to Notebook storage.
+The cutoff is inclusive by capture date, not source publication or
+query-supplied dates. Other Explorer filters are not inherited.
+
+The whole 2–5-item batch is preflighted before mutation. Same-scope existing
+identities are deduplicated. A missing item at that cutoff is unknown,
+not absence. Conflicting existing scope, missing evidence, invalid record
+or capacity errors abort the batch with explicit per-item warnings. Remove
+unwanted pending IDs or go back to Explorer before retrying. Persistent write
+failure restores the prior project view; preexisting session-only mode is
+clearly labeled. Existing cross-tab stale-state and deletion protections remain.
+Matrix later-context resets on successful batch attachment and project redraw.
+
+    node radar_next/preview/notebook/test_batch.js
+    node radar_next/preview/notebook/test_batch_app.js
+
+These tests use synthetic data and actual app event handlers in a mock DOM:
+encoded IDs/date only, dedup and bounds, no load on arrival or project creation,
+historical cutoff proof, explicit existing/new project confirmation, whole
+batch refusal for missing evidence, retry after pending-item removal, duplicate
+scope refusal, and rollback on persistent-write failure. No corpus hosting,
+browser preview or actual reader timing tested.
+
+### Import a project as a copy
+Choose one Notebook JSON export from your device and confirm **Import as copy**.
+This reads the file locally; no corpus request, URL parsing/navigation, upload,
+latest-observation selection, or overwrite occurs. The imported project gets a new
+identity and preserves the question, status, notes, experiment fields, evidence
+scope, and exact Before/After metadata. Import rejects unsupported fields, duplicate
+identities, malformed dates and inconsistent cutoffs rather than silently dropping
+content. Imported metadata is user-supplied and unverified. Explicit **Load captured
+evidence** is required to resolve it; a missing/mismatched receipt stays unavailable.
+To choose another version or broaden the cutoff, use the version/scope controls
+explicitly. Older exports with truncated capture-date lists may fail validation;
+there is no guessed reconstruction. File limit: 16 MB, one project. Notes are in
+this browser profile/origin (not synced/encrypted by Notebook), and exported files
+remain outside the site's control.
+
+Synthetic checks: `node test_import.js` and `node test_import_app.js`.

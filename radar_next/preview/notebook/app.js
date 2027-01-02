@@ -4,14 +4,76 @@ const KEY="radar-next-local-research-notebook-v1";
 const claimLabels={predicate:"Predicate / claimed finding",scope:"Scope or population",unit:"Unit",denominator:"Denominator",comparator:"Comparator / baseline",negative:"Negative finding or caveat",unknown:"Unknown / unanswered"};
 const experimentLabels={baseline:"Baseline to beat",acceptance:"Acceptance criterion",stop:"Stop / reversal condition",budget:"Time or compute budget"};
 let state, canSave=true,catalog=null, loading=null, selectedItem=null,pendingItem=null,corpusGeneration=0,lastStored;
-try{const id=new URLSearchParams(location.search).get("id");if(id)pendingItem=RadarNotebook.itemId(id)}catch{}
+let pendingBatch=null,batchTarget=null,batchError="",batchIssues=[],batchBusy=false,batchOutcome="";
+try{
+ const params=new URLSearchParams(location.search);pendingBatch=RadarNotebook.parseBatch(params);
+ if(!pendingBatch){const id=params.get("id");if(id)pendingItem=RadarNotebook.itemId(id)}
+}catch(error){if(new URLSearchParams(location.search).has("items"))batchError=error.message}
+
 try{lastStored=localStorage.getItem(KEY);state=RadarNotebook.load(lastStored)}catch{state=RadarNotebook.load(null);canSave=false;}
 function storageLine(message){
  $("storage").textContent=message||(canSave?"This browser profile and site only · not encrypted by the notebook or synced. Downloads are separate files. Close other Notebook tabs and export before clearing.":"Session-only · browser storage unavailable. Prior stored data may remain; export changes before leaving or use Clear notebook.");
 }
+function clearBatchURL(){
+ try{const u=new URL(location.href);if(u.origin!==location.origin||!u.searchParams.has("items"))return;u.search="";history.replaceState(null,"",u.href)}catch{}
+}
+function discardBatch(){
+ pendingBatch=null;batchTarget=null;batchIssues=[];batchError="";batchBusy=false;batchOutcome="";clearBatchURL();drawPending();
+}
+function drawPending(){
+ const root=$("pending-investigation");if(!root)return;root.replaceChildren();
+ if(!pendingBatch&&!batchError&&!batchOutcome){root.hidden=true;return}root.hidden=false;
+ root.append(el("h2",pendingBatch?"Explorer selection pending":batchOutcome?"Investigation attachment":"Invalid investigation selection"));
+ if(batchOutcome&&!pendingBatch){root.append(el("p",batchOutcome,"status-line"));const dismiss=el("button","Dismiss message");dismiss.type="button";dismiss.addEventListener("click",discardBatch);root.append(dismiss);return}
+ if(!pendingBatch){root.append(el("p",batchError,"status-line error"));const dismiss=el("button","Dismiss invalid selection");dismiss.type="button";dismiss.addEventListener("click",discardBatch);root.append(dismiss);return}
+ root.append(el("p",pendingBatch.ids.length+" exact item IDs · through "+pendingBatch.asOf+" UTC · no evidence attached automatically."));
+ root.append(el("p","Only identity IDs and this capture cutoff were handed over. Source/type/exact-date filters are not carried; captured versions through cutoff may be compared. Choose or create a project, then explicitly attach.","sub"));
+ const items=el("ul",undefined,"pending-list");
+ for(const id of pendingBatch.ids){
+   const li=el("li"),label=el("span",id),remove=el("button","Remove");remove.type="button";remove.setAttribute("aria-label","Remove "+id+" from pending selection");remove.disabled=batchBusy;
+   remove.addEventListener("click",()=>{pendingBatch.ids=pendingBatch.ids.filter(x=>x!==id);batchIssues=[];batchError="";drawPending()});li.append(label,remove);items.append(li);
+ }
+ root.append(items);
+ if(batchTarget&&!state.projects.some(p=>p.id===batchTarget))batchTarget=null;
+ const controls=el("div",undefined,"pending-controls"),box=el("div",undefined,"pending-target"),l=el("label","Target investigation");l.htmlFor="batch-project";
+ const select=el("select");select.id="batch-project";option(select,"","Choose or create a project");state.projects.forEach(p=>option(select,p.id,p.question));select.value=batchTarget||"";select.disabled=batchBusy;
+ select.addEventListener("change",()=>{batchTarget=select.value||null;batchIssues=[];batchError="";drawPending()});box.append(l,select);
+ const attach=el("button",batchBusy?"Checking selected items…":"Attach selected","primary");attach.id="attach-batch";attach.type="button";attach.disabled=batchBusy||!batchTarget||pendingBatch.ids.length<2;attach.addEventListener("click",attachSelected);
+ const dismiss=el("button","Dismiss pending selection");dismiss.type="button";dismiss.addEventListener("click",discardBatch);controls.append(box,attach,dismiss);root.append(controls);
+ if(pendingBatch.ids.length<2)root.append(el("p","Batch requires at least two distinct identities. Return to Explorer or use the individual Add evidence form.","sub"));
+ if(batchError)root.append(el("p",batchError,"status-line error"));
+ if(batchIssues.length){const list=el("ul",undefined,"pending-issues");batchIssues.forEach(issue=>list.append(el("li",(issue.id?issue.id+": ":"")+issue.reason)));root.append(list)}
+}
+async function attachSelected(){
+ if(batchBusy||!pendingBatch||!batchTarget||pendingBatch.ids.length<2)return;
+ const request=pendingBatch,target=state.projects.find(p=>p.id===batchTarget);
+ if(!target)return;
+ const targetId=target.id,ids=[...request.ids],scope=request.asOf;batchBusy=true;batchError="";batchIssues=[];drawPending();
+ try{
+    const data=await loadCorpus();
+    if(pendingBatch!==request||batchTarget!==targetId||!state.projects.includes(target))return;
+    const plan=RadarNotebook.prepareBatch(target,data,ids,scope);
+    if(!plan.ok){batchError="Nothing was attached. Resolve the following scope or capture issues and retry.";batchIssues=plan.issues;return}
+    const prior=JSON.stringify(state),originalState=state,wasSavable=canSave;
+    target.evidence=plan.evidence;state.active=target.id;
+    const saved=persist();
+    if(wasSavable&&!saved){
+      if(state===originalState){state=RadarNotebook.load(prior);batchError="Batch not attached: persistent write could not be confirmed. The prior project is retained in this view.";drawProjects();drawProject()}
+      return;
+    }
+    selectedItem=plan.added[0]||plan.existing[0]||null;
+    batchOutcome=plan.added.length+" attached; "+plan.existing.length+" already pinned at the same cutoff. "+(saved?"Saved in this browser profile and site only.":"Session only; export before leaving.");
+    pendingBatch=null;batchTarget=null;batchError="";batchIssues=[];clearBatchURL();
+    drawProjects();drawProject();
+ }catch(error){if(pendingBatch===request)batchError=error.message}
+ finally{batchBusy=false;drawPending()}
+}
+let importGeneration=0;
+function resetImport(){importGeneration++;if($("import-file"))$("import-file").value="";if($("import-status"))message($("import-status"),"");if($("import-copy"))$("import-copy").disabled=false;}
 function invalidateExternal(raw){
+ resetImport();
  lastStored=raw;try{state=RadarNotebook.load(raw);canSave=true}catch{state=RadarNotebook.load(null);canSave=false;}
- if(typeof RadarMatrix!=="undefined")RadarMatrix.clear();catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;
+ if(typeof RadarMatrix!=="undefined")RadarMatrix.clear();catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;discardBatch();
  drawProjects();drawProject();storageLine("Another tab changed Notebook storage. Reloaded the current saved state (or session-only if unavailable); stale edits were not written. Close other Notebook tabs before clearing.");
 }
 function persist(){
@@ -58,7 +120,7 @@ function removeConfirmed(action,description){
 function clearNotebook(){
  if(!confirm("Clear ALL Radar Notebook questions, claims, evidence references and notes from this browser profile and this site? Close other Notebook tabs first: an active tab may retain unsaved state. No undo. Exported files, the Explorer shortlist and source corpus are not affected."))return;
  try{const actual=localStorage.getItem(KEY);if(lastStored!==undefined&&actual!==lastStored){invalidateExternal(actual);return}localStorage.removeItem(KEY);lastStored=null}catch{storageLine("Could not confirm clearing stored notebook data. No deletion was reported. Use browser site-data settings for this origin.");return}
- state=RadarNotebook.load(null);canSave=true;if(typeof RadarMatrix!=="undefined")RadarMatrix.clear();catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;
+ resetImport();state=RadarNotebook.load(null);canSave=true;if(typeof RadarMatrix!=="undefined")RadarMatrix.clear();catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;discardBatch();
  drawProjects();drawProject();storageLine("Notebook storage cleared for this browser profile and site. Exported files and Explorer data were not affected.");
 }
 function drawProjects(){
@@ -66,18 +128,18 @@ function drawProjects(){
  state.projects.forEach(p=>{
    const b=el("button",p.question,"project-button");b.type="button";b.setAttribute("aria-pressed",String(p.id===state.active));b.setAttribute("aria-controls","project");
    b.append(el("small",p.status+" · "+p.evidence.length+" pinned item"+(p.evidence.length===1?"":"s")));
-   b.addEventListener("click",()=>{state.active=p.id;selectedItem=null;persist();drawProjects();drawProject();});
+   b.addEventListener("click",()=>{state.active=p.id;selectedItem=null;if(pendingBatch){batchTarget=p.id;batchIssues=[];batchError=""}persist();drawProjects();drawProject();});
    list.append(b);
- });
+ });drawPending();
 }
 function sourceVersionBlock(entry,rows,slot,onChange){
  const wrap=el("div",undefined,"version-card"),id="version-"+slot,l=el("label",slot==="before"?"Before observation":"After observation");l.htmlFor=id;wrap.append(l);
  const select=el("select");select.id=id;
  rows.forEach(row=>option(select,row.id,row.date+" · "+row.source));
  select.value=entry[slot]?.id||"";
- if(!rows.some(r=>r.id===select.value)){const missing=el("option","Previously saved observation unavailable");missing.value="";select.prepend(missing);select.value="";}
+ if(!rows.some(r=>RadarNotebook.matchesRef(r,entry[slot]))){const missing=el("option","Previously saved observation unavailable");missing.value="";select.prepend(missing);select.value="";}
  select.addEventListener("change",()=>{if(select.value)onChange(slot,select.value);});wrap.append(select);
- const chosen=rows.find(r=>r.id===entry[slot]?.id);
+ const chosen=rows.find(r=>RadarNotebook.matchesRef(r,entry[slot]));
  if(chosen){wrap.append(el("p",chosen.title),el("p","Capture "+chosen.date+" · "+chosen.kind.replaceAll("_"," ")));
    const source=sourceLink(chosen.url,"Captured source reference");if(source)wrap.append(source);
    const receipt=detail("Observation receipt");receipt.append(el("p",chosen.id+"\nObserved UTC: "+chosen.observedAt+"\nBody SHA-256: "+chosen.bodySha,"receipt"));wrap.append(receipt);
@@ -93,7 +155,7 @@ function diffBlock(label,before,after){
  d.chunks.forEach(chunk=>{if(chunk.op==="same")body.append(document.createTextNode(chunk.text));else body.append(el(chunk.op==="remove"?"del":"ins",chunk.text))});
  box.append(body);return box;
 }
-function comparison(entry){
+function comparison(entry,imported=false){
  const box=el("div",undefined,"comparison");
  if(!catalog){
    box.append(el("p","Saved references remain local. Scope: "+(entry.asOf?"through "+entry.asOf+" UTC":"all frozen capture dates")+". Explorer identity links do not inherit cutoff. Load frozen evidence to inspect captured text; nothing is fetched until you choose.","sub"));
@@ -103,21 +165,28 @@ function comparison(entry){
    box.append(button,progress);return box;
  }
  const scope=el("div",undefined,"scope-control"),sl=el("label","Capture scope · UTC");sl.htmlFor="evidence-scope";
- const cutoffSelect=el("select");cutoffSelect.id="evidence-scope";option(cutoffSelect,"","All frozen capture dates");
+ const invalidImportedScope=imported&&!RadarNotebook.scopeAvailable(catalog,entry.asOf);
+ const cutoffSelect=el("select");cutoffSelect.id="evidence-scope";if(!invalidImportedScope)option(cutoffSelect,"","All frozen capture dates");
  const dates=[...new Set(catalog.snapshots.map(s=>s.date))].sort();dates.forEach(date=>option(cutoffSelect,date,"Through "+date));
  if(entry.asOf&&!dates.includes(entry.asOf))option(cutoffSelect,entry.asOf,"Through "+entry.asOf+" (saved cutoff)");
  cutoffSelect.value=entry.asOf||"";cutoffSelect.addEventListener("change",()=>{
    const next=cutoffSelect.value;
    if(next===entry.asOf)return;
+   if(invalidImportedScope&&(!next||!RadarNotebook.scopeAvailable(catalog,next))){cutoffSelect.value=entry.asOf;return}
    if(!confirm("Change this item's capture scope and reset before/after to the first and last eligible observations? Your notes and claim draft remain unverified; review them against the new references.")){cutoffSelect.value=entry.asOf||"";return}
    try{RadarNotebook.setScope(entry,catalog,next);persist();drawProject();$("evidence-scope")?.focus({preventScroll:true})}catch(error){cutoffSelect.value=entry.asOf||"";storageLine(error.message)}
  });
  scope.append(sl,cutoffSelect,el("p","Scope is explicit and does not inherit an Explorer link's filters. Select dated observations below.","scope-info"));box.append(scope);
+ if(invalidImportedScope){
+   box.append(el("p","Imported cutoff is not an actual frozen snapshot date; saved references remain unverified. Select an actual snapshot date and confirm the scope change before comparison.","claim-note"));
+   for(const [label,ref] of [["Before",entry.before],["After",entry.after]])box.append(el("p","Saved "+label+": "+(ref?ref.date+" · "+ref.source+" · "+ref.id:"Not selected"),"receipt"));
+   return box;
+ }
  let rows;try{rows=RadarNotebook.history(catalog,entry.itemId,entry.asOf)}catch(error){box.append(el("p",error.message,"claim-note"));return box}
  if(!rows.length){box.append(el("p","No captured observation for this exact item through this cutoff. Change scope explicitly if you want later captured evidence; no absence claim.","claim-note"));return box}
  const onChange=(slot,id)=>{RadarNotebook.chooseVersion(entry,rows,slot,id);persist();drawProject();$("version-"+slot)?.focus({preventScroll:true})};
  const grid=el("div",undefined,"version-grid");grid.append(sourceVersionBlock(entry,rows,"before",onChange),sourceVersionBlock(entry,rows,"after",onChange));box.append(grid);
- const before=rows.find(r=>r.id===entry.before?.id),after=rows.find(r=>r.id===entry.after?.id);
+ const before=rows.find(r=>RadarNotebook.matchesRef(r,entry.before)),after=rows.find(r=>RadarNotebook.matchesRef(r,entry.after));
  box.append(el("p","Source references are historical; access and semantic support unassessed. Red = removed wording; green = added wording.","tag"));
  if(before&&after){if(before.observedAt>after.observedAt)box.append(el("p","The selected Before observation is later than After; this is a reverse comparison, not forward history.","claim-note"));box.append(diffBlock("Title comparison",before.title,after.title),diffBlock("Captured text comparison",before.body,after.body));}
  return box;
@@ -132,6 +201,7 @@ function drawProject(){
  if(typeof RadarMatrix!=="undefined"){RadarMatrix.prune(state.projects.map(p=>p.id));RadarMatrix.resetLater();}
  const root=$("project"),p=active();root.replaceChildren();
  if(!p){const empty=el("div",undefined,"empty");empty.append(el("h2","Start with one question."),el("p","Pin exact captured identities, compare versions, and write your own hypotheses. No corpus fetch until you choose to attach or load an item."));root.append(empty);return}
+ if(p.imported)root.append(el("p","Imported local copy · saved receipt metadata is supplied by your file, not independently verified. No latest observation is selected automatically; load corpus and compare only exact matching references.","claim-note"));
  const top=el("div",undefined,"project-top"),q=el("div"),label=el("label","Investigation question");label.htmlFor="edit-question";const input=el("textarea");input.id="edit-question";input.className="question-edit";input.rows=2;input.maxLength=1000;input.value=p.question;input.addEventListener("change",()=>{if(input.value.trim()){p.question=input.value.trim();persist();drawProjects()}else input.value=p.question});q.append(label,input);
  const st=el("div"),sl=el("label","Status");sl.htmlFor="project-status";const status=el("select");status.id="project-status";RadarNotebook.STATUS.forEach(s=>option(status,s,s[0].toUpperCase()+s.slice(1)));status.value=p.status;
  status.addEventListener("change",()=>{p.status=status.value;persist();drawProjects()});st.append(sl,status);top.append(q,st);root.append(top);
@@ -152,7 +222,7 @@ function drawProject(){
    const entry=p.evidence.find(e=>e.itemId===selectedItem),bar=el("div",undefined,"evidence-bar"),label=el("label","Pinned exact item");label.htmlFor="pinned-item";const select=el("select");select.id="pinned-item";
    p.evidence.forEach(e=>option(select,e.itemId,(e.after?.title||e.itemId)+" · "+e.itemId));
    select.value=selectedItem;select.addEventListener("change",()=>{selectedItem=select.value;drawProject();$("pinned-item")?.focus({preventScroll:true})});const open=el("a","Open in Explorer");open.href=explorer(entry.itemId);const remove=el("button","Remove evidence","danger");remove.type="button";remove.addEventListener("click",()=>removeConfirmed(()=>RadarNotebook.removeEvidence(p,entry.itemId),"Remove this pinned item and its notes/claim draft from the investigation?"));
-   bar.append(label,select,open,remove);evidence.append(bar,comparison(entry));
+   bar.append(label,select,open,remove);evidence.append(bar,comparison(entry,p.imported===true));
    const detailPanel=detail("Your evidence notes (not verified)");detailPanel.append(field("Condition or setup",entry.conditions,"conditions",v=>entry.conditions=v),field("Your observation / uncertainty",entry.notes,"evidence-note",v=>entry.notes=v,4));evidence.append(detailPanel);
    const claim=detail("Your structured claim draft (optional)");claim.append(el("p","Your note, not verified. The selected evidence reference below does not establish semantic support.","claim-note"));
    claim.append(el("p","Evidence: "+entry.itemId+" · capture scope "+(entry.asOf?"through "+entry.asOf+" UTC":"all frozen captures")+" · after observation "+(entry.after?.id||"not selected"),"receipt"));
@@ -160,7 +230,10 @@ function drawProject(){
    const grid=el("div",undefined,"field-grid");RadarNotebook.CLAIM.forEach(key=>grid.append(field(claimLabels[key],entry.claim[key],"claim-"+key,v=>entry.claim[key]=v)));claim.append(grid);evidence.append(claim);
  }else evidence.append(el("p","No evidence pinned yet. Browse Explorer to choose an item, then attach its exact ID here.","sub"));
  root.append(evidence);
- if(typeof RadarMatrix!=="undefined"&&typeof RadarMatrixCatalog!=="undefined")root.append(RadarMatrix.view(p,RadarMatrixCatalog));
+ if(typeof RadarMatrix!=="undefined"&&typeof RadarMatrixCatalog!=="undefined"){
+   const resolved=!p.imported||catalog&&p.evidence.every(e=>{try{if(!RadarNotebook.scopeAvailable(catalog,e.asOf))return false;const rows=RadarNotebook.history(catalog,e.itemId,e.asOf);return [e.before,e.after].every(r=>!r||rows.some(row=>RadarNotebook.matchesRef(row,r)))}catch{return false}});
+   if(resolved)root.append(RadarMatrix.view(p,RadarMatrixCatalog));else root.append(el("p","Comparison matrix unavailable for imported references until exact saved receipts have been matched against loaded captured evidence.","sub"));
+ }
  const exp=detail("Proposed experiment (not executed)");exp.append(el("p","Record the next test and stopping condition. Nothing here executes a model, purchases compute, or verifies your claim.","claim-note"));
  const expGrid=el("div",undefined,"field-grid");RadarNotebook.EXPERIMENT.forEach(key=>expGrid.append(field(experimentLabels[key],p.experiment[key],"exp-"+key,v=>p.experiment[key]=v)));exp.append(expGrid);root.append(exp);
  const actions=el("div",undefined,"actions");
@@ -169,8 +242,28 @@ function drawProject(){
 }
 $("create").addEventListener("submit",event=>{event.preventDefault();try{
  const id=typeof crypto.randomUUID==="function"?crypto.randomUUID():"project-"+Date.now()+"-"+state.projects.length;
- RadarNotebook.create(state,$("question").value,id);selectedItem=null;$("question").value="";persist();drawProjects();drawProject();
+ RadarNotebook.create(state,$("question").value,id);if(pendingBatch){batchTarget=id;batchIssues=[];batchError=""}selectedItem=null;$("question").value="";persist();drawProjects();drawProject();
 }catch(error){storageLine(error.message)}});
+async function importCopy(){
+ const button=$("import-copy"),input=$("import-file"),feedback=$("import-status"),file=input.files?.[0];
+ if(!file){message(feedback,"Choose one exported JSON file.",true);return}
+ if(file.size>16000000){message(feedback,"Choose a Notebook JSON export under 16 MB.",true);return}
+ const generation=++importGeneration;button.disabled=true;
+ try{
+   const raw=await file.text();if(generation!==importGeneration)return;
+   const imported=RadarNotebook.parseImport(raw);
+   if(!confirm("Import a new copy of “"+imported.question+"” with "+imported.evidence.length+" saved item reference(s)? Existing projects remain unchanged. Notes and saved receipt metadata are unverified. Nothing is fetched.")){message(feedback,"Import canceled. No project added.");return}
+   let id=typeof crypto.randomUUID==="function"?crypto.randomUUID():"import-"+Date.now();
+   if(id===imported.id||state.projects.some(p=>p.id===id)){const base=id;let i=1;while(id===imported.id||state.projects.some(p=>p.id===id))id=base+"-"+(i++);}
+   const old=state,next=RadarNotebook.prepareImport(state,raw,id),wasSavable=canSave;state=next;
+   const saved=persist();
+   if(wasSavable&&!saved){if(state===next){state=old;message(feedback,"Import not saved. Prior investigations retained; no copy added.",true);drawProjects();drawProject()}return}
+   selectedItem=null;input.value="";drawProjects();drawProject();
+   message(feedback,"Imported as new copy. "+(saved?"Saved in this browser profile and site only.":"Session only; export before leaving."));
+ }catch(error){if(generation===importGeneration)message(feedback,error.message,true)}
+ finally{if(generation===importGeneration)button.disabled=false}
+}
+$("import-copy")?.addEventListener("click",importCopy);
 $("clear-notebook").addEventListener("click",clearNotebook);
 // Best-effort cross-tab fence; localStorage has no atomic compare-and-set.
 // A stale tab reloads current storage rather than resurrecting a cleared project.

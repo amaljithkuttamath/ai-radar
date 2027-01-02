@@ -8,7 +8,7 @@ const RadarNotebook=(()=>{
  const own=(obj,key)=>Object.prototype.hasOwnProperty.call(obj,key);
  const text=(value,max=8000)=>typeof value==="string"?value.slice(0,max):"";
  const fields=(value,names)=>Object.fromEntries(names.map(n=>[n,text(value?.[n])]));
- const cleanRef=r=>r&&typeof r.id==="string"?{id:text(r.id,200),date:text(r.date,30),title:text(r.title,600),source:text(r.source,100),bodySha:text(r.bodySha,100)}:null;
+ const cleanRef=r=>r&&typeof r.id==="string"?{id:text(r.id,200),date:text(r.date,1000),title:text(r.title,600),source:text(r.source,100),bodySha:text(r.bodySha,100)}:null;
  function itemId(input){
    const value=text(input,700).trim();
    if(!value||/[\x00-\x1f]/.test(value))throw Error("Enter an exact captured item ID or Explorer item link.");
@@ -46,7 +46,7 @@ const RadarNotebook=(()=>{
      const e=cleanEntry(entry);if(seen.has(e.itemId))continue;seen.add(e.itemId);evidence.push(e);
    }
    return {id:text(project.id,100),question:text(project.question,1000).trim(),status:STATUS.includes(project.status)?project.status:"open",
-           notes:text(project.notes),experiment:fields(project.experiment,EXPERIMENT),evidence};
+           notes:text(project.notes),experiment:fields(project.experiment,EXPERIMENT),evidence,...(project.imported===true?{imported:true}:{})};
  }
  function load(raw){
    if(!raw)return {schema_version:1,projects:[],active:null};
@@ -60,6 +60,76 @@ const RadarNotebook=(()=>{
    if(state.projects.some(p=>p.id===id))throw Error("Duplicate project ID.");
    const p=cleanProject({id,question,status:"open"});
    state.projects.push(p);state.active=id;return p;
+ }
+ // Only called after native JSON.parse validates syntax. Scan lexical JSON
+ // tokens (including escaped quotes and Unicode keys) to detect duplicate
+ // decoded property names before accepting the parsed last-wins object.
+ function rejectDuplicateKeys(raw){
+   const stack=[];
+   for(let i=0;i<raw.length;i++){
+     const c=raw[i];
+     if(c==="{"||c==="["){
+       if(stack.length>=32)throw Error("Notebook JSON nesting exceeds the supported export format.");
+       stack.push(c==="{"?new Set():null);
+     }else if(c==="}"||c==="]"){stack.pop();}
+     else if(c==='"'){
+       const start=i;
+       while(++i<raw.length){if(raw[i]==="\\"){i++;continue}if(raw[i]==='"')break;}
+       let j=i+1;while(j<raw.length&&(" \t\r\n".includes(raw[j])))j++;
+       if(raw[j]===":"){
+         const keys=stack.at(-1),key=JSON.parse(raw.slice(start,i+1));
+         if(!keys||keys.has(key))throw Error("Duplicate JSON property name; no project was imported.");
+         keys.add(key);
+       }
+     }
+   }
+ }
+ // Strict parser for one project exported by this Notebook. Reject unsupported or
+ // lossy inputs rather than silently sanitizing a reference or dropping a note.
+ function parseImport(raw){
+   if(typeof raw!=="string"||raw.length>16000000)throw Error("Choose a Notebook JSON export under 16 MB.");
+   const fail=()=>{throw Error("Invalid or unsupported single-project Notebook export. No project was imported.");};
+   function record(value,required,optional=[]){
+     if(!value||typeof value!=="object"||Array.isArray(value)||required.some(k=>!own(value,k))||Object.keys(value).some(k=>!required.includes(k)&&!optional.includes(k)))fail();
+   }
+   function str(v,max){if(typeof v!=="string"||v.length>max)fail();return v}
+   function strings(value,keys){record(value,keys);keys.forEach(k=>str(value[k],8000))}
+   let data;try{data=JSON.parse(raw)}catch{fail()}
+   rejectDuplicateKeys(raw);
+   record(data,["schema_version","active","projects"]);
+   if(data.schema_version!==1||!Array.isArray(data.projects)||data.projects.length!==1)fail();
+   const p=data.projects[0];record(p,["id","question","status","notes","experiment","evidence"],["imported"]);
+   if(!str(p.id,100)||data.active!==p.id||!str(p.question,1000).trim()||p.question!==p.question.trim()||!STATUS.includes(p.status)||(own(p,"imported")&&p.imported!==true))fail();
+   str(p.notes,8000);strings(p.experiment,EXPERIMENT);
+   if(!Array.isArray(p.evidence)||p.evidence.length>100)fail();
+   const seen=new Set();
+   for(const e of p.evidence){
+     record(e,["itemId","asOf","before","after","conditions","notes","claim"]);
+     if(itemId(e.itemId)!==e.itemId||seen.has(e.itemId)||cutoff(e.asOf)!==e.asOf)fail();seen.add(e.itemId);
+     str(e.conditions,8000);str(e.notes,8000);strings(e.claim,CLAIM);
+     for(const r of [e.before,e.after]){
+       if(r===null)continue;
+       record(r,["id","date","title","source","bodySha"]);
+       if(!str(r.id,200)||/\x00|\x1f/.test(r.id))fail();
+       const dates=str(r.date,1000).split(", ");
+       if(!dates.length||dates.some(d=>!cutoff(d)||(e.asOf&&d>e.asOf))||dates.join(", ")!==[...new Set(dates)].sort().join(", "))fail();
+       str(r.title,600);str(r.source,100);str(r.bodySha,100);
+     }
+   }
+   return cleanProject({...p,imported:true});
+ }
+ function prepareImport(state,raw,newId){
+   if(state.projects.length>=100)throw Error("Notebook project limit reached. No copy imported.");
+   if(typeof newId!=="string"||!newId||newId.length>100||state.projects.some(p=>p.id===newId))throw Error("Cannot create a unique copy identity.");
+   const copy=parseImport(raw);if(copy.id===newId)throw Error("Copy requires a new project identity.");copy.id=newId;
+   return {...state,projects:[...state.projects,copy],active:newId};
+ }
+ function scopeAvailable(catalog,asOf){
+   const limit=cutoff(asOf);return Array.isArray(catalog?.snapshots)&&catalog.snapshots.length>0&&(!limit||catalog.snapshots.some(s=>s.date===limit));
+ }
+ function matchesRef(row,ref){
+   if(!row||!ref)return false;
+   const clean=cleanRef(row);return ["id","date","title","source","bodySha"].every(k=>clean[k]===ref[k]);
  }
  function history(catalog,input,asOf=""){
    const id=itemId(input), limit=cutoff(asOf);
@@ -86,6 +156,42 @@ const RadarNotebook=(()=>{
    const rows=history(catalog,id,limit);if(!rows.length)throw Error("No captured observation for this exact ID through the selected cutoff. Missing capture does not establish absence.");
    if(project.evidence.length>=100)throw Error("Evidence limit reached for this project.");
    const e=cleanEntry({itemId:id,asOf:limit,before:rows[0],after:rows[rows.length-1]});project.evidence.push(e);return e;
+ }
+ function batchIds(values){
+   if(!Array.isArray(values)||values.length<2||values.length>5)throw Error("Batch needs 2–5 exact captured identities.");
+   const ids=[];
+   for(const value of values){const id=itemId(value);if(id!==value)throw Error("Batch accepts exact IDs only, not links.");if(!ids.includes(id))ids.push(id);}
+   if(ids.length<2)throw Error("Batch needs at least two distinct captured IDs after deduplication.");
+   return ids;
+ }
+ function parseBatch(params){
+   const values=params.getAll("items");
+   if(!values.length)return null;
+   if([...params.keys()].some(key=>key!=="items"&&key!=="asof"))throw Error("Batch handoff accepts exact item IDs and a UTC cutoff only.");
+   const scopes=params.getAll("asof");
+   if(scopes.length!==1||!cutoff(scopes[0]))throw Error("An explicit batch UTC capture cutoff is required.");
+   return {ids:batchIds(values),asOf:cutoff(scopes[0])};
+ }
+ function prepareBatch(project,catalog,values,asOf){
+   const ids=batchIds(values),limit=cutoff(asOf);
+   if(!limit)throw Error("An explicit batch capture cutoff is required.");
+   if(!Array.isArray(catalog?.snapshots)||!catalog.snapshots.some(snapshot=>snapshot.date===limit))throw Error("Batch cutoff must be an actual frozen snapshot date. Nothing attached.");
+   const added=[],existing=[],issues=[],staged=[];
+   for(const id of ids){
+     const previous=project.evidence.find(e=>e.itemId===id);
+     if(previous&&previous.asOf!==limit){
+       issues.push({id,reason:"Already pinned at "+(previous.asOf?previous.asOf+" UTC":"all frozen dates")+"; scope conflict, no change."});continue;
+     }
+     let rows;
+     try{rows=history(catalog,id,limit)}catch{issues.push({id,reason:"Captured observation data unavailable or invalid; no absence claim."});continue}
+     if(!rows.length){issues.push({id,reason:"No captured observation through "+limit+" UTC; current status unknown."});continue}
+     if(previous){existing.push(id);continue}
+     staged.push(cleanEntry({itemId:id,asOf:limit,before:rows[0],after:rows[rows.length-1]}));added.push(id);
+   }
+   if(project.evidence.length+staged.length>100)issues.push({id:null,reason:"Evidence limit would be exceeded; no batch attachment was performed."});
+   // No mutations until every exact ID and requested scope has passed.
+   if(issues.length)return {ok:false,issues,added:[],existing:[]};
+   return {ok:true,issues:[],added,existing,evidence:[...project.evidence,...staged]};
  }
  function setScope(entry,catalog,date){
    const limit=cutoff(date),rows=history(catalog,entry.itemId,limit);
@@ -127,7 +233,7 @@ const RadarNotebook=(()=>{
  }
  const escapeMD=v=>text(v).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replace(/[\\\x60*_{}\[\]()#+.!|~-]/g,"\\$&");
  function markdown(project,explorerBase){
-   const p=cleanProject(project);const lines=["# "+escapeMD(p.question),"","Status: "+p.status,"","Your notes and hypotheses are not independently verified. Captured receipts are historical references; missing evidence does not establish absence.","","## Project note",escapeMD(p.notes||"—"),""];
+   const p=cleanProject(project);const lines=["# "+escapeMD(p.question),"","Status: "+p.status,"","Your notes and hypotheses are not independently verified. Captured receipts are historical references; missing evidence does not establish absence.",...(p.imported?["","Imported copy: saved receipt metadata was supplied by the source file, not independently verified."]:[]),"","## Project note",escapeMD(p.notes||"—"),""];
    for(const e of p.evidence){
      const url=new URL(explorerBase);url.search="";url.searchParams.set("id",e.itemId);
      lines.push("## Evidence: "+escapeMD(e.itemId),"", "[Open captured identity]("+url.href+")","","Capture scope: "+(e.asOf?escapeMD("Through "+e.asOf+" UTC"):"All frozen captures")+" (identity URL does not carry cutoff).","");
@@ -139,6 +245,6 @@ const RadarNotebook=(()=>{
    lines.push("## Proposed experiment (not executed)");for(const key of EXPERIMENT)lines.push("- "+key+": "+escapeMD(p.experiment[key]||"—"));
    return lines.join("\n")+"\n";
  }
- return {STATUS,CLAIM,EXPERIMENT,itemId,cutoff,load,create,history,addEvidence,setScope,removeEvidence,removeProject,chooseVersion,diff,markdown};
+ return {STATUS,CLAIM,EXPERIMENT,itemId,cutoff,load,create,parseImport,prepareImport,scopeAvailable,matchesRef,history,addEvidence,batchIds,parseBatch,prepareBatch,setScope,removeEvidence,removeProject,chooseVersion,diff,markdown};
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=RadarNotebook;

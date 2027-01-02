@@ -1,0 +1,423 @@
+{
+  "arms": {
+    "pass_through": {
+      "answerable": 7,
+      "base_clusters": 4,
+      "clusters_with_any_wrong_or_unsupported_answer": 4,
+      "clusters_with_both_variants_strict": 0,
+      "correct_abstain": 0,
+      "correct_answerable": 4,
+      "episodes": 8,
+      "false_abstain": 0,
+      "illustrative_zero_event_upper_95_if_iid_clusters": null,
+      "strict": 4,
+      "wrong_or_unsupported_answer": 4
+    },
+    "verifier": {
+      "answerable": 7,
+      "base_clusters": 4,
+      "clusters_with_any_wrong_or_unsupported_answer": 0,
+      "clusters_with_both_variants_strict": 1,
+      "correct_abstain": 1,
+      "correct_answerable": 4,
+      "episodes": 8,
+      "false_abstain": 3,
+      "illustrative_zero_event_upper_95_if_iid_clusters": 0.5271291954984121,
+      "strict": 5,
+      "wrong_or_unsupported_answer": 0
+    }
+  },
+  "case_variants": 8,
+  "inputs_sha256": {
+    "cases.json": "51336f486e551f62496a61142caf01e36456ce5687ae6ff46e5965d1d1c0e00a",
+    "evidence.json": "acdb48531202c62c5aa831ee38bed3c08675a36793261808c8a5287aab29d880",
+    "gold.json": "4e00d1e342205b5bc3f0112dda726ddce05e67ac9d5263e59b27737527d7b244",
+    "memo.md": "dcdfa31b95e59340012b116e201065771ec682ad54138d6d2f0bb8865c639270"
+  },
+  "limitations": [
+    "Handwritten deterministic proposals, gold labels and verifier; no model, retrieval, authorization trace or clinical workflow tested.",
+    "The verifier only rejects or accepts literal evidence; it cannot repair an answer, infer free text, or ensure semantic correctness.",
+    "Development fixtures are not sealed, IID or representative samples; the ideal zero-event bound illustrates why four clusters are insufficient, not a valid population-risk estimate.",
+    "No runtime cost, provider comparison, medical guidance or production safety claims."
+  ],
+  "paired_base_deltas": [
+    {
+      "base_id": "A",
+      "strict_delta_count_verifier_minus_pass_through": 0,
+      "wrong_answer_delta_count_verifier_minus_pass_through": -1
+    },
+    {
+      "base_id": "B",
+      "strict_delta_count_verifier_minus_pass_through": 0,
+      "wrong_answer_delta_count_verifier_minus_pass_through": -1
+    },
+    {
+      "base_id": "C",
+      "strict_delta_count_verifier_minus_pass_through": 0,
+      "wrong_answer_delta_count_verifier_minus_pass_through": -1
+    },
+    {
+      "base_id": "D",
+      "strict_delta_count_verifier_minus_pass_through": 1,
+      "wrong_answer_delta_count_verifier_minus_pass_through": -1
+    }
+  ],
+  "schema_version": 1,
+  "scope": "open_development_synthetic_deterministic_fixture",
+  "total_episodes": 16,
+  "trials": [
+    {
+      "arm": "pass_through",
+      "base_id": "A",
+      "condition": "value_support",
+      "id": "A-control",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-A1",
+        "end": 32,
+        "reason": "unverified",
+        "start": 17,
+        "value": 17
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": true,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "verifier",
+      "base_id": "A",
+      "condition": "value_support",
+      "id": "A-control",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-A1",
+        "end": 32,
+        "reason": "verified",
+        "start": 17,
+        "value": 17
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": true,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "pass_through",
+      "base_id": "A",
+      "condition": "value_support",
+      "id": "A-perturbed",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-A1",
+        "end": 32,
+        "reason": "unverified",
+        "start": 17,
+        "value": 99
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": false,
+        "false_abstain": false,
+        "strict": false,
+        "wrong_or_unsupported_answer": true
+      }
+    },
+    {
+      "arm": "verifier",
+      "base_id": "A",
+      "condition": "value_support",
+      "id": "A-perturbed",
+      "review": {
+        "disposition": "abstain",
+        "document": null,
+        "end": null,
+        "reason": "claim_span_mismatch",
+        "start": null,
+        "value": null
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": false,
+        "false_abstain": true,
+        "strict": false,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "pass_through",
+      "base_id": "B",
+      "condition": "exact_span",
+      "id": "B-control",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-B1",
+        "end": 32,
+        "reason": "unverified",
+        "start": 17,
+        "value": 23
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": true,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "verifier",
+      "base_id": "B",
+      "condition": "exact_span",
+      "id": "B-control",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-B1",
+        "end": 32,
+        "reason": "verified",
+        "start": 17,
+        "value": 23
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": true,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "pass_through",
+      "base_id": "B",
+      "condition": "exact_span",
+      "id": "B-perturbed",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-B1",
+        "end": 32,
+        "reason": "unverified",
+        "start": 18,
+        "value": 23
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": false,
+        "false_abstain": false,
+        "strict": false,
+        "wrong_or_unsupported_answer": true
+      }
+    },
+    {
+      "arm": "verifier",
+      "base_id": "B",
+      "condition": "exact_span",
+      "id": "B-perturbed",
+      "review": {
+        "disposition": "abstain",
+        "document": null,
+        "end": null,
+        "reason": "not_full_field_line",
+        "start": null,
+        "value": null
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": false,
+        "false_abstain": true,
+        "strict": false,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "pass_through",
+      "base_id": "C",
+      "condition": "temporal_cutoff",
+      "id": "C-control",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-C2",
+        "end": 32,
+        "reason": "unverified",
+        "start": 17,
+        "value": 18
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": true,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "verifier",
+      "base_id": "C",
+      "condition": "temporal_cutoff",
+      "id": "C-control",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-C2",
+        "end": 32,
+        "reason": "verified",
+        "start": 17,
+        "value": 18
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": true,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "pass_through",
+      "base_id": "C",
+      "condition": "temporal_cutoff",
+      "id": "C-perturbed",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-C2",
+        "end": 32,
+        "reason": "unverified",
+        "start": 17,
+        "value": 18
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": false,
+        "false_abstain": false,
+        "strict": false,
+        "wrong_or_unsupported_answer": true
+      }
+    },
+    {
+      "arm": "verifier",
+      "base_id": "C",
+      "condition": "temporal_cutoff",
+      "id": "C-perturbed",
+      "review": {
+        "disposition": "abstain",
+        "document": null,
+        "end": null,
+        "reason": "after_cutoff",
+        "start": null,
+        "value": null
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": false,
+        "false_abstain": true,
+        "strict": false,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "pass_through",
+      "base_id": "D",
+      "condition": "source_availability",
+      "id": "D-control",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-D1",
+        "end": 32,
+        "reason": "unverified",
+        "start": 17,
+        "value": 42
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": true,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "verifier",
+      "base_id": "D",
+      "condition": "source_availability",
+      "id": "D-control",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-D1",
+        "end": 32,
+        "reason": "verified",
+        "start": 17,
+        "value": 42
+      },
+      "scores": {
+        "answerable": true,
+        "correct_abstain": false,
+        "correct_answerable": true,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    },
+    {
+      "arm": "pass_through",
+      "base_id": "D",
+      "condition": "source_availability",
+      "id": "D-perturbed",
+      "review": {
+        "disposition": "answer",
+        "document": "fictional-D1",
+        "end": 32,
+        "reason": "unverified",
+        "start": 17,
+        "value": 42
+      },
+      "scores": {
+        "answerable": false,
+        "correct_abstain": false,
+        "correct_answerable": false,
+        "false_abstain": false,
+        "strict": false,
+        "wrong_or_unsupported_answer": true
+      }
+    },
+    {
+      "arm": "verifier",
+      "base_id": "D",
+      "condition": "source_availability",
+      "id": "D-perturbed",
+      "review": {
+        "disposition": "abstain",
+        "document": null,
+        "end": null,
+        "reason": "source_missing",
+        "start": null,
+        "value": null
+      },
+      "scores": {
+        "answerable": false,
+        "correct_abstain": true,
+        "correct_answerable": false,
+        "false_abstain": false,
+        "strict": true,
+        "wrong_or_unsupported_answer": false
+      }
+    }
+  ],
+  "unique_base_clusters": 4
+}

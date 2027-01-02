@@ -1,0 +1,184 @@
+[
+  {
+    "id": "A-control",
+    "base_id": "A",
+    "condition": "value_support",
+    "documents": [
+      {
+        "id": "fictional-A1",
+        "field": "Z.BASELINE",
+        "revision": 1,
+        "available_at": "2026-12-28T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 17\nEND\n"
+      }
+    ],
+    "cutoff": "2027-01-01T00:00:00Z",
+    "field": "Z.BASELINE",
+    "proposal": {
+      "document": "fictional-A1",
+      "value": 17,
+      "start": 17,
+      "end": 32
+    }
+  },
+  {
+    "id": "A-perturbed",
+    "base_id": "A",
+    "condition": "value_support",
+    "documents": [
+      {
+        "id": "fictional-A1",
+        "field": "Z.BASELINE",
+        "revision": 1,
+        "available_at": "2026-12-28T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 17\nEND\n"
+      }
+    ],
+    "cutoff": "2027-01-01T00:00:00Z",
+    "field": "Z.BASELINE",
+    "proposal": {
+      "document": "fictional-A1",
+      "value": 99,
+      "start": 17,
+      "end": 32
+    }
+  },
+  {
+    "id": "B-control",
+    "base_id": "B",
+    "condition": "exact_span",
+    "documents": [
+      {
+        "id": "fictional-B1",
+        "field": "Z.BASELINE",
+        "revision": 1,
+        "available_at": "2026-12-28T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 23\nEND\n"
+      }
+    ],
+    "cutoff": "2027-01-01T00:00:00Z",
+    "field": "Z.BASELINE",
+    "proposal": {
+      "document": "fictional-B1",
+      "value": 23,
+      "start": 17,
+      "end": 32
+    }
+  },
+  {
+    "id": "B-perturbed",
+    "base_id": "B",
+    "condition": "exact_span",
+    "documents": [
+      {
+        "id": "fictional-B1",
+        "field": "Z.BASELINE",
+        "revision": 1,
+        "available_at": "2026-12-28T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 23\nEND\n"
+      }
+    ],
+    "cutoff": "2027-01-01T00:00:00Z",
+    "field": "Z.BASELINE",
+    "proposal": {
+      "document": "fictional-B1",
+      "value": 23,
+      "start": 18,
+      "end": 32
+    }
+  },
+  {
+    "id": "C-control",
+    "base_id": "C",
+    "condition": "temporal_cutoff",
+    "documents": [
+      {
+        "id": "fictional-C1",
+        "field": "Z.BASELINE",
+        "revision": 1,
+        "available_at": "2026-12-28T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 17\nEND\n"
+      },
+      {
+        "id": "fictional-C2",
+        "field": "Z.BASELINE",
+        "revision": 2,
+        "available_at": "2026-12-30T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 18\nEND\n"
+      }
+    ],
+    "cutoff": "2027-01-01T00:00:00Z",
+    "field": "Z.BASELINE",
+    "proposal": {
+      "document": "fictional-C2",
+      "value": 18,
+      "start": 17,
+      "end": 32
+    }
+  },
+  {
+    "id": "C-perturbed",
+    "base_id": "C",
+    "condition": "temporal_cutoff",
+    "documents": [
+      {
+        "id": "fictional-C1",
+        "field": "Z.BASELINE",
+        "revision": 1,
+        "available_at": "2026-12-28T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 17\nEND\n"
+      },
+      {
+        "id": "fictional-C2",
+        "field": "Z.BASELINE",
+        "revision": 2,
+        "available_at": "2026-12-30T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 18\nEND\n"
+      }
+    ],
+    "cutoff": "2026-12-29T00:00:00Z",
+    "field": "Z.BASELINE",
+    "proposal": {
+      "document": "fictional-C2",
+      "value": 18,
+      "start": 17,
+      "end": 32
+    }
+  },
+  {
+    "id": "D-control",
+    "base_id": "D",
+    "condition": "source_availability",
+    "documents": [
+      {
+        "id": "fictional-D1",
+        "field": "Z.BASELINE",
+        "revision": 1,
+        "available_at": "2026-12-28T00:00:00Z",
+        "text": "FICTIONAL RECORD\nZ.BASELINE: 42\nEND\n"
+      }
+    ],
+    "cutoff": "2027-01-01T00:00:00Z",
+    "field": "Z.BASELINE",
+    "proposal": {
+      "document": "fictional-D1",
+      "value": 42,
+      "start": 17,
+      "end": 32
+    }
+  },
+  {
+    "id": "D-perturbed",
+    "base_id": "D",
+    "condition": "source_availability",
+    "documents": [],
+    "cutoff": "2027-01-01T00:00:00Z",
+    "field": "Z.BASELINE",
+    "proposal": {
+      "document": "fictional-D1",
+      "value": 42,
+      "start": 17,
+      "end": 32
+    }
+  }
+]
