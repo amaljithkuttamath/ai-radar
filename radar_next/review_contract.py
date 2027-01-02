@@ -229,8 +229,12 @@ def check_report(bundle: Path, manifest: dict, report: dict, *,
             raise ValueError("review evidence ID outside expected unit")
         if unit["critical"] and verdict == "supported" and set(evidence) != set(unit["evidence_ids"]):
             raise ValueError("critical qualification review must cite all required receipts")
-        if verdict in {"contradicted", "insufficient", "abstain"} or (
-                unit["critical"] and verdict != "supported"):
+        if verdict == "supported" and unit["evidence_ids"] and not evidence:
+            raise ValueError("supported review unit must cite required evidence")
+        # No externally governed nonfactual allowlist is installed. Treat
+        # nonfactual classifications as blockers rather than letting a report
+        # exempt a candidate factual field by changing its verdict.
+        if verdict != "supported":
             blockers.append(uid)
         counts[verdict] += 1
     if seen != set(expected_units):

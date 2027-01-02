@@ -120,6 +120,48 @@ def test_rendered_artifact_change_invalidates_review_even_same_packet(bundle, na
         check_report(bundle, manifest, synthetic_report(manifest), **OPTIONS)
 
 
+@pytest.mark.parametrize("name,extra", [
+    ("app.js", b'\ndocument.body.append("Deploy now!");'),
+    ("style.css", b'\nbody::after { content: "Deploy now!"; }'),
+])
+def test_tampered_runtime_asset_invalidates_prior_report_with_fresh_manifest(bundle, name, extra):
+    original = make_manifest(bundle, **OPTIONS)
+    report = synthetic_report(original)
+    path = bundle / name
+    path.write_bytes(path.read_bytes() + extra)
+    changed = make_manifest(bundle, **OPTIONS)
+    assert original["units"] == changed["units"]
+    assert original["packet_sha256"] == changed["packet_sha256"]
+    assert original["artifact_sha256"][name] != changed["artifact_sha256"][name]
+    with pytest.raises(ValueError, match="report binding mismatch: manifest_sha256"):
+        check_report(bundle, changed, report, **OPTIONS)
+
+
+def test_supported_headline_cannot_omit_all_evidence(bundle):
+    m = make_manifest(bundle, **OPTIONS)
+    r = synthetic_report(m)
+    headline = next(u for u in m["units"] if u["path"] == "/headline")
+    assert headline["evidence_ids"] and not headline["critical"]
+    row = next(v for v in r["verdicts"] if v["unit_id"] == headline["unit_id"])
+    row["evidence_ids"] = []
+    with pytest.raises(ValueError, match="supported review unit must cite required evidence"):
+        check_report(bundle, m, r, **OPTIONS)
+
+
+@pytest.mark.parametrize("path", ["/headline", "/subject", "/cards/naver-omni/display_metric"])
+def test_nonfactual_label_on_candidate_factual_unit_is_a_blocker(bundle, path):
+    m = make_manifest(bundle, **OPTIONS)
+    r = synthetic_report(m)
+    unit = next(u for u in m["units"] if u["path"] == path)
+    assert unit["evidence_ids"] and not unit["critical"]
+    row = next(v for v in r["verdicts"] if v["unit_id"] == unit["unit_id"])
+    row.update(verdict="nonfactual", evidence_ids=[])
+    result = check_report(bundle, m, r, **OPTIONS)
+    assert result["reported_blockers"] == [unit["unit_id"]]
+    assert result["verified_semantic_support"] == "unassessed"
+    assert result["publication_eligible"] is False
+
+
 @pytest.mark.parametrize("variant", ["missing", "duplicate", "wrong_unit", "wrong_receipt",
                                      "missing_critical_receipt", "same_actor", "wrong_rubric",
                                      "wrong_challenge", "empty_rationale", "wrong_snapshot"])

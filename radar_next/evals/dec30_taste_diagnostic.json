@@ -1,0 +1,35 @@
+{
+  "status": "nonblind_agent_taste_diagnostic_open_development",
+  "old_commit": "fae217e82123843c22ee9d12c0f02ec3b52e2a2e",
+  "candidate_packet_sha256": "48f454eeda39fba586aafdc609b3d7c88d227983f472c0f5b88ba3bddaaf98f5",
+  "task": "Choose the more useful brief as an AI builder with a 90-second reading budget (hypothetical, not timed)",
+  "scores": {
+    "action_clarity": [
+      2,
+      4
+    ],
+    "specificity": [
+      3,
+      5
+    ],
+    "breadth_serendipity": [
+      5,
+      2
+    ],
+    "brevity": [
+      3,
+      4
+    ],
+    "tone_taste": [
+      3,
+      3
+    ],
+    "explicit_uncertainty": [
+      1,
+      5
+    ]
+  },
+  "preference": "candidate",
+  "rationale": "New briefing changes engineering decisions with explicit scope/access/cost and concrete experiments. Original is broader and has ongoing model/dataset threads. New is process-heavy, repeats provenance labels, and has a crowded link footer. No human, blind or held-out judgment. No aggregate used as an optimization gate.",
+  "next_proposal": "One do-today thesis, three compact evidence-backed decisions, restore small source-qualified discovery watchlist, inline links, one concise coverage/novelty footer."
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "origin": "compact-quote-guard-v1",
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "source_proposal_sha256": "16e60bf0a9c0f1ac9ae0755336598c5302e0aa949c21e5e6caa4f9e58261ad39",
+  "as_of": "2026-12-30T18:12:13.336793+00:00",
+  "collection_status": "degraded",
+  "observations": 572,
+  "source_issues": [
+    {
+      "collector": "lab_blogs",
+      "source": "Import AI",
+      "status": "failed"
+    }
+  ],
+  "semantic_support": "unassessed",
+  "material_completeness": "unassessed",
+  "publication_eligible": false,
+  "external_coverage": "unassessed",
+  "model_calls": 0,
+  "word_budget": 320,
+  "cards": [
+    {
+      "item_id": "arxiv:2612.43893",
+      "observation_id": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+      "body_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://arxiv.org/abs/2612.43893",
+      "original_quote_ids": [
+        "quote:23466237d925db6bee3e68186f8ccd7c453e6e7f05bc4cbbd9a3f7febd7c1c26",
+        "quote:383f9b7d1313016db07ab89137b28a157efc51037aec8b5c9ef81b168e4d4b52",
+        "quote:1bf9bd1f32948e3488c4da68043b74e39f1db38d0b37130fe5a1dbd52d2d627a",
+        "quote:ea281e449a6613bfcde1638277eeb686ce5b01c39e1bb8aec135d13c566785fe"
+      ],
+      "quotes": [
+        {
+          "original_quote_id": "quote:23466237d925db6bee3e68186f8ccd7c453e6e7f05bc4cbbd9a3f7febd7c1c26",
+          "quote_id": "quote:23466237d925db6bee3e68186f8ccd7c453e6e7f05bc4cbbd9a3f7febd7c1c26",
+          "original_start": 231,
+          "original_end": 428,
+          "start": 231,
+          "end": 428,
+          "text": "On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare.",
+          "span_sha256": "91c0cb702c0b89fd6c8e5f4b4653f1f2d1af3e8221e2c441311a8608a5c96ff4",
+          "roles": [
+            "scope_marker",
+            "result_marker",
+            "qualifier_marker"
+          ],
+          "contextual": false,
+          "omitted_prefix": null,
+          "semantic_support": "unassessed"
+        },
+        {
+          "original_quote_id": "quote:383f9b7d1313016db07ab89137b28a157efc51037aec8b5c9ef81b168e4d4b52",
+          "quote_id": "quote:383f9b7d1313016db07ab89137b28a157efc51037aec8b5c9ef81b168e4d4b52",
+          "original_start": 429,
+          "original_end": 588,
+          "start": 429,
+          "end": 588,
+          "text": "Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models.",
+          "span_sha256": "bb541a9a2c029f53417da20c46d7910fb92d8d78c321f8a5791af70c49763b35",
+          "roles": [
+            "qualifier_marker"
+          ],
+          "contextual": false,
+          "omitted_prefix": null,
+          "semantic_support": "unassessed"
+        },
+        {
+          "original_quote_id": "quote:1bf9bd1f32948e3488c4da68043b74e39f1db38d0b37130fe5a1dbd52d2d627a",
+          "quote_id": "quote:1bf9bd1f32948e3488c4da68043b74e39f1db38d0b37130fe5a1dbd52d2d627a",
+          "original_start": 788,
+          "original_end": 1064,
+          "start": 788,
+          "end": 1064,
+          "text": "Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%.",
+          "span_sha256": "90c58fc80d09f5fa64e7cdc3a599b53938908fe22fc369dbfde55f048d11a0d0",
+          "roles": [
+            "scope_marker",
+            "qualifier_marker"
+          ],
+          "contextual": false,
+          "omitted_prefix": null,
+          "semantic_support": "unassessed"
+        },
+        {
+          "original_quote_id": "quote:ea281e449a6613bfcde1638277eeb686ce5b01c39e1bb8aec135d13c566785fe",
+          "quote_id": "quote:ea281e449a6613bfcde1638277eeb686ce5b01c39e1bb8aec135d13c566785fe",
+          "original_start": 1737,
+          "original_end": 1832,
+          "start": 1737,
+          "end": 1832,
+          "text": "HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD.",
+          "span_sha256": "4c8563adee13feb7b50d65c7eb90c5f6440d58a8f339c91784f99e3d82b56c43",
+          "roles": [
+            "availability_marker"
+          ],
+          "contextual": false,
+          "omitted_prefix": null,
+          "semantic_support": "unassessed"
+        }
+      ],
+      "display_status": "all_original_excerpts_retained",
+      "semantic_support": "unassessed"
+    },
+    {
+      "item_id": "arxiv:2612.45385",
+      "observation_id": "obs:38e5b5ef37e601e6cc878c7fc3c6389ebe2bc0d9bdd18c596995040889f04920",
+      "body_sha256": "3f60565b4949d647d2218b04702935d512b6c114dc5ce707256b65ca55add76d",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "url": "https://arxiv.org/abs/2612.45385",
+      "original_quote_ids": [
+        "quote:be2b6b9df1f256c24a3e8c48c50e1b6d6210ca33e665cbdb26f468b71c6e985e",
+        "quote:f1170825a52dd53ad64036e69c1e957580b31fa3b147c4811968303655381b1c",
+        "quote:af753b6ac8936ad32a29be99e77a1eeb4e2ccc170c0cf818dd650aceee25f3d8"
+      ],
+      "quotes": [
+        {
+          "original_quote_id": "quote:be2b6b9df1f256c24a3e8c48c50e1b6d6210ca33e665cbdb26f468b71c6e985e",
+          "quote_id": "quote:be2b6b9df1f256c24a3e8c48c50e1b6d6210ca33e665cbdb26f468b71c6e985e",
+          "original_start": 701,
+          "original_end": 945,
+          "start": 701,
+          "end": 945,
+          "text": "On a synthetic biography benchmark, expanding the lexical bank from 4K to 128K entries improves QA accuracy from 26.65% to 88.76% while keeping GPU-resident adapter parameters fixed at 10.10M, outperforming BoRA's 71.81% with 43.59M parameters.",
+          "span_sha256": "1c37b0e103eaa5b983d2a4729360a1d8a309c651e85213a07858dfc2759385e8",
+          "roles": [
+            "scope_marker",
+            "result_marker",
+            "qualifier_marker"
+          ],
+          "contextual": false,
+          "omitted_prefix": null,
+          "semantic_support": "unassessed"
+        },
+        {
+          "original_quote_id": "quote:f1170825a52dd53ad64036e69c1e957580b31fa3b147c4811968303655381b1c",
+          "quote_id": "quote:f1170825a52dd53ad64036e69c1e957580b31fa3b147c4811968303655381b1c",
+          "original_start": 946,
+          "original_end": 1093,
+          "start": 946,
+          "end": 1093,
+          "text": "LexA also improves knowledge acquisition on WikiDYK (33.63% vs. 25.64% for LoRA) and achieves comparable or better performance on downstream tasks.",
+          "span_sha256": "477c7bcb5b8f8b1947e2fb69af9844ea3cd61b8f7ed108121ef7e8c62b898f7d",
+          "roles": [
+            "scope_marker",
+            "result_marker"
+          ],
+          "contextual": false,
+          "omitted_prefix": null,
+          "semantic_support": "unassessed"
+        },
+        {
+          "original_quote_id": "quote:af753b6ac8936ad32a29be99e77a1eeb4e2ccc170c0cf818dd650aceee25f3d8",
+          "quote_id": "quote:af753b6ac8936ad32a29be99e77a1eeb4e2ccc170c0cf818dd650aceee25f3d8",
+          "original_start": 1226,
+          "original_end": 1282,
+          "start": 1226,
+          "end": 1282,
+          "text": "Code is available at https://github.com/woominsong/LexA.",
+          "span_sha256": "759f9d2e83e466768fdcb872ae14ad57d0ffc48e20a5b4ad28f2961058d79a14",
+          "roles": [
+            "availability_marker"
+          ],
+          "contextual": false,
+          "omitted_prefix": null,
+          "semantic_support": "unassessed"
+        }
+      ],
+      "display_status": "all_original_excerpts_retained",
+      "semantic_support": "unassessed"
+    },
+    {
+      "item_id": "arxiv:2612.46309",
+      "observation_id": "obs:de685a7e3b73ce378d7b0076ca092a98f8854c2fc64ea072457f079989e12679",
+      "body_sha256": "4b5a0f4b0c1ffcf3f4ddb5c000defee8aae72e61f580efdfbbb5d71ec3774e63",
+      "title": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "url": "https://arxiv.org/abs/2612.46309",
+      "original_quote_ids": [
+        "quote:e640b6c237c04ad2ab03f7b7bf189690ba3da47f48cbb1c1398ab733ead3df22",
+        "quote:c9476ee0c8a3a73829d62bb424f174b3e787f2e9c41b07df209a6ee21ec8bc45",
+        "quote:4d92bf0d315e1c09e8b46d07f29dbab49d85f7a6c2537d2e588714443102f8f0",
+        "quote:09e294bb1b60389b43bb6880e9909f231637d8a18774a2bf37499e4491162fb1"
+      ],
+      "quotes": [],
+      "display_status": "withheld_budget",
+      "semantic_support": "unassessed"
+    }
+  ],
+  "metrics": {
+    "full_preview_words": 505,
+    "compact_preview_words": 297,
+    "original_quotes": 11,
+    "displayed_original_quotes": 7,
+    "displayed_context_quotes": 0,
+    "displayed_prefix_removals": 0,
+    "fully_displayed_cards": 2,
+    "withheld_cards": 1
+  },
+  "compact_sha256": "0e56968e7b1426c085ab2b90f174c7e53b08154f7f575203c548831e901fece3"
+}

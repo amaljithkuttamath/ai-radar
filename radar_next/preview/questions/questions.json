@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "mode": "curated_frozen_question_tracks",
+  "as_of": "2027-01-01T18:40:36.642327+00:00",
+  "window_start": "2026-12-28T21:17:28.360694+00:00",
+  "window_end": "2027-01-01T18:40:36.642327+00:00",
+  "graph_sha256": "57264a6a8098e238c3733d014500931d1a4f325a641636591249ddf4d18b319a",
+  "snapshot_ids": [
+    "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+    "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+    "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+    "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049"
+  ],
+  "external_coverage": "unassessed",
+  "semantic_review": "unassessed",
+  "queries": [
+    {
+      "id": "loopnpo",
+      "label": "Did the unlearning result change?",
+      "topic": "Model safety · LoopNPO",
+      "question": "Does the Jan 1 text establish a new unlearning result?",
+      "verdict": "Wording changed; new result not established",
+      "tone": "watch",
+      "prior": "Dec 31: Authors reported uneven forgetting across loops and proposed LoopNPO with supervision at multiple depths.",
+      "delta": "Jan 1: Both captured abstracts contain the same numerical claims. The word-level comparison found only two wording edits. The captured body hash changed, but this does not establish a new paper version or research result.",
+      "changes": [
+        {
+          "before": "",
+          "after": "thus"
+        },
+        {
+          "before": "therefore suggest",
+          "after": "recommend"
+        }
+      ],
+      "action": "Proposed: reopen the versioned paper or replication when a measured forgetting outcome, evaluation condition, or new evidence changes.",
+      "unknown": "Full paper revisions, independently reproduced results, and global novelty were not assessed.",
+      "url": "https://arxiv.org/abs/2612.49111",
+      "source_label": "Paper reference (version unassessed)",
+      "timeline": [
+        {
+          "date": "2026-12-31",
+          "state": "first_seen_in_window",
+          "body_change": "no_prior_observation",
+          "observation": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+          "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+          "source": "arXiv cs.LG",
+          "url": "https://arxiv.org/abs/2612.49111",
+          "snapshot": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+          "observed_at": "2026-12-31T18:20:09.450620+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "state": "reobserved_contiguous",
+          "body_change": "captured_body_changed",
+          "observation": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+          "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+          "source": "arXiv cs.CL",
+          "url": "https://arxiv.org/abs/2612.49111",
+          "snapshot": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+          "observed_at": "2027-01-01T18:40:19.882562+00:00"
+        }
+      ],
+      "receipts": [
+        {
+          "text": "On Huginn, supervising only loops 1, 2, 4 and 8 induces forgetting across all 64 loops, saving 62% in GPU time compared to NPO at loop 32.",
+          "start": 1054,
+          "end": 1192,
+          "sha256": "3f0c6c6a06e617c6bc7e99dd24265f35ae7097deb86250fa48fe7bc3322f531b",
+          "observation": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+          "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+          "date": "2026-12-31",
+          "source": "arXiv cs.LG"
+        },
+        {
+          "text": "On Huginn, supervising only loops 1, 2, 4 and 8 induces forgetting across all 64 loops, saving 62% in GPU time compared to NPO at loop 32.",
+          "start": 1059,
+          "end": 1197,
+          "sha256": "3f0c6c6a06e617c6bc7e99dd24265f35ae7097deb86250fa48fe7bc3322f531b",
+          "observation": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+          "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+          "date": "2027-01-01",
+          "source": "arXiv cs.CL"
+        }
+      ]
+    },
+    {
+      "id": "regret",
+      "label": "Is Selection Regret new again?",
+      "topic": "Agent evaluation · Selection Regret",
+      "question": "Does the December 31 recurrence change our evaluator decision?",
+      "verdict": "No captured change; January 1 unknown",
+      "tone": "steady",
+      "prior": "Dec 30: Authors reported the wrong-pick loss on ArmnetBench, with nonsignificant correlations. Proposed practice: instrument selection regret beside correlation.",
+      "delta": "Dec 31: The same item ID and identical captured abstract returned. Jan 1: not observed while collection was partial. Neither recurrence nor missing capture establishes a new result.",
+      "changes": [],
+      "action": "Proposed: keep the metric experiment; revisit if new independent data show which evaluator succeeds and quantify uncertainty. Abstain when the human reference is absent or unreliable.",
+      "unknown": "Cross-domain generalization, live repository availability and later source changes were not verified.",
+      "url": "https://arxiv.org/abs/2612.47170v1",
+      "source_label": "Captured paper reference (manually pinned in Dec 30 packet)",
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "state": "first_seen_in_window",
+          "body_change": "no_prior_observation",
+          "observation": "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+          "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+          "source": "arXiv cs.LG",
+          "url": "https://arxiv.org/abs/2612.47170",
+          "snapshot": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+          "observed_at": "2026-12-30T18:11:52.764353+00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "state": "reobserved_contiguous",
+          "body_change": "same_body",
+          "observation": "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4",
+          "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+          "source": "arXiv cs.RO",
+          "url": "https://arxiv.org/abs/2612.47170",
+          "snapshot": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+          "observed_at": "2026-12-31T18:20:11.400931+00:00"
+        },
+        {
+          "date": "2027-01-01",
+          "state": "not_observed_partial_collection",
+          "body_change": "unassessed"
+        }
+      ],
+      "receipts": [
+        {
+          "text": "a policy 12.5 success points worse",
+          "start": 677,
+          "end": 711,
+          "sha256": "9cb86a1f92285b772321b5319084a55a82ae12ecad36609ca5e7e19258f8097f",
+          "observation": "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+          "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+          "date": "2026-12-30",
+          "source": "arXiv cs.LG"
+        },
+        {
+          "text": "Neither correlation is significant under an exact permutation test",
+          "start": 713,
+          "end": 779,
+          "sha256": "598b0ac024c0ac227ed54fc26da73fa589f131207b54cc982a598374c5268f92",
+          "observation": "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+          "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+          "date": "2026-12-30",
+          "source": "arXiv cs.LG"
+        }
+      ]
+    },
+    {
+      "id": "naver",
+      "label": "Can I deploy NAVER now?",
+      "topic": "Web agents · HyperCLOVA X OMNI",
+      "question": "Did the captured window establish access to NAVER's web agent?",
+      "verdict": "Watch; access not established",
+      "tone": "watch",
+      "prior": "Dec 30: A report described future availability in NAVER services and conditional policy compliance. GPU rental cost is not customer pricing.",
+      "delta": "Dec 31 and Jan 1: no observation of this exact item in the selected partial snapshots. No later availability or policy change was captured; current status is unknown.",
+      "changes": [],
+      "action": "Proposed: wait for confirmed access and commercial pricing, then evaluate completion, cost and policy adherence on approved workflows. Reject adoption if policy requirements fail.",
+      "unknown": "Live availability, retail pricing, independent validation and global source coverage were not verified.",
+      "url": "https://arxiv.org/abs/2612.43893v2",
+      "source_label": "Captured paper reference (manually pinned in Dec 30 packet)",
+      "timeline": [
+        {
+          "date": "2026-12-30",
+          "state": "first_seen_in_window",
+          "body_change": "no_prior_observation",
+          "observation": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+          "body_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+          "source": "HF Daily Papers",
+          "url": "https://arxiv.org/abs/2612.43893",
+          "snapshot": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+          "observed_at": "2026-12-30T18:11:50.442238+00:00"
+        },
+        {
+          "date": "2026-12-31",
+          "state": "not_observed_partial_collection",
+          "body_change": "unassessed"
+        },
+        {
+          "date": "2027-01-01",
+          "state": "not_observed_partial_collection",
+          "body_change": "unassessed"
+        }
+      ],
+      "receipts": [
+        {
+          "text": "will be available in NAVER services",
+          "start": 1755,
+          "end": 1790,
+          "sha256": "c967c8884be876de0d87630e4bb4972ce94b0a134a661e366a2763c38280065d",
+          "observation": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+          "body_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+          "date": "2026-12-30",
+          "source": "HF Daily Papers"
+        },
+        {
+          "text": "follows the policy in 47.2% of episodes, up from 34.4%",
+          "start": 1009,
+          "end": 1063,
+          "sha256": "17f143615f57c808f1bb298dcd3442969fe94c2416fef7ddcb8ca3af59b32c98",
+          "observation": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+          "body_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+          "date": "2026-12-30",
+          "source": "HF Daily Papers"
+        }
+      ]
+    }
+  ],
+  "fixture_sha256": "c168c8a257534fd7b4a44fc0190b2cfb253c30871ca74abd5eadc53c9000400a"
+}

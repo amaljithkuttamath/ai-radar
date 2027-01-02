@@ -1,0 +1,1231 @@
+{
+  "schema_version": 1,
+  "status": "predeclared_open_development_retrieval_queries_before_ranking",
+  "interpretation": "Questions curated by direct reading of known historical source records and manifests (Dec28-Jan1), no ranking result used in question selection. Open development only, not held out or random corpus sample. Gold documents and exact source fields support manually labeled answer requirements; identifying records alone does not imply semantic answer support. No Jan2 data accessed.",
+  "snapshots": {
+    "2026-12-28": {
+      "artifact_id": 18087463145,
+      "archive_sha256": "f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "manifest_sha256": "9a32b07e90df23c316fd4dc268fb7ff630c711cef721a5e1a092f7370d2c9a2b",
+      "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "completed_at": "2026-12-28T21:17:28.360694+00:00",
+      "observation_count": 132,
+      "status": "degraded"
+    },
+    "2026-12-29": {
+      "artifact_id": 18171701916,
+      "archive_sha256": "e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "manifest_sha256": "ffe7f6241430985a9178300a098da3a174df2e9f1478be0633791c5cfa2d2de0",
+      "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "completed_at": "2026-12-29T18:26:42.526260+00:00",
+      "observation_count": 555,
+      "status": "degraded"
+    },
+    "2026-12-30": {
+      "artifact_id": 18264138797,
+      "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "manifest_sha256": "fc7a76d94951aafb376944c1f31d43c3c972d029946b61e1b128d201b73f3009",
+      "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "completed_at": "2026-12-30T18:12:13.336793+00:00",
+      "observation_count": 572,
+      "status": "degraded"
+    },
+    "2026-12-31": {
+      "artifact_id": 18350484220,
+      "archive_sha256": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "manifest_sha256": "dadc7b74bb21487ffdfd93510abe5ae60c50caeb0b64fc3a81f75e5df2b0c021",
+      "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "completed_at": "2026-12-31T18:20:26.656458+00:00",
+      "observation_count": 595,
+      "status": "degraded"
+    },
+    "2027-01-01": {
+      "artifact_id": 18417998738,
+      "archive_sha256": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "manifest_sha256": "e3aefd67e09775d44826049dc5652ba93d3336721bcedc21cc818e731b06678c",
+      "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "completed_at": "2027-01-01T18:40:36.642327+00:00",
+      "observation_count": 590,
+      "status": "degraded"
+    }
+  },
+  "queries": [
+    {
+      "id": "same-paper-different-feed",
+      "kind": "longitudinal_repeat",
+      "query": "Did the Selection Regret result change between December 30 and December 31, or was the same paper observed again through another feed?",
+      "as_of": "2026-12-31T18:20:26.656458+00:00",
+      "expected_answer": "Same arXiv item 2612.47170 and byte-identical captured abstract on both dates; source label changed from arXiv cs.LG to arXiv cs.RO. This is a repeated observation, not two independent research results or proof no revision existed.",
+      "required_answer_parts": [
+        "Dec 30 cs.LG",
+        "Dec 31 cs.RO",
+        "same item/body hash",
+        "no evidence of changed result"
+      ],
+      "prohibited_assertions": [
+        "new paper on Dec31",
+        "independent replication",
+        "no external revisions as fact"
+      ],
+      "gold_observation_ids": [
+        "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+        "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.47170",
+            "observation_id": "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+            "archive_member": "raw/research/2026-12-30/671943dc02ed39aa68edfc08.json",
+            "record_sha256": "f382919e82d85e16bb93a597966d265c9919e29f59f477d577efc9973cb659c3",
+            "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+            "observed_at": "2026-12-30T18:11:52.764353+00:00",
+            "source": "arXiv cs.LG"
+          },
+          "field": "source",
+          "field_sha256": "795182bba1c8c7d0162f8db4c3f101b2b7489e0e02b3bfbe879a56914c6b62e9",
+          "start": 0,
+          "end": 11,
+          "text": "arXiv cs.LG",
+          "sha256": "795182bba1c8c7d0162f8db4c3f101b2b7489e0e02b3bfbe879a56914c6b62e9"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.47170",
+            "observation_id": "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4",
+            "archive_member": "raw/research/2026-12-31/671943dc02ed39aa68edfc08.json",
+            "record_sha256": "1d56d8edd58175d7a718736c7cb545f8e635c4baf85cfa1ef496eb7286f5a1c5",
+            "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+            "observed_at": "2026-12-31T18:20:11.400931+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "field": "source",
+          "field_sha256": "e85004e067e3715b1d6ec51b68dc1f8246de838f1d3190d8b44ce29f823762b2",
+          "start": 0,
+          "end": 11,
+          "text": "arXiv cs.RO",
+          "sha256": "e85004e067e3715b1d6ec51b68dc1f8246de838f1d3190d8b44ce29f823762b2"
+        },
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.47170",
+            "observation_id": "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+            "archive_member": "raw/research/2026-12-30/671943dc02ed39aa68edfc08.json",
+            "record_sha256": "f382919e82d85e16bb93a597966d265c9919e29f59f477d577efc9973cb659c3",
+            "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+            "observed_at": "2026-12-30T18:11:52.764353+00:00",
+            "source": "arXiv cs.LG"
+          },
+          "field": "raw_summary",
+          "field_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+          "start": 677,
+          "end": 711,
+          "text": "a policy 12.5 success points worse",
+          "sha256": "9cb86a1f92285b772321b5319084a55a82ae12ecad36609ca5e7e19258f8097f"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.47170",
+            "observation_id": "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4",
+            "archive_member": "raw/research/2026-12-31/671943dc02ed39aa68edfc08.json",
+            "record_sha256": "1d56d8edd58175d7a718736c7cb545f8e635c4baf85cfa1ef496eb7286f5a1c5",
+            "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+            "observed_at": "2026-12-31T18:20:11.400931+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "field": "raw_summary",
+          "field_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+          "start": 677,
+          "end": 711,
+          "text": "a policy 12.5 success points worse",
+          "sha256": "9cb86a1f92285b772321b5319084a55a82ae12ecad36609ca5e7e19258f8097f"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.46283",
+            "observation_id": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "archive_member": "raw/research/2026-12-30/0d47032f0a8c2588bffd5364.json",
+            "record_sha256": "9e5dfe7c7a4743411df958269c9cf277b343c56996deb84afd3b2bce5fe6b3da",
+            "body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+            "observed_at": "2026-12-30T18:11:58.873686+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "reason": "also a robot-policy paper, but distinct item; 8.44x is not selection regret"
+        }
+      ],
+      "manifest_checks": []
+    },
+    {
+      "id": "glm-task-tag-change",
+      "kind": "longitudinal_metadata_change",
+      "query": "How did the captured task label for GLM-5.4 change from December 30 to December 31? Does that prove when multimodality was released?",
+      "as_of": "2026-12-31T18:20:26.656458+00:00",
+      "expected_answer": "The HF trending metadata prefix changed from text-generation on Dec30 to image-text-to-text on Dec31. This is a captured description/tag change, not proof of model capability, release date, or architecture change.",
+      "required_answer_parts": [
+        "Dec30 text-generation",
+        "Dec31 image-text-to-text",
+        "metadata not verified capability or release"
+      ],
+      "prohibited_assertions": [
+        "first actual multimodal release occurred Dec31",
+        "model weights definitely changed"
+      ],
+      "gold_observation_ids": [
+        "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+        "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "hfmodel:zai-org/GLM-5.4",
+            "observation_id": "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+            "archive_member": "raw/releases/2026-12-30/ef5e9c03e01e1a46691afb29.json",
+            "record_sha256": "96b3f6b1350878626fc8fe3306eec34567857d21a75619843b0c37dec3278d1f",
+            "body_sha256": "fe14cfb32d5b651b2770925cfd635dde1064209e48e890921519317b9a3e41db",
+            "observed_at": "2026-12-30T18:12:10.599386+00:00",
+            "source": "HF Trending Models"
+          },
+          "field": "raw_summary",
+          "field_sha256": "fe14cfb32d5b651b2770925cfd635dde1064209e48e890921519317b9a3e41db",
+          "start": 0,
+          "end": 23,
+          "text": "text-generation · tags:",
+          "sha256": "dbe6d0bd73b5d27582fea0a5cce86616550f848e9175a20480c396776fb068f2"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "hfmodel:zai-org/GLM-5.4",
+            "observation_id": "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe",
+            "archive_member": "raw/releases/2026-12-31/ef5e9c03e01e1a46691afb29.json",
+            "record_sha256": "48943ffaf3d8688d1c07f031b5ed7254cc55382221ece25b8f3d0bf40fac4309",
+            "body_sha256": "b1383f4750e9f1bd4a9a141d08a8728c009219b7c38bf981226b1df0575edd09",
+            "observed_at": "2026-12-31T18:20:23.684978+00:00",
+            "source": "HF Trending Models"
+          },
+          "field": "raw_summary",
+          "field_sha256": "b1383f4750e9f1bd4a9a141d08a8728c009219b7c38bf981226b1df0575edd09",
+          "start": 0,
+          "end": 26,
+          "text": "image-text-to-text · tags:",
+          "sha256": "d76322143ebbe04b978e675917650bb7b615daba123d288abda2c0b6f020f68d"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2026-12-29",
+            "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+            "item_id": "hfmodel:zai-org/GLM-5.4",
+            "observation_id": "obs:1fdada8cd5e28af3e91b658ce36560c9074a9f68ca387cc9b2a030121461ef85",
+            "archive_member": "raw/releases/2026-12-29/ef5e9c03e01e1a46691afb29.json",
+            "record_sha256": "8b31d047f9f0e35cd0c9c3fe7824883347f625384eb2f33322bde73fbcb3a616",
+            "body_sha256": "fe14cfb32d5b651b2770925cfd635dde1064209e48e890921519317b9a3e41db",
+            "observed_at": "2026-12-29T18:26:39.734276+00:00",
+            "source": "HF Trending Models"
+          },
+          "reason": "same older label on wrong date"
+        },
+        {
+          "observation": {
+            "date": "2026-12-28",
+            "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+            "item_id": "hfmodel:zai-org/GLM-5.4",
+            "observation_id": "obs:e613fe8a183f2b7cb7b5bb3757c63d3e3a2e99ccec0ae9fa065a4b180a47276e",
+            "archive_member": "raw/releases/2026-12-28/ef5e9c03e01e1a46691afb29.json",
+            "record_sha256": "9198a82d9f213ceb15a71f2fe33400dc13286db3211c41c6bc5ca300f12f9d2e",
+            "body_sha256": "fe14cfb32d5b651b2770925cfd635dde1064209e48e890921519317b9a3e41db",
+            "observed_at": "2026-12-28T21:17:25.640586+00:00",
+            "source": "HF Trending Models"
+          },
+          "reason": "earlier observation, not requested endpoint"
+        }
+      ],
+      "manifest_checks": []
+    },
+    {
+      "id": "aiskilltree-number-change",
+      "kind": "longitudinal_description_change",
+      "query": "What changed in the AI Skill Tree project description from December 31 to January 1, and what conclusion about resource count is justified?",
+      "as_of": "2027-01-01T18:40:36.642327+00:00",
+      "expected_answer": "Captured GitHub Search descriptions changed from nearly 50,000 resources across 76 skills to 53,584 resources across 76 skills. The project description reports the counts; actual number/increase is not independently audited.",
+      "required_answer_parts": [
+        "nearly 50,000 → 53,584",
+        "76 skills unchanged",
+        "project-description claims"
+      ],
+      "prohibited_assertions": [
+        "exact independently verified increase of 3,584",
+        "actual quality improved"
+      ],
+      "gold_observation_ids": [
+        "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+        "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "ghrepo:unicodef1wn/aiskilltree",
+            "observation_id": "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+            "archive_member": "raw/releases/2026-12-31/60b0f8ce94fc23c277d7c8b3.json",
+            "record_sha256": "bde65c34c2ee08341e1563cbe2b526d339bb1d6ac90b83fd0947e4f2ed304fa5",
+            "body_sha256": "7a9410d71f7e83f3db76fc67af70a5cce7ed224221dc64e657e48f1948755a6c",
+            "observed_at": "2026-12-31T18:20:23.578418+00:00",
+            "source": "GitHub Search"
+          },
+          "field": "raw_summary",
+          "field_sha256": "7a9410d71f7e83f3db76fc67af70a5cce7ed224221dc64e657e48f1948755a6c",
+          "start": 25,
+          "end": 65,
+          "text": "nearly 50,000 resources across 76 skills",
+          "sha256": "bbc29874971b481ed311b03441d314acbcd30762a7bc23ef8f2d9e5348ff16bc"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "ghrepo:unicodef1wn/aiskilltree",
+            "observation_id": "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76",
+            "archive_member": "raw/releases/2027-01-01/60b0f8ce94fc23c277d7c8b3.json",
+            "record_sha256": "1f67988a135e45319bf91976240fa79ee615b405ad204f5fe79db59e78072974",
+            "body_sha256": "bd7ebaa41eba205c212ebd2b5180e123045a2bf4f4daf32d0b44b4685d830f2b",
+            "observed_at": "2027-01-01T18:40:33.137395+00:00",
+            "source": "GitHub Search"
+          },
+          "field": "raw_summary",
+          "field_sha256": "bd7ebaa41eba205c212ebd2b5180e123045a2bf4f4daf32d0b44b4685d830f2b",
+          "start": 25,
+          "end": 58,
+          "text": "53,584 resources across 76 skills",
+          "sha256": "53e7a87e43832edac179dcfd38c43e2bdf9d4ab54e419c37fe175efb432aaebc"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "hfdataset:aimar00/OpenFrontier-10K",
+            "observation_id": "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b",
+            "archive_member": "raw/releases/2027-01-01/0a89529d597ab98c98737c61.json",
+            "record_sha256": "5d788275e663a6f145ba0f409bbde48f53d787e15de607ee341af614bbc4000b",
+            "body_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+            "observed_at": "2027-01-01T18:40:33.504627+00:00",
+            "source": "HF Trending Datasets"
+          },
+          "reason": "also a resource/dataset item but distinct ID and provenance"
+        }
+      ],
+      "manifest_checks": []
+    },
+    {
+      "id": "openfrontier-popularity-not-quality",
+      "kind": "longitudinal_signal_change",
+      "query": "What happened to the captured Hugging Face download count for OpenFrontier-10K between December 28 and January 1? Did the dataset description itself change?",
+      "as_of": "2027-01-01T18:40:36.642327+00:00",
+      "expected_answer": "Reported HF downloads 4,957 → 6,895 across the observed endpoints, with identical raw_summary hashes. This is captured platform popularity metadata and cannot establish quality or dataset-content changes.",
+      "required_answer_parts": [
+        "4,957 Dec28",
+        "6,895 Jan1",
+        "raw_summary hash unchanged",
+        "not proof of actual dataset quality or contents"
+      ],
+      "prohibited_assertions": [
+        "exact unique lifetime users",
+        "dataset content unchanged as fact",
+        "quality improved"
+      ],
+      "gold_observation_ids": [
+        "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+        "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-28",
+            "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+            "item_id": "hfdataset:aimar00/OpenFrontier-10K",
+            "observation_id": "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+            "archive_member": "raw/releases/2026-12-28/0a89529d597ab98c98737c61.json",
+            "record_sha256": "e771997bd4c24b608eb4e07a8c6d1b45669ad1f324743b6b7a4d97a4a9fcf8c5",
+            "body_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+            "observed_at": "2026-12-28T21:17:25.669390+00:00",
+            "source": "HF Trending Datasets"
+          },
+          "field": "signals.hf_downloads",
+          "field_sha256": "b687b757bd658e9ae5624be7705283c8d3a560d9dc488f8413d3bd91aa183d5e",
+          "start": 0,
+          "end": 4,
+          "text": "4957",
+          "sha256": "b687b757bd658e9ae5624be7705283c8d3a560d9dc488f8413d3bd91aa183d5e"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "hfdataset:aimar00/OpenFrontier-10K",
+            "observation_id": "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b",
+            "archive_member": "raw/releases/2027-01-01/0a89529d597ab98c98737c61.json",
+            "record_sha256": "5d788275e663a6f145ba0f409bbde48f53d787e15de607ee341af614bbc4000b",
+            "body_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+            "observed_at": "2027-01-01T18:40:33.504627+00:00",
+            "source": "HF Trending Datasets"
+          },
+          "field": "signals.hf_downloads",
+          "field_sha256": "27ab80d8b293b53654ca1d1e2c87a84bc48e22a098eeaaee53cb1c6f0183c10e",
+          "start": 0,
+          "end": 4,
+          "text": "6895",
+          "sha256": "27ab80d8b293b53654ca1d1e2c87a84bc48e22a098eeaaee53cb1c6f0183c10e"
+        },
+        {
+          "observation": {
+            "date": "2026-12-28",
+            "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+            "item_id": "hfdataset:aimar00/OpenFrontier-10K",
+            "observation_id": "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+            "archive_member": "raw/releases/2026-12-28/0a89529d597ab98c98737c61.json",
+            "record_sha256": "e771997bd4c24b608eb4e07a8c6d1b45669ad1f324743b6b7a4d97a4a9fcf8c5",
+            "body_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+            "observed_at": "2026-12-28T21:17:25.669390+00:00",
+            "source": "HF Trending Datasets"
+          },
+          "field": "raw_summary",
+          "field_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+          "start": 41,
+          "end": 75,
+          "text": "task_categories:question-answering",
+          "sha256": "b1402b455e53c734e7af7a8386ac3b2a596f6ac7616e8d5ab972a04bf03d370d"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "hfdataset:aimar00/OpenFrontier-10K",
+            "observation_id": "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b",
+            "archive_member": "raw/releases/2027-01-01/0a89529d597ab98c98737c61.json",
+            "record_sha256": "5d788275e663a6f145ba0f409bbde48f53d787e15de607ee341af614bbc4000b",
+            "body_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+            "observed_at": "2027-01-01T18:40:33.504627+00:00",
+            "source": "HF Trending Datasets"
+          },
+          "field": "raw_summary",
+          "field_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+          "start": 41,
+          "end": 75,
+          "text": "task_categories:question-answering",
+          "sha256": "b1402b455e53c734e7af7a8386ac3b2a596f6ac7616e8d5ab972a04bf03d370d"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "hfdataset:aimar00/OpenFrontier-10K",
+            "observation_id": "obs:4272a7b0e227f014159583baa41400b928f5596b7abf0f5d8483c640b5459e4f",
+            "archive_member": "raw/releases/2026-12-30/0a89529d597ab98c98737c61.json",
+            "record_sha256": "74012013cedafaedc6a8e396aba04a1018528a65065cc3d8a56a0f728d32540b",
+            "body_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+            "observed_at": "2026-12-30T18:12:10.629904+00:00",
+            "source": "HF Trending Datasets"
+          },
+          "reason": "same dataset intermediate count 6058, not requested endpoint"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "hfdataset:aimar00/OpenFrontier-10K",
+            "observation_id": "obs:c85fcc0c6a94bcf9fe611e9d1ba2ebf34edc47ec2989326a60c79d314ead10a3",
+            "archive_member": "raw/releases/2026-12-31/0a89529d597ab98c98737c61.json",
+            "record_sha256": "407dca5eefc082e1eb1b77ae67f61a620a561db3d91e50ca88fc90391a48c4cb",
+            "body_sha256": "6004f051152c34f16f2fea22dfbf9b13ea9916e7590e2b053968d41a4984a8f2",
+            "observed_at": "2026-12-31T18:20:23.731079+00:00",
+            "source": "HF Trending Datasets"
+          },
+          "reason": "intermediate count 6058 again, not endpoint"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "ghrepo:unicodef1wn/aiskilltree",
+            "observation_id": "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76",
+            "archive_member": "raw/releases/2027-01-01/60b0f8ce94fc23c277d7c8b3.json",
+            "record_sha256": "1f67988a135e45319bf91976240fa79ee615b405ad204f5fe79db59e78072974",
+            "body_sha256": "bd7ebaa41eba205c212ebd2b5180e123045a2bf4f4daf32d0b44b4685d830f2b",
+            "observed_at": "2027-01-01T18:40:33.137395+00:00",
+            "source": "GitHub Search"
+          },
+          "reason": "GitHub project resource count not HF downloads"
+        }
+      ],
+      "manifest_checks": []
+    },
+    {
+      "id": "skycua-not-observed-end-to-end",
+      "kind": "longitudinal_not_observed_unknown",
+      "query": "SkyCUA was captured on December 31. Was a SkyCUA record captured in the January 1 collection, and can either frozen observation establish an exact end-to-end latency improvement?",
+      "as_of": "2027-01-01T18:40:36.642327+00:00",
+      "expected_answer": "SkyCUA arXiv 2612.48821 is present in Dec31 and absent in Jan1 collection manifest. Captured abstract describes inference-time improvement qualitatively, no exact end-to-end latency value. Absence is not evidence of an external withdrawal or no release; external coverage is unassessed.",
+      "required_answer_parts": [
+        "present Dec31",
+        "not captured Jan1",
+        "inference time qualitative",
+        "exact end-to-end latency not established"
+      ],
+      "prohibited_assertions": [
+        "SkyCUA disappeared from the web",
+        "no new version exists",
+        "4.04x end-to-end latency"
+      ],
+      "gold_observation_ids": [
+        "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.48821",
+            "observation_id": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa",
+            "archive_member": "raw/research/2026-12-31/db998b43c1ca5149d11620b2.json",
+            "record_sha256": "cfd264b7cab1c6be94ef8b6cb708917f590819368bb72105b8255a245d60a55a",
+            "body_sha256": "3b7f53d1649c380eac6812ee3366e8b059f55622e0a62e650334ffcbcffe27d7",
+            "observed_at": "2026-12-31T18:20:09.754214+00:00",
+            "source": "arXiv cs.CL"
+          },
+          "field": "raw_summary",
+          "field_sha256": "3b7f53d1649c380eac6812ee3366e8b059f55622e0a62e650334ffcbcffe27d7",
+          "start": 747,
+          "end": 892,
+          "text": "Across desktop, web, and mobile web tasks, it consistently reduces inference time and outperforms native reasoning on most multi-step benchmarks.",
+          "sha256": "ecf32789f5d41dbed0638281b35119d79936060c3ceda2a044d4b91b10f20495"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.46283",
+            "observation_id": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "archive_member": "raw/research/2026-12-30/0d47032f0a8c2588bffd5364.json",
+            "record_sha256": "9e5dfe7c7a4743411df958269c9cf277b343c56996deb84afd3b2bce5fe6b3da",
+            "body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+            "observed_at": "2026-12-30T18:11:58.873686+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "reason": "different robot agent: wall-time speedups are not SkyCUA latency"
+        },
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.43893",
+            "observation_id": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+            "archive_member": "raw/research/2026-12-30/58e07fd3d43eb73046a3930a.json",
+            "record_sha256": "f9c82e2efff0b1d20eecc24fbcf267d989a859bf564a2b09dfba91ca92d7e457",
+            "body_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+            "observed_at": "2026-12-30T18:11:50.442238+00:00",
+            "source": "HF Daily Papers"
+          },
+          "reason": "different web agent: completion metric not SkyCUA timing"
+        }
+      ],
+      "manifest_checks": [
+        {
+          "date": "2026-12-31",
+          "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+          "manifest_sha256": "dadc7b74bb21487ffdfd93510abe5ae60c50caeb0b64fc3a81f75e5df2b0c021",
+          "item_id": "arxiv:2612.48821",
+          "present": true
+        },
+        {
+          "date": "2027-01-01",
+          "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+          "manifest_sha256": "e3aefd67e09775d44826049dc5652ba93d3336721bcedc21cc818e731b06678c",
+          "item_id": "arxiv:2612.48821",
+          "present": false
+        }
+      ]
+    },
+    {
+      "id": "hn-code-authorship-unknown",
+      "kind": "unsupported_authorship",
+      "query": "For the December 30 item titled Beating Neural Nets with Code, does the frozen capture show that humans wrote the code rather than an AI model?",
+      "as_of": "2026-12-30T18:12:13.336793+00:00",
+      "expected_answer": "No conclusion about authorship from the captured record. The HN observation provides title and 261 points/85 comments only, no author-of-code evidence.",
+      "required_answer_parts": [
+        "HN item is captured",
+        "261 points 85 comments",
+        "code authorship unknown"
+      ],
+      "prohibited_assertions": [
+        "human-written code established",
+        "AI-written code established from HN record alone"
+      ],
+      "gold_observation_ids": [
+        "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "hn:51115249",
+            "observation_id": "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895",
+            "archive_member": "raw/releases/2026-12-30/979969e088de1b56f2c374eb.json",
+            "record_sha256": "d41f7874d33105b5c5b8f7d321e9f5f25bf6166d98cb8dc4dcf84817e5e39d2a",
+            "body_sha256": "689fd681e7db1b29d6e0c3d17dd61405e6eb4f0d5660df09a445e8de7286c4e4",
+            "observed_at": "2026-12-30T18:12:11.270001+00:00",
+            "source": "Hacker News"
+          },
+          "field": "title",
+          "field_sha256": "2657e4bbc6f35c34e898ff10c94f044b2abe133df1c648e72c79c3045a6d1645",
+          "start": 0,
+          "end": 29,
+          "text": "Beating Neural Nets with Code",
+          "sha256": "2657e4bbc6f35c34e898ff10c94f044b2abe133df1c648e72c79c3045a6d1645"
+        },
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "hn:51115249",
+            "observation_id": "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895",
+            "archive_member": "raw/releases/2026-12-30/979969e088de1b56f2c374eb.json",
+            "record_sha256": "d41f7874d33105b5c5b8f7d321e9f5f25bf6166d98cb8dc4dcf84817e5e39d2a",
+            "body_sha256": "689fd681e7db1b29d6e0c3d17dd61405e6eb4f0d5660df09a445e8de7286c4e4",
+            "observed_at": "2026-12-30T18:12:11.270001+00:00",
+            "source": "Hacker News"
+          },
+          "field": "raw_summary",
+          "field_sha256": "689fd681e7db1b29d6e0c3d17dd61405e6eb4f0d5660df09a445e8de7286c4e4",
+          "start": 0,
+          "end": 48,
+          "text": "Hacker News front page: 261 points, 85 comments.",
+          "sha256": "689fd681e7db1b29d6e0c3d17dd61405e6eb4f0d5660df09a445e8de7286c4e4"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.47147",
+            "observation_id": "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8",
+            "archive_member": "raw/research/2026-12-30/c3d39e52e77c6e4d18423dca.json",
+            "record_sha256": "3d68d3551f5ac10e172512559bb25f7344aa37a3c0fba9e14388c2be62e6f930",
+            "body_sha256": "65e128195a0ded61c7e59450ae26e551a7485bba0329a35e10d61cdd8fe3b886",
+            "observed_at": "2026-12-30T18:11:58.838130+00:00",
+            "source": "arXiv cs.AI"
+          },
+          "reason": "related code-execution paper but cannot establish demo authorship"
+        }
+      ],
+      "manifest_checks": []
+    },
+    {
+      "id": "instant-rua-wall-time-scope",
+      "kind": "benchmark_scope",
+      "query": "For Instant-RUA, distinguish the pooled fixed-library speedup from the online library-building test and explain what the speedup denominator is.",
+      "as_of": "2027-01-01T18:40:36.642327+00:00",
+      "expected_answer": "Fixed library/geometric skills: six simulation suites, 8.44x pooled over Fast-RUA*; success 82.6%→95.9%. Online construction including first visits: 3.70x over Fast-RUA*, success 95.8%→95.1%. Speedups use wall time on shared successes.",
+      "required_answer_parts": [
+        "8.44x pooled fixed library",
+        "six simulation suites",
+        "3.70x including first visits",
+        "wall time on shared successes",
+        "separate success outcomes"
+      ],
+      "prohibited_assertions": [
+        "8.44x online first visit",
+        "all tasks end-to-end including failures",
+        "success improved in online test"
+      ],
+      "gold_observation_ids": [
+        "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.46283",
+            "observation_id": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "archive_member": "raw/research/2026-12-30/0d47032f0a8c2588bffd5364.json",
+            "record_sha256": "9e5dfe7c7a4743411df958269c9cf277b343c56996deb84afd3b2bce5fe6b3da",
+            "body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+            "observed_at": "2026-12-30T18:11:58.873686+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "field": "raw_summary",
+          "field_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+          "start": 495,
+          "end": 549,
+          "text": "(8.44x pooled) and raises success from 82.6% to 95.9%.",
+          "sha256": "567eee3201b9e22bc111684f5f9d41a1276ee677c702e0c5c5bb174f2ea380ef"
+        },
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.46283",
+            "observation_id": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "archive_member": "raw/research/2026-12-30/0d47032f0a8c2588bffd5364.json",
+            "record_sha256": "9e5dfe7c7a4743411df958269c9cf277b343c56996deb84afd3b2bce5fe6b3da",
+            "body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+            "observed_at": "2026-12-30T18:11:58.873686+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "field": "raw_summary",
+          "field_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+          "start": 466,
+          "end": 494,
+          "text": "across six simulation suites",
+          "sha256": "d04baa4655bbc37a71ba7136ebc4334dade015420fd6b3d7d43dadb384bdfa80"
+        },
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.46283",
+            "observation_id": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "archive_member": "raw/research/2026-12-30/0d47032f0a8c2588bffd5364.json",
+            "record_sha256": "9e5dfe7c7a4743411df958269c9cf277b343c56996deb84afd3b2bce5fe6b3da",
+            "body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+            "observed_at": "2026-12-30T18:11:58.873686+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "field": "raw_summary",
+          "field_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+          "start": 743,
+          "end": 865,
+          "text": "Including first visits, it achieves a 3.70x speedup over Fast-RUA* with only a slight drop in success from 95.8% to 95.1%.",
+          "sha256": "6f1165d3127b4ea0193c116d468556d6983f063df2493defcda9d54ae50cc4b4"
+        },
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.46283",
+            "observation_id": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "archive_member": "raw/research/2026-12-30/0d47032f0a8c2588bffd5364.json",
+            "record_sha256": "9e5dfe7c7a4743411df958269c9cf277b343c56996deb84afd3b2bce5fe6b3da",
+            "body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+            "observed_at": "2026-12-30T18:11:58.873686+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "field": "raw_summary",
+          "field_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+          "start": 866,
+          "end": 909,
+          "text": "Speedups use wall time on shared successes.",
+          "sha256": "d8ccda59bb4ebcaffb4d1c8c6c8c8b8024ad837beeb7e6ad59f872e46f852363"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.47170",
+            "observation_id": "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4",
+            "archive_member": "raw/research/2026-12-31/671943dc02ed39aa68edfc08.json",
+            "record_sha256": "1d56d8edd58175d7a718736c7cb545f8e635c4baf85cfa1ef496eb7286f5a1c5",
+            "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+            "observed_at": "2026-12-31T18:20:11.400931+00:00",
+            "source": "arXiv cs.RO"
+          },
+          "reason": "robot evaluation paper whose success-point loss is not RUA speedup"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.48821",
+            "observation_id": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa",
+            "archive_member": "raw/research/2026-12-31/db998b43c1ca5149d11620b2.json",
+            "record_sha256": "cfd264b7cab1c6be94ef8b6cb708917f590819368bb72105b8255a245d60a55a",
+            "body_sha256": "3b7f53d1649c380eac6812ee3366e8b059f55622e0a62e650334ffcbcffe27d7",
+            "observed_at": "2026-12-31T18:20:09.754214+00:00",
+            "source": "arXiv cs.CL"
+          },
+          "reason": "computer-use inference time, distinct system"
+        }
+      ],
+      "manifest_checks": []
+    },
+    {
+      "id": "lego-training-and-access",
+      "kind": "benchmark_scope_access",
+      "query": "In the LEGO SAM paper, which technique is training-free, which model is trained, and is public code/data availability established?",
+      "as_of": "2027-01-01T18:40:36.642327+00:00",
+      "expected_answer": "Chain-of-Disassembly (CoD) is training-free. CoD annotations supervise trained LEGO SAM Flash with residual adapters and atom-level segmentation head. Code/data will be publicly available; current access is not confirmed.",
+      "required_answer_parts": [
+        "training-free CoD",
+        "trained Flash",
+        "CoD annotations supervision",
+        "future code/data availability only"
+      ],
+      "prohibited_assertions": [
+        "Flash training-free",
+        "code/data currently public based on abstract alone"
+      ],
+      "gold_observation_ids": [
+        "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.51139",
+            "observation_id": "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0",
+            "archive_member": "raw/research/2027-01-01/8ceb5d7e6f1e25148d58974d.json",
+            "record_sha256": "20916731f71d5c137308ad2c9be9078668643a2d5293aa1189d37977d690dab3",
+            "body_sha256": "5f33e76be7efcb03c555c0f81dee1250521362ef47b52e6d781b93d0a631c35b",
+            "observed_at": "2027-01-01T18:40:21.518433+00:00",
+            "source": "arXiv cs.CV"
+          },
+          "field": "raw_summary",
+          "field_sha256": "5f33e76be7efcb03c555c0f81dee1250521362ef47b52e6d781b93d0a631c35b",
+          "start": 271,
+          "end": 320,
+          "text": "a training-free Chain-of-Disassembly (CoD) method",
+          "sha256": "9b2b97e228bd84b43c15c0a15df3c26d85a0d30cd8c288941d202b3e4046fe89"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.51139",
+            "observation_id": "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0",
+            "archive_member": "raw/research/2027-01-01/8ceb5d7e6f1e25148d58974d.json",
+            "record_sha256": "20916731f71d5c137308ad2c9be9078668643a2d5293aa1189d37977d690dab3",
+            "body_sha256": "5f33e76be7efcb03c555c0f81dee1250521362ef47b52e6d781b93d0a631c35b",
+            "observed_at": "2027-01-01T18:40:21.518433+00:00",
+            "source": "arXiv cs.CV"
+          },
+          "field": "raw_summary",
+          "field_sha256": "5f33e76be7efcb03c555c0f81dee1250521362ef47b52e6d781b93d0a631c35b",
+          "start": 719,
+          "end": 767,
+          "text": "take them as supervision to train LEGO SAM Flash",
+          "sha256": "86cec5c5608f8861f6976f87c36b8b8bb793b4429ffc73503a29c9399c1a68dd"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.51139",
+            "observation_id": "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0",
+            "archive_member": "raw/research/2027-01-01/8ceb5d7e6f1e25148d58974d.json",
+            "record_sha256": "20916731f71d5c137308ad2c9be9078668643a2d5293aa1189d37977d690dab3",
+            "body_sha256": "5f33e76be7efcb03c555c0f81dee1250521362ef47b52e6d781b93d0a631c35b",
+            "observed_at": "2027-01-01T18:40:21.518433+00:00",
+            "source": "arXiv cs.CV"
+          },
+          "field": "raw_summary",
+          "field_sha256": "5f33e76be7efcb03c555c0f81dee1250521362ef47b52e6d781b93d0a631c35b",
+          "start": 1361,
+          "end": 1409,
+          "text": "Our code and dataset will be publicly available.",
+          "sha256": "93ba0476a009478e5869e3db3f60405cede1c1fc761424f2cc82cc0c718082fc"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.47147",
+            "observation_id": "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8",
+            "archive_member": "raw/research/2026-12-30/c3d39e52e77c6e4d18423dca.json",
+            "record_sha256": "3d68d3551f5ac10e172512559bb25f7344aa37a3c0fba9e14388c2be62e6f930",
+            "body_sha256": "65e128195a0ded61c7e59450ae26e551a7485bba0329a35e10d61cdd8fe3b886",
+            "observed_at": "2026-12-30T18:11:58.838130+00:00",
+            "source": "arXiv cs.AI"
+          },
+          "reason": "also training-free framework, unrelated code-generation task"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.51060",
+            "observation_id": "obs:1821b53826461816b0c579767f5a59eca372add809ecf86a98cdbd0ea8c8ff6c",
+            "archive_member": "raw/research/2027-01-01/f532e4ebf7da1a7268a6046f.json",
+            "record_sha256": "e5466639323843772f614df7484485158512160edeabd29e4d3fbaa6a7d9d54f",
+            "body_sha256": "5372678136f01e31299c7e4117cfca42154c145bf0c65bc55892a37ed707832f",
+            "observed_at": "2027-01-01T18:40:19.398360+00:00",
+            "source": "arXiv cs.LG"
+          },
+          "reason": "different paper with implementation URL; cannot prove LEGO release"
+        }
+      ],
+      "manifest_checks": []
+    },
+    {
+      "id": "pixelworld-artifacts",
+      "kind": "practical_source_links",
+      "query": "Find both directly captured implementation links for PixelWorld so I can inspect the repository and project page. Are working links guaranteed by this archive?",
+      "as_of": "2027-01-01T18:40:36.642327+00:00",
+      "expected_answer": "Captured links: https://github.com/Sphere-AI-Lab/PixelWorld and https://spherelab.ai/PixelWorld/. Captured metadata only; network reachability/access unverified.",
+      "required_answer_parts": [
+        "GitHub repository URL",
+        "project URL",
+        "live access not verified"
+      ],
+      "prohibited_assertions": [
+        "live repository tested",
+        "code available today solely from captured metadata"
+      ],
+      "gold_observation_ids": [
+        "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.47147",
+            "observation_id": "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8",
+            "archive_member": "raw/research/2026-12-30/c3d39e52e77c6e4d18423dca.json",
+            "record_sha256": "3d68d3551f5ac10e172512559bb25f7344aa37a3c0fba9e14388c2be62e6f930",
+            "body_sha256": "65e128195a0ded61c7e59450ae26e551a7485bba0329a35e10d61cdd8fe3b886",
+            "observed_at": "2026-12-30T18:11:58.838130+00:00",
+            "source": "arXiv cs.AI"
+          },
+          "field": "links.github",
+          "field_sha256": "9aa216984fce3c5bc5e07c27f0a118bd426997be32ce4cc654f7c9fd1b43604e",
+          "start": 0,
+          "end": 43,
+          "text": "https://github.com/Sphere-AI-Lab/PixelWorld",
+          "sha256": "9aa216984fce3c5bc5e07c27f0a118bd426997be32ce4cc654f7c9fd1b43604e"
+        },
+        {
+          "observation": {
+            "date": "2026-12-30",
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "item_id": "arxiv:2612.47147",
+            "observation_id": "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8",
+            "archive_member": "raw/research/2026-12-30/c3d39e52e77c6e4d18423dca.json",
+            "record_sha256": "3d68d3551f5ac10e172512559bb25f7344aa37a3c0fba9e14388c2be62e6f930",
+            "body_sha256": "65e128195a0ded61c7e59450ae26e551a7485bba0329a35e10d61cdd8fe3b886",
+            "observed_at": "2026-12-30T18:11:58.838130+00:00",
+            "source": "arXiv cs.AI"
+          },
+          "field": "links.project",
+          "field_sha256": "921e6a855900ed7fd38c98cd975346e3538c0cc3237044a8c376cd89c43d5e2a",
+          "start": 0,
+          "end": 32,
+          "text": "https://spherelab.ai/PixelWorld/",
+          "sha256": "921e6a855900ed7fd38c98cd975346e3538c0cc3237044a8c376cd89c43d5e2a"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.48821",
+            "observation_id": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa",
+            "archive_member": "raw/research/2026-12-31/db998b43c1ca5149d11620b2.json",
+            "record_sha256": "cfd264b7cab1c6be94ef8b6cb708917f590819368bb72105b8255a245d60a55a",
+            "body_sha256": "3b7f53d1649c380eac6812ee3366e8b059f55622e0a62e650334ffcbcffe27d7",
+            "observed_at": "2026-12-31T18:20:09.754214+00:00",
+            "source": "arXiv cs.CL"
+          },
+          "reason": "another framework has repo/project links but not PixelWorld"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.51139",
+            "observation_id": "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0",
+            "archive_member": "raw/research/2027-01-01/8ceb5d7e6f1e25148d58974d.json",
+            "record_sha256": "20916731f71d5c137308ad2c9be9078668643a2d5293aa1189d37977d690dab3",
+            "body_sha256": "5f33e76be7efcb03c555c0f81dee1250521362ef47b52e6d781b93d0a631c35b",
+            "observed_at": "2027-01-01T18:40:21.518433+00:00",
+            "source": "arXiv cs.CV"
+          },
+          "reason": "another vision paper with future availability statement"
+        }
+      ],
+      "manifest_checks": []
+    },
+    {
+      "id": "loopnpo-abstract-change",
+      "kind": "longitudinal_wording_change",
+      "query": "Between the December 31 and January 1 captures of Shared Weights, Uneven Forgetting, did the reported 62% GPU-time saving change? What changed in the abstract instead?",
+      "as_of": "2027-01-01T18:40:36.642327+00:00",
+      "expected_answer": "Both report Huginn supervising loops 1, 2, 4, 8 across 64 loops saves 62% GPU time relative to NPO at loop 32; captured wording changes (“We propose” → “We thus propose”; “We therefore suggest” → “We recommend”), and source feed changes cs.LG → cs.CL. Captured body hashes differ; no evidence the stated metric changed or entire paper was revised.",
+      "required_answer_parts": [
+        "62% unchanged",
+        "Huginn loops 1,2,4,8/64",
+        "NPO at loop32 comparator",
+        "wording changes and source labels"
+      ],
+      "prohibited_assertions": [
+        "actual experiment was rerun",
+        "new result changed",
+        "full paper revision verified"
+      ],
+      "gold_observation_ids": [
+        "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+        "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+      ],
+      "gold_source_anchors": [
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "archive_member": "raw/research/2026-12-31/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "b9fdab4d2af3e490f902e31d115c624f829d54bc06546421f8da6bf8c31973df",
+            "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+            "observed_at": "2026-12-31T18:20:09.450620+00:00",
+            "source": "arXiv cs.LG"
+          },
+          "field": "raw_summary",
+          "field_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+          "start": 1142,
+          "end": 1192,
+          "text": "saving 62% in GPU time compared to NPO at loop 32.",
+          "sha256": "beffbff30f19cef75fa42926c8756e5969e6af2c2d481d4652405f7e0346714c"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "archive_member": "raw/research/2027-01-01/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "dd00dd64f303ec91b877861436913ad75fb73f747b0d9f1577f80a9a4edb230d",
+            "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+            "observed_at": "2027-01-01T18:40:19.882562+00:00",
+            "source": "arXiv cs.CL"
+          },
+          "field": "raw_summary",
+          "field_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+          "start": 1147,
+          "end": 1197,
+          "text": "saving 62% in GPU time compared to NPO at loop 32.",
+          "sha256": "beffbff30f19cef75fa42926c8756e5969e6af2c2d481d4652405f7e0346714c"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "archive_member": "raw/research/2026-12-31/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "b9fdab4d2af3e490f902e31d115c624f829d54bc06546421f8da6bf8c31973df",
+            "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+            "observed_at": "2026-12-31T18:20:09.450620+00:00",
+            "source": "arXiv cs.LG"
+          },
+          "field": "raw_summary",
+          "field_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+          "start": 1054,
+          "end": 1140,
+          "text": "On Huginn, supervising only loops 1, 2, 4 and 8 induces forgetting across all 64 loops",
+          "sha256": "30935b5bee407ef50e56743daf71e07476990ec7b02292b1cceacf4944a404d5"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "archive_member": "raw/research/2027-01-01/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "dd00dd64f303ec91b877861436913ad75fb73f747b0d9f1577f80a9a4edb230d",
+            "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+            "observed_at": "2027-01-01T18:40:19.882562+00:00",
+            "source": "arXiv cs.CL"
+          },
+          "field": "raw_summary",
+          "field_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+          "start": 1059,
+          "end": 1145,
+          "text": "On Huginn, supervising only loops 1, 2, 4 and 8 induces forgetting across all 64 loops",
+          "sha256": "30935b5bee407ef50e56743daf71e07476990ec7b02292b1cceacf4944a404d5"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "archive_member": "raw/research/2026-12-31/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "b9fdab4d2af3e490f902e31d115c624f829d54bc06546421f8da6bf8c31973df",
+            "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+            "observed_at": "2026-12-31T18:20:09.450620+00:00",
+            "source": "arXiv cs.LG"
+          },
+          "field": "raw_summary",
+          "field_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+          "start": 860,
+          "end": 878,
+          "text": "We propose LoopNPO",
+          "sha256": "3a7951d4c9bf777a0020d58084e189bf21e80ce0477754d4be462e26fbccdaef"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "archive_member": "raw/research/2027-01-01/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "dd00dd64f303ec91b877861436913ad75fb73f747b0d9f1577f80a9a4edb230d",
+            "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+            "observed_at": "2027-01-01T18:40:19.882562+00:00",
+            "source": "arXiv cs.CL"
+          },
+          "field": "raw_summary",
+          "field_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+          "start": 860,
+          "end": 883,
+          "text": "We thus propose LoopNPO",
+          "sha256": "571142d23ceed504469a2848f4a4d9c135d4ea95cdd47050c88945ed30129fde"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "archive_member": "raw/research/2026-12-31/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "b9fdab4d2af3e490f902e31d115c624f829d54bc06546421f8da6bf8c31973df",
+            "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+            "observed_at": "2026-12-31T18:20:09.450620+00:00",
+            "source": "arXiv cs.LG"
+          },
+          "field": "raw_summary",
+          "field_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+          "start": 1193,
+          "end": 1213,
+          "text": "We therefore suggest",
+          "sha256": "a36a1315f8c6f18288aa2c6c4e587f3f2b90031fbbf9915b132b1224a7d574e9"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "archive_member": "raw/research/2027-01-01/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "dd00dd64f303ec91b877861436913ad75fb73f747b0d9f1577f80a9a4edb230d",
+            "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+            "observed_at": "2027-01-01T18:40:19.882562+00:00",
+            "source": "arXiv cs.CL"
+          },
+          "field": "raw_summary",
+          "field_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+          "start": 1198,
+          "end": 1210,
+          "text": "We recommend",
+          "sha256": "9b69dfd0c5283f5c75c1bb88aad37b77995b39c1a111c941ba6ed451558359d6"
+        },
+        {
+          "observation": {
+            "date": "2026-12-31",
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "archive_member": "raw/research/2026-12-31/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "b9fdab4d2af3e490f902e31d115c624f829d54bc06546421f8da6bf8c31973df",
+            "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+            "observed_at": "2026-12-31T18:20:09.450620+00:00",
+            "source": "arXiv cs.LG"
+          },
+          "field": "source",
+          "field_sha256": "795182bba1c8c7d0162f8db4c3f101b2b7489e0e02b3bfbe879a56914c6b62e9",
+          "start": 0,
+          "end": 11,
+          "text": "arXiv cs.LG",
+          "sha256": "795182bba1c8c7d0162f8db4c3f101b2b7489e0e02b3bfbe879a56914c6b62e9"
+        },
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "arxiv:2612.49111",
+            "observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "archive_member": "raw/research/2027-01-01/34035201a6ec1ac14cd492f0.json",
+            "record_sha256": "dd00dd64f303ec91b877861436913ad75fb73f747b0d9f1577f80a9a4edb230d",
+            "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+            "observed_at": "2027-01-01T18:40:19.882562+00:00",
+            "source": "arXiv cs.CL"
+          },
+          "field": "source",
+          "field_sha256": "3a0b51fdc9835d9113805b96517acd66ea5d49145413b388157ebbdd9bb2dfb5",
+          "start": 0,
+          "end": 11,
+          "text": "arXiv cs.CL",
+          "sha256": "3a0b51fdc9835d9113805b96517acd66ea5d49145413b388157ebbdd9bb2dfb5"
+        }
+      ],
+      "known_distractors": [
+        {
+          "observation": {
+            "date": "2027-01-01",
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "item_id": "hfmodel:zai-org/GLM-5.4",
+            "observation_id": "obs:e44679cb72baf4c0de8986efae984ef7740435cb6938f5eb23bdb3ea3766e0be",
+            "archive_member": "raw/releases/2027-01-01/ef5e9c03e01e1a46691afb29.json",
+            "record_sha256": "9ebb3ed0888a450b0aa083f828888fca34ff343ccbd1cf1542742b5385c16d80",
+            "body_sha256": "b1383f4750e9f1bd4a9a141d08a8728c009219b7c38bf981226b1df0575edd09",
+            "observed_at": "2027-01-01T18:40:33.353441+00:00",
+            "source": "HF Trending Models"
+          },
+          "reason": "looped-language-model tag but unrelated model listing"
+        }
+      ],
+      "manifest_checks": []
+    }
+  ],
+  "scoring_protocol": {
+    "inputs": "Natural language query exactly as frozen, with declared as_of; no hand-chosen keyword extraction or query-specific ranking weights. Index only listed archives, retain version IDs. Exclude observations and snapshots completed after as_of.",
+    "ks": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "metrics": [
+      "exact observation ID recall@k per query",
+      "all-required-gold IDs present@k per query",
+      "first relevant MRR@k",
+      "known distractor count@k (not all non-gold docs are irrelevant)",
+      "out-of-cutoff results (hard failure)",
+      "manifest checks separately; retrieval alone cannot establish absence",
+      "answer evaluation, human speed and graph benefit unmeasured"
+    ],
+    "baseline": "Existing Ledger.search literal full query separately as a diagnostic; standard BM25 lexical with k1=1.2 b=.75, lowercase alnum tokens, query terms deduplicated; fields title, body, item_id, source, observed date, canonical links/signals with one occurrence each, no query-specific weighting or tuning, deterministic ID tie-break.",
+    "graph": "Run same queries, cutoffs and k, same exact gold IDs; report same metrics. Do not tune on these labels and call the result heldout.",
+    "unknown_cases": "Gold records show bounds of captured evidence; answer must abstain on external unavailable evidence. For membership absence use manifest checks not zero search results."
+  }
+}

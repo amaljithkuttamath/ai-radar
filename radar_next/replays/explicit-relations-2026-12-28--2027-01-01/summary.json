@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "as_of": "2027-01-01T18:40:36.642327+00:00",
+  "snapshot_ids": [
+    "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+    "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+    "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+    "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049"
+  ],
+  "snapshots": [
+    {
+      "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "archive_sha": "f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "completed_at": "2026-12-28T21:17:28.360694+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 132,
+      "source_classes": {
+        "community": 6,
+        "unassessed": 126
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed"
+    },
+    {
+      "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "archive_sha": "e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "completed_at": "2026-12-29T18:26:42.526260+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 555,
+      "source_classes": {
+        "community": 9,
+        "paper_metadata": 412,
+        "unassessed": 134
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed"
+    },
+    {
+      "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "archive_sha": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "completed_at": "2026-12-30T18:12:13.336793+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 572,
+      "source_classes": {
+        "community": 4,
+        "paper_metadata": 429,
+        "unassessed": 139
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed"
+    },
+    {
+      "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "archive_sha": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "completed_at": "2026-12-31T18:20:26.656458+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 595,
+      "source_classes": {
+        "community": 6,
+        "paper_metadata": 453,
+        "unassessed": 136
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed"
+    },
+    {
+      "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "archive_sha": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "completed_at": "2027-01-01T18:40:36.642327+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 590,
+      "source_classes": {
+        "community": 4,
+        "paper_metadata": 455,
+        "unassessed": 131
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed"
+    }
+  ],
+  "identity_conflicts": [],
+  "locator_collisions": [],
+  "rejected": [],
+  "unsupported_link_fields_unassessed": {},
+  "unassessed_relations": [
+    "citation",
+    "causal",
+    "semantic",
+    "implementation",
+    "official_attachment",
+    "target_availability",
+    "field_origin_identity"
+  ],
+  "source_identity_occurrence_counts": {
+    "AWS Machine Learning Blog": 22,
+    "Ahead of AI": 2,
+    "Anthropic News": 25,
+    "GitHub Search": 287,
+    "Google AI Blog": 6,
+    "Google DeepMind": 1,
+    "HF Daily Papers": 8,
+    "HF Trending Datasets": 100,
+    "HF Trending Models": 100,
+    "Hacker News": 29,
+    "Hugging Face Blog": 1,
+    "IEEE Spectrum AI": 10,
+    "Interconnects": 2,
+    "Latent Space": 15,
+    "MIT News AI": 2,
+    "Meta AI Blog": 25,
+    "Mistral AI News": 25,
+    "Simon Willison": 14,
+    "TechCrunch AI": 29,
+    "arXiv cs.AI": 281,
+    "arXiv cs.CL": 368,
+    "arXiv cs.CV": 315,
+    "arXiv cs.LG": 480,
+    "arXiv cs.RO": 297
+  },
+  "source_relation_occurrence_counts": {
+    "HF Daily Papers": 7,
+    "Hacker News": 29,
+    "arXiv cs.AI": 14,
+    "arXiv cs.CL": 11,
+    "arXiv cs.CV": 21,
+    "arXiv cs.LG": 11,
+    "arXiv cs.RO": 9
+  },
+  "counts": {
+    "snapshot_count": 5,
+    "memberships": 2444,
+    "identity_occurrences": 2444,
+    "distinct_admitted_item_ids": 1979,
+    "distinct_locators": 1979,
+    "unique_relation_edges": 102,
+    "relation_occurrences": 102,
+    "identity_conflicts": 0,
+    "locator_collisions": 0,
+    "rejected_items_or_fields": 0
+  },
+  "relation_type_counts": {
+    "captured_paper_github_link": 36,
+    "captured_paper_project_link": 37,
+    "hn_submission_outbound_link": 29
+  },
+  "target_resolution_occurrence_counts": {
+    "not_observed_by_selected_snapshots_yet": 102
+  },
+  "target_kind_occurrence_counts": {
+    "external_url_locator": 60,
+    "github_repository_locator": 39,
+    "hf_model_locator": 1,
+    "hf_space_locator": 2
+  },
+  "graph_sha256": "f721c065ba9d52e40d2ee622a1a201f847ba97f0fcd35e0944ca1bd95184be20",
+  "examples": {
+    "captured_paper_github_link": [
+      {
+        "from_item_id": "arxiv:2612.32781",
+        "relation": "captured_paper_github_link",
+        "to_locator_id": "github_repo:1e12leon/changejepa",
+        "relation_basis": "explicit_collected_metadata_field",
+        "edge_id": "edge:97113bf3a48bffa94f94143ef49f9c696ec31552e101684a322870234a7a55ef",
+        "occurrences": [
+          {
+            "snapshot_completed_at": "2026-12-30T18:12:13.336793+00:00",
+            "source_locator_id": "arxiv_abs:2612.32781",
+            "source_identity_conflict_as_of": false,
+            "target": {
+              "locator_id": "github_repo:1e12leon/changejepa",
+              "kind": "github_repository_locator",
+              "canonical_url": "https://github.com/1e12leon/changejepa"
+            },
+            "target_resolution_as_of": "not_observed_by_selected_snapshots_yet",
+            "target_candidate_item_ids_as_of": [],
+            "target_existence_verified": false,
+            "official_or_author_provided_verified": false,
+            "field_attribution": "merged_collected_metadata_origin_unassessed",
+            "receipt": {
+              "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+              "observation_id": "obs:59913623a70e023055c44ac4ebf5e46e243fbc0cb76570bd49e0ddde3adb8748",
+              "observed_at": "2026-12-30T18:11:50.442325+00:00",
+              "item_id": "arxiv:2612.32781",
+              "declared_source": "HF Daily Papers",
+              "source_class": "paper_metadata",
+              "raw_record_sha256": "e17c8f34df3003f0d69af07946a97ae062ba86ac90c5e6a9bf4d80768a23b77b",
+              "field_path": "/links/github",
+              "captured_value": "https://github.com/1e12Leon/ChangeJEPA",
+              "field_sha256": "5ac786fb4609b96dba839c08bb6f15b76cdb0601512779486506676aed05436c",
+              "receipt_id": "field:63e8116c446856f4391b58faf1311f57f19d93d9c513d5777e693f39f1516afb"
+            }
+          }
+        ]
+      },
+      {
+        "from_item_id": "arxiv:2612.44071",
+        "relation": "captured_paper_github_link",
+        "to_locator_id": "github_repo:reaganwu/touchorpose",
+        "relation_basis": "explicit_collected_metadata_field",
+        "edge_id": "edge:2feb152980682fe72fb97691212a39fbd0fcf6020b7b7ce9f69adc1905416ae5",
+        "occurrences": [
+          {
+            "snapshot_completed_at": "2026-12-29T18:26:42.526260+00:00",
+            "source_locator_id": "arxiv_abs:2612.44071",
+            "source_identity_conflict_as_of": false,
+            "target": {
+              "locator_id": "github_repo:reaganwu/touchorpose",
+              "kind": "github_repository_locator",
+              "canonical_url": "https://github.com/reaganwu/touchorpose"
+            },
+            "target_resolution_as_of": "not_observed_by_selected_snapshots_yet",
+            "target_candidate_item_ids_as_of": [],
+            "target_existence_verified": false,
+            "official_or_author_provided_verified": false,
+            "field_attribution": "merged_collected_metadata_origin_unassessed",
+            "receipt": {
+              "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+              "observation_id": "obs:52a041c72a3a5854733271438e269ea67caba251eb6dbe609ff2c96ef99fad12",
+              "observed_at": "2026-12-29T18:26:23.980755+00:00",
+              "item_id": "arxiv:2612.44071",
+              "declared_source": "arXiv cs.RO",
+              "source_class": "paper_metadata",
+              "raw_record_sha256": "4f301d66d767793a58a15bfefbe2d90a6c4ebc7b5203da90f6ccdb6031e65be6",
+              "field_path": "/links/github",
+              "captured_value": "https://github.com/ReaganWu/TouchOrPose",
+              "field_sha256": "5129044bdebc37213848496017f26a1a0f2812da84bfb38dfe3cf599b4e36153",
+              "receipt_id": "field:0f24c42c2a5913df1e169f20a2dda0d154852bcbb37244e2f9ce102739e8b515"
+            }
+          }
+        ]
+      }
+    ],
+    "captured_paper_project_link": [
+      {
+        "from_item_id": "arxiv:2612.32781",
+        "relation": "captured_paper_project_link",
+        "to_locator_id": "external_url:52b45989611858065917faa18a3f7eab8a831e0f5164b689e097ff476d34c32a",
+        "relation_basis": "explicit_collected_metadata_field",
+        "edge_id": "edge:23e2525c7fa243d5d661e72e997f9b5afea27f0f7bc150c362dcdece0b29723f",
+        "occurrences": [
+          {
+            "snapshot_completed_at": "2026-12-30T18:12:13.336793+00:00",
+            "source_locator_id": "arxiv_abs:2612.32781",
+            "source_identity_conflict_as_of": false,
+            "target": {
+              "locator_id": "external_url:52b45989611858065917faa18a3f7eab8a831e0f5164b689e097ff476d34c32a",
+              "kind": "external_url_locator",
+              "canonical_url": "https://changejepa.github.io/"
+            },
+            "target_resolution_as_of": "not_observed_by_selected_snapshots_yet",
+            "target_candidate_item_ids_as_of": [],
+            "target_existence_verified": false,
+            "official_or_author_provided_verified": false,
+            "field_attribution": "merged_collected_metadata_origin_unassessed",
+            "receipt": {
+              "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+              "observation_id": "obs:59913623a70e023055c44ac4ebf5e46e243fbc0cb76570bd49e0ddde3adb8748",
+              "observed_at": "2026-12-30T18:11:50.442325+00:00",
+              "item_id": "arxiv:2612.32781",
+              "declared_source": "HF Daily Papers",
+              "source_class": "paper_metadata",
+              "raw_record_sha256": "e17c8f34df3003f0d69af07946a97ae062ba86ac90c5e6a9bf4d80768a23b77b",
+              "field_path": "/links/project",
+              "captured_value": "https://changejepa.github.io/",
+              "field_sha256": "2b40c463df781a69638e1e7f8f29d36ee6085049008f446e88becef368532adc",
+              "receipt_id": "field:e7a5aacbb805b5d8a9e8c3d49ffcfe604a0bfe1affbbbdbda9e49e6cc96c137d"
+            }
+          }
+        ]
+      },
+      {
+        "from_item_id": "arxiv:2612.43893",
+        "relation": "captured_paper_project_link",
+        "to_locator_id": "external_url:8ba62bf0ada5ae3d95ea262dee01ccbf863b91fb0ccfd96e64e4babe556ea05a",
+        "relation_basis": "explicit_collected_metadata_field",
+        "edge_id": "edge:3a0a0c7c41a10650f669275a6925339f099af62d35cd2084a25f02007d3c0680",
+        "occurrences": [
+          {
+            "snapshot_completed_at": "2026-12-30T18:12:13.336793+00:00",
+            "source_locator_id": "arxiv_abs:2612.43893",
+            "source_identity_conflict_as_of": false,
+            "target": {
+              "locator_id": "external_url:8ba62bf0ada5ae3d95ea262dee01ccbf863b91fb0ccfd96e64e4babe556ea05a",
+              "kind": "external_url_locator",
+              "canonical_url": "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team"
+            },
+            "target_resolution_as_of": "not_observed_by_selected_snapshots_yet",
+            "target_candidate_item_ids_as_of": [],
+            "target_existence_verified": false,
+            "official_or_author_provided_verified": false,
+            "field_attribution": "merged_collected_metadata_origin_unassessed",
+            "receipt": {
+              "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+              "observation_id": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+              "observed_at": "2026-12-30T18:11:50.442238+00:00",
+              "item_id": "arxiv:2612.43893",
+              "declared_source": "HF Daily Papers",
+              "source_class": "paper_metadata",
+              "raw_record_sha256": "f9c82e2efff0b1d20eecc24fbcf267d989a859bf564a2b09dfba91ca92d7e457",
+              "field_path": "/links/project",
+              "captured_value": "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team",
+              "field_sha256": "759a1c10f5401742a9e4a1d346be9129dcfdb0eaca71201b81bf8da5d8a024d1",
+              "receipt_id": "field:3629e520e902b23e8f901b5c46d79109213e46a7125a30ad88bc2c924d1e1a5a"
+            }
+          }
+        ]
+      }
+    ],
+    "hn_submission_outbound_link": [
+      {
+        "from_item_id": "hn:51065739",
+        "relation": "hn_submission_outbound_link",
+        "to_locator_id": "external_url:b8020693907f85456c954d8d457def3bb8e32062d1230f31588d9e774db32c84",
+        "relation_basis": "explicit_collected_metadata_field",
+        "edge_id": "edge:56772bb211c72c951ab8a2760f57a8911c822266bcffd1a17a6dcadbe95f0fd3",
+        "occurrences": [
+          {
+            "snapshot_completed_at": "2026-12-28T21:17:28.360694+00:00",
+            "source_locator_id": "hn_discussion:51065739",
+            "source_identity_conflict_as_of": false,
+            "target": {
+              "locator_id": "external_url:b8020693907f85456c954d8d457def3bb8e32062d1230f31588d9e774db32c84",
+              "kind": "external_url_locator",
+              "canonical_url": "https://bartkolendowski.com/writing/biology-is-not-math.html"
+            },
+            "target_resolution_as_of": "not_observed_by_selected_snapshots_yet",
+            "target_candidate_item_ids_as_of": [],
+            "target_existence_verified": false,
+            "official_or_author_provided_verified": false,
+            "field_attribution": "collected_hn_outbound_field",
+            "receipt": {
+              "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+              "observation_id": "obs:22804f9ceada4169ea77f95e36fe63dbeeec0a26ce52b15ff1f7134140a8e8c3",
+              "observed_at": "2026-12-28T21:17:26.257959+00:00",
+              "item_id": "hn:51065739",
+              "declared_source": "Hacker News",
+              "source_class": "community",
+              "raw_record_sha256": "d0799364d733300febf82f44a2ae91b37cf1b4d4e61cfd057bb88f3a1bb55a6b",
+              "field_path": "/url",
+              "captured_value": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+              "field_sha256": "ee21aed90c3ecc61bb3e376ad012c3969f8b285044a8309af74b796b06fa708d",
+              "receipt_id": "field:ece95aa7a1a5b2c5dc5dd84ef9482a65167d4c8bcb180b735cbcbf348e5f4538"
+            }
+          }
+        ]
+      },
+      {
+        "from_item_id": "hn:51080837",
+        "relation": "hn_submission_outbound_link",
+        "to_locator_id": "external_url:35cba165aeed50bd50fb361f8a73df4447d0e560395b8f864f93b55d046d0a4f",
+        "relation_basis": "explicit_collected_metadata_field",
+        "edge_id": "edge:7536c058380295ed3fcf35fc514f6fca776f7021563036f5450d536c154882a8",
+        "occurrences": [
+          {
+            "snapshot_completed_at": "2026-12-28T21:17:28.360694+00:00",
+            "source_locator_id": "hn_discussion:51080837",
+            "source_identity_conflict_as_of": false,
+            "target": {
+              "locator_id": "external_url:35cba165aeed50bd50fb361f8a73df4447d0e560395b8f864f93b55d046d0a4f",
+              "kind": "external_url_locator",
+              "canonical_url": "https://twitter.com/addyosmani/status/2137276318526148657"
+            },
+            "target_resolution_as_of": "not_observed_by_selected_snapshots_yet",
+            "target_candidate_item_ids_as_of": [],
+            "target_existence_verified": false,
+            "official_or_author_provided_verified": false,
+            "field_attribution": "collected_hn_outbound_field",
+            "receipt": {
+              "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+              "observation_id": "obs:f36388c910eaca43071720d363671d9c1b5862ebf9a5b99107479a86405e5c6c",
+              "observed_at": "2026-12-28T21:17:26.257628+00:00",
+              "item_id": "hn:51080837",
+              "declared_source": "Hacker News",
+              "source_class": "community",
+              "raw_record_sha256": "02115d8ace0bdb2756097f69508667ed727015e14fd87710c138bcbe5c308b07",
+              "field_path": "/url",
+              "captured_value": "https://twitter.com/addyosmani/status/2137276318526148657",
+              "field_sha256": "5e31cfb05d6472e7866d412ce4f1e00cfaa9001e4ff538dd63e8bcb89baecac6",
+              "receipt_id": "field:4d5a9ee0a49f8c8baef8d09757de4796a69ef2bd4dd9ebfba23446fec1a336eb"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "example_selection": "exact-edge-key_order_not_significance",
+  "summary_sha256": "0d61d807dd7e66ccf82ded3fff7d58d431c92806527855ec42f90c3eb6c6aac6"
+}

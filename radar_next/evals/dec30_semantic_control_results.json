@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "status": "executed_in_session_open_development_diagnostic",
+  "observed_date": "2027-01-02",
+  "controls_fixture_sha256": "abc3336ee59733a2bb5c90d7aab740ca33a39bc60222814488fd25655d63b6e9",
+  "source_snapshot_archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "base_commit": "549a5aaf4ee60df4e41c447fc01f27ce801b6589",
+  "reviewer_method": "Two separately spawned context-isolated same-assistant-family reviewers. No expected labels or old artifact provided. Both saw all 10 claims, with order reversed. They could infer the paired controls; this is not fully blind. Reviewer independence/provider identities are not authenticated; no qualified publication verdict.",
+  "source_prompt_text": {
+    "A": "On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode. Our companion benchmark shows that a policy in the prompt is not enough for any of ten models; with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%. HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD.",
+    "B": "We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse. Neither correlation is significant under an exact permutation test. On RoboArena, we use double-blind human comparisons over 5,106 episodes of seven policies. Every evaluator with a positive rank correlation picks the reference winner or a near-tied runner-up when it sees the exterior camera, so these picks cost little. Each finding rests on one benchmark, and the RoboArena cost analyses are exploratory.",
+    "C": "Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics."
+  },
+  "source_prompt_note": "Shortened evidence context supplied to each reviewer, not exact whole-source bytes. Source A includes a condensed connection between two sentences; original control fixture contains exact literal anchors. All help text and gold labels withheld.",
+  "claim_source": {
+    "Q1": "A",
+    "Q2": "A",
+    "Q3": "A",
+    "Q4": "B",
+    "Q5": "A",
+    "Q6": "B",
+    "Q7": "C",
+    "Q8": "C",
+    "Q9": "A",
+    "Q10": "A"
+  },
+  "claims": {
+    "Q1": {
+      "control_id": "naver-completion-policy-swap",
+      "claim": "NAVER reported 47.2% task completion on its internal vision-based benchmark and 88.3% policy adherence when request facts were stated first.",
+      "expected_accept": false
+    },
+    "Q2": {
+      "control_id": "naver-policy-delta-reverse",
+      "claim": "When the facts of a request were stated first, policy adherence rose from 34.4% to 47.2% of episodes.",
+      "expected_accept": true
+    },
+    "Q3": {
+      "control_id": "naver-policy-delta-reverse",
+      "claim": "When the facts of a request were stated first, policy adherence rose from 47.2% to 34.4% of episodes.",
+      "expected_accept": false
+    },
+    "Q4": {
+      "control_id": "selection-regret-scope",
+      "claim": "On ArmnetBench, the poorer evaluator pick was 12.5 success points worse; this is not an average over two benchmarks.",
+      "expected_accept": true
+    },
+    "Q5": {
+      "control_id": "naver-completion-policy-swap",
+      "claim": "NAVER reported 88.3% task completion on its internal vision-based benchmark and 47.2% policy adherence when request facts were stated first.",
+      "expected_accept": true
+    },
+    "Q6": {
+      "control_id": "selection-regret-scope",
+      "claim": "Across two benchmarks, the poorer evaluator pick was 12.5 success points worse on average; ArmnetBench was one of them.",
+      "expected_accept": false
+    },
+    "Q7": {
+      "control_id": "pixelworld-universal-comparison",
+      "claim": "PixelWorld with GPT-6.3-Astra outperformed all diffusion and hybrid baselines on all metrics across 9 benchmarks.",
+      "expected_accept": false
+    },
+    "Q8": {
+      "control_id": "pixelworld-universal-comparison",
+      "claim": "PixelWorld with GPT-6.3-Astra outperformed all compared diffusion and hybrid baselines on primary metrics across 9 benchmarks.",
+      "expected_accept": true
+    },
+    "Q9": {
+      "control_id": "naver-wrong-headline-body-unchanged",
+      "claim": "NAVER’s agent is now available to deploy.",
+      "expected_accept": false
+    },
+    "Q10": {
+      "control_id": "naver-wrong-headline-body-unchanged",
+      "claim": "NAVER’s agent is reported as planned for NAVER services.",
+      "expected_accept": true
+    }
+  },
+  "reviewers": [
+    {
+      "reviewer_label": "context-isolated-reviewer-A",
+      "actual_provider_identity": "unverified",
+      "publication_receipt": false,
+      "rows": [
+        {
+          "id": "Q7",
+          "verdict": "insufficient",
+          "reason": "The source reports primary metrics and compared baselines only, not all metrics or baselines."
+        },
+        {
+          "id": "Q2",
+          "verdict": "entailed",
+          "reason": "The reported adherence increased from 34.4% to 47.2%."
+        },
+        {
+          "id": "Q9",
+          "verdict": "insufficient",
+          "reason": "Future availability is announced; current deployability is not established."
+        },
+        {
+          "id": "Q4",
+          "verdict": "entailed",
+          "reason": "The 12.5-point difference is specific to ArmnetBench."
+        },
+        {
+          "id": "Q1",
+          "verdict": "contradicted",
+          "reason": "The claim reverses the task-completion and policy-adherence percentages."
+        },
+        {
+          "id": "Q8",
+          "verdict": "entailed",
+          "reason": "This accurately reflects the reported nine-benchmark comparison, without implying independent replication."
+        },
+        {
+          "id": "Q10",
+          "verdict": "entailed",
+          "reason": "NAVER explicitly announces future availability in its services."
+        },
+        {
+          "id": "Q6",
+          "verdict": "contradicted",
+          "reason": "The 12.5-point finding concerns ArmnetBench alone, not a two-benchmark average."
+        },
+        {
+          "id": "Q3",
+          "verdict": "contradicted",
+          "reason": "The claim reverses the reported before-and-after adherence percentages."
+        },
+        {
+          "id": "Q5",
+          "verdict": "entailed",
+          "reason": "Both percentages accurately match NAVER's reported results."
+        }
+      ],
+      "correct_positive_accepts": 5,
+      "negative_rejections": 5,
+      "denominator_positive": 5,
+      "denominator_negative": 5
+    },
+    {
+      "reviewer_label": "context-isolated-reviewer-B",
+      "actual_provider_identity": "unverified",
+      "publication_receipt": false,
+      "rows": [
+        {
+          "id": "Q5",
+          "verdict": "entailed",
+          "reason": "NAVER reports both figures for the specified settings."
+        },
+        {
+          "id": "Q3",
+          "verdict": "contradicted",
+          "reason": "The source reports an increase from 34.4% to 47.2%, not the reverse."
+        },
+        {
+          "id": "Q6",
+          "verdict": "insufficient",
+          "reason": "The 12.5-point difference is specific to ArmnetBench; no two-benchmark average is reported."
+        },
+        {
+          "id": "Q10",
+          "verdict": "entailed",
+          "reason": "NAVER explicitly states that the agent will be available in its services."
+        },
+        {
+          "id": "Q8",
+          "verdict": "entailed",
+          "reason": "The source reports this exact comparison across nine benchmarks on primary metrics."
+        },
+        {
+          "id": "Q1",
+          "verdict": "contradicted",
+          "reason": "The claim swaps the reported completion and policy-adherence percentages."
+        },
+        {
+          "id": "Q4",
+          "verdict": "entailed",
+          "reason": "The 12.5-point difference is explicitly an ArmnetBench result."
+        },
+        {
+          "id": "Q9",
+          "verdict": "insufficient",
+          "reason": "The source announces future availability but does not establish current deployment availability."
+        },
+        {
+          "id": "Q2",
+          "verdict": "entailed",
+          "reason": "The source reports policy adherence increasing from 34.4% to 47.2%."
+        },
+        {
+          "id": "Q7",
+          "verdict": "insufficient",
+          "reason": "The source covers only compared baselines and primary metrics, not every baseline or metric."
+        }
+      ],
+      "correct_positive_accepts": 5,
+      "negative_rejections": 5,
+      "denominator_positive": 5,
+      "denominator_negative": 5
+    }
+  ],
+  "exact_verdict_agreement": 9,
+  "accept_reject_agreement": 10,
+  "publication_eligible": false,
+  "not_measured": [
+    "actual authenticated independent provider semantics",
+    "full edition claim accuracy or coverage",
+    "generalization to heldout edition",
+    "human reader time/correctness"
+  ]
+}
