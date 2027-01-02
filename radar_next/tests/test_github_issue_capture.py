@@ -487,6 +487,67 @@ class TestIssueCapture(unittest.TestCase):
             "invalid_or_unavailable_continuation", run((other_rel,), (page("comments", []),)).reasons
         )
 
+    def test_backward_cursor_only_valid_prev_never_returned(self):
+        u2 = self.alias("issues", 2, "forward_A")
+        u3 = self.alias("issues", 3, "forward_B")
+        prev = self.alias("issues", 1) + "&before=backward_A%3D"
+        i1 = self.next_link(page("issues", [issue()]), u2)
+        i2 = replace(
+            page("issues", [issue(2, 102)], 2),
+            url=u2,
+            headers=(("link", f'<{u3}>; rel="next", <{prev}>; rel="prev"'),),
+        )
+        rec = run((i1, i2), (), cap=2)
+        self.assertEqual(rec.issue_status, "partial_or_inconsistent")
+        self.assertIn("page_cap_reached", rec.reasons)
+        self.assertIn("missing_initial_page", rec.reasons)
+        self.assertEqual(rec.captures[1].next_url, u3)
+        self.assertEqual(rec.captures[1].next_page, 3)
+        self.assertEqual(len(rec.events), 2)
+        i3 = replace(page("issues", [issue(3, 103)], 3), url=u3)
+        rec = run((i1, i2, i3), (page("comments", []),))
+        self.assertEqual(rec.status, "bounded_pagination_traversed")
+        self.assertEqual(len(rec.events), 3)
+        # A backward Link is never a valid requested forward page.
+        i3 = replace(i3, url=prev)
+        rec = run((i1, i2, i3), (page("comments", []),))
+        self.assertIn("wrong_request_url", rec.reasons)
+        self.assertEqual(len(rec.events), 2)
+
+    def test_bad_backward_link_directions_queries_and_bounds(self):
+        u2 = self.alias("issues", 2, "forward_A")
+        u3 = self.alias("issues", 3, "forward_B")
+        prev = self.alias("issues", 1) + "&before=backward_A"
+        i1 = self.next_link(page("issues", [issue()]), u2)
+        bad_prev = [
+            prev.replace("page=1", "page=2"),
+            prev.replace("965415649", "965415650"),
+            prev.replace("api.github.com", "invalid.example"),
+            prev.replace("/issues?", "/issues/comments?"),
+            prev.replace("sort=updated", "sort=created"),
+            prev + "&before=duplicate",
+            prev + "&after=conflicting",
+            prev.replace("backward_A", "x" * (MAX_CURSOR_LENGTH + 1)),
+            prev.replace("backward_A", "unsafe%0A"),
+        ]
+        for bad in bad_prev:
+            i2 = replace(
+                page("issues", [issue(2, 102)], 2),
+                url=u2,
+                headers=(("link", f'<{u3}>; rel="next", <{bad}>; rel="prev"'),),
+            )
+            rec = run((i1, i2), (page("comments", []),))
+            with self.subTest(bad=bad):
+                self.assertIn("invalid_or_unavailable_continuation", rec.reasons)
+                self.assertIsNone(rec.captures[1].next_url)
+        for rel, index in (("next", 3), ("last", 3), ("first", 1)):
+            bad = self.alias("issues", index) + "&before=backward_A"
+            i2 = replace(
+                page("issues", [issue(2, 102)], 2), url=u2, headers=(("link", f'<{bad}>; rel="{rel}"'),)
+            )
+            rec = run((i1, i2), (page("comments", []),))
+            self.assertIn("invalid_or_unavailable_continuation", rec.reasons)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,34 @@
+{
+  "projection_sha256": "a2c2ee41fd043c31963766f5fa1fa1a7ae11f5919716b0654eddd6a67e76b7c2",
+  "prior_projection_sha256": "a7d516b95102861d1b7fbf7db75b3f3b2e23aaed47ebe268c544f7211cb30dcd",
+  "scope": "one public page, not ordinary archive or global publication coverage; prior set is one previous curated-day page only",
+  "adapter_result": {
+    "schema": "hf-daily-metadata-v1",
+    "requested_day": "2027-01-02",
+    "cutoff": "2027-01-02T11:13:00.035026+00:00",
+    "status": "bounded_page_traversal_exhausted_not_global_coverage",
+    "issues": [],
+    "pages": [
+      {
+        "requested_day": "2027-01-02",
+        "page": 0,
+        "limit": 100,
+        "url": "https://huggingface.co/api/daily_papers?date=2027-01-02&p=0&limit=100&sort=publishedAt",
+        "observed_by": "2027-01-02T11:13:00.035026+00:00",
+        "raw_response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "raw_response_bytes": 2,
+        "digest_status": "reported_raw_digest_not_recomputed",
+        "link_header_present": false,
+        "row_count": 0,
+        "rejected_rows": 0
+      }
+    ],
+    "unique_identities": 0,
+    "confirmed_provider_day": 0,
+    "records": [],
+    "global_coverage": "unassessed",
+    "source_authentication": "unassessed",
+    "semantic_support": "unassessed",
+    "publication_eligible": false
+  }
+}

@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from hashlib import sha256
 from urllib.parse import parse_qsl, urlencode, urlsplit
 
-SCHEMA = "radar-next-github-issue-capture-v3"
+SCHEMA = "radar-next-github-issue-capture-v4"
 NATIVE_REPOSITORY_ID = {"openai/codex": 965415649}
 MAX_CURSOR_LENGTH = 256
 CURSOR = re.compile(r"[A-Za-z0-9._~+/-]+={0,2}")
@@ -164,6 +164,7 @@ class PageKey:
     path: str
     page: int
     after: str | None
+    before: str | None
 
 
 def equivalent_page(url, repo, lane, start):
@@ -192,8 +193,13 @@ def equivalent_page(url, repo, lane, start):
     page = values.pop("page", "")
     require(re.fullmatch(r"[1-9][0-9]{0,8}", page) is not None, "invalid page index")
     after = values.pop("after", None)
-    if after is not None:
-        require(1 <= len(after) <= MAX_CURSOR_LENGTH and CURSOR.fullmatch(after), "invalid opaque cursor")
+    before = values.pop("before", None)
+    require(after is None or before is None, "conflicting cursor directions")
+    for cursor in (after, before):
+        if cursor is not None:
+            require(
+                1 <= len(cursor) <= MAX_CURSOR_LENGTH and CURSOR.fullmatch(cursor), "invalid opaque cursor"
+            )
     desired = dict(parse_qsl(expected.query))
     desired.pop("page")
     # GitHub Link may spell the UTC seconds using an explicit zero offset.
@@ -201,7 +207,7 @@ def equivalent_page(url, repo, lane, start):
     values.pop("since")
     desired.pop("since")
     require(values == desired, "wrong paginated query")
-    return PageKey(parts.path, int(page), after)
+    return PageKey(parts.path, int(page), after, before)
 
 
 def headers_for(value):
@@ -247,6 +253,7 @@ def continuation(headers, repo, lane, start, page, *, current_url, seen_cursors=
     if raw is None:
         return None
     current = equivalent_page(current_url, repo, lane, start)
+    require(current.before is None, "backward cursor cannot be requested")
     links = {}
     urls = {}
     for segment in raw.split(","):
@@ -255,7 +262,8 @@ def continuation(headers, repo, lane, start, page, *, current_url, seen_cursors=
         url, rel = match.groups()
         require(rel not in links, "duplicate Link relation")
         key = equivalent_page(url, repo, lane, start)
-        require(rel == "next" or key.after is None, "cursor only allowed on next Link")
+        require(rel == "next" or key.after is None, "after cursor only allowed on next Link")
+        require(rel == "prev" or key.before is None, "before cursor only allowed on prev Link")
         links[rel] = key
         urls[rel] = url
     require("prev" not in links or links["prev"].page == page - 1, "wrong previous page")
@@ -408,7 +416,10 @@ def parse_capture(
             else:
                 key = equivalent_page(capture.url, repo, lane, start)
                 expected_key = equivalent_page(expected, repo, lane, start)
-                require(key.page == page and key == expected_key, "wrong request page or prior Link")
+                require(
+                    key.before is None and key.page == page and key == expected_key,
+                    "wrong request page or prior Link",
+                )
                 require(
                     (page == 1 and prior_next is None) or (page > 1 and prior_next is not None),
                     "missing prior Link",

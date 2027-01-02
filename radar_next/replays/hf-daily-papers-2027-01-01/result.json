@@ -1,0 +1,604 @@
+{
+  "projection_sha256": "a7d516b95102861d1b7fbf7db75b3f3b2e23aaed47ebe268c544f7211cb30dcd",
+  "scope": "single selected public page, not archived or exhaustive",
+  "reported_paper_day_before_curated_day": 21,
+  "adapter_result": {
+    "schema": "hf-daily-metadata-v1",
+    "requested_day": "2027-01-01",
+    "cutoff": "2027-01-02T11:06:23.403279+00:00",
+    "status": "partial",
+    "issues": [
+      "terminal_page_not_established"
+    ],
+    "pages": [
+      {
+        "requested_day": "2027-01-01",
+        "page": 0,
+        "limit": 100,
+        "url": "https://huggingface.co/api/daily_papers?date=2027-01-01&p=0&limit=100&sort=publishedAt",
+        "observed_by": "2027-01-02T11:06:23.403279+00:00",
+        "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+        "raw_response_bytes": 119477,
+        "digest_status": "reported_raw_digest_not_recomputed",
+        "link_header_present": true,
+        "row_count": 21,
+        "rejected_rows": 0
+      }
+    ],
+    "unique_identities": 21,
+    "confirmed_provider_day": 21,
+    "records": [
+      {
+        "canonical_id": "arxiv:2612.39189",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 0,
+            "canonical_id": "arxiv:2612.39189",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-23",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-22",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.48539",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 1,
+            "canonical_id": "arxiv:2612.48539",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.51192",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 2,
+            "canonical_id": "arxiv:2612.51192",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-31",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-30",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.49973",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 3,
+            "canonical_id": "arxiv:2612.49973",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-31",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-30",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.44359",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 4,
+            "canonical_id": "arxiv:2612.44359",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-29",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-28",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.47935",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 5,
+            "canonical_id": "arxiv:2612.47935",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.49296",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 6,
+            "canonical_id": "arxiv:2612.49296",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.48314",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 7,
+            "canonical_id": "arxiv:2612.48314",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.51119",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 8,
+            "canonical_id": "arxiv:2612.51119",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-31",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-30",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.47860",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 9,
+            "canonical_id": "arxiv:2612.47860",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.43762",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 10,
+            "canonical_id": "arxiv:2612.43762",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-24",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-23",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.47348",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 11,
+            "canonical_id": "arxiv:2612.47348",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-29",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-28",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2609.37656",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 12,
+            "canonical_id": "arxiv:2609.37656",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.51060",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 13,
+            "canonical_id": "arxiv:2612.51060",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-31",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-30",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.49429",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 14,
+            "canonical_id": "arxiv:2612.49429",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.50249",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 15,
+            "canonical_id": "arxiv:2612.50249",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-31",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-30",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.49288",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 16,
+            "canonical_id": "arxiv:2612.49288",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.41929",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 17,
+            "canonical_id": "arxiv:2612.41929",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-25",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-24",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.48018",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 18,
+            "canonical_id": "arxiv:2612.48018",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.49350",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 19,
+            "canonical_id": "arxiv:2612.49350",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-30",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-29",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      },
+      {
+        "canonical_id": "arxiv:2612.36489",
+        "versions": [],
+        "version_unknown": true,
+        "membership": "confirmed_provider_day",
+        "prior_lineage": "unknown_without_supplied_lineage",
+        "new_publication": "unestablished",
+        "first_observed": "unestablished",
+        "promotion_eligible": false,
+        "receipts": [
+          {
+            "row_index": 20,
+            "canonical_id": "arxiv:2612.36489",
+            "version": null,
+            "hf_paper_reported_day": "2026-12-22",
+            "paper_date_status": "timestamp_reduced_to_utc_day",
+            "hf_curated_day": "2027-01-01",
+            "curated_date_status": "timestamp_reduced_to_utc_day",
+            "requested_day_membership": "confirmed_provider_day",
+            "top_published_day_uninterpreted": "2026-12-21",
+            "top_published_status": "timestamp_reduced_to_utc_day",
+            "page": 0,
+            "raw_response_sha256": "7e69e359f6bc015ae77b3b9bae31e97f91eb7a7be4313a66e6b7726c412eefb3",
+            "observed_by": "2027-01-02T11:06:23.403279+00:00"
+          }
+        ]
+      }
+    ],
+    "global_coverage": "unassessed",
+    "source_authentication": "unassessed",
+    "semantic_support": "unassessed",
+    "publication_eligible": false
+  }
+}
