@@ -1,0 +1,190 @@
+{
+  "arms": {
+    "X": {
+      "all": {
+        "alt_joint_sensitivity": 24,
+        "alt_label_sensitivity": 24,
+        "alternate_proof_match": 0,
+        "boundary": {
+          "complete": 3,
+          "missing": 1,
+          "partial": 20
+        },
+        "chars": 19885,
+        "exact_set": 24,
+        "explicit_alternate": 5,
+        "local_empty_abstention_joint": 10,
+        "local_proof_joint": 14,
+        "local_proof_n": 14,
+        "n": 24,
+        "reader_target": 22,
+        "reference_target": 22,
+        "strict_joint": 24,
+        "strict_label": 24,
+        "target_joint": 22,
+        "unavailable": 0
+      },
+      "proof_eligible": {
+        "alt_joint_sensitivity": 16,
+        "alt_label_sensitivity": 16,
+        "alternate_proof_match": 0,
+        "boundary": {
+          "complete": 2,
+          "missing": 0,
+          "partial": 14
+        },
+        "chars": 13738,
+        "exact_set": 16,
+        "explicit_alternate": 5,
+        "local_empty_abstention_joint": 2,
+        "local_proof_joint": 14,
+        "local_proof_n": 14,
+        "n": 16,
+        "reader_target": 14,
+        "reference_target": 14,
+        "strict_joint": 16,
+        "strict_label": 16,
+        "target_joint": 14,
+        "unavailable": 0
+      },
+      "scope_only": {
+        "alt_joint_sensitivity": 8,
+        "alt_label_sensitivity": 8,
+        "alternate_proof_match": 0,
+        "boundary": {
+          "complete": 1,
+          "missing": 1,
+          "partial": 6
+        },
+        "chars": 6147,
+        "exact_set": 8,
+        "explicit_alternate": 0,
+        "local_empty_abstention_joint": 8,
+        "local_proof_joint": 0,
+        "local_proof_n": 0,
+        "n": 8,
+        "reader_target": 8,
+        "reference_target": 8,
+        "strict_joint": 8,
+        "strict_label": 8,
+        "target_joint": 8,
+        "unavailable": 0
+      }
+    },
+    "Y": {
+      "all": {
+        "alt_joint_sensitivity": 24,
+        "alt_label_sensitivity": 24,
+        "alternate_proof_match": 0,
+        "boundary": {
+          "complete": 22,
+          "missing": 2,
+          "partial": 0
+        },
+        "chars": 15376,
+        "exact_set": 24,
+        "explicit_alternate": 1,
+        "local_empty_abstention_joint": 8,
+        "local_proof_joint": 16,
+        "local_proof_n": 16,
+        "n": 24,
+        "reader_target": 24,
+        "reference_target": 24,
+        "strict_joint": 24,
+        "strict_label": 24,
+        "target_joint": 24,
+        "unavailable": 8
+      },
+      "proof_eligible": {
+        "alt_joint_sensitivity": 16,
+        "alt_label_sensitivity": 16,
+        "alternate_proof_match": 0,
+        "boundary": {
+          "complete": 16,
+          "missing": 0,
+          "partial": 0
+        },
+        "chars": 10640,
+        "exact_set": 16,
+        "explicit_alternate": 0,
+        "local_empty_abstention_joint": 0,
+        "local_proof_joint": 16,
+        "local_proof_n": 16,
+        "n": 16,
+        "reader_target": 16,
+        "reference_target": 16,
+        "strict_joint": 16,
+        "strict_label": 16,
+        "target_joint": 16,
+        "unavailable": 5
+      },
+      "scope_only": {
+        "alt_joint_sensitivity": 8,
+        "alt_label_sensitivity": 8,
+        "alternate_proof_match": 0,
+        "boundary": {
+          "complete": 6,
+          "missing": 2,
+          "partial": 0
+        },
+        "chars": 4736,
+        "exact_set": 8,
+        "explicit_alternate": 1,
+        "local_empty_abstention_joint": 8,
+        "local_proof_joint": 0,
+        "local_proof_n": 0,
+        "n": 8,
+        "reader_target": 8,
+        "reference_target": 8,
+        "strict_joint": 8,
+        "strict_label": 8,
+        "target_joint": 8,
+        "unavailable": 3
+      }
+    }
+  },
+  "boundary_sha256": "bcd7bcfe0a542a1c8a5a736610081f0299f24a4d9606b05bff8a44b54b064b0d",
+  "completed_queries": 24,
+  "excluded_prior_ids": 109,
+  "missing_date": "2026-12-28",
+  "missing_queries": 12,
+  "out_of_packet_citations": 0,
+  "outside_overlap": "unknown",
+  "planned_families": 12,
+  "planned_queries": 36,
+  "roster_sha256": "8fee9af536670f0c87686a913036136b903ed5aa795fcf23c11570d79fc0b631",
+  "scope": "retrospective_reserved_semantic_aggregate_only",
+  "scope_boundary_pairs": {
+    "losses": 1,
+    "ties": 2,
+    "wins": 5
+  },
+  "selected_families": 8,
+  "semantic_sha256": "5d853a5d4b9acda04b21511bbcae2561a1c4d735fb93d12c35ce88c82c1e566f",
+  "strict_pairs": {
+    "families": {
+      "loss": 0,
+      "mixed": 0,
+      "tie": 8,
+      "win": 0
+    },
+    "queries": {
+      "loss": 0,
+      "tie": 24,
+      "win": 0
+    }
+  },
+  "target_pairs": {
+    "families": {
+      "loss": 0,
+      "mixed": 0,
+      "tie": 6,
+      "win": 2
+    },
+    "queries": {
+      "loss": 0,
+      "tie": 22,
+      "win": 2
+    }
+  }
+}

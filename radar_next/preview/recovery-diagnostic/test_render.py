@@ -57,6 +57,17 @@ class AggregateRender(unittest.TestCase):
         ]:
             self.assertIn(phrase, self.html)
 
+    def test_decision_leads_and_preserves_anchor_targets(self):
+        self.assertLess(self.html.index('id="action-title"'), self.html.index('id="rank-title"'))
+        self.assertIn("TEST sentence-aware passages, not a promotion", self.html)
+        self.assertIn("18/18 strict packet-local verdict + exact-span agreements (baseline 17/18)", self.html)
+        self.assertIn("24.4% fewer actual selected characters, not tokens or cost", self.html)
+        self.assertIn("HOLD rare/numeric rank boost", self.html)
+        for dest in ("rank-title", "sentence-semantic-grade"):
+            self.assertIn(f'href="#{dest}"', self.html)
+            self.assertEqual(self.html.count(f'id="{dest}"'), 1)
+        self.assertIn('role="region" aria-label="Rank comparison table; scroll horizontally if needed" tabindex="0"', self.html)
+
     def test_aggregate_only_portable_render(self):
         self.assertEqual(b.render(self.data), self.html)
         self.assertEqual(self.data["receipt_sha256"], b.PINS)

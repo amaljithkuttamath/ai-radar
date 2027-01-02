@@ -1,0 +1,160 @@
+{
+  "original_run_pins": {
+    "encoding_sha256": "f479149ef90b8d7e8f81f978bc7ab8f15e8c18329792277ac3e8899950881b50",
+    "harness_sha256": "db42c16511b56c9f8a47f69015745841c2ee73ef4014611f6c5e3c68754fd1f5",
+    "scorer_sha256": "5d68efb59506b2ea636f91fc8d4313405643055502a25e099d585ee4aab35833",
+    "worker_sha256": "c48c8d5952e4b6de5c2dd1ad2eaa12f8018af22deaca1568ae448c63d26eb541"
+  },
+  "portable_verification": {
+    "full": {
+      "corrupt_sealed_bytes_hold": true,
+      "forbidden_negative_reject": true,
+      "negative_retrieval_safety": {
+        "baseline": {
+          "n": 6,
+          "safe_count": 6
+        },
+        "candidate": {
+          "n": 6,
+          "safe_count": 6
+        }
+      },
+      "positive_all_gold_at_10": {
+        "baseline": {
+          "count": 30,
+          "n": 30
+        },
+        "candidate": {
+          "count": 26,
+          "n": 30
+        }
+      },
+      "prediction_plan_sha256": "ac4edfc26817dde448497c99cc99fd801dbed092eed0351d23a277c5e0e762eb",
+      "replay_exact_both_arms": true,
+      "result_sha256_not_bundled": "a25e5faca0d6530edd03ce7dedff0b840640ed5bba71c3687a1d2137f6173cc8",
+      "retrieval_gate": "GATES_NOT_MET",
+      "roster_counts": {
+        "2027-01-02": 12,
+        "2027-01-03": 12,
+        "2027-01-04": 12
+      },
+      "sample_hard_failure_count": 0,
+      "shortfall_holds": null,
+      "stage_plan_sha256": "6cf838285947f9fb510b36b38ff5e5dca6326ba71b20eca5738fb9d5a953856a"
+    },
+    "shortfall": {
+      "corrupt_sealed_bytes_hold": null,
+      "forbidden_negative_reject": null,
+      "negative_retrieval_safety": {
+        "baseline": {
+          "n": 4,
+          "safe_count": 4
+        },
+        "candidate": {
+          "n": 4,
+          "safe_count": 4
+        }
+      },
+      "positive_all_gold_at_10": {
+        "baseline": {
+          "count": 20,
+          "n": 20
+        },
+        "candidate": {
+          "count": 18,
+          "n": 20
+        }
+      },
+      "prediction_plan_sha256": "ddd5ba926039c38d116619433dac6a99c109d880c34e214eabddc6c9e267da1c",
+      "replay_exact_both_arms": true,
+      "result_sha256_not_bundled": "c25a5f374b36d3ce3825f0f9fb4e9a0662f6305657722ee29d247560eb59a7a1",
+      "retrieval_gate": "INCONCLUSIVE_SHORTFALL",
+      "roster_counts": {
+        "2027-01-02": 12,
+        "2027-01-03": 12,
+        "2027-01-04": 0
+      },
+      "sample_hard_failure_count": 0,
+      "shortfall_holds": true,
+      "stage_plan_sha256": "ab3fdd1c8b1199a1714246116605e0487fbdd01c851647d062a53b8e9ceefb6e"
+    }
+  },
+  "runs": {
+    "full": {
+      "corrupt_sealed_bytes_hold": true,
+      "custody_failure_count": 0,
+      "forbidden_negative_reject": true,
+      "hard_failure_count": 0,
+      "negative_retrieval_safety": {
+        "baseline": {
+          "n": 6,
+          "safe_count": 6
+        },
+        "candidate": {
+          "n": 6,
+          "safe_count": 6
+        }
+      },
+      "original_result_sha256": "f324b8f41722784b515323a3ae92b184c2acba3662fe9bea20997c8a75516bf7",
+      "positive_strict_all_gold_at_10": {
+        "baseline": {
+          "count": 30,
+          "n": 30
+        },
+        "candidate": {
+          "count": 26,
+          "n": 30
+        }
+      },
+      "prediction_plan_sha256": "80853e0e99189ba45bd424520507a29a2cc8578702be72bef228a4e39f7ba083",
+      "replay_exact_both_arms": true,
+      "retrieval_gate": "GATES_NOT_MET",
+      "roster_counts": {
+        "2027-01-02": 12,
+        "2027-01-03": 12,
+        "2027-01-04": 12
+      },
+      "shortfall_holds": null,
+      "stage_plan_sha256": "e514234664237a4098dfe15b8d75152c4eb902899ce2c384a0f73ab82d5226c3"
+    },
+    "shortfall": {
+      "corrupt_sealed_bytes_hold": null,
+      "custody_failure_count": 0,
+      "forbidden_negative_reject": null,
+      "hard_failure_count": 0,
+      "negative_retrieval_safety": {
+        "baseline": {
+          "n": 4,
+          "safe_count": 4
+        },
+        "candidate": {
+          "n": 4,
+          "safe_count": 4
+        }
+      },
+      "original_result_sha256": "2780b5e3a40887888189d76eb2d1da5c19a8595f3e5832939be3af5255ef1ca2",
+      "positive_strict_all_gold_at_10": {
+        "baseline": {
+          "count": 20,
+          "n": 20
+        },
+        "candidate": {
+          "count": 18,
+          "n": 20
+        }
+      },
+      "prediction_plan_sha256": "c1b49ab4e7b7ae13e72ac119734f08f854f360ef7231727f7bf4a726044d8b4d",
+      "replay_exact_both_arms": true,
+      "retrieval_gate": "INCONCLUSIVE_SHORTFALL",
+      "roster_counts": {
+        "2027-01-02": 12,
+        "2027-01-03": 12,
+        "2027-01-04": 0
+      },
+      "shortfall_holds": true,
+      "stage_plan_sha256": "507d4b9ae8ca00fa5d95b554a20e7702de6903a6ee381b37f90e190ea1f0847e"
+    }
+  },
+  "scope": "synthetic-only historical implementation regression; no actual corpus/gold/provider or authenticated evidence",
+  "timestamp_variability": "Disposable Git/ZIP timestamps and resulting plan hashes vary between runs; exact within-run replay, not cross-run bytes."
+}

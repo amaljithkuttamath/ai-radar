@@ -62,6 +62,7 @@ ALIASES={
  "research/changes/":"change-triage/index.html",
  "research/packet-diagnostic/":"packet-diagnostic/index.html",
  "research/release-inventory/":"release-inventory/index.html",
+ "research/recovery-diagnostic/":"recovery-diagnostic/index.html",
  "source-audit/":"source-audit/index.html",
  "source-coverage/":"source-coverage/index.html",
  "themes/":"themes/index.html",
@@ -103,7 +104,7 @@ class StartHere(unittest.TestCase):
     def test_all_old_routes_and_anchor_targets(self):
         baseline=set(json.loads((HERE/"start_route_baseline.json").read_text())["destinations"])
         destinations={e["attrs"]["href"] for e in self.page.links}|{e["attrs"]["action"] for e in self.page.forms}
-        self.assertEqual(destinations-baseline,{"#method-guide","research/changes/","research/packet-diagnostic/","research/release-inventory/"})
+        self.assertEqual(destinations-baseline,{"#method-guide","research/changes/","research/packet-diagnostic/","research/release-inventory/","research/recovery-diagnostic/"})
         self.assertTrue(baseline<=destinations)
         for dest in destinations:
             if dest.startswith("#"):
@@ -118,6 +119,18 @@ class StartHere(unittest.TestCase):
                 continue  # preserved manual deployed route; public source missing
             else:
                 self.assertTrue(dest.startswith("https://arxiv.org/"),dest)
+    def test_latest_release_signal_public_inventory_and_single_link(self):
+        inventory=json.loads((PREVIEW/"release-inventory/aggregate.json").read_text())
+        latest=inventory["snapshots"][-1]["release_inventory"]
+        first=latest["first_seen_in_selected_window"]
+        repeat=latest["reobserved_contiguous"]+latest["reobserved_after_gap"]
+        assert (latest["memberships"],first,repeat,latest["reobserved_contiguous"],latest["reobserved_after_gap"])==(135,28,107,104,3)
+        assert self.html.count('href="research/release-inventory/"')==1
+        assert self.html.index('class="latest-release-signal"')<self.html.index('id="start-here"')
+        assert "28 first seen here, 107 reobserved (104 contiguous, 3 after a gap) among 135 captured identities" in self.html
+        assert "Launch dates and live availability unknown" in self.html
+        assert self.html.count('href="research/recovery-diagnostic/"')==1
+
     def test_task_paths_without_hidden_primary_actions(self):
         for task,dest in QUICK_TASKS.items():
             candidates=[x for x in self.page.links if x["attrs"]["href"]==dest and ancestor(x,"start-here")]

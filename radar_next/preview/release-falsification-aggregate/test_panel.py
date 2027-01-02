@@ -45,6 +45,10 @@ def test_embedded_panel_matches_frozen_section():
     from pathlib import Path
 
     root = Path(__file__).resolve().parent
-    assert (root / "section.html").read_text() in (
-        root.parent / "release-inventory" / "index.html"
-    ).read_text()
+    section = (root / "section.html").read_text()
+    wrapped = section.replace(
+        "<table>",
+        '<div class="scroll synthetic-scroll" role="region" aria-label="Synthetic release test comparison table; scroll horizontally if needed" tabindex="0"><table>',
+        1,
+    ).replace("</table>", "</table></div>", 1)
+    assert wrapped in (root.parent / "release-inventory" / "index.html").read_text()

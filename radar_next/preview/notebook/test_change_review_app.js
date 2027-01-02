@@ -25,7 +25,7 @@ function harness(){
   prepend(...nodes){this.children.unshift(...nodes)}
   addEventListener(k,fn){this.listeners[k]=fn}
   async trigger(k){return this.listeners[k]?.({preventDefault(){}})}
-  focus(){}click(){}remove(){}
+  focus(){this.focused=true}scrollIntoView(){this.scrolled=true}click(){}remove(){}
  }
  const document={createElement:t=>new Node(t),createTextNode:v=>{const n=new Node("#text");n.textContent=v;return n},getElementById:id=>ids.get(id)||null,body:new Node("body")};
  for(const id of ["storage","project-list","project-count","question","create","project","starters","clear-notebook"]){const root=new Node("div");root.id=id;roots.push(root)}
@@ -46,6 +46,13 @@ function harness(){
  h.get("attach-asof").value="2030-01-01";await getForm(h.get("project"),"evidence-id").trigger("submit");
  h.get("decision-action").value="watch";h.get("decision-criterion").value="Revisit when verified";h.get("decision-pin").value="1";await getForm(h.get("project"),"save-decision").trigger("submit");
  const stored=[...cache.values()][0],writes=h.writes();assert.equal(h.calls(),1);
+ assert.equal(h.get("capture-review").open,undefined);
+ assert.equal(h.get("revisit-saved-decision").type,"button");
+ assert.equal(h.get("revisit-saved-decision")["aria-controls"],"capture-review");
+ await h.get("revisit-saved-decision").trigger("click");
+ assert.equal(h.get("capture-review").open,true);
+ assert.equal(h.get("capture-review").focused,true);assert.equal(h.get("capture-review").scrolled,true);
+ assert.equal(h.calls(),1);assert.equal(h.writes(),writes);assert.equal([...cache.values()][0],stored);
  assert.equal(h.get("run-capture-review").disabled,true);assert.equal(h.get("capture-review-output").textContent,"");
  h.get("review-later-cutoff").value="2030-01-03";await h.get("review-later-cutoff").trigger("change");
  assert.equal(h.get("run-capture-review").disabled,false);assert.equal(h.get("capture-review-output").textContent,"");
@@ -67,6 +74,9 @@ function harness(){
  synthetic.versions[two].observed_at=actualTime;
  // Reloading project does not fetch; review only becomes available after the existing explicit load.
  const fresh=harness();assert.equal(fresh.calls(),0);assert.ok(fresh.get("capture-review").textContent.includes("No frozen evidence loaded"));assert.equal(fresh.get("run-capture-review"),undefined);
+ await fresh.get("revisit-saved-decision").trigger("click");
+ assert.equal(fresh.get("capture-review").open,true);assert.equal(fresh.get("capture-review").focused,true);
+ assert.equal(fresh.calls(),0);assert.equal(fresh.writes(),0);
  await fresh.find("button","Load captured evidence").trigger("click");assert.equal(fresh.calls(),1);
  fresh.get("review-later-cutoff").value="2030-01-02";await fresh.get("review-later-cutoff").trigger("change");await fresh.get("run-capture-review").trigger("click");
  assert.equal(fresh.calls(),1);assert.equal(fresh.writes(),0);assert.equal([...cache.values()][0],stored);

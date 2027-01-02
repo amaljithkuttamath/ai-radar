@@ -27,6 +27,8 @@ const html=fs.readFileSync(path.join(__dirname,"index.html"),"utf8");
 assert.match(html,/5 recent-created memberships, 4 distinct identities/);
 assert.match(html,/No fresh Jan 2 collection/);
 assert.match(html,/owner-private JSON file/i);
+assert.match(html,/<div class="scroll synthetic-scroll" role="region" aria-label="Synthetic release test comparison table; scroll horizontally if needed" tabindex="0"><table>/);
+assert.match(html,/<\/table><\/div>\n  <p>The strict gate withheld/);
 assert(!/https?:\/\//.test(html)); // no external network or private locator
 for(const name of ["aggregate.js","app.js","style.css","aggregate.json"]){
  assert(fs.existsSync(path.join(__dirname,name)));assert(html.includes(name));

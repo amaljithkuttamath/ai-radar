@@ -258,6 +258,15 @@ function decisionSection(p){
    form.append(el("p",stateLabel+" Changing its evidence scope/version or removing it unlinks the pin without changing your criterion.","sub"));
  }
  const buttons=el("div",undefined,"actions"),save=el("button","Save decision","primary");save.type="submit";save.id="save-decision";buttons.append(save);
+ if(d&&p.evidence.length&&typeof RadarChangeReview!=="undefined"){
+   const revisit=el("button","Revisit saved decision");revisit.type="button";revisit.id="revisit-saved-decision";revisit.setAttribute("aria-controls","capture-review");
+   revisit.addEventListener("click",()=>{
+     if(!state.projects.includes(p)||state.active!==p.id)return;
+     const panel=$("capture-review");if(!panel)return;
+     // Explicit navigation only: reveal the existing read-only review, without loading or saving anything.
+     panel.open=true;panel.focus();panel.scrollIntoView?.({block:"start"});
+   });buttons.append(revisit);
+ }
  if(d){const clear=el("button","Clear decision","danger");clear.type="button";clear.addEventListener("click",()=>removeConfirmed(()=>delete p.decision,"Clear the saved reader decision, rationale, revisit criterion and optional reference?"));buttons.append(clear)}
  const status=el("p",undefined,"status-line");status.id="decision-feedback";status.setAttribute("role","status");form.append(buttons,status);
  form.addEventListener("submit",event=>{
@@ -305,7 +314,7 @@ function evidenceReceiptExport(p){
  wrap.append(button,feedback);return wrap;
 }
 function capturedChangeReview(p){
- const panel=detail("Review later captured changes · read only");panel.className="capture-review";panel.id="capture-review";
+ const panel=detail("Review later captured changes · read only");panel.className="capture-review";panel.id="capture-review";panel.tabIndex=-1;
  panel.append(el("p","Compare each item's saved exact cutoff and selected After receipt with later frozen capture membership. This does not broaden the saved scope, change a note/decision, trigger reminders, or assess materiality.","sub"));
  const global=el("a","Browse all historical capture changes");global.href="../research/changes/";panel.append(global);
  if(p.decision){

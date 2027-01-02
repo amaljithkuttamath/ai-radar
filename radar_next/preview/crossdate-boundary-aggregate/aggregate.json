@@ -1,0 +1,85 @@
+{
+  "absent_date": "2026-12-28",
+  "absent_queries": 12,
+  "completed_queries": 24,
+  "doc_budget_violations": 0,
+  "grade_sha256": "bcd7bcfe0a542a1c8a5a736610081f0299f24a4d9606b05bff8a44b54b064b0d",
+  "groups": {
+    "all": {
+      "methods": {
+        "baseline_exact": {
+          "chars": 19885,
+          "complete": 3,
+          "missing": 1,
+          "partial": 20
+        },
+        "sentence_matched": {
+          "chars": 15376,
+          "complete": 22,
+          "missing": 2,
+          "partial": 0
+        }
+      },
+      "n": 24,
+      "ordinal": {
+        "losses": 1,
+        "ties": 4,
+        "wins": 19
+      }
+    },
+    "proof_eligible": {
+      "methods": {
+        "baseline_exact": {
+          "chars": 13738,
+          "complete": 2,
+          "missing": 0,
+          "partial": 14
+        },
+        "sentence_matched": {
+          "chars": 10640,
+          "complete": 16,
+          "missing": 0,
+          "partial": 0
+        }
+      },
+      "n": 16,
+      "ordinal": {
+        "losses": 0,
+        "ties": 2,
+        "wins": 14
+      }
+    },
+    "scope_only": {
+      "methods": {
+        "baseline_exact": {
+          "chars": 6147,
+          "complete": 1,
+          "missing": 1,
+          "partial": 6
+        },
+        "sentence_matched": {
+          "chars": 4736,
+          "complete": 6,
+          "missing": 2,
+          "partial": 0
+        }
+      },
+      "n": 8,
+      "ordinal": {
+        "losses": 1,
+        "ties": 2,
+        "wins": 5
+      }
+    }
+  },
+  "planned_families": 12,
+  "planned_queries": 36,
+  "prior_excluded_ids": 109,
+  "rank1": 24,
+  "roster_sha256": "8fee9af536670f0c87686a913036136b903ed5aa795fcf23c11570d79fc0b631",
+  "scope": "retrospective_reserved_boundary_only",
+  "selected_families": 8,
+  "top3": 24,
+  "unavailable_sentence_docs": 8,
+  "unlisted_overlap": "unknown"
+}

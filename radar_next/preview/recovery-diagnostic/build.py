@@ -166,12 +166,39 @@ def render(d):
     def pct(x):
         return 100 * (x - basechars) / basechars
 
+    # Lead with the newest pinned aggregate; historical comparisons remain
+    # fully navigable below, rather than hiding existing fragment anchors.
+    sentence_raw = (HERE.parent / "sentence-semantic-aggregate" / "aggregate.json").read_bytes()
+    if (
+        hashlib.sha256(sentence_raw).hexdigest()
+        != "f97095718de9ca9f7f3796392a31ed0449a41cd0e739eed0a5d9e6192584c77f"
+    ):
+        raise ValueError("Frozen sentence-aware aggregate changed")
+    sentence_data = json.loads(sentence_raw)["arms"]
+    baseline_sentence, sentence = sentence_data["baseline"], sentence_data["sentence"]
+    drop = 100 * (1 - sentence["actual_chars"] / baseline_sentence["actual_chars"])
+    decision = (
+        '<section class="decision-lead" aria-labelledby="action-title"><h2 id="action-title">What to test next</h2>'
+        f"<p><b>TEST sentence-aware passages, not a promotion.</b> On {sentence['n']} reused historical queries, "
+        f"{sentence['boundary_complete']}/{sentence['n']} authored boundaries complete and "
+        f"{sentence['strict_joint']}/{sentence['n']} strict packet-local verdict + exact-span agreements "
+        f"(baseline {baseline_sentence['strict_joint']}/{baseline_sentence['n']}); "
+        f"{drop:.1f}% fewer actual selected characters, not tokens or cost. "
+        '<a href="#sentence-semantic-grade">Inspect the sentence-aware comparison</a>.</p>'
+        "<p><b>HOLD rare/numeric rank boost.</b> Keep BM25 as baseline; "
+        f"{delta['boundary_char_coverage_regressed']} boundary-character regressions, "
+        f'{delta["boundary_char_coverage_improved"]} gains in this diagnostic. <a href="#rank-title">Inspect rank comparison</a>.</p>'
+        '<p class="small">Next proposed test: matched unseen sources, exact boundary + actual character count, '
+        "then separate support, abstention and useful reader decisions. These reused cases do not establish "
+        "semantic truth, general efficacy, or human/production readiness.</p></section>"
+    )
     parts = [
         """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Radar Next | Evidence recovery diagnostic</title><link rel="stylesheet" href="style.css"></head><body><main>
-<header><nav aria-label="Research diagnostic"><a href="../../">Research workspace</a><a href="../packet-diagnostic/">Earlier packet-evidence diagnostic</a></nav><p class="eyebrow">HISTORICAL DEC 31 · INDEPENDENT AGGREGATE AUDIT</p><h1>Rank 1 is not enough.</h1><p class="lede">Finding the right paper is not the same as retrieving the condition, comparator and measured result needed to use it.</p><p class="scope">12 selected captured documents · 24 authored cases / 18 distinct query texts · 6 engineered missing-source cases repeat supported text. Open development, not a broad-corpus or human outcome study.</p></header>
-<section aria-labelledby="rank-title"><h2 id="rank-title">1. Ranker change did not fix evidence recovery</h2>""",
+<header><nav aria-label="Research diagnostic"><a href="../../">Research workspace</a><a href="../packet-diagnostic/">Earlier packet-evidence diagnostic</a></nav><p class="eyebrow">HISTORICAL DEC 31 · INDEPENDENT AGGREGATE AUDIT</p><h1>Rank 1 is not enough.</h1><p class="lede">Finding the right paper is not the same as retrieving the condition, comparator and measured result needed to use it.</p><p class="scope">12 selected captured documents · 24 authored cases / 18 distinct query texts · 6 engineered missing-source cases repeat supported text. Open development, not a broad-corpus or human outcome study.</p></header>""",
+        decision,
+        """<section aria-labelledby="rank-title"><h2 id="rank-title">1. Ranker change did not fix evidence recovery</h2>""",
         f'<div class="score-pair"><article><strong>{bm["target_rank1"]}/{n}</strong><span>Designated target at rank 1, both rankers</span></article><article class="low"><strong>{bm["complete_boundary"]}/{n}</strong><span>Complete authored source boundary, both rankers</span></article><article><strong>{bm["engineered_gap_complete"]}/{s["engineered_gaps"]}</strong><span>Complete target boundary in engineered gaps, both rankers</span></article></div>',
-        '<div class="table-scroll"><table><caption>Distinct-query retrieval comparison; rank and boundary are separate</caption><thead><tr><th>Method</th><th>Target rank 1</th><th>Complete boundary</th><th>Covered boundary characters</th></tr></thead><tbody>',
+        '<div class="table-scroll" role="region" aria-label="Rank comparison table; scroll horizontally if needed" tabindex="0"><table><caption>Distinct-query retrieval comparison; rank and boundary are separate</caption><thead><tr><th>Method</th><th>Target rank 1</th><th>Complete boundary</th><th>Covered boundary characters</th></tr></thead><tbody>',
     ]
     for row in ranks:
         parts.append(
@@ -193,7 +220,7 @@ def render(d):
             f'<div class="bar-row"><div><b>{h(NAMES[k])}</b><strong>{count}/{n}</strong></div><div class="track" aria-hidden="true"><div class="fill {"adj" if k == "adjacent_merge_360" else ""}" style="width:{width:.8f}%"></div></div></div>'
         )
     parts.append(
-        '</div><div class="table-scroll"><table><caption>Exact paired aggregate, distinct query texts; gaps repeat supported texts</caption><thead><tr><th>Passage policy</th><th>Complete boundary</th><th>Engineered gaps</th><th>Authored proof-eligible subset*</th><th>Selected chars, all candidate docs</th></tr></thead><tbody>'
+        '</div><div class="table-scroll" role="region" aria-label="Passage comparison table; scroll horizontally if needed" tabindex="0"><table><caption>Exact paired aggregate, distinct query texts; gaps repeat supported texts</caption><thead><tr><th>Passage policy</th><th>Complete boundary</th><th>Engineered gaps</th><th>Authored proof-eligible subset*</th><th>Selected chars, all candidate docs</th></tr></thead><tbody>'
     )
     for row in passages:
         k = row["method"]
@@ -210,8 +237,7 @@ def render(d):
             '<p class="small">* Authored proof-eligible subset means reference-supported or reference-contradicted targets; completing the boundary is still not proof. For intended-insufficient targets, boundary coverage is only a scope cue.</p>',
             f"<p><b>Paired outcome:</b> adjacent expansion won {a['complete_boundary_win']}, lost {a['complete_boundary_loss']}, tied {a['complete_boundary_tie']} on complete boundary. Greedy coverage won {g['complete_boundary_win']}, lost {g['complete_boundary_loss']}, tied {g['complete_boundary_tie']}.</p>",
             f'<p class="call hold"><b>Promising, not promoted.</b> Adjacent context selected {adj["actual_selected_chars_all_documents"] - basechars:,} more characters (+{pct(adj["actual_selected_chars_all_documents"]):.2f}%) across the distinct-query set. All {a["actual_chars_up"]}/{n} used more actual characters; <b>{a["boundary_gain_at_no_greater_actual_cost"]} boundary-character gains at no greater actual character count</b>. No equal-consumed-budget, token, dollar-cost, semantic, held-out or end-to-end success claim.</p></section>',
-            """<section aria-labelledby="action-title"><h2 id="action-title">What to change in Radar</h2><ol class="next-actions"><li><b>Keep the baseline ranker.</b> This diagnostic supplies no evidence to promote the extra rarity/number boost.</li><li><b>Test passage boundaries.</b> Try contiguous surrounding context before adding a second distant fragment; preserve condition, comparator, denominator and outcome within an explicit budget.</li><li><b>Use separate acceptance gates.</b> Measure exact-boundary coverage and actual consumed characters, then independently evaluate support/abstention and useful reader decisions on unseen sources. If required evidence is missing, keep the answer insufficient.</li></ol><p class="small">Follow-up below: distinct same-family semantic readers and a no-greater-actual-character boundary comparison. Unseen-source and human reader-task tests remain unexecuted.</p></section>
-<section class="provenance"><h2>Methods and limits</h2><details><summary>Frozen configuration and aggregate provenance</summary><p>Rank comparison: document BM25 versus fixed rare-term and numeric exact-token bonuses; positive top three selected, at most two nonoverlapping bounded passages. Passage comparison: original BM25 receipts, balanced adjacent context around the original primary, and greedy newly covered literal query terms on the same windows. Document ranks and identities unchanged.</p><p>Independent aggregate reconstruction of authored exact intervals, not an authenticated external-provider evaluation or human judgment. No raw source bodies or individual query texts in this aggregate export.</p>""",
+            """<section class="provenance"><h2>Methods and limits</h2><details><summary>Frozen configuration and aggregate provenance</summary><p>Rank comparison: document BM25 versus fixed rare-term and numeric exact-token bonuses; positive top three selected, at most two nonoverlapping bounded passages. Passage comparison: original BM25 receipts, balanced adjacent context around the original primary, and greedy newly covered literal query terms on the same windows. Document ranks and identities unchanged.</p><p>Independent aggregate reconstruction of authored exact intervals, not an authenticated external-provider evaluation or human judgment. No raw source bodies or individual query texts in this aggregate export.</p>""",
         ]
     )
     for k, v in sorted({**d["receipt_sha256"], **d["input_sha256"]}.items()):
@@ -225,6 +251,8 @@ def render(d):
         ("matched-boundary-aggregate", "74de85085ad69fe950cf8a1d22aed938db8db646ebd0d70f465f2dfb115a2079"),
         ("centered-semantic-aggregate", "b1e8ba2c61c553244279021b37f99c07cb1aa8cf81fa6d41431aa1a2d1e80997"),
         ("sentence-semantic-aggregate", "339573c93f240c8068c9deaaac792db59c3646862a55b8bc192a5fda9cdea225"),
+        ("crossdate-boundary-aggregate", "102265b06917de789fe05c12530e4f17a208cac7055d7c5a4b2c69a1313c936a"),
+        ("crossdate-semantic-aggregate", "2be302f4ed0c3393863e4ac361d433d74d92d6e16843bb6492687099f79ca131"),
     )
     sections = []
     for folder, digest in fragments:

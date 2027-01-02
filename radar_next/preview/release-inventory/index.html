@@ -21,11 +21,11 @@
 <section id="synthetic-falsification" aria-labelledby="synthetic-falsification-title">
   <h2 id="synthetic-falsification-title">Can activity masquerade as a release?</h2>
   <p><strong>Designed stress test · 26 synthetic rows</strong> (3 expected events, 23 expected non-events). A date alone is a poor proxy for a release.</p>
-  <table>
+  <div class="scroll synthetic-scroll" role="region" aria-label="Synthetic release test comparison table; scroll horizontally if needed" tabindex="0"><table>
     <caption>Expected-category promotions and withheld rows in the same synthetic test</caption>
     <thead><tr><th scope="col">Rule</th><th scope="col">Expected events promoted</th><th scope="col">Non-events promoted</th><th scope="col">Abstained</th></tr></thead>
     <tbody><tr><th scope="row">Naive date proxy</th><td>3</td><td>12</td><td>11</td></tr><tr><th scope="row">Strict event gate</th><td>3</td><td>0</td><td>23</td></tr></tbody>
-  </table>
+  </table></div>
   <p>The strict gate withheld 23 non-events instead of labeling them as launches. 25 rows were retained for inspection and 1 malformed row was rejected; retained is not released. A changed registry reference alone did not imply a release or establish semantic change.</p>
   <p><strong>Remaining limits:</strong> unknown and malformed date states can collapse into the same category; a publication-looking conflict type must still be blocked by its conflict state. This report tests deliberately constructed inputs, not the live feed. It establishes neither live precision or recall nor any actual verified launch; production eligibility is not granted.</p>
 </section>
