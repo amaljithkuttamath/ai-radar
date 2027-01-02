@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "origin": "extractive-paper-baseline-v1",
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "as_of": "2026-12-30T18:12:13.336793+00:00",
+  "collection_status": "degraded",
+  "source_issues": [
+    {
+      "collector": "lab_blogs",
+      "source": "Import AI",
+      "status": "failed"
+    }
+  ],
+  "observations": 572,
+  "external_coverage": "unassessed",
+  "eligibility_counts": {
+    "candidate": 43,
+    "no_qualifier_or_access_marker": 14,
+    "no_quantified_result_marker": 26,
+    "no_quantified_scope_marker": 346,
+    "not_paper_metadata": 143
+  },
+  "candidate_ids": [
+    "arxiv:2612.43893",
+    "arxiv:2612.45385",
+    "arxiv:2612.46283",
+    "arxiv:2612.46309",
+    "arxiv:2612.46430",
+    "arxiv:2612.46477",
+    "arxiv:2612.46545",
+    "arxiv:2612.45610",
+    "arxiv:2612.45982",
+    "arxiv:2612.45999",
+    "arxiv:2612.46047",
+    "arxiv:2612.46307",
+    "arxiv:2612.46493",
+    "arxiv:2612.46503",
+    "arxiv:2612.46612",
+    "arxiv:2612.46786",
+    "arxiv:2612.46933",
+    "arxiv:2612.47147",
+    "arxiv:2612.45318",
+    "arxiv:2612.45380",
+    "arxiv:2612.45716",
+    "arxiv:2612.45830",
+    "arxiv:2612.46144",
+    "arxiv:2612.46157",
+    "arxiv:2612.46251",
+    "arxiv:2612.46278",
+    "arxiv:2612.46636",
+    "arxiv:2612.46772",
+    "arxiv:2612.46953",
+    "arxiv:2612.46964",
+    "arxiv:2612.47029",
+    "arxiv:2612.47170",
+    "arxiv:2612.45434",
+    "arxiv:2612.45578",
+    "arxiv:2612.45938",
+    "arxiv:2612.46109",
+    "arxiv:2612.46256",
+    "arxiv:2612.46279",
+    "arxiv:2612.46303",
+    "arxiv:2612.46521",
+    "arxiv:2612.47016",
+    "arxiv:2612.47121",
+    "arxiv:2612.45349"
+  ],
+  "cards": [
+    {
+      "item_id": "arxiv:2612.43893",
+      "observation_id": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+      "body_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "topic": "Agents and evaluation",
+      "source": "HF Daily Papers",
+      "url": "https://arxiv.org/abs/2612.43893",
+      "observed_at": "2026-12-30T18:11:50.442238+00:00",
+      "published_at": "2026-12-29T00:00:00.000000+00:00",
+      "excerpts": [
+        {
+          "text": "On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare.",
+          "start": 231,
+          "end": 428,
+          "roles": [
+            "scope_marker",
+            "result_marker",
+            "qualifier_marker"
+          ],
+          "span_sha256": "91c0cb702c0b89fd6c8e5f4b4653f1f2d1af3e8221e2c441311a8608a5c96ff4"
+        },
+        {
+          "text": "Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models.",
+          "start": 429,
+          "end": 588,
+          "roles": [
+            "qualifier_marker"
+          ],
+          "span_sha256": "bb541a9a2c029f53417da20c46d7910fb92d8d78c321f8a5791af70c49763b35"
+        },
+        {
+          "text": "Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%.",
+          "start": 788,
+          "end": 1064,
+          "roles": [
+            "scope_marker",
+            "qualifier_marker"
+          ],
+          "span_sha256": "90c58fc80d09f5fa64e7cdc3a599b53938908fe22fc369dbfde55f048d11a0d0"
+        },
+        {
+          "text": "HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD.",
+          "start": 1737,
+          "end": 1832,
+          "roles": [
+            "availability_marker"
+          ],
+          "span_sha256": "4c8563adee13feb7b50d65c7eb90c5f6440d58a8f339c91784f99e3d82b56c43"
+        }
+      ],
+      "rank": 9,
+      "rank_components": {
+        "scope_markers": 2,
+        "result_markers": 1,
+        "qualifier_markers": 3,
+        "availability_markers": 1,
+        "joint_scope_result": true
+      },
+      "next_action": "TEST SOURCE CLAIM: read the full source, check the benchmark and comparison, and reproduce on your own workload before adopting.",
+      "semantic_support": "unassessed",
+      "publication_eligible": false
+    },
+    {
+      "item_id": "arxiv:2612.45385",
+      "observation_id": "obs:38e5b5ef37e601e6cc878c7fc3c6389ebe2bc0d9bdd18c596995040889f04920",
+      "body_sha256": "3f60565b4949d647d2218b04702935d512b6c114dc5ce707256b65ca55add76d",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "topic": "Language and retrieval",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.45385",
+      "observed_at": "2026-12-30T18:11:58.437120+00:00",
+      "published_at": "2026-12-28T18:59:05.000000+00:00",
+      "excerpts": [
+        {
+          "text": "On a synthetic biography benchmark, expanding the lexical bank from 4K to 128K entries improves QA accuracy from 26.65% to 88.76% while keeping GPU-resident adapter parameters fixed at 10.10M, outperforming BoRA's 71.81% with 43.59M parameters.",
+          "start": 701,
+          "end": 945,
+          "roles": [
+            "scope_marker",
+            "result_marker",
+            "qualifier_marker"
+          ],
+          "span_sha256": "1c37b0e103eaa5b983d2a4729360a1d8a309c651e85213a07858dfc2759385e8"
+        },
+        {
+          "text": "LexA also improves knowledge acquisition on WikiDYK (33.63% vs. 25.64% for LoRA) and achieves comparable or better performance on downstream tasks.",
+          "start": 946,
+          "end": 1093,
+          "roles": [
+            "scope_marker",
+            "result_marker"
+          ],
+          "span_sha256": "477c7bcb5b8f8b1947e2fb69af9844ea3cd61b8f7ed108121ef7e8c62b898f7d"
+        },
+        {
+          "text": "Code is available at https://github.com/woominsong/LexA.",
+          "start": 1226,
+          "end": 1282,
+          "roles": [
+            "availability_marker"
+          ],
+          "span_sha256": "759f9d2e83e466768fdcb872ae14ad57d0ffc48e20a5b4ad28f2961058d79a14"
+        }
+      ],
+      "rank": 8,
+      "rank_components": {
+        "scope_markers": 2,
+        "result_markers": 2,
+        "qualifier_markers": 1,
+        "availability_markers": 1,
+        "joint_scope_result": true
+      },
+      "next_action": "TEST SOURCE CLAIM: read the full source, check the benchmark and comparison, and reproduce on your own workload before adopting.",
+      "semantic_support": "unassessed",
+      "publication_eligible": false
+    },
+    {
+      "item_id": "arxiv:2612.46309",
+      "observation_id": "obs:de685a7e3b73ce378d7b0076ca092a98f8854c2fc64ea072457f079989e12679",
+      "body_sha256": "4b5a0f4b0c1ffcf3f4ddb5c000defee8aae72e61f580efdfbbb5d71ec3774e63",
+      "title": "Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models",
+      "topic": "Other research",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.46309",
+      "observed_at": "2026-12-30T18:11:52.764757+00:00",
+      "published_at": "2026-12-29T09:53:57.000000+00:00",
+      "excerpts": [
+        {
+          "text": "To address this limitation, this study proposes cross-layer adaptive residual enhancement (CLARE), which extracts candidate complementary information through cross-layer prediction and selectively integrates the predictive residuals through dynamic gating.",
+          "start": 223,
+          "end": 479,
+          "roles": [
+            "qualifier_marker"
+          ],
+          "span_sha256": "5ddb1e31743431fb67b1bb4db05c4e1382f1d197d29837b9f598a7ac1a49646f"
+        },
+        {
+          "text": "With EEG-JEPA frozen as the encoder, TO-CLARE achieves mean balanced accuracy (BA) of 57.33% and macro-averaged F1 score (Macro-F1) of 56.47% across the three datasets and two protocols, improving BA over Final-layer only, Concatenation, Sum, and Attention-based fusion by 3.73, 5.21, 1.70, and 5.09 percentage points, respectively, and exceeding CLARE by 1.79 and 1.61 percentage points in BA and Macro-F1.",
+          "start": 805,
+          "end": 1212,
+          "roles": [
+            "result_marker",
+            "qualifier_marker"
+          ],
+          "span_sha256": "cd35a649b58904337bccf011eec94b79684b4bb4ae958ffa273c25a5cb8c323f"
+        },
+        {
+          "text": "This comes at the cost of 446,773 additional parameters, about 9.1% of the frozen encoder.",
+          "start": 1213,
+          "end": 1303,
+          "roles": [
+            "result_marker"
+          ],
+          "span_sha256": "5ad12771158a5d7e0abfbda9e42aca2e78e3873e9a2813275f78d77677165d07"
+        },
+        {
+          "text": "On the other three foundation models (CBraMod, LaBraM-Base, and REVE-Base), TO-CLARE improves over the final-layer baseline in 17 of 18 dataset-protocol settings, whereas simple concatenation remains stronger on FACED with CBraMod.",
+          "start": 1473,
+          "end": 1704,
+          "roles": [
+            "scope_marker",
+            "result_marker"
+          ],
+          "span_sha256": "3a5cccb013ed5486dfe83cbc30a1ee615ae441ad084f5f07fbade32a215464f8"
+        }
+      ],
+      "rank": 8,
+      "rank_components": {
+        "scope_markers": 1,
+        "result_markers": 3,
+        "qualifier_markers": 2,
+        "availability_markers": 0,
+        "joint_scope_result": true
+      },
+      "next_action": "TEST SOURCE CLAIM: read the full source, check the benchmark and comparison, and reproduce on your own workload before adopting.",
+      "semantic_support": "unassessed",
+      "publication_eligible": false
+    }
+  ],
+  "semantic_support": "unassessed",
+  "publication_eligible": false,
+  "review_identity_verified": false,
+  "model_calls": 0,
+  "proposal_sha256": "16e60bf0a9c0f1ac9ae0755336598c5302e0aa949c21e5e6caa4f9e58261ad39"
+}

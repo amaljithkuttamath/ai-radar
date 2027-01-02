@@ -1,0 +1,30 @@
+AI RADAR | 2026-12-30 | AUTOMATIC EXTRACTIVE PREVIEW
+No writer or judge model. Captured paper assertions only; independent semantic review, external coverage and novelty unassessed. NOT SENDABLE.
+Collection degraded; 572 captured observations; 43 matched the fixed marker heuristic.
+
+TEST | Agents and evaluation
+HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services
+https://arxiv.org/abs/2612.43893
+Source quote (scope_marker, result_marker, qualifier_marker): On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare.
+Source quote (qualifier_marker): Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models.
+Source quote (scope_marker, qualifier_marker): Our companion benchmark shows that a policy in the prompt is not enough for any of ten models, so we build this control into the running system and its harness: with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%.
+Source quote (availability_marker): HyperCLOVA X OMNI will be available in NAVER services and across the businesses of NAVER CLOUD.
+TEST SOURCE CLAIM: read the full source, check the benchmark and comparison, and reproduce on your own workload before adopting.
+
+TEST | Language and retrieval
+LexA: Scaling Language Model Adaptation Beyond GPU Memory
+https://arxiv.org/abs/2612.45385
+Source quote (scope_marker, result_marker, qualifier_marker): On a synthetic biography benchmark, expanding the lexical bank from 4K to 128K entries improves QA accuracy from 26.65% to 88.76% while keeping GPU-resident adapter parameters fixed at 10.10M, outperforming BoRA's 71.81% with 43.59M parameters.
+Source quote (scope_marker, result_marker): LexA also improves knowledge acquisition on WikiDYK (33.63% vs. 25.64% for LoRA) and achieves comparable or better performance on downstream tasks.
+Source quote (availability_marker): Code is available at https://github.com/woominsong/LexA.
+TEST SOURCE CLAIM: read the full source, check the benchmark and comparison, and reproduce on your own workload before adopting.
+
+TEST | Other research
+Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models
+https://arxiv.org/abs/2612.46309
+Source quote (qualifier_marker): To address this limitation, this study proposes cross-layer adaptive residual enhancement (CLARE), which extracts candidate complementary information through cross-layer prediction and selectively integrates the predictive residuals through dynamic gating.
+Source quote (result_marker, qualifier_marker): With EEG-JEPA frozen as the encoder, TO-CLARE achieves mean balanced accuracy (BA) of 57.33% and macro-averaged F1 score (Macro-F1) of 56.47% across the three datasets and two protocols, improving BA over Final-layer only, Concatenation, Sum, and Attention-based fusion by 3.73, 5.21, 1.70, and 5.09 percentage points, respectively, and exceeding CLARE by 1.79 and 1.61 percentage points in BA and Macro-F1.
+Source quote (result_marker): This comes at the cost of 446,773 additional parameters, about 9.1% of the frozen encoder.
+Source quote (scope_marker, result_marker): On the other three foundation models (CBraMod, LaBraM-Base, and REVE-Base), TO-CLARE improves over the final-layer baseline in 17 of 18 dataset-protocol settings, whereas simple concatenation remains stronger on FACED with CBraMod.
+TEST SOURCE CLAIM: read the full source, check the benchmark and comparison, and reproduce on your own workload before adopting.
+
