@@ -1,0 +1,157 @@
+{
+  "actual_release_or_launch": "unassessed",
+  "all": {
+    "capture_states": {
+      "first_seen_in_window": 475,
+      "rediscovered_after_gap": 3,
+      "reobserved_contiguous": 112
+    },
+    "count": 590,
+    "first_captured_reported_date_timing": {
+      "reported_date_at_or_before_prior_completion": 422,
+      "reported_date_between_completions": 53
+    },
+    "partition": {
+      "first_captured": 475,
+      "reobserved_changed_body": 3,
+      "reobserved_same_body": 112
+    },
+    "reported_date_timing": {
+      "reported_date_at_or_before_prior_completion": 477,
+      "reported_date_between_completions": 98,
+      "reported_date_unknown": 15
+    }
+  },
+  "by_source_type": {
+    "community_discussion": {
+      "capture_states": {
+        "first_seen_in_window": 4
+      },
+      "count": 4,
+      "first_captured_reported_date_timing": {
+        "reported_date_between_completions": 4
+      },
+      "partition": {
+        "first_captured": 4
+      },
+      "reported_date_timing": {
+        "reported_date_between_completions": 4
+      }
+    },
+    "dataset_registry_trending_activity": {
+      "capture_states": {
+        "first_seen_in_window": 1,
+        "reobserved_contiguous": 19
+      },
+      "count": 20,
+      "first_captured_reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 1
+      },
+      "partition": {
+        "first_captured": 1,
+        "reobserved_changed_body": 1,
+        "reobserved_same_body": 18
+      },
+      "reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 19,
+        "reported_date_between_completions": 1
+      }
+    },
+    "model_registry_trending_activity": {
+      "capture_states": {
+        "first_seen_in_window": 3,
+        "reobserved_contiguous": 17
+      },
+      "count": 20,
+      "first_captured_reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 2,
+        "reported_date_between_completions": 1
+      },
+      "partition": {
+        "first_captured": 3,
+        "reobserved_same_body": 17
+      },
+      "reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 17,
+        "reported_date_between_completions": 3
+      }
+    },
+    "other_publisher_or_editorial_feed_unassessed": {
+      "capture_states": {
+        "first_seen_in_window": 9,
+        "reobserved_contiguous": 23
+      },
+      "count": 32,
+      "first_captured_reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 1,
+        "reported_date_between_completions": 8
+      },
+      "partition": {
+        "first_captured": 9,
+        "reobserved_same_body": 23
+      },
+      "reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 9,
+        "reported_date_between_completions": 8,
+        "reported_date_unknown": 15
+      }
+    },
+    "paper_metadata": {
+      "capture_states": {
+        "first_seen_in_window": 447,
+        "reobserved_contiguous": 8
+      },
+      "count": 455,
+      "first_captured_reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 416,
+        "reported_date_between_completions": 31
+      },
+      "partition": {
+        "first_captured": 447,
+        "reobserved_changed_body": 1,
+        "reobserved_same_body": 7
+      },
+      "reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 424,
+        "reported_date_between_completions": 31
+      }
+    },
+    "repository_search_activity": {
+      "capture_states": {
+        "first_seen_in_window": 11,
+        "rediscovered_after_gap": 3,
+        "reobserved_contiguous": 45
+      },
+      "count": 59,
+      "first_captured_reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 2,
+        "reported_date_between_completions": 9
+      },
+      "partition": {
+        "first_captured": 11,
+        "reobserved_changed_body": 1,
+        "reobserved_same_body": 47
+      },
+      "reported_date_timing": {
+        "reported_date_at_or_before_prior_completion": 8,
+        "reported_date_between_completions": 51
+      }
+    }
+  },
+  "chosen_window_end_utc": "2027-01-01T18:40:36.642327+00:00",
+  "chosen_window_start_utc": "2026-12-28T21:17:28.360694+00:00",
+  "current_collection_status": "degraded",
+  "current_completion_utc": "2027-01-01T18:40:36.642327+00:00",
+  "external_coverage": "unassessed",
+  "historical_audit_aggregate_sha256": "98668902fc53f9c32443ef8472f3aed284d97a483aaef49ef2b07db38e64737a",
+  "previous_completion_utc": "2026-12-31T18:20:26.656458+00:00",
+  "prior_items_not_observed_current": 1389,
+  "prior_observed_unique_items": 1504,
+  "publication_eligible": false,
+  "schema_version": 1,
+  "scope": "Authorized prior January 1 retrospective metadata-only regression; output counts only. Original private lineage/IDs/ledger absent; not reproducible from this package alone. No fresh source, launch, authenticity or coverage claim.",
+  "semantic_support": "unassessed",
+  "source_authentication": "unassessed",
+  "source_lane_health": "not independently assessed here; read authorized manifest health receipt separately",
+  "status": "historical_aggregate_only_regression"
+}

@@ -28,6 +28,7 @@ PYTHON_GROUPS = (
     "radar_next/evals/review_execution_receipt",
     "radar_next/evals/failure_observability",
     "radar_next/evals/export_append_gate",
+    "radar_next/evals/daily_delta_receipt",
     "radar_next/evals/memory_projection_guard",
     "radar_next/evals/blood_shadow",
     "radar_next/evals/release_event_falsification",

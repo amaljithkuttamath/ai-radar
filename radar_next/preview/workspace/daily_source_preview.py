@@ -5,13 +5,14 @@ import argparse
 import hashlib
 import html
 import json
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
 
 HERE = Path(__file__).resolve().parent
 START = "<!-- GENERATED DAILY SOURCE PREVIEW START -->"
 END = "<!-- GENERATED DAILY SOURCE PREVIEW END -->"
-MANIFEST_SHA = "431f62d62a3742736469a5a5d76836cb356d296810a69f46700f6a5620fccddb"
+MANIFEST_SHA = "8b606a93443207c24dcbe9783bf6fbd04cb36c799c6785245379064ff1cc4247"
 PUBLIC_LINKS = frozenset({
     "https://github.com/sgl-project/sglang/pull/63981",
     "https://docs.sglang.io/cookbook/diffusion/SandAI/MAGI-2#prepare-the-checkpoint",
@@ -19,6 +20,9 @@ PUBLIC_LINKS = frozenset({
     "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
     "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+    "https://huggingface.co/blog/cahlen/confrac-320m-v12",
+    "https://github.com/cahlen/confrac/blob/main/runs/evalplus_v12_results.json",
+    "https://huggingface.co/blog/TOTS-SLM/tots-97m-from-scratch",
     "https://info.arxiv.org/help/availability.html",
 })
 
@@ -32,9 +36,10 @@ def manifest():
     if hashlib.sha256(raw).hexdigest() != MANIFEST_SHA:
         raise ValueError("Pinned source preview changed. Review facts and update the pin deliberately.")
     data = json.loads(raw)
-    assert data["schema_version"] == 1
+    assert data["schema_version"] == 2
     assert [i["id"] for i in data["items"]] == ["magi2", "hermes", "opencode", "llamacpp"]
-    links = [source for item in data["items"] for source in item["sources"]] + [data["coverage_source"]]
+    assert [r["id"] for r in data["research"]] == ["confrac", "tots"]
+    links = [source for item in data["research"] + data["items"] for source in item["sources"]] + [data["coverage_source"]]
     assert len(links) == len(PUBLIC_LINKS) and {x["url"] for x in links} == PUBLIC_LINKS
     for source in links:
         u = urlsplit(source["url"])
@@ -49,63 +54,152 @@ def link(source):
     return f'<a href="{esc(source["url"])}">{esc(source["label"])}</a>'
 
 
-def render(data):
+def sources(item):
+    return '<p class="citations">' + ' · '.join(link(src) for src in item["sources"]) + '</p>'
+
+
+def plot(bench, email=False):
+    """Fixed zero-to-total axis; arithmetic and accessible text share inputs."""
+    total = bench["total"]
+    rows = []
+    for row in bench["rows"]:
+        solved = row["passed"]
+        if not 0 <= solved <= total or total <= 0:
+            raise ValueError("Invalid solved-task denominator")
+        pct = f"{solved / total:.2%}"
+        rows.append(
+            f'<div class="bar-row"><div><span>{esc(row["label"])}</span> '
+            f'<b>{solved}/{total} <small>({pct})</small></b></div>'
+            f'<div aria-hidden="true" class="bar-track"><i style="width:{pct}"></i></div></div>'
+        )
+    if email:
+        return (
+            '<div class="email-benchmark"><p><b>' + esc(bench["label"]) + '</b></p>'
+            + ''.join(
+                f'<p>{esc(row["label"])}: {row["passed"]}/{total} ({row["passed"] / total:.2%})</p>'
+                for row in bench["rows"]
+            ) + '</div>'
+        )
+    return (
+        '<figure class="folio-plot"><figcaption>' + esc(bench["label"])
+        + '</figcaption>' + ''.join(rows)
+        + f'<p class="plot-axis" aria-hidden="true"><span>0</span> <span>{total} tasks</span></p></figure>'
+    )
+
+
+def checkpoint(selection):
+    cells = []
+    for row in selection["rows"]:
+        cells.append(
+            f'<div><dt>{esc(row["name"])}</dt><dd><strong>{esc(row["loss"])}</strong> '
+            f'<span>{esc(row["verdict"])}</span></dd></div>'
+        )
+    return ('<figure class="folio-plot checkpoint"><figcaption>' + esc(selection["label"])
+            + '</figcaption><dl>' + ''.join(cells) + '</dl></figure>')
+
+
+def research(item):
+    graph = ""
+    if "selection" in item:
+        graph = checkpoint(item["selection"])
+    return (
+        f'<article class="research-story" id="daily-{esc(item["id"])}">'
+        f'<p class="eyebrow">{esc(item["project"])} <span> / {esc(item["event"])}</span></p>'
+        f'<h3>{esc(item["title"])}</h3><div class="research-body">'
+        f'<div><p class="answer">{esc(item["finding"])}</p><p class="resources">{esc(item["resources"])}</p>'
+        f'{graph}</div><div class="interpretation"><p><b>Why it matters:</b> {esc(item["why"])}</p>'
+        f'<p><b>Limit:</b> {esc(item["limit"])}</p>{sources(item)}</div></div></article>'
+    )
+
+
+def engineering(item, position):
+    return (
+        f'<article class="daily-item" id="daily-{esc(item["id"])}">'
+        f'<div class="entry-stamp"><span aria-hidden="true">{position:02d} / </span>'
+        f'{esc(item["project"])}</div><div><h3>{esc(item["title"])}</h3>'
+        f'<p class="event-date">{esc(item["event"])}</p><p>{esc(item["finding"])}</p>'
+        f'<p class="next-test"><b>Try it:</b> {esc(item["why"])}</p>'
+        f'<p class="limit"><b>Limit:</b> {esc(item["limit"])}</p>{sources(item)}</div></article>'
+    )
+
+
+def render(data, *, email=False):
+    """One editorial sequence for web and both mail previews."""
     parts = [
-        '<section id="daily-preview" class="daily-preview" aria-labelledby="daily-title">',
-        '<p class="daily-kicker">JAN 2 · SOURCE PREVIEW</p>',
+        '<section id="daily-preview" class="folio-edition" aria-labelledby="daily-title">',
+        '<div class="edition-opening"><div>',
+        f'<p class="folio-date">AI Radar / {esc(data["edition"])}</p>',
         f'<h1 id="daily-title">{esc(data["title"])}</h1>',
-        f'<p class="daily-timestamp">{esc(data["preview_status"])}</p>',
-        f'<p class="daily-archive" id="daily-archive-status">{esc(data["archive_status"])}</p>',
-        f'<p class="daily-lead">{esc(data["lead"])}</p>',
-        '<div class="daily-items" aria-label="Four source-checked developments">',
-    ]
-    for item in data["items"]:
-        parts += [
-            f'<article class="daily-item" id="daily-{esc(item["id"])}">',
-            f'<p class="daily-event">{esc(item["event"])}</p>',
-            f'<h2>{esc(item["title"])}</h2>',
-            f'<p>{esc(item["finding"])}</p>',
-            f'<p class="daily-why"><strong>Why it matters / next:</strong> {esc(item["why"])}</p>',
-            f'<p class="daily-limit">{esc(item["limit"])}</p>',
-            '<p class="daily-sources">Sources: ' + " · ".join(link(x) for x in item["sources"]) + '</p>',
-            '</article>',
-        ]
-    parts += [
-        '</div>',
-        '<aside class="daily-coverage" id="daily-coverage" aria-label="Coverage limitations">',
+        f'<p class="folio-deck">{esc(data["lead"])}</p>',
+        '</div><div class="opening-measure">',
+        plot(data["research"][0]["benchmark"], email),
+        '</div></div>',
+        f'<p class="scan-time">{esc(data["preview_status"])}</p>',
+        '<section id="daily-research" aria-labelledby="research-heading">',
+        '<div class="section-rule"><span aria-hidden="true">01 / </span><h2 id="research-heading">Research notes</h2></div>',
+        f'<p class="section-intro">{esc(data["research_intro"])}</p>',
+        *(research(item) for item in data["research"]),
+        '</section><section id="daily-engineering" aria-labelledby="engineering-heading">',
+        '<div class="section-rule"><span aria-hidden="true">02 / </span>'
+        '<h2 id="engineering-heading">Model &amp; engineering updates</h2></div>',
+        f'<p class="section-intro">{esc(data["engineering_intro"])}</p>',
+        *(engineering(item, position) for position, item in enumerate(data["items"], 1)),
+        '</section><aside class="edition-colophon" id="daily-coverage" aria-labelledby="coverage-heading">',
+        '<h2 id="coverage-heading">What this scan covers</h2>',
         f'<p>{esc(data["coverage"])} {link(data["coverage_source"])}.</p>',
-        '</aside>',
-        f'<p class="daily-archive-context" id="daily-archive-context">{esc(data["archive_context"])} {link(data["archive_context_link"])}.</p>',
-        f'<p class="daily-previous">{link(data["previous"])}.</p>',
-        '</section>',
+        f'<p id="daily-archive-status">{esc(data["archive_status"])}</p>',
+        f'<p id="daily-archive-context">{esc(data["archive_context"])}</p>',
     ]
-    return "\n".join(parts)
+    if not email:
+        parts.append(f'<p>{link(data["previous"])} · {link(data["archive_context_link"])}</p>')
+    else:
+        parts.append('<p>Previous Jan 1 captured briefing: available in the private workspace.</p>')
+    return '\n'.join([*parts, '</aside></section>'])
+
+
+class PlainEmail(HTMLParser):
+    """Linear text fallback; show source URLs rather than hiding them in anchors."""
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+        self.href = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.href = dict(attrs)["href"]
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            self.parts.append(f" ({self.href})")
+            self.href = None
+        if tag in {"p", "h1", "h2", "h3", "figcaption", "div", "article", "section", "dt", "dd"}:
+            self.parts.append("\n")
+
+    def handle_data(self, value):
+        self.parts.append(value)
 
 
 def email_text(data):
-    lines = [data["title"], data["preview_status"], data["archive_status"], "", data["lead"], ""]
-    for item in data["items"]:
-        lines.extend([item["title"] + " — " + item["event"], item["finding"],
-                      "Why it matters / next: " + item["why"], item["limit"]])
-        lines.extend(source["label"] + ": " + source["url"] for source in item["sources"])
-        lines.append("")
-    lines.extend([data["coverage"], data["coverage_source"]["label"] + ": " + data["coverage_source"]["url"],
-                  "", data["archive_context"], "Previous Jan 1 captured briefing: available in the private workspace."])
-    return "\n".join(lines) + "\n"
+    parser = PlainEmail()
+    parser.feed(render(data, email=True))
+    lines = ''.join(parser.parts).splitlines()
+    return '\n'.join(line.strip() for line in lines if line.strip()) + '\n'
 
 
 def email_html(data):
-    parts = ['<article style="box-sizing:border-box;max-width:680px;margin:0 auto;padding:20px;color:#263238;background:#fff;font:16px/1.55 Arial,sans-serif;overflow-wrap:anywhere">',
-             f'<h1 style="font-size:25px;line-height:1.2;color:#152d3a">{esc(data["title"])}</h1>',
-             f'<p>{esc(data["preview_status"])}</p>', f'<p>{esc(data["archive_status"])}</p>', f'<p>{esc(data["lead"])}</p>']
-    for item in data["items"]:
-        parts += [f'<h2 style="font-size:20px;line-height:1.2;margin-top:24px;color:#152d3a">{esc(item["title"])}</h2>',
-                  f'<p style="font-size:14px;color:#47535a">{esc(item["event"])}</p>', f'<p>{esc(item["finding"])}</p>',
-                  f'<p><strong>Why it matters / next:</strong> {esc(item["why"])}</p>', f'<p>{esc(item["limit"])}</p>',
-                  '<p>Sources: ' + ' · '.join(link(x) for x in item["sources"]) + '</p>']
-    parts += [f'<p style="border-top:1px solid #d5dde0;padding-top:14px">{esc(data["coverage"])} {link(data["coverage_source"])}.</p>',
-              f'<p>{esc(data["archive_context"])}</p>', '<p>Previous Jan 1 captured briefing: available in the private workspace.</p>', '</article>']
-    return "\n".join(parts) + "\n"
+    body = render(data, email=True)
+    styles = {
+        '<h1 ': 'font:normal 34px/1.06 Georgia,serif;color:#171b19;margin:10px 0',
+        '<h2 ': 'font:normal 24px/1.2 Georgia,serif;color:#171b19;border-top:1px solid #9fa8a2;padding-top:16px',
+        '<h3>': 'font:normal 21px/1.2 Georgia,serif;color:#171b19;margin:12px 0',
+        '<figcaption>': 'font-weight:bold;margin:10px 0 4px',
+        '<a ': 'color:#614313;text-decoration:underline',
+    }
+    for marker, style in styles.items():
+        name = marker.rstrip(' >')
+        body = body.replace(marker, name + f' style="{style}"' + marker[len(name):])
+    return ('<div style="max-width:660px;margin:auto;padding:20px;background:#f6f8f7;color:#242925;'
+            'font:16px/1.5 Arial,sans-serif">' + body + '</div>\n')
 
 
 def outputs():

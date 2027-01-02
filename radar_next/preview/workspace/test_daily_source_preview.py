@@ -44,7 +44,7 @@ class DailySourcePreview(unittest.TestCase):
             for text in (page_text, email, email_visible):
                 self.assertIn(self.data[key], text)
         previous = -1
-        for item in self.data["items"]:
+        for item in self.data["research"] + self.data["items"]:
             for key in ("title", "event", "finding", "why", "limit"):
                 for text in (page_text, email, email_visible):
                     self.assertIn(item[key], text)
@@ -75,33 +75,55 @@ class DailySourcePreview(unittest.TestCase):
         self.assertLess(self.html.index('class="tools-intro"'), self.html.index('action="explorer/"'))
         old = set(prior["destinations"])
         new = {e["attrs"]["href"] for e in self.page.links} | {e["attrs"]["action"] for e in self.page.forms}
-        self.assertEqual(new - old, set(daily.PUBLIC_LINKS) | {"/research/jan1-brief/"})
+        self.assertEqual(new - old, set(daily.PUBLIC_LINKS) | {"/research/jan1-brief/", "#daily-title", "#daily-research", "#daily-engineering"})
         self.assertTrue(old <= new)
         links = [e for e in self.page.links if ancestor(e, "daily-preview")]
         self.assertTrue(all(not closed_disclosures(e) for e in links))
 
     def test_status_and_scope(self):
         self.assertIn("Jan 2 ordinary capture is pending", self.section)
-        self.assertIn("scan for changes since the Jan 1 archived cutoff", self.section)
-        self.assertIn("without verified source UTC; this is not exhaustive 24-hour coverage", self.section)
-        self.assertIn("separate from the daily archive", self.section)
-        self.assertIn(
-            "No major new research paper or model launch was verified in this limited scan", self.section
-        )
-        self.assertIn("does not establish that none occurred", self.section)
-        self.assertIn("First seen is not newly published or launched", self.section)
-        self.assertIn("not measured throughput, latency or a quality comparison", self.section)
-        self.assertIn("only when the compacted request fits", self.section)
-        self.assertIn("Bundled server 2.7.0 is unchanged", self.section)
-        self.assertIn("no measured speedup established", self.section)
+        self.assertIn("Engineering scan · Jan 1 ~18:40 to Jan 2 ~10:18 UTC", self.section)
+        self.assertIn("Research notes rechecked ~10:35 UTC", self.section)
+        self.assertIn("between the Dec 31 and Jan 1 capture cutoffs", self.section)
+        for scoped in ("separate from the daily archive", "No major new paper or model launch was verified in this scan",
+                       "not a census of all new research", "A first capture is not a publication or launch date",
+                       "not measured generation speed", "only when the compacted request fits",
+                       "bundled server 2.7.0", "no general speedup established"):
+            self.assertIn(scoped, self.section)
         self.assertNotIn("TODAY’S", self.section)
         self.assertEqual(
-            {s["url"] for i in self.data["items"] for s in i["sources"]}
+            {s["url"] for i in self.data["research"] + self.data["items"] for s in i["sources"]}
             | {self.data["coverage_source"]["url"]},
             daily.PUBLIC_LINKS,
         )
         self.assertNotIn("obs:", self.section)
         self.assertNotIn("PRIVATE", self.section)
+
+    def test_visible_research_order_and_measured_chart(self):
+        self.assertLess(self.section.index('id="daily-research"'), self.section.index('id="daily-engineering"'))
+        for item in self.data["research"]:
+            self.assertFalse(closed_disclosures(self.page.ids["daily-" + item["id"]]))
+            for text in (self.section, daily.email_text(self.data), VisibleText(daily.email_html(self.data)).text):
+                self.assertIn(item["resources"], text)
+        bench = self.data["research"][0]["benchmark"]
+        self.assertEqual((bench["total"], [r["passed"] for r in bench["rows"]]), (164, [20, 46]))
+        self.assertEqual(self.section.count('class="bar-track"'), 2)
+        for val in (20, 46):
+            pct = f"{val / 164:.2%}"
+            self.assertIn('width:' + pct, self.section)
+            for text in (self.section, daily.email_text(self.data), daily.email_html(self.data)):
+                self.assertIn(f"{val}/164", text)
+                self.assertIn(pct, text)
+        self.assertIn("different training stages", self.section)
+        self.assertIn("six zero-shot tasks", self.section)
+        selected = self.data["research"][1]["selection"]["rows"]
+        self.assertEqual([(r["name"], r["loss"]) for r in selected], [("Checkpoint 7", "2.6784"), ("Checkpoint 8", "2.6628")])
+        for r in selected:
+            for text in (self.section, daily.email_text(self.data), daily.email_html(self.data)):
+                for key in ("name", "loss", "verdict"):
+                    self.assertIn(r[key], text)
+        self.assertNotIn("bar-track", daily.email_html(self.data))
+        self.assertFalse(any(closed_disclosures(self.page.ids["daily-" + item["id"]]) for item in self.data["items"]))
 
 
 if __name__ == "__main__":

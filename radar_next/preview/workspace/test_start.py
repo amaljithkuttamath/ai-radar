@@ -106,8 +106,8 @@ class StartHere(unittest.TestCase):
         baseline=set(json.loads((HERE/"start_route_baseline.json").read_text())["destinations"])
         destinations={e["attrs"]["href"] for e in self.page.links}|{e["attrs"]["action"] for e in self.page.forms}
         daily=json.loads((HERE/"daily_source_preview.json").read_text())
-        daily_public={source["url"] for item in daily["items"] for source in item["sources"]}|{daily["coverage_source"]["url"]}
-        daily_routes=daily_public|{daily["previous"]["url"]}
+        daily_public={source["url"] for item in daily["research"] + daily["items"] for source in item["sources"]}|{daily["coverage_source"]["url"]}
+        daily_routes=daily_public|{daily["previous"]["url"],"#daily-title","#daily-research","#daily-engineering"}
         self.assertEqual(destinations-baseline,{"#method-guide","research/changes/","research/packet-diagnostic/","research/release-inventory/","research/recovery-diagnostic/","experiments/memory-regression/"}|daily_routes)
         self.assertTrue(baseline<=destinations)
         for dest in destinations:
