@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "scope": "predeclared fabricated export append validation; no actual source archives or corpus",
+  "cases": [
+    {
+      "name": "valid_reobserved_and_new_versions",
+      "ok": true
+    },
+    {
+      "name": "valid_empty_degraded_capture",
+      "ok": true
+    },
+    {
+      "name": "old_export_pin_mismatch",
+      "ok": false
+    },
+    {
+      "name": "candidate_export_pin_mismatch",
+      "ok": false
+    },
+    {
+      "name": "new_receipt_pin_mismatch",
+      "ok": false
+    },
+    {
+      "name": "missing_new_receipt",
+      "ok": false
+    },
+    {
+      "name": "wrong_archive_roster",
+      "ok": false
+    },
+    {
+      "name": "reordered_archive_roster",
+      "ok": false
+    },
+    {
+      "name": "duplicate_archive_roster",
+      "ok": false
+    },
+    {
+      "name": "missing_new_snapshot",
+      "ok": false
+    },
+    {
+      "name": "extra_historical_snapshot",
+      "ok": false
+    },
+    {
+      "name": "same_utc_date",
+      "ok": false
+    },
+    {
+      "name": "earlier_cutoff",
+      "ok": false
+    },
+    {
+      "name": "old_snapshot_changed",
+      "ok": false
+    },
+    {
+      "name": "old_observation_changed",
+      "ok": false
+    },
+    {
+      "name": "old_membership_removed",
+      "ok": false
+    },
+    {
+      "name": "new_observation_in_old_capture",
+      "ok": false
+    },
+    {
+      "name": "duplicate_item_in_new_capture",
+      "ok": false
+    },
+    {
+      "name": "old_entity_projection_changed",
+      "ok": false
+    },
+    {
+      "name": "old_body_changed",
+      "ok": false
+    },
+    {
+      "name": "new_body_hash_mismatch",
+      "ok": false
+    },
+    {
+      "name": "manifest_receipt_status_mismatch",
+      "ok": false
+    },
+    {
+      "name": "manifest_receipt_count_mismatch",
+      "ok": false
+    },
+    {
+      "name": "manifest_receipt_health_mismatch",
+      "ok": false
+    },
+    {
+      "name": "counts_damaged",
+      "ok": false
+    },
+    {
+      "name": "duplicate_capture_index",
+      "ok": false
+    },
+    {
+      "name": "future_observed_timestamp",
+      "ok": false
+    },
+    {
+      "name": "source_receipt_hash_zero",
+      "ok": false
+    },
+    {
+      "name": "nonfinite_or_duplicate_json",
+      "ok": false
+    },
+    {
+      "name": "new_title_object",
+      "ok": false
+    },
+    {
+      "name": "new_title_secret",
+      "ok": false
+    },
+    {
+      "name": "new_source_null",
+      "ok": false
+    },
+    {
+      "name": "new_source_secret",
+      "ok": false
+    },
+    {
+      "name": "new_kind_list",
+      "ok": false
+    },
+    {
+      "name": "new_kind_unknown",
+      "ok": false
+    },
+    {
+      "name": "new_kind_source_mismatch",
+      "ok": false
+    },
+    {
+      "name": "new_published_invalid",
+      "ok": false
+    },
+    {
+      "name": "new_published_future_source_reported",
+      "ok": true
+    },
+    {
+      "name": "new_primary_credential_url",
+      "ok": false
+    },
+    {
+      "name": "new_primary_file_url",
+      "ok": false
+    },
+    {
+      "name": "new_links_object",
+      "ok": false
+    },
+    {
+      "name": "new_link_file_url",
+      "ok": false
+    },
+    {
+      "name": "new_link_extra_key",
+      "ok": false
+    },
+    {
+      "name": "new_link_duplicate_kind",
+      "ok": false
+    },
+    {
+      "name": "new_link_unsorted",
+      "ok": false
+    },
+    {
+      "name": "new_link_unsupported_kind",
+      "ok": false
+    },
+    {
+      "name": "new_valid_sorted_links",
+      "ok": true
+    },
+    {
+      "name": "new_captured_body_secret",
+      "ok": false
+    },
+    {
+      "name": "new_item_secret",
+      "ok": false
+    },
+    {
+      "name": "new_omission_exceeds_bound",
+      "ok": false
+    },
+    {
+      "name": "no_new_versions_omission_growth",
+      "ok": false
+    },
+    {
+      "name": "new_omission_at_bound",
+      "ok": true
+    }
+  ]
+}
