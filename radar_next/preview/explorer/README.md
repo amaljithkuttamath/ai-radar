@@ -112,3 +112,35 @@ or creates a project and presses Attach selected.
 The test uses an invented seven-item index and actual application event
 handlers in a synthetic DOM: bound checkboxes, remove/clear, search persistence,
 cutoff-change reset, and URL fields. No network or private corpus access.
+
+### Optional engineering starter searches
+Four explicitly clicked presets fill the existing query field and switch to
+the **experimental ranked lexical leads** mode:
+- Evaluation & reliability: `evaluation benchmark reliability verification`
+- Inference & memory: `inference latency cache memory`
+- Retrieval: `retrieval ranking grounding citations`
+- Agent runtime: `agent orchestration tool trace interruption`
+
+These are literal editable search seeds, not semantic categories, research
+quality/popularity ranks or inferred preferences. Presets do not change
+as-of/capture date, source, type or shortlist filters. The status line shows
+actual query, mode, scope and partial capture count; shown ranked-result
+indexed terms are returned by the same ranker, not a support assessment.
+Missing items remain unknown. Manual query or mode changes deactivate the
+preset. Existing URL query/ranked routing works without selecting a preset.
+
+**Clear query** returns to browse mode at the current filters.
+**Reset filters · browse all** clears the query and filters, selects the
+latest available frozen cutoff and returns to unbounded exact browse, while
+retaining saved shortlist entries (the shortlist-only filter is unchecked).
+The existing batch selection fence still clears selected IDs if the capture
+cutoff changes. There is no new stored query/lens/user data, no extra fetch,
+no automatic semantic interpretation, and no item limit in browse. The
+owner-private manifest currently reports 1,979 captured identities.
+
+`node test_lenses_app.js` uses 1,979 manufactured identities (not the private
+corpus) and actual lexical engines to verify the four preset clicks, preserved
+filters, scope/degradation text, real indexed query terms, shortlist behavior,
+manual clear and full reset, URL opt-in path, existing storage key only and
+one initial synthetic corpus request. This is offline synthetic UI behavior,
+not actual browser performance, source coverage or retrieval-quality evidence.

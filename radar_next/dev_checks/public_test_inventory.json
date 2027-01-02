@@ -2,6 +2,7 @@
   "schema_version": 1,
   "python": [
     "radar_next/dev_checks/test_public_check_plan.py",
+    "radar_next/evals/advancement_gate/test_gate.py",
     "radar_next/evals/applied-research-demo/blind_recovery_0707/test_frozen_score.py",
     "radar_next/evals/applied-research-demo/synthetic_recovery/test_recovery.py",
     "radar_next/evals/applied-research-demo/synthetic_trial/test_ambiguity_falsification.py",
@@ -26,6 +27,7 @@
     "radar_next/preview/workspace/test_start.py",
     "radar_next/tests/test_arxiv_paging.py",
     "radar_next/tests/test_author_adapter.py",
+    "radar_next/tests/test_captured_change_triage.py",
     "radar_next/tests/test_compression.py",
     "radar_next/tests/test_discovery.py",
     "radar_next/tests/test_explicit_relations.py",
@@ -89,8 +91,10 @@
   "javascript": [
     "radar_next/preview/applied-research/test_blind_view.js",
     "radar_next/preview/author-trial/test_final.js",
+    "radar_next/preview/change-triage/test_view.js",
     "radar_next/preview/decision-revision/test_view.js",
     "radar_next/preview/explorer/test_batch_explorer.js",
+    "radar_next/preview/explorer/test_lenses_app.js",
     "radar_next/preview/explorer/test_ranked_search.js",
     "radar_next/preview/explorer/test_ranked_search_v2.js",
     "radar_next/preview/explorer/test_search.js",

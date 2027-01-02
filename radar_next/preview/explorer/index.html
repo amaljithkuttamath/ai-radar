@@ -12,7 +12,8 @@
 </section>
 <form id="filters" aria-label="Research search" autocomplete="off">
  <label for="search">Search titles, exact item IDs or captured text</label>
- <div class="searchline"><input id="search" type="search" maxlength="300" placeholder="Try Selection Regret, GLM-5.4, or a paper ID"><button id="clear" type="button">Clear</button></div>
+ <div class="searchline"><input id="search" type="search" maxlength="300" placeholder="Try Selection Regret, GLM-5.4, or a paper ID"><button id="clear" type="button">Clear query</button></div>
+ <section class="starter-searches" aria-label="Optional engineering starter searches"><div class="starter-head"><strong>Engineering starter searches</strong><button id="reset-filters" type="button">Reset filters · browse all</button></div><div id="lens-buttons"></div><p id="lens-status" class="method" role="status" aria-live="polite">Optional ranked lexical queries; no inferred categories or personalization. Choose one explicitly; selected capture/source/type/shortlist filters stay unchanged.</p></section>
  <div class="search-mode"><label for="search-mode">Search method</label><select id="search-mode"><option value="lookup">Exact names and keywords</option><option value="ranked">Experimental ranked lexical leads</option></select><p id="ranked-note" class="method" aria-live="polite" hidden></p></div><div class="saved-control"><label><input id="shortlist-only" type="checkbox"> My shortlist as of capture <span id="saved-count">(0)</span></label><span id="save-note">Browser-local only</span></div>
  <div class="selects"><div><label for="as-of">As of capture</label><select id="as-of"></select></div>
  <div><label for="capture-date">Capture date</label><select id="capture-date"></select></div>

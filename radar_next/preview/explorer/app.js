@@ -25,6 +25,42 @@ function updateBatch(){
  for(const id of batchSelected){const remove=el("button",id+" ×");remove.type="button";remove.setAttribute("aria-label","Remove "+id+" from investigation selection");remove.addEventListener("click",()=>{batchSelected.delete(id);batchMessage="";updateBatch()});list.append(remove)}
  $("results-list").querySelectorAll(".batch-check").forEach(check=>{check.checked=batchSelected.has(check.dataset.itemId);check.disabled=!check.checked&&count>=5;});
 }
+// Four optional literal starter searches. No user profiling, source ranking,
+// personalization, persistent lens state or changes to retrieval algorithms.
+const LENSES=[
+ {id:"evaluation",label:"Evaluation & reliability",query:"evaluation benchmark reliability verification"},
+ {id:"inference",label:"Inference & memory",query:"inference latency cache memory"},
+ {id:"retrieval",label:"Retrieval",query:"retrieval ranking grounding citations"},
+ {id:"runtime",label:"Agent runtime",query:"agent orchestration tool trace interruption"}
+];
+let activeLens=null;const lensButtons=new Map();
+function clearLens(){activeLens=null}
+function drawLensStatus(o){
+ const status=$("lens-status");if(!status)return;
+ for(const [id,b] of lensButtons)b.setAttribute("aria-pressed",String(id===activeLens?.id));
+ if(!activeLens){
+   status.textContent="Optional ranked lexical queries; no inferred categories or personalization. Choose one explicitly; selected capture/source/type/shortlist filters stay unchanged.";return;
+ }
+ const all=RadarSearch.coverage(idx,o.asOf,o.date),partial=all.snapshots.filter(s=>s.status!=="ok"&&s.status!=="complete").length;
+ status.textContent=activeLens.label+' · query: "'+o.query+'" · ranked lexical leads · as of '+idx.data.snapshots[o.asOf].date+" UTC · "+(o.date?"capture date "+o.date:"all eligible dates")+" · "+(o.source||"all sources")+" · "+(shortType[o.kind]||"all types")+" · "+($("shortlist-only").checked?"shortlist only":"all eligible items")+" · "+partial+" partial capture"+(partial===1?"":"s")+". Missing items unknown; lexical rank is not popularity, semantic support or research quality.";
+}
+function installLenses(){
+ const root=$("lens-buttons");if(!root)return;
+ for(const lens of LENSES){
+   const b=el("button",undefined,"lens-button");b.id="lens-"+lens.id;b.type="button";b.setAttribute("aria-pressed","false");
+   b.append(el("strong",lens.label),el("small",lens.query));
+   b.addEventListener("click",()=>{
+     clearTimeout(timer);activeLens=lens;$("search").value=lens.query;$("search-mode").value="ranked";refresh();
+   });
+   lensButtons.set(lens.id,b);root.append(b);
+ }
+ $("reset-filters")?.addEventListener("click",()=>{
+   clearTimeout(timer);clearLens();$("search").value="";$("search-mode").value="lookup";
+   $("as-of").value=String(idx.data.snapshots.length-1);$("capture-date").value="";syncDates();
+   $("source").value="";$("kind").value="";$("shortlist-only").checked=false;
+   refresh();$("search").focus();
+ });
+}
 function rankedMode(){return $("search-mode").value==="ranked"}
 function activeHistory(item,o=opts()){return rankedMode()&&rankedIdx?RadarRankedResearchLeads.history(rankedIdx,item,{...o,mode:"ranked"}):RadarSearch.history(idx,item,Number(o.asOf));}
 function syncDates(){
@@ -70,6 +106,7 @@ function renderResults(){
   for(const r of results.slice(page*PAGE,(page+1)*PAGE)){
    const b=el("button",undefined,"result");b.type="button";b.setAttribute("aria-controls","inspector");b.setAttribute("aria-pressed",String(r.id===selectedItem));
    b.append(el("span",r.title,"r-title"),el("span",r.date+" · "+r.source+" · "+shortType[r.kind]+" · "+r.match,"r-meta"),el("span",r.excerpt||"No captured body text.","r-excerpt"));
+   if(activeLens&&rankedMode()&&Array.isArray(r.matched_terms))b.append(el("span","Indexed query terms: "+(r.matched_terms.join(", ")||"none; name text match")+" · lexical matching only","r-terms"));
    b.addEventListener("click",()=>choose(r.id,r.version,true));
    const row=el("div",undefined,"result-row"),label=el("label",undefined,"batch-select"),check=el("input");
    check.className="batch-check";check.type="checkbox";check.dataset.itemId=r.id;check.setAttribute("aria-label","Select "+r.title+" for investigation");
@@ -128,7 +165,7 @@ function refresh(){
    // prior captures are still independently inspectable in the history panel.
    selectedVersion=results.find(r=>r.id===selectedItem).version;
  }
- refreshCoverage(o);renderResults();renderInspector();
+ refreshCoverage(o);drawLensStatus(o);renderResults();renderInspector();
 }
 async function main(){
  const response=await fetch("corpus.json");if(!response.ok)throw Error("Corpus fetch failed");
@@ -136,16 +173,17 @@ async function main(){
  $("batch-clear").addEventListener("click",()=>{batchSelected.clear();batchMessage="Selection cleared.";updateBatch()});
  $("batch-go").addEventListener("click",event=>{if(batchSelected.size<2)event.preventDefault()});
  try{const stored=JSON.parse(localStorage.getItem(SAVED_KEY)||"[]");if(Array.isArray(stored))saved=new Set(stored.filter(id=>typeof id==="string"&&id in idx.data.entities));}catch{localPersist=false;}
- $("shortlist-only").addEventListener("change",refresh);$("search-mode").addEventListener("change",refresh);
+ $("shortlist-only").addEventListener("change",refresh);$("search-mode").addEventListener("change",()=>{clearLens();refresh()});
  idx.data.snapshots.forEach((s,i)=>option($("as-of"),String(i),s.date));$("as-of").value=String(idx.data.snapshots.length-1);syncDates();
  $("digest").textContent="Referenced export SHA-256 (not recomputed here): "+idx.data.export_sha256+" · structure/count checks passed.";
- $("search").addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(refresh,110)});
+ $("search").addEventListener("input",()=>{clearLens();clearTimeout(timer);timer=setTimeout(refresh,110)});
  $("filters").addEventListener("submit",e=>{e.preventDefault();clearTimeout(timer);refresh()});
- $("clear").addEventListener("click",()=>{$("search").value="";refresh();$("search").focus()});
+ $("clear").addEventListener("click",()=>{clearTimeout(timer);clearLens();$("search").value="";$("search-mode").value="lookup";refresh();$("search").focus()});
  $("as-of").addEventListener("change",()=>{syncDates();refresh()});
  ["capture-date","source","kind"].forEach(id=>$(id).addEventListener("change",refresh));
  $("previous").addEventListener("click",()=>{if(page>0){page--;renderResults();$("results-title").scrollIntoView({block:"start"})}});
  $("next").addEventListener("click",()=>{if((page+1)*PAGE<results.length){page++;renderResults();$("results-title").scrollIntoView({block:"start"})}});
+ installLenses();
  const params=new URLSearchParams(location.search);
  const exact=params.get("id"), q=params.get("q");
  // Never use query values as markup, URLs or executable instructions.

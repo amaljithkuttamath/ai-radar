@@ -21,6 +21,7 @@ PYTHON_GROUPS = (
     "radar_next/evals/reader_proxy_dec30_0720",
     "radar_next/evals/semantic_manifest_contract",
     "radar_next/evals/lane_remediation_candidate",
+    "radar_next/evals/advancement_gate",
     "radar_next/evals/decision_revision",
     "radar_next/evals/applied-research-demo/blind_recovery_0707",
     "radar_next/evals/applied-research-demo/synthetic_recovery",

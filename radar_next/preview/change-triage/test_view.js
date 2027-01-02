@@ -1,0 +1,16 @@
+"use strict";
+const fs=require("node:fs"),path=require("node:path"),vm=require("node:vm"),assert=require("node:assert/strict");
+const root=path.join(__dirname,"../../evals/captured_change_triage");
+const data=JSON.parse(fs.readFileSync(path.join(root,"dec28-jan1-brief.json"),"utf8"));
+const ids={};const n=()=>({textContent:"",children:[],append(...x){this.children.push(...x)}});
+const env=vm.createContext({document:{createElement:n,createTextNode:s=>({textContent:s}),getElementById:id=>ids[id]??=n()},encodeURIComponent});
+vm.runInContext(fs.readFileSync(path.join(__dirname,"app.js"),"utf8").replace(/^fetch\(.*$/gm,""),env);
+env.show(data);
+assert.equal(ids.changes.children.length,7);
+assert.equal(ids.ids.children.length,87);
+assert.equal(new Set(ids.ids.children.map(x=>x.href)).size,87);
+const loop=ids.changes.children.find(x=>x.children[0].textContent==="arxiv:2612.49111");
+assert.ok(loop.children.some(x=>x.textContent.includes("Exact retained phrase: saving 62%")));
+assert.ok(loop.children.some(x=>x.textContent==="Numeric tokens: literal sequence unchanged"));
+assert.throws(()=>env.show({...data,publication_eligible:true}),/Unmatched frozen window/);
+console.log("Observed change triage view preserves all 7 body changes/87 IDs");

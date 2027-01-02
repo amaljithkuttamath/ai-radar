@@ -1,0 +1,90 @@
+{
+  "authorization_verified": false,
+  "automatic_merge": false,
+  "dec31": {
+    "actual_arms": {
+      "baseline": "R ordinary concise",
+      "candidate": "S decision-first"
+    },
+    "answer_words_actual": {
+      "R": {
+        "per_question": {
+          "D01": 68,
+          "D02": 69,
+          "D03": 68,
+          "D04": 69,
+          "D05": 64,
+          "D06": 64
+        },
+        "total": 402,
+        "within_budget": true
+      },
+      "S": {
+        "per_question": {
+          "D01": 66,
+          "D02": 75,
+          "D03": 77,
+          "D04": 74,
+          "D05": 67,
+          "D06": 72
+        },
+        "total": 431,
+        "within_budget": true
+      }
+    },
+    "artifact_sha256": {
+      "R-blind.json": "925c361e7459a9daf2aa121786bed7bbb6e1b86b273eb0d2de6b8152aa90cf61",
+      "S-blind.json": "30731909fec7aba729c77bb6144d984e49ed6bd344a859289799176e16e53e6d",
+      "arm-origins-after-score.json": "69a748dc21896d77be8a5eec5e2ff6d426c90f38727fd927420c1beb27f8dace",
+      "blind-scores.json": "78c224a2fa1ae313a9e4e95e3c42a673883623dba9826447ebe826045ae35001",
+      "gold.json": "44328b18c4f899b71fa01b02adb40c8023320d9f07f7767cc2814abc53718d9a",
+      "manifest.json": "0cabedb8441597c36f18d08794fbd79786efc587d801d0f52986a64d7620c5e5",
+      "questions.json": "55596be7de6e8bc72219d0aa0cd2b92b8da02f0830ca8c48902b6801f7ed2262"
+    },
+    "cost_runtime": "unmeasured",
+    "denominator": 6,
+    "local_metric_disposition": "exploratory_positive_observation_not_formal_gate",
+    "material_unsupported_claims_reported": {
+      "R": 0,
+      "S": 0
+    },
+    "paired_ids": [
+      "D01",
+      "D02",
+      "D03",
+      "D04",
+      "D05",
+      "D06"
+    ],
+    "reasons": [
+      "Historical open-development prompts, one same-family author pair and one same-family blinded grader.",
+      "Prompt variants, not verified baseline/candidate commits with authenticated preregistration/evaluation timestamps.",
+      "Source packet hash is retained in receipt, not verified against raw packet here. Corpus coverage and user outcomes unassessed.",
+      "Observed strict result 4/6 to 5/6, preference 2 versus 3 with one tie, no generalized superiority or advancement."
+    ],
+    "source_packet_sha256_reported_not_reopened": "db47f3fa89206f289fdc60ceb1a70ceb99eecf371ce11b781028ab7c0993de3b",
+    "status": "HOLD_ON_MISSING_OR_UNAUTH",
+    "strict_full": {
+      "R": 4,
+      "S": 5
+    },
+    "usefulness_preference": {
+      "R": 2,
+      "S": 3,
+      "neither": 0,
+      "tie": 1
+    }
+  },
+  "grammar_diagnostic": {
+    "comparison": "noncomparable",
+    "literal_fixture_readme_sha256": "438415e8e2acefe1ab3481c1fd93e5650f939db2900c08503163691a5f4c76dc",
+    "reasons": [
+      "Original narrow integer-only fixture and broader typed decimal/unit candidate have different declared admissible grammars.",
+      "Separate open-development examples, not same-input sealed paired comparison; do not compare pass counts or tune against sealed cases."
+    ],
+    "status": "HOLD_ON_MISSING_OR_UNAUTH",
+    "typed_candidate_readme_sha256": "1b061c4e5af55709ee241652045554e8f201267b1c9240895fb30ba4c401a6a4"
+  },
+  "publication_eligible": false,
+  "scope": "historical_open_development_metadata_replay_not_advancement"
+}
