@@ -13,6 +13,7 @@ from radar_next.github_issue_capture import (
     utc,
     MAX_PAGE_BYTES,
     MAX_TOTAL_BYTES,
+    MAX_CURSOR_LENGTH,
 )
 
 REPO = "openai/codex"
@@ -389,6 +390,102 @@ class TestIssueCapture(unittest.TestCase):
         self.assertEqual(rec.status, "partial_or_inconsistent")
         self.assertIn("page_observation_order_regressed", rec.reasons)
         self.assertEqual({e.issue_number for e in rec.events}, {1, 4})
+
+    @staticmethod
+    def alias(lane, page_number, cursor=None):
+        url = endpoint(REPO, lane, utc(START), page_number).replace(
+            "/repos/openai/codex/", "/repositories/965415649/"
+        )
+        if cursor is not None:
+            url += "&after=" + cursor
+        return url
+
+    @staticmethod
+    def next_link(capture, url):
+        return replace(capture, headers=(("link", f'<{url}>; rel="next"'),))
+
+    def test_exact_alias_cursor_chain_and_binding(self):
+        u2, u3 = self.alias("issues", 2, "opaque_A%3D%3D"), self.alias("issues", 3, "opaque_B")
+        i1 = self.next_link(page("issues", [issue()]), u2)
+        path, query = u2.split("?")
+        # Canonically equivalent query order/encoding; same exact pinned alias path and cursor.
+        actual2 = path + "?" + "&".join(reversed(query.split("&"))).replace("%3D", "%3d")
+        i2 = self.next_link(replace(page("issues", [issue(2, 102)], 2), url=actual2), u3)
+        i3 = replace(page("issues", [issue(3, 103)], 3), url=u3)
+        c2 = self.alias("comments", 2)
+        c1 = self.next_link(page("comments", [comment()]), c2)
+        c2cap = replace(page("comments", [comment(2, 202)], 2), url=c2)
+        rec = run((i1, i2, i3), (c1, c2cap))
+        self.assertEqual(rec.status, "bounded_pagination_traversed")
+        self.assertEqual(len(rec.events), 5)
+        self.assertEqual(rec.captures[0].next_url, u2)
+        self.assertEqual(rec.captures[1].request_url, actual2)
+        self.assertEqual(rec.captures[2].request_url, u3)
+
+    def test_wrong_alias_host_lane_query_and_cursor(self):
+        valid = self.alias("issues", 2, "opaque_A")
+        bad = (
+            valid.replace("965415649", "965415650"),
+            valid.replace("api.github.com", "invalid.example"),
+            valid.replace("/issues?", "/issues/comments?"),
+            valid.replace("sort=updated", "sort=created"),
+            valid.replace("direction=desc", "direction=asc"),
+            valid.replace("state=all", "state=open"),
+            valid.replace("per_page=100", "per_page=99"),
+            valid.replace("page=2", "page=3"),
+            valid + "&after=opaque_B",
+            valid.replace("opaque_A", "a" * (MAX_CURSOR_LENGTH + 1)),
+            valid.replace("opaque_A", "unsafe%0A"),
+            valid + "&secret=opaque",
+        )
+        for url in bad:
+            with self.subTest(url=url):
+                rec = run((self.next_link(page("issues", [issue()]), url),), (page("comments", []),))
+                self.assertEqual(rec.status, "partial_or_inconsistent")
+                self.assertIn("invalid_or_unavailable_continuation", rec.reasons)
+                self.assertIsNone(rec.captures[0].next_url)
+
+    def test_prior_link_required_not_fabricated(self):
+        u2 = self.alias("issues", 2, "opaque_A")
+        i1 = self.next_link(page("issues", [issue()]), u2)
+        for altered in (
+            u2.replace("opaque_A", "opaque_B"),
+            u2.replace("/repositories/965415649/", "/repos/openai/codex/"),
+            u2.replace("&after=opaque_A", ""),
+            u2.replace("since=", "since=2030-01-01T00%3A00%3A00Z&original="),
+        ):
+            with self.subTest(altered=altered):
+                i2 = replace(page("issues", [issue(2, 102)], 2), url=altered)
+                rec = run((i1, i2), (page("comments", []),))
+                self.assertIn("wrong_request_url", rec.reasons)
+                self.assertEqual({e.issue_number for e in rec.events}, {1})
+        rec = run((i1,), (page("comments", []),))
+        self.assertIn("missing_continuation_page", rec.reasons)
+        rec = run((i1,), (page("comments", []),), cap=1)
+        self.assertIn("page_cap_reached", rec.reasons)
+        bad_initial = replace(page("issues", [issue()]), url=self.alias("issues", 1, "opaque_A"))
+        self.assertFalse(run((bad_initial,), (page("comments", []),)).events)
+
+    def test_cursor_reuse_loop_duplicate_relation_and_mode_loss(self):
+        u2 = self.alias("issues", 2, "opaque_A")
+        u3 = self.alias("issues", 3, "opaque_B")
+        i1 = self.next_link(page("issues", [issue()]), u2)
+        i2 = self.next_link(replace(page("issues", [issue(2, 102)], 2), url=u2), u3)
+        for u4 in (
+            self.alias("issues", 4, "opaque_A"),
+            self.alias("issues", 4, "opaque_B"),
+            self.alias("issues", 4),
+        ):
+            i3 = self.next_link(replace(page("issues", [issue(3, 103)], 3), url=u3), u4)
+            rec = run((i1, i2, i3), (page("comments", []),))
+            self.assertIn("invalid_or_unavailable_continuation", rec.reasons)
+            self.assertIsNone(rec.captures[2].next_url)
+        dup = replace(i1, headers=(("link", f'<{u2}>; rel="next", <{u2}>; rel="next"'),))
+        self.assertIn("invalid_or_unavailable_continuation", run((dup,), (page("comments", []),)).reasons)
+        other_rel = replace(i1, headers=(("link", f'<{u2}>; rel="last"'),))
+        self.assertIn(
+            "invalid_or_unavailable_continuation", run((other_rel,), (page("comments", []),)).reasons
+        )
 
 
 if __name__ == "__main__":

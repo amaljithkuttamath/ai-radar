@@ -1,0 +1,77 @@
+{
+  "capture_summary": [
+    {
+      "caller_raw_api_sha256_unverified": "fbe830ab89831f235d778eda35a91a1c43984e72db69c38c72c4540662bff8b6",
+      "lane": "issues",
+      "metadata_bytes": 18798,
+      "metadata_sha256": "538c6c1f6752dccb75955913d39dad36dc8c65d8b7f8b5e0ee73dccad9743af9",
+      "next_page": 2,
+      "observed_at": "2027-01-02T11:09:35.760431Z",
+      "reasons": [],
+      "rejected_row_count": 0,
+      "response_status": 200,
+      "row_count": 100
+    },
+    {
+      "caller_raw_api_sha256_unverified": "7bdb3b5260000d1cf23d8cb59fab8cb204912ac7a8f10c8a5cd3abf96a39b468",
+      "lane": "issues",
+      "metadata_bytes": 18801,
+      "metadata_sha256": "b57048553081c7bd4ec1ca6d7238ba2d52fc8e6682440108b34c4bfd90e61c23",
+      "next_page": null,
+      "observed_at": "2027-01-02T11:09:42.246878Z",
+      "reasons": [
+        "invalid_or_unavailable_continuation"
+      ],
+      "rejected_row_count": 0,
+      "response_status": 200,
+      "row_count": 100
+    }
+  ],
+  "comment_status": "partial_or_inconsistent",
+  "counts": {
+    "comment_projected_rows": 0,
+    "excluded_pr_issues": 1,
+    "issue_activity_observed": 145,
+    "issue_outside_window": 1,
+    "issue_projected_rows": 200,
+    "new_issue": 53,
+    "parent_projected_rows": 0
+  },
+  "driver_reasons": [
+    "issues_unsupported_link_or_headers",
+    "rate_floor_or_previous_failure"
+  ],
+  "end_inclusive": "2027-01-02T11:04:00Z",
+  "event_count": 198,
+  "input_sha256": "36ac7b102ecc5dfe02f09e12fa0c41f3ab86dff7f46af92efcd532ff2b77dd9f",
+  "issue_status": "partial_or_inconsistent",
+  "last_rate_remaining": 58,
+  "later_separate_observation": true,
+  "lookup_cap": 20,
+  "page_cap_per_lane": 2,
+  "page_size": 100,
+  "previous_v2_input_sha256": "95da19e0145b025b83719a79cb34e63d1b9a5249c74d62855929f83846999e0d",
+  "previous_v2_receipt_sha256": "384bc69bc16b4a74521f878b48723824e334ff958b3e33789a9273c99fcec16d",
+  "publication_eligible": false,
+  "reasons": [
+    "invalid_or_unavailable_continuation",
+    "missing_initial_page"
+  ],
+  "repo": "openai/codex",
+  "request_count": 2,
+  "same_data_comparison": false,
+  "schema": "radar-next-github-issue-capture-v3",
+  "semantic_support": "unassessed",
+  "source_authentication": "unassessed",
+  "source_completeness": "unassessed",
+  "start_exclusive": "2027-01-01T18:40:36.642327Z",
+  "status": "partial_or_inconsistent",
+  "target_event_count": 1,
+  "target_receipt_sha256": "f8d7a447a27225687c4874d08ab12c446e930f37ebc03006ca0b11338d0f119a",
+  "target_row_counts": {
+    "comment": 0,
+    "issue": 1,
+    "parent_lookup": 0
+  },
+  "total_supplied_metadata_bytes": 37599
+}

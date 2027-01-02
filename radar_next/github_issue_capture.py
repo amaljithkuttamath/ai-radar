@@ -14,7 +14,10 @@ from datetime import datetime, timezone
 from hashlib import sha256
 from urllib.parse import parse_qsl, urlencode, urlsplit
 
-SCHEMA = "radar-next-github-issue-capture-v1"
+SCHEMA = "radar-next-github-issue-capture-v3"
+NATIVE_REPOSITORY_ID = {"openai/codex": 965415649}
+MAX_CURSOR_LENGTH = 256
+CURSOR = re.compile(r"[A-Za-z0-9._~+/-]+={0,2}")
 ALLOWLIST = frozenset({"openai/codex"})
 UTC = timezone.utc
 MAX_PAGES = 10
@@ -54,6 +57,7 @@ class CaptureReceipt:
     row_count: int | None
     rejected_row_count: int | None
     next_page: int | None
+    next_url: str | None
     reasons: tuple[str, ...]
 
 
@@ -155,6 +159,13 @@ def endpoint(repo, lane, start, page):
     return base + "?" + urlencode(params)
 
 
+@dataclass(frozen=True)
+class PageKey:
+    path: str
+    page: int
+    after: str | None
+
+
 def equivalent_page(url, repo, lane, start):
     require(
         isinstance(url, str)
@@ -166,8 +177,13 @@ def equivalent_page(url, repo, lane, start):
     parts = urlsplit(url)
     expected = urlsplit(endpoint(repo, lane, start, 1))
     require(
-        (parts.scheme, parts.netloc, parts.path, parts.fragment)
-        == (expected.scheme, expected.netloc, expected.path, ""),
+        (parts.scheme, parts.netloc, parts.fragment) == (expected.scheme, expected.netloc, "")
+        and parts.path
+        in {
+            expected.path,
+            f"/repositories/{NATIVE_REPOSITORY_ID[repo]}/issues"
+            + ("/comments" if lane == "comments" else ""),
+        },
         "wrong endpoint",
     )
     fields = parse_qsl(parts.query, strict_parsing=True, keep_blank_values=True, max_num_fields=8)
@@ -175,6 +191,9 @@ def equivalent_page(url, repo, lane, start):
     require(len(values) == len(fields), "duplicate query parameter")
     page = values.pop("page", "")
     require(re.fullmatch(r"[1-9][0-9]{0,8}", page) is not None, "invalid page index")
+    after = values.pop("after", None)
+    if after is not None:
+        require(1 <= len(after) <= MAX_CURSOR_LENGTH and CURSOR.fullmatch(after), "invalid opaque cursor")
     desired = dict(parse_qsl(expected.query))
     desired.pop("page")
     # GitHub Link may spell the UTC seconds using an explicit zero offset.
@@ -182,7 +201,7 @@ def equivalent_page(url, repo, lane, start):
     values.pop("since")
     desired.pop("since")
     require(values == desired, "wrong paginated query")
-    return int(page)
+    return PageKey(parts.path, int(page), after)
 
 
 def headers_for(value):
@@ -220,27 +239,40 @@ def headers_for(value):
     return tuple(sorted(result.items()))
 
 
-def continuation(headers, repo, lane, start, page):
+def continuation(headers, repo, lane, start, page, *, current_url, seen_cursors=()):
+    """Validate server-issued Link and return exact next URL, never fabricate cursor."""
     if headers is None:
         raise ValueError("headers_unavailable")
     raw = dict(headers).get("link")
     if raw is None:
         return None
+    current = equivalent_page(current_url, repo, lane, start)
     links = {}
+    urls = {}
     for segment in raw.split(","):
         match = re.fullmatch(r'\s*<([^<>]+)>;\s*rel="(next|prev|first|last)"\s*', segment)
         require(match is not None, "invalid Link relation")
         url, rel = match.groups()
         require(rel not in links, "duplicate Link relation")
-        links[rel] = equivalent_page(url, repo, lane, start)
-    require("prev" not in links or links["prev"] == page - 1, "wrong previous page")
-    require("first" not in links or links["first"] == 1, "wrong first page")
-    next_page = links.get("next")
-    require(next_page is None or next_page == page + 1, "nonsequential next page")
-    last_page = links.get("last")
-    require(last_page is None or last_page >= page, "invalid last page")
-    require(last_page is None or (last_page > page) == (next_page is not None), "inconsistent next/last")
-    return next_page
+        key = equivalent_page(url, repo, lane, start)
+        require(rel == "next" or key.after is None, "cursor only allowed on next Link")
+        links[rel] = key
+        urls[rel] = url
+    require("prev" not in links or links["prev"].page == page - 1, "wrong previous page")
+    require("first" not in links or links["first"].page == 1, "wrong first page")
+    next_key = links.get("next")
+    require(next_key is None or next_key.page == page + 1, "nonsequential next page")
+    if next_key is not None:
+        require(current.after is None or next_key.after is not None, "cursor continuation lost")
+        require(
+            next_key.after is None
+            or (next_key.after != current.after and next_key.after not in seen_cursors),
+            "cursor loop or reuse",
+        )
+    last = links.get("last")
+    require(last is None or last.page >= page, "invalid last page")
+    require(last is None or (last.page > page) == (next_key is not None), "inconsistent next/last")
+    return urls.get("next")
 
 
 def decode(data):
@@ -330,15 +362,19 @@ def row_from(value, repo, lane, observed, parent_number=None):
     )
 
 
-def parse_capture(capture, repo, lane, start, end, page=None, parent_number=None):
+def parse_capture(
+    capture, repo, lane, start, end, page=None, parent_number=None, *, prior_next=None, seen_cursors=()
+):
     expected = (
-        root(repo) + f"/{parent_number}" if parent_number is not None else endpoint(repo, lane, start, page)
+        root(repo) + f"/{parent_number}"
+        if parent_number is not None
+        else (prior_next or endpoint(repo, lane, start, page))
     )
     expected_lane = "parent_lookup" if parent_number is not None else lane
     reasons = []
     rows = []
     link_validated = False
-    status = observed = headers = digest = size = raw_sha = count = next_page = request_url = None
+    status = observed = headers = digest = size = raw_sha = count = next_page = next_url = request_url = None
     if type(capture) is not Capture:
         reasons.append("invalid_capture")
     else:
@@ -370,7 +406,13 @@ def parse_capture(capture, repo, lane, start, end, page=None, parent_number=None
             if parent_number is not None:
                 require(capture.url == expected, "wrong parent lookup endpoint")
             else:
-                require(equivalent_page(capture.url, repo, lane, start) == page, "wrong request page")
+                key = equivalent_page(capture.url, repo, lane, start)
+                expected_key = equivalent_page(expected, repo, lane, start)
+                require(key.page == page and key == expected_key, "wrong request page or prior Link")
+                require(
+                    (page == 1 and prior_next is None) or (page > 1 and prior_next is not None),
+                    "missing prior Link",
+                )
             request_url = capture.url
         except (ValueError, TypeError, OverflowError):
             reasons.append("wrong_request_url")
@@ -379,7 +421,12 @@ def parse_capture(capture, repo, lane, start, end, page=None, parent_number=None
         if not reasons:
             try:
                 if parent_number is None:
-                    next_page = continuation(headers, repo, lane, start, page)
+                    next_url = continuation(
+                        headers, repo, lane, start, page, current_url=request_url, seen_cursors=seen_cursors
+                    )
+                    next_page = (
+                        equivalent_page(next_url, repo, lane, start).page if next_url is not None else None
+                    )
                     link_validated = True
                 else:
                     require(
@@ -425,6 +472,7 @@ def parse_capture(capture, repo, lane, start, end, page=None, parent_number=None
         count,
         count - len(rows) if count is not None else None,
         next_page,
+        next_url,
         tuple(sorted(set(reasons))),
     ), rows
 
@@ -434,6 +482,8 @@ def scan(repo, lane, captures, start, end, cap):
     high_watermark = None
     previous_updated = None
     sort_conflict = False
+    prior_next = None
+    seen_cursors = set()
     terminal = False
     if not captures:
         reasons.append("missing_initial_page")
@@ -444,7 +494,9 @@ def scan(repo, lane, captures, start, end, cap):
             record, _ = parse_capture(capture, repo, lane, start, end, page)
             records.append(record)
             continue
-        record, current = parse_capture(capture, repo, lane, start, end, page)
+        record, current = parse_capture(
+            capture, repo, lane, start, end, page, prior_next=prior_next, seen_cursors=seen_cursors
+        )
         records.append(record)
         reasons.extend(record.reasons)
         observed = utc(record.observed_at) if record.observed_at else None
@@ -459,6 +511,11 @@ def scan(repo, lane, captures, start, end, cap):
                 reasons.append("updated_descending_order_contradiction")
             previous_updated = row.updated
         rows.extend(current)
+        prior_next = record.next_url
+        if prior_next is not None:
+            cursor = equivalent_page(prior_next, repo, lane, start).after
+            if cursor is not None:
+                seen_cursors.add(cursor)
         terminal = record.next_page is None or bool(record.reasons and record.row_count is None)
     if records and not terminal:
         reasons.append("page_cap_reached" if len(captures) == cap else "missing_continuation_page")

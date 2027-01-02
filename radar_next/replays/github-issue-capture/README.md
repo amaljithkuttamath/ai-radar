@@ -1,5 +1,10 @@
 # Offline GitHub public issue/comment capture receipt
 
+This file documents the V2 experiment frozen in commit
+`9a63ce4c07fffc4b1b57806b3f72561a4c06ea59`. For the subsequent V3 parser
+and separately dated evaluation, see [V3.md](V3.md). The original V2
+receipt remains unchanged.
+
 Portable candidate for public AI Radar `radar-next` base
 `494725834f2199c752b765ddc26b86cce3c5b874`. This is a standalone parser in
 `radar_next/github_issue_capture.py` and synthetic unittest contract, following
