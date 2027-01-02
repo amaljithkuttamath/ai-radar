@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "scope": "synthetic navigation only; no private corpus or real human/phone testing",
+  "baseline_commit": "42172ee89ed6907799340f72715c14613862ba80",
+  "fixtures": {
+    "populated": {
+      "project_generation": "create 20 using existing public Notebook.create, IDs synthetic-mobile-p01 through synthetic-mobile-p20, question 'Synthetic navigation question NN: compare recorded options', statuses default open, creation order ascending",
+      "active": "synthetic-mobile-p03",
+      "sentinel_project": "synthetic-mobile-p17",
+      "sentinel_evidence": "Use existing public synthetic Notebook test corpus only, pin arxiv:1234.56789 to p17 via Notebook.addEvidence, retain exact before o1 and after o2; set p17 experiment.baseline='Synthetic baseline' and decision if existing public API permits. Record canonical state digest before navigation; compare all fields except active selection and explicitly new project after.",
+      "private_storage": "isolated fake localStorage map; no browser profile or actual exported file"
+    },
+    "empty": {"schema_version":1,"projects":[],"active":null},
+    "pending_batch": {
+      "ids":["arxiv:1234.56789","arxiv:9876.54321"],
+      "as_of":"2030-01-02",
+      "input":"synthetic Explorer handoff URL using existing public parseBatch/buildBatch format",
+      "expected_before_action":"pending region visible, no evidence attached and no corpus fetch before explicit attach; choose existing or create question",
+      "corpus":"existing synthetic fixture from public test_notebook.js only"
+    },
+    "viewport_bands": {"mobile_narrow":320,"mobile_typical":390,"desktop":1024,"existing_breakpoint":760},
+    "events": {
+      "focus_event":"explicit focus invocation and active element identity or mock equivalent, not visual viewport measurement",
+      "scroll_event":"scrollIntoView invocation with element ID, event reason, options, never milliseconds or actual pixel claims",
+      "disclosure_event":"native details open state, summary keyboard reachability and native activation; synthetic DOM event harness cannot prove VoiceOver/iOS behavior",
+      "visible":"not behind a closed ancestor details, not hidden attribute, no CSS display:none for target at declared band; static/mocked semantics not layout measurement",
+      "state_event":"canonical Notebook state and storage mutation diff, local-only synthetic data",
+      "confirmation_event":"stub confirm true/false; verify no destructive mutation on false"
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "scope": "fabricated metadata-only cases; not independent scientific support",
+  "cases": [
+    {
+      "name": "same_item_same_observation_two_slots",
+      "slots": 2,
+      "matched": 2,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 2,
+      "body_reuse": 1
+    },
+    {
+      "name": "same_item_different_versions",
+      "slots": 2,
+      "matched": 2,
+      "roots": 1,
+      "observations": 2,
+      "fact_slots": 1,
+      "body_reuse": 0
+    },
+    {
+      "name": "distinct_items_distinct_bodies",
+      "slots": 2,
+      "matched": 2,
+      "roots": 2,
+      "observations": 2,
+      "fact_slots": 2,
+      "body_reuse": 0
+    },
+    {
+      "name": "distinct_items_exact_body_reuse",
+      "slots": 2,
+      "matched": 2,
+      "roots": 2,
+      "observations": 2,
+      "fact_slots": 2,
+      "body_reuse": 1
+    },
+    {
+      "name": "duplicate_capture_membership",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "future_membership",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "unrepresented_cutoff",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "unsupported_identity",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "withheld_hash",
+      "slots": 1,
+      "matched": 1,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "forged_observation_reused_across_items",
+      "slots": 2,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "catalog_span_malformed",
+      "slots": 1,
+      "matched": 1,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "catalog_fact_id_malformed",
+      "slots": 1,
+      "matched": 1,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "catalog_wrong_body",
+      "slots": 1,
+      "matched": 1,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "unsupported_edges_or_cycle",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "post_replay_only",
+      "slots": 1,
+      "matched": 1,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "unknown_receipt",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "fact_identifier_conflicting_roots",
+      "slots": 2,
+      "matched": 2,
+      "roots": 2,
+      "observations": 2,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "null_catalog_item",
+      "slots": 1,
+      "matched": 1,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "contradictory_source_same_observation",
+      "slots": 2,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "contradictory_locator_same_observation",
+      "slots": 2,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "contradictory_version_same_observation",
+      "slots": 2,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "date_scope_memberships_differ_same_observation",
+      "slots": 2,
+      "matched": 2,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 2,
+      "body_reuse": 1
+    },
+    {
+      "name": "invalid_title_status",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "malformed_locator",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "inconsistent_locator_status",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "inconsistent_version_status",
+      "slots": 1,
+      "matched": 0,
+      "roots": 0,
+      "observations": 0,
+      "fact_slots": 0,
+      "body_reuse": 0
+    },
+    {
+      "name": "valid_explicit_version_locator",
+      "slots": 1,
+      "matched": 1,
+      "roots": 1,
+      "observations": 1,
+      "fact_slots": 1,
+      "body_reuse": 0
+    }
+  ]
+}

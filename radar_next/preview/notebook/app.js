@@ -138,14 +138,29 @@ function clearNotebook(){
  resetImport();state=RadarNotebook.load(null);canSave=true;if(typeof RadarMatrix!=="undefined")RadarMatrix.clear();catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;discardBatch();
  drawProjects();drawProject();storageLine("Notebook storage cleared for this browser profile and site. Exported files and Explorer data were not affected.");
 }
+// Native project disclosure is a presentation preference, never stored as research state.
+const mobileProjectNav=typeof window.matchMedia==="function"?window.matchMedia("(max-width:760px)"):null;
+function updateProjectManager(initial=false){
+ const manager=$("project-manager"),summary=$("project-manager-summary");if(!manager||!summary)return;
+ const p=active(),name=p?Array.from(p.question).slice(0,80).join(""):"No active question";
+ summary.textContent="Investigations · "+state.projects.length+" · "+name+(p&&Array.from(p.question).length>80?"…":"");
+ if(!mobileProjectNav?.matches||!p)manager.open=true;
+ else if(initial)manager.open=false;
+}
+function focusSelectedProject(id){
+ if(!mobileProjectNav?.matches||state.active!==id)return;
+ const manager=$("project-manager"),pane=$("project");if(!manager||!pane)return;
+ manager.open=false;pane.focus({preventScroll:true});pane.scrollIntoView?.({block:"start",behavior:"auto"});
+}
+mobileProjectNav?.addEventListener?.("change",()=>updateProjectManager(true));
 function drawProjects(){
  const list=$("project-list");list.replaceChildren();$("project-count").textContent=state.projects.length+" local investigation"+(state.projects.length===1?"":"s");
  state.projects.forEach(p=>{
    const b=el("button",p.question,"project-button");b.type="button";b.setAttribute("aria-pressed",String(p.id===state.active));b.setAttribute("aria-controls","project");
    b.append(el("small",p.status+" · "+p.evidence.length+" pinned item"+(p.evidence.length===1?"":"s")));
-   b.addEventListener("click",()=>{state.active=p.id;selectedItem=null;if(pendingBatch){batchTarget=p.id;batchIssues=[];batchError=""}persist();drawProjects();drawProject();});
+   b.addEventListener("click",()=>{state.active=p.id;selectedItem=null;if(pendingBatch){batchTarget=p.id;batchIssues=[];batchError=""}persist();drawProjects();drawProject();focusSelectedProject(p.id);});
    list.append(b);
- });drawPending();
+ });drawPending();updateProjectManager();
 }
 function sourceVersionBlock(entry,rows,slot,onChange){
  const wrap=el("div",undefined,"version-card"),id="version-"+slot,l=el("label",slot==="before"?"Before observation":"After observation");l.htmlFor=id;wrap.append(l);
@@ -471,7 +486,7 @@ function drawProject(){
 }
 $("create").addEventListener("submit",event=>{event.preventDefault();try{
  const id=typeof crypto.randomUUID==="function"?crypto.randomUUID():"project-"+Date.now()+"-"+state.projects.length;
- RadarNotebook.create(state,$("question").value,id);if(pendingBatch){batchTarget=id;batchIssues=[];batchError=""}selectedItem=null;$("question").value="";persist();drawProjects();drawProject();
+ RadarNotebook.create(state,$("question").value,id);if(pendingBatch){batchTarget=id;batchIssues=[];batchError=""}selectedItem=null;$("question").value="";persist();drawProjects();drawProject();focusSelectedProject(id);
 }catch(error){storageLine(error.message)}});
 async function importCopy(){
  const button=$("import-copy"),input=$("import-file"),feedback=$("import-status"),file=input.files?.[0];
@@ -504,4 +519,4 @@ const starters=$("starters");
 if(starters)for(const sample of ["How do we measure agent outcome reliability?","Does a cheaper model preserve policy?","What changed since the previous snapshot?"]){
  const b=el("button",sample);b.type="button";b.addEventListener("click",()=>{$("question").value=sample;$("question").focus()});starters.append(b);
 }
-storageLine();drawProjects();drawProject();
+storageLine();drawProjects();drawProject();updateProjectManager(true);
