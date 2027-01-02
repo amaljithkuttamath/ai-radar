@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "publication_eligible": false,
+  "evidence_scope": "Open development replay; context-isolated same-family reviewer. No authenticated provider, held-out test or verified semantic support.",
+  "stages": [
+    {
+      "label": "Original",
+      "units": 28,
+      "reported": {
+        "abstain": 5,
+        "contradicted": 0,
+        "insufficient": 3,
+        "supported": 20
+      },
+      "caveat": "KV incremental comparator and LexA scope missing or overstated.",
+      "review_sha256": "4800ba282e4c658ddf743e7ec4ae8c14a82a765c1372ae60b3fd9f8e50a368b0",
+      "check_sha256": "182d61be439e0b03aff75c15651f9fde2d88ee0b579a4e4106775fcb066fc340",
+      "challenge_sha256": "359005e3f0059013a5b41ddefbd80fb4a6ec42083b0c81047ecc8bdb90f067a3"
+    },
+    {
+      "label": "Repair 1",
+      "units": 28,
+      "reported": {
+        "abstain": 5,
+        "contradicted": 0,
+        "insufficient": 1,
+        "supported": 22
+      },
+      "caveat": "KV card still missing the originally designated attention-error criterion.",
+      "review_sha256": "d4a4a9f864026bf71306e812d8e0fb4a7e9fd041e1b9a528de21847517118b99",
+      "check_sha256": "8642f7baddd843ce49089760fca7ae048120c8ecb44ba79e207ceb3e5f56415f",
+      "challenge_sha256": "7ec3b67f17ac09fd17b32e93f4a984f7ac577a869726e83d1cae6473e5880b8e"
+    },
+    {
+      "label": "Repair 2",
+      "units": 28,
+      "reported": {
+        "abstain": 5,
+        "contradicted": 0,
+        "insufficient": 0,
+        "supported": 23
+      },
+      "caveat": "No reported blockers; five explicit unknowns retained. Same-family context-isolated reviewer, open development fixture only.",
+      "review_sha256": "acefa8475330a1f49264070c0d734d00fc1a4baacf4ef5393ce9dc65e1b090a1",
+      "check_sha256": "132249ba3685ff91d280c47da8f4920ff47e713bb8e5070803baa6217bfb24dc",
+      "challenge_sha256": "1b9bfe0d2639a1e947f84bab592b984dc3e122bfcf852f4ebec5b3a2f8509593"
+    }
+  ],
+  "changes": [
+    {
+      "item_id": "arxiv:2612.45999",
+      "slot": "limit",
+      "stage": "Repair 1",
+      "before": "The authors say optimal codebooks can differ by key, value and model family; the selected pairing is not best in every setting, several pairwise confidence intervals include zero, and causes of model differences remain unestablished.",
+      "after": "The authors say optimal codebooks can vary by key, value and model family. Expanded selection reduces geometric-mean perplexity by 1.59% versus the four hard-endpoint/tail-weighted soft-endpoint pairings and by 9.50% versus selection by attention-output error. The selected pairing is not best in every setting, several pairwise confidence intervals include zero, and causes of model differences remain unestablished."
+    },
+    {
+      "item_id": "arxiv:2612.45385",
+      "slot": "scope",
+      "stage": "Repair 1",
+      "before": "The authors describe a CPU-resident embedding bank coupled to a compact GPU module in LexA and evaluate lexical bank expansion on a synthetic biography benchmark and WikiDYK.",
+      "after": "The authors describe a CPU-resident embedding bank coupled to a compact GPU module in LexA, evaluate lexical-bank expansion on a synthetic biography benchmark, and separately compare knowledge acquisition on WikiDYK."
+    },
+    {
+      "item_id": "arxiv:2612.45385",
+      "slot": "limit",
+      "stage": "Repair 1",
+      "before": "The authors report the large QA gains on a synthetic biography benchmark; the WikiDYK result is a separate comparison.",
+      "after": "The authors report the bank-expansion QA gains on synthetic biographies; they separately compare knowledge acquisition with LoRA on WikiDYK, not as a reported bank-expansion experiment. The fixed parameter count in the expansion result refers to GPU-resident adapter parameters."
+    },
+    {
+      "item_id": "arxiv:2612.45999",
+      "slot": "scope",
+      "stage": "Repair 2",
+      "before": "The authors evaluate fixed model-specific key and value codebook pairs for two-bit KV-cache quantization on three instruction-tuned models of approximately 3B parameters, using WikiText-2 and C4; selection uses held-out calibration sequences.",
+      "after": "The authors evaluate offline selection of fixed model-specific key and value codebook pairs for two-bit KV-cache quantization on three instruction-tuned models of approximately 3B parameters using WikiText-2 and C4. Selection minimizes joint negative log-likelihood on held-out calibration sequences averaged over two residual-window settings; each pair is unchanged across layers, datasets and both windows."
+    },
+    {
+      "item_id": "arxiv:2612.45999",
+      "slot": "limit",
+      "stage": "Repair 2",
+      "before": "The authors say optimal codebooks can vary by key, value and model family. Expanded selection reduces geometric-mean perplexity by 1.59% versus the four hard-endpoint/tail-weighted soft-endpoint pairings and by 9.50% versus selection by attention-output error. The selected pairing is not best in every setting, several pairwise confidence intervals include zero, and causes of model differences remain unestablished.",
+      "after": "The authors report varying optima by key, value and model family. Expanded selection reduces geometric-mean perplexity by 1.59% versus the four hard-endpoint/tail-weighted soft-endpoint pairings and by 9.50% versus attention-output error, the originally designated validation criterion. Selected pairs are not always best; several pairwise confidence intervals include zero, and causes of model differences are unestablished."
+    }
+  ]
+}

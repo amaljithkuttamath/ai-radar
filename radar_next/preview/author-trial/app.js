@@ -26,3 +26,15 @@ function show(v,a){
  }
 }
 Promise.all([read("validation.json"),read("audit.json")]).then(([v,a])=>show(v,a)).catch(()=>{document.getElementById("cards").textContent="Could not load a matching, frozen proposal and audit.";});
+
+function showLoop(d){
+ if(d.publication_eligible!==false)throw Error("Unexpected publication status");
+ const target=document.getElementById("repair-loop"),diff=document.getElementById("repair-diff");
+ for(const stage of d.stages){
+   const block=el("article",undefined,"slot");
+   block.append(el("strong",stage.label),el("p",stage.reported.supported+" supported · "+stage.reported.insufficient+" insufficient · "+stage.reported.abstain+" abstained · "+stage.reported.contradicted+" contradicted ("+stage.units+" review units)"));
+   block.append(el("p",stage.caveat,"review"));target.append(block);
+ }
+ for(const change of d.changes){const block=el("article",undefined,"slot");block.append(el("strong",change.item_id+" · "+change.slot+" · "+change.stage),el("p","Before: "+change.before),el("p","After: "+change.after));diff.append(block);}
+}
+read("loop.json").then(showLoop).catch(()=>{document.getElementById("repair-loop").textContent="Recorded repair receipts unavailable.";});

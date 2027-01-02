@@ -1,0 +1,30 @@
+[
+  {
+    "label": "cs.LG historical window",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG+AND+submittedDate%3A%5B202612301840+TO+202701011840%5D&sortBy=submittedDate&sortOrder=descending&max_results=1",
+    "observed_at": "2027-01-02T06:37:57.912008+00:00",
+    "scope": "retrospective submittedDate query observed Jan2; not historical collection completeness",
+    "status": 200,
+    "bytes": 3362,
+    "sha256": "a10401c7228e0b358d4960ed05c19468ec8628b2cc0c82a840a29e304135ba2c",
+    "total_results": "269",
+    "return_id": "http://arxiv.org/abs/2612.51164v1",
+    "return_published": "2026-12-31T18:53:58Z",
+    "return_updated": "2026-12-31T18:53:58Z",
+    "return_primary_category": "stat.ML"
+  },
+  {
+    "label": "missing category union historical window",
+    "url": "https://export.arxiv.org/api/query?search_query=%28cat%3Acs.CR+OR+cat%3Acs.SE+OR+cat%3Acs.IR%29+AND+submittedDate%3A%5B202612301840+TO+202701011840%5D&sortBy=submittedDate&sortOrder=descending&max_results=1",
+    "observed_at": "2027-01-02T06:38:05.436107+00:00",
+    "scope": "retrospective submittedDate query observed Jan2; not historical collection completeness",
+    "status": 200,
+    "bytes": 3730,
+    "sha256": "812ffb5e783f0b6f514213b01840263b1d21e364f4094b4ca29818d99c063cd5",
+    "total_results": "94",
+    "return_id": "http://arxiv.org/abs/2612.51150v1",
+    "return_published": "2026-12-31T18:51:02Z",
+    "return_updated": "2026-12-31T18:51:02Z",
+    "return_primary_category": "cs.SE"
+  }
+]

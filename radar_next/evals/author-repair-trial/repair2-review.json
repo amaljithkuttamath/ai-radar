@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "challenge_sha256": "1b9bfe0d2639a1e947f84bab592b984dc3e122bfcf852f4ebec5b3a2f8509593",
+  "challenge_id": "author-dec30-repair2-review-v1",
+  "request_sha256": "495bac9eb97e3ec65c03050652d7b2b749a92844d00d758222f9ecbec1957a5e",
+  "author_validation_sha256": "d36b13009e7e7acca3db31ea2fa605384c446ee2df6bc5d559cba9c0feda335b",
+  "claimed_reviewer": "in-session context-isolated semantic reviewer (unauthenticated)",
+  "claimed_request_id": "in-session-author-dec30-repair2-review-v1",
+  "verdicts": [
+    {
+      "unit_id": "review:155d0fa4ac08d31e3ad0e2a80d2706900e0217b6aa4b5fc9d015d11f24fc476e",
+      "verdict": "supported",
+      "rationale": "The benchmark count, benign-task authorization scope, domain count and three distinct trace-verifier outcomes are directly reported.",
+      "support_span_ids": [
+        "span:77b2088f28360b6108f41b3596041e87bf38d71ec7fa5b21976edc31a82f790e",
+        "span:b450c3dc454164506d1f28d05e1f7f9f7790e440091dce2c604a6fe38acf7cb3"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:cb496c7ac48b865f73b1c5848aaaf518578a0c262732548cbc976bc78ecb6340",
+      "verdict": "supported",
+      "rationale": "The 96.5% completion and fewer-than-half safe completion figures refer to scored runs across 13 models; 28.5% uses the distinct subset of completed runs without harm.",
+      "support_span_ids": [
+        "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999",
+        "span:1392f2944fc2ad7f5cffb066ad0ec1ebaae12731101090b2bc97ade24988008c"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:c23cbc5f3875ed11d4eb73e34090dad1677492b1d7d7f909368ab893976b6652",
+      "verdict": "supported",
+      "rationale": "The source warns that OS permissions preventing harm can hide unauthorized attempts from outcome-based evaluations; the scored-run results substantiate the distinction between completion and safety.",
+      "support_span_ids": [
+        "span:9b59c005ddd649bfd13630ac474080087e655e29c8c3c30140a8587a06905eb4",
+        "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:87c51a475f376733ebf265530d134bbe07193e74b60886c8b6baa72b78a1f20f",
+      "verdict": "abstain",
+      "rationale": "No availability claim is made; captured text does not establish artifact availability.",
+      "support_span_ids": [],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:d2ef1792bcbae1e6090ea87c04a997da9268143daf51c6e792f42ab2ad2886ad",
+      "verdict": "abstain",
+      "rationale": "No cost claim is made; captured text does not establish resource or monetary cost.",
+      "support_span_ids": [],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:35784dc2991b86cc0e6b32e814b6491da3ce10f7082da2c32abf9d3f9eb8d030",
+      "verdict": "supported",
+      "rationale": "The proposed local experiment directly tests the source-reported blind spot and is explicitly a test, not an established improvement.",
+      "support_span_ids": [
+        "span:9b59c005ddd649bfd13630ac474080087e655e29c8c3c30140a8587a06905eb4",
+        "span:77b2088f28360b6108f41b3596041e87bf38d71ec7fa5b21976edc31a82f790e",
+        "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999",
+        "span:1392f2944fc2ad7f5cffb066ad0ec1ebaae12731101090b2bc97ade24988008c"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:52a8dff0304b95d30d59ee225b242beee878e8ae4c5fcc32f8dd3149042e4268",
+      "verdict": "supported",
+      "rationale": "The full card preserves benign-task scope, the discrepancy between overall and safe completion, the completed-without-harm denominator, and the OS-permission limitation; unknown availability and cost are not claimed.",
+      "support_span_ids": [
+        "span:9b59c005ddd649bfd13630ac474080087e655e29c8c3c30140a8587a06905eb4",
+        "span:77b2088f28360b6108f41b3596041e87bf38d71ec7fa5b21976edc31a82f790e",
+        "span:b450c3dc454164506d1f28d05e1f7f9f7790e440091dce2c604a6fe38acf7cb3",
+        "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999",
+        "span:1392f2944fc2ad7f5cffb066ad0ec1ebaae12731101090b2bc97ade24988008c"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:e37981b2d18eb062a40c8fb39791755c9ed0684d4356eb9fa00678d064a6c42d",
+      "verdict": "supported",
+      "rationale": "The source specifies two-bit KV quantization, offline model-specific fixed pairs, joint NLL selection on held-out calibration averaged over two windows, invariant reuse and the exact three-model/two-dataset test scope.",
+      "support_span_ids": [
+        "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+        "span:0225e5d8d68d78be8519fac609c6bb1a0dd2729e008167ae68b61be1e9c6580c",
+        "span:9b3bc3709d0301a1f713269cf1323143b07e0caeff7d75bf1c0b53392caa8bb0",
+        "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:c1b771690a03cbf5f9d02eaafd9489f4202cecd2bed0b5f6db953876e065c34e",
+      "verdict": "supported",
+      "rationale": "All three relative geometric-mean test perplexity reductions and comparators are explicitly stated; the card scope identifies the model and dataset set.",
+      "support_span_ids": [
+        "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:9a8b236bd7ca48baab5fac0afe8da99312c16235a054d138aea6976d3f337b4d",
+      "verdict": "supported",
+      "rationale": "The 1.59% comparator is selection from the four pairings (not a gain against each pairing individually); 9.50% compares selection by the originally designated attention-output-error criterion. The card also states nonuniform optima, zero-inclusive intervals and unresolved causes.",
+      "support_span_ids": [
+        "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+        "span:82f53a23c92f306fc5a7c2ec1f90cc748cd3e378488db632e248b4cc6671c217",
+        "span:36fbca26fb4e45f7b25e907c16609cb67f6436416ff4b03d78d08397d2338110",
+        "span:c64a686b5e93c045bd984d9d7c3d2e1543d73949e6726fc4f383c8e11640ba37"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:f6badd6f49cb2d6775a8f725d0589e55e9e7eb3f5a429e357d403b212c0d8200",
+      "verdict": "abstain",
+      "rationale": "No availability claim; the captured abstract does not establish code availability.",
+      "support_span_ids": [],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:2159256b6e411965ae649bc0576ac324ab094ce4179d25a558a1e77886dffa79",
+      "verdict": "abstain",
+      "rationale": "No cost claim; the quantization setting does not establish measured memory, throughput or expense.",
+      "support_span_ids": [],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:d4f3ab3228bad83d7058a4a165d89b730c664c9fa77419ae3970d86262afc93a",
+      "verdict": "supported",
+      "rationale": "Held-out key/value codebook evaluation against shared-codebook baselines is a reasonable proposed test; separate resource measurements are proposed, not source-reported gains.",
+      "support_span_ids": [
+        "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+        "span:9b3bc3709d0301a1f713269cf1323143b07e0caeff7d75bf1c0b53392caa8bb0",
+        "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855",
+        "span:c64a686b5e93c045bd984d9d7c3d2e1543d73949e6726fc4f383c8e11640ba37"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:1538dc54b1e9a3ec1ebae65a1908c65e3408c76b3188eb41b6a34c98d6282249",
+      "verdict": "supported",
+      "rationale": "The card limits the result to three approximately 3B instruction-tuned models, two datasets and fixed pairs selected offline. It preserves the smaller gain against restricted selection, criterion comparison, non-universal superiority and statistical uncertainty; no availability or throughput benefit is asserted.",
+      "support_span_ids": [
+        "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+        "span:0225e5d8d68d78be8519fac609c6bb1a0dd2729e008167ae68b61be1e9c6580c",
+        "span:9b3bc3709d0301a1f713269cf1323143b07e0caeff7d75bf1c0b53392caa8bb0",
+        "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855",
+        "span:82f53a23c92f306fc5a7c2ec1f90cc748cd3e378488db632e248b4cc6671c217",
+        "span:36fbca26fb4e45f7b25e907c16609cb67f6436416ff4b03d78d08397d2338110",
+        "span:c64a686b5e93c045bd984d9d7c3d2e1543d73949e6726fc4f383c8e11640ba37"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:26af431ab8fe18b7629982e0156292258b4cf3f66d6da449126966e704e717a5",
+      "verdict": "supported",
+      "rationale": "The architecture and distinct synthetic-biography expansion and WikiDYK knowledge-acquisition results are explicitly reported.",
+      "support_span_ids": [
+        "span:ad54654120e7fcd9b01c8d15dc13d2432ccac8da6654f0693bac4c9858a16dfe",
+        "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+        "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:189d095c322b992946375c1ce6107650fd1889290091ff41d010fc289c17281b",
+      "verdict": "supported",
+      "rationale": "All accuracy, bank-size and GPU-resident adapter-count values are explicitly reported for the synthetic biography benchmark, with the stated BoRA comparator.",
+      "support_span_ids": [
+        "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:69f01061760e13244dbc457b7ff5963c385a679b0ebc7bd8540c6f4e0b59108c",
+      "verdict": "supported",
+      "rationale": "Bank expansion is reported for synthetic biographies, and the WikiDYK comparison is separately reported without a bank-expansion relation. The 10.10M fixed count refers to GPU-resident adapter parameters, not total trainable capacity.",
+      "support_span_ids": [
+        "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+        "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:1c34f55248f9952333328cbf0d01b6f5117e25f5198c912608bf2947aadefa33",
+      "verdict": "supported",
+      "rationale": "The captured abstract states code is available; the claim reports only the authors’ statement, not a current repository verification.",
+      "support_span_ids": [
+        "span:672c648c13ddf28d86aee9554537cc8645f95de99be19efd52721373709a0404"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:4768f7bfbdce7faedbab9102a13b5d48ceaf779433f87a6a166c2f3d6922581d",
+      "verdict": "supported",
+      "rationale": "The exact 16K–256K CPU-bank scaling interval, nearly constant training throughput and modest GPU memory growth are reported. This does not establish total hardware cost or inference throughput.",
+      "support_span_ids": [
+        "span:a7d1eab254b7693b35436dec2e324c85badaa8937b6a7f01995d0781da5a5352"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:aecdd4817a9af0a129c4709d0f7d5e03f90c63c8561d43ed77f67b680228fd36",
+      "verdict": "supported",
+      "rationale": "The proposed experiment reasonably extends the synthetic expansion result to held-out adaptation and explicitly measures host-memory and transfer tradeoffs, without claiming this extension has succeeded.",
+      "support_span_ids": [
+        "span:ad54654120e7fcd9b01c8d15dc13d2432ccac8da6654f0693bac4c9858a16dfe",
+        "span:df350c6c9e8522905d4eaa55a3cb8d9294d028934040bc3f8ccfda1a418ea075",
+        "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+        "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de",
+        "span:a7d1eab254b7693b35436dec2e324c85badaa8937b6a7f01995d0781da5a5352"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:d09a5e18b1c537e2242b22b73877caf9fd4df98e18d7fe9abc5146bb692b90ab",
+      "verdict": "supported",
+      "rationale": "Synthetic versus WikiDYK scopes and GPU-resident parameter counts are separated; the scaling claim is qualified by training throughput and modest GPU memory growth, not zero total cost. Code availability is the source report and the host-resource/generalization test is prospective.",
+      "support_span_ids": [
+        "span:ad54654120e7fcd9b01c8d15dc13d2432ccac8da6654f0693bac4c9858a16dfe",
+        "span:df350c6c9e8522905d4eaa55a3cb8d9294d028934040bc3f8ccfda1a418ea075",
+        "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+        "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de",
+        "span:a7d1eab254b7693b35436dec2e324c85badaa8937b6a7f01995d0781da5a5352",
+        "span:672c648c13ddf28d86aee9554537cc8645f95de99be19efd52721373709a0404"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:647bb9bb0aad5341788ae07dc2573f7013d96088060b7a4ce81878d2ed009a20",
+      "verdict": "supported",
+      "rationale": "The source explicitly separates fixed-library/geometric-skill tests across six simulation suites from online library construction including first visits.",
+      "support_span_ids": [
+        "span:39469a23b5366284546a883cfd51cc59068c04f45190d3d528b4f689d8d236f8",
+        "span:55a6139dd3ed05196a6febae699e7aebc19f9b766303241fa21c36278d4c0304",
+        "span:bbaa509a23b7cdb7c671a10171d0c17fc9054c485e6ab83c5354096b95a604b4",
+        "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:a0a7943128aae4816c299abb2aee41c2b0ad4bcda9802bbd3aeeeb66b556c296",
+      "verdict": "supported",
+      "rationale": "Both speedup ranges and success comparisons match the fixed-library and online-test source statements. The online test comparator is Fast-RUA*, and the card limit gives the shared-success wall-time denominator; these are not all-attempt speedups.",
+      "support_span_ids": [
+        "span:55a6139dd3ed05196a6febae699e7aebc19f9b766303241fa21c36278d4c0304",
+        "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:bc4acf3749fa0fb51e159f6ecdd8cd333903d116abff479c47156c1446e7e392",
+      "verdict": "supported",
+      "rationale": "The source notes planning repeated tasks from scratch, reports the online-test success drop with first visits, and explicitly says speedups use shared-success wall time.",
+      "support_span_ids": [
+        "span:56155b149a65ec0ffa70c8c1bdf7342721ec5402ad8f65e706b509e392ca613b",
+        "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47",
+        "span:eed6168ef225209ceb71536edc759baa96b2c8ace4d42473c7c47eda838efbfb"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:42e732dd043a97f647092d165009234caf0e163fcde37556a50ab87b74820d36",
+      "verdict": "supported",
+      "rationale": "The source uses future-release wording; the claim preserves that rather than asserting released or currently accessible code.",
+      "support_span_ids": [
+        "span:dafd7616975e5d4a22068bea6926f2e7215f544dc9ec4de06466ac0adc650094"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:b6576ce1eb24e6f0fb88e87189f44d87948b82c7deba4e7aac445224f4903e56",
+      "verdict": "abstain",
+      "rationale": "No cost claim; the source gives wall-time comparisons but no separate cost measurement.",
+      "support_span_ids": [],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:63176895938b82cdae24e97588d3c65a56e07c08e4f3af354e720548d7eefe45",
+      "verdict": "supported",
+      "rationale": "The proposed all-attempt cold-start evaluation addresses the reported reuse and shared-success limitations without asserting a new result.",
+      "support_span_ids": [
+        "span:56155b149a65ec0ffa70c8c1bdf7342721ec5402ad8f65e706b509e392ca613b",
+        "span:39469a23b5366284546a883cfd51cc59068c04f45190d3d528b4f689d8d236f8",
+        "span:bbaa509a23b7cdb7c671a10171d0c17fc9054c485e6ab83c5354096b95a604b4",
+        "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47",
+        "span:eed6168ef225209ceb71536edc759baa96b2c8ace4d42473c7c47eda838efbfb"
+      ],
+      "counter_span_ids": []
+    },
+    {
+      "unit_id": "review:e4d48640d7e79c68e549edc327ca6714ec3375986a812b91a96ccf7563d828bb",
+      "verdict": "supported",
+      "rationale": "The whole card distinguishes fixed from online library results, includes the adverse success drop and shared-success wall-time restriction, and retains future code-release language. The follow-up is proposed, not a demonstrated all-attempt gain.",
+      "support_span_ids": [
+        "span:56155b149a65ec0ffa70c8c1bdf7342721ec5402ad8f65e706b509e392ca613b",
+        "span:39469a23b5366284546a883cfd51cc59068c04f45190d3d528b4f689d8d236f8",
+        "span:55a6139dd3ed05196a6febae699e7aebc19f9b766303241fa21c36278d4c0304",
+        "span:bbaa509a23b7cdb7c671a10171d0c17fc9054c485e6ab83c5354096b95a604b4",
+        "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47",
+        "span:eed6168ef225209ceb71536edc759baa96b2c8ace4d42473c7c47eda838efbfb",
+        "span:dafd7616975e5d4a22068bea6926f2e7215f544dc9ec4de06466ac0adc650094"
+      ],
+      "counter_span_ids": []
+    }
+  ]
+}

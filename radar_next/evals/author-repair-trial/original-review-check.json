@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "challenge_sha256": "359005e3f0059013a5b41ddefbd80fb4a6ec42083b0c81047ecc8bdb90f067a3",
+  "report_sha256": "4800ba282e4c658ddf743e7ec4ae8c14a82a765c1372ae60b3fd9f8e50a368b0",
+  "structurally_complete": true,
+  "reported_verdict_counts": {
+    "abstain": 5,
+    "contradicted": 0,
+    "insufficient": 3,
+    "supported": 20
+  },
+  "reported_blockers": [
+    "review:f3f0b75218a19063c9df9ba3f5f63eeb39f885bd00317f8036e5927bd36d50aa",
+    "review:2972f3d03026d5542df7f10fcad2937009fbd9334ae5909f322223dc740a7d96",
+    "review:4082945ed3947e69ad2278c8d318404b8e475e457d24b9b1d2ffbeef361a5e47"
+  ],
+  "unknown_author_slots": [
+    "review:68fcfc8ec562cd5b84d07862a3f62d4023cb2db19872abb286e189e68da897d5",
+    "review:617ab4f14dde9ef9d7ed5f25d3de2068e103bcf2f2909ae9c63fd86738815b26",
+    "review:270d84e9731924a656615cc2edfd405dda8e48ea8a28f3842e0beec0bb68360e",
+    "review:c2fb41a629206d76db6c578544d04a1f0f476b09125a5d5ad1755a586a2b93e4",
+    "review:b15b8665d68058bbb2fe069ffe6e8e74ed26176ba4410ce58354c255675009ff"
+  ],
+  "reviewer_identity_authenticated": false,
+  "author_identity_authenticated": false,
+  "provider_calls": 0,
+  "verified_semantic_support": "unassessed",
+  "publication_eligible": false,
+  "basis": "untrusted reported verdicts; no authenticated attestation or entailment validation",
+  "check_sha256": "182d61be439e0b03aff75c15651f9fde2d88ee0b579a4e4106775fcb066fc340"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "challenge_sha256": "1b9bfe0d2639a1e947f84bab592b984dc3e122bfcf852f4ebec5b3a2f8509593",
+  "report_sha256": "acefa8475330a1f49264070c0d734d00fc1a4baacf4ef5393ce9dc65e1b090a1",
+  "structurally_complete": true,
+  "reported_verdict_counts": {
+    "abstain": 5,
+    "contradicted": 0,
+    "insufficient": 0,
+    "supported": 23
+  },
+  "reported_blockers": [],
+  "unknown_author_slots": [
+    "review:87c51a475f376733ebf265530d134bbe07193e74b60886c8b6baa72b78a1f20f",
+    "review:d2ef1792bcbae1e6090ea87c04a997da9268143daf51c6e792f42ab2ad2886ad",
+    "review:f6badd6f49cb2d6775a8f725d0589e55e9e7eb3f5a429e357d403b212c0d8200",
+    "review:2159256b6e411965ae649bc0576ac324ab094ce4179d25a558a1e77886dffa79",
+    "review:b6576ce1eb24e6f0fb88e87189f44d87948b82c7deba4e7aac445224f4903e56"
+  ],
+  "reviewer_identity_authenticated": false,
+  "author_identity_authenticated": false,
+  "provider_calls": 0,
+  "verified_semantic_support": "unassessed",
+  "publication_eligible": false,
+  "basis": "untrusted reported verdicts; no authenticated attestation or entailment validation",
+  "check_sha256": "132249ba3685ff91d280c47da8f4920ff47e713bb8e5070803baa6217bfb24dc"
+}
