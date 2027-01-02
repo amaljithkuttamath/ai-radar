@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "historical_replay_date": "2026-12-30",
+  "observed_date": "2027-01-02",
+  "evidence_scope": "post_replay_targeted_versioned_full_text_check",
+  "frozen_archive_evidence": false,
+  "independent_replication": false,
+  "full_edition_review": false,
+  "publication_eligible": false,
+  "cards": [
+    {
+      "id": "naver-omni",
+      "source": "https://arxiv.org/html/2612.43893v2",
+      "locations": [
+        {"section": "4.8.2", "url": "https://arxiv.org/html/2612.43893v2#:~:text=4.8.2%20Controllability", "anchor": "on requests for more than will be used"},
+        {"section": "Appendix C.4, Table 25", "url": "https://arxiv.org/html/2612.43893v2#:~:text=Table%2025%3A", "anchor": "on the other 244 tasks"}
+      ],
+      "metric_scope": "H²WA mean Cπ on requests exceeding intended use: valid episodes matching both the amount and operator response, equal-weight mean across six policies. SP is system policy alone; SF also includes facts extracted by the same model.",
+      "values_pct": {"SP": 34.4, "SF": 47.2, "constant_agent": 45, "untuned_SP": 33.2, "untuned_SF": 46.6, "highest_compared_SF_Muse_Ember_1_1": 72.9},
+      "tasks": {"total": 283, "prompt_adjusted": 39, "remaining": 244, "websites": 15},
+      "decision": "Retain hold; test against fixed policy baseline and require policy control in intended workflows before adoption.",
+      "availability": "The report announces planned NAVER service availability; current access and customer pricing were not verified."
+    },
+    {
+      "id": "pixelworld",
+      "source": "https://arxiv.org/html/2612.47147v1",
+      "locations": [
+        {"section": "6.6", "url": "https://arxiv.org/html/2612.47147v1#:~:text=6.6%20How%20Visually%20Realistic", "anchor": "visual realism falls noticeably behind video diffusion"},
+        {"section": "Appendix C.4, Table 17", "url": "https://arxiv.org/html/2612.47147v1#:~:text=Table%2017%3A", "anchor": "Visual quality and photographic realism"},
+        {"section": "Appendix C.4, Table 18", "url": "https://arxiv.org/html/2612.47147v1#:~:text=Table%2018%3A", "anchor": "Blind pairwise VLM evaluation outcomes"}
+      ],
+      "table_17": {
+        "metric_scope": "Photographic realism rated 1–5 by GPT-6.1-Sol from eight frames per clip; fidelity metrics PSNR and FVD assess reference comparison.",
+        "columns": ["PSNR_higher", "FVD_lower", "realism_higher"],
+        "Physics-IQ": {"PixelWorld_GPT-6.3-Astra": [23.26, 252.37, 4.770], "MiniMax_H3": [22.32, 333.47, 4.947]},
+        "PCVE": {"PixelWorld_GPT-6.3-Astra": [35.03, 441.44, 3.062], "MiniMax_H3": [21.26, 449.35, 3.171]},
+        "PhyGenBench_text_only_realism": {"PixelWorld_GPT-6.3-Astra": 3.378, "MiniMax_H3": 4.672}
+      },
+      "table_18": {
+        "scope": "Four VLM judges from three model families, randomized A/B six-frame strips, strict plurality per item; not human ratings. PixelWorld GPT-6.3-Astra vs 50-step MiniMax H3.",
+        "outcome_order": ["PixelWorld_win", "MiniMax_H3_win", "unresolved"],
+        "all_four": {"Physics-IQ_motion_66": [45, 15, 6], "PhyGenBench_physics_80": [44, 20, 16], "PhyGenBench_realism_80": [6, 73, 1]},
+        "two_non_GPT": {"Physics-IQ_motion_66": [29, 11, 26], "PhyGenBench_physics_80": [29, 13, 38], "PhyGenBench_realism_80": [4, 64, 12]}
+      },
+      "decision": "Separate physical/task correctness from photographic quality; predefine realism floor, cost and runtime limits on matched prompts.",
+      "availability": "Paper version only; access to named models, licenses of implementation artifacts and reproducibility were not verified."
+    },
+    {
+      "id": "selection-regret",
+      "source": "https://arxiv.org/html/2612.47170v1",
+      "locations": [
+        {"section": "4.1", "url": "https://arxiv.org/html/2612.47170v1#:~:text=4.1%20Rank%20correlation", "anchor": "An exact permutation test"},
+        {"section": "Appendix L, Table 35", "url": "https://arxiv.org/html/2612.47170v1#:~:text=Table%2035%3A", "anchor": "RoboReward-4B"},
+        {"section": "5.2", "url": "https://arxiv.org/html/2612.47170v1#:~:text=5.2%20Limitations", "anchor": "The study covers two benchmarks"}
+      ],
+      "metric_scope": "ArmnetBench pooled strict success, 2518 rollouts of seven policies on 12 tasks; cost of the fixed full-data pick in success points.",
+      "Qwen2.5-VL-72B": {"pick": "pi_0.5", "tau": 0.524, "tau_95_interval": [0.143, 0.683], "exact_one_sided_p": 0.068},
+      "RoboReward-4B": {"pick": "pi_0", "tau": 0.429, "tau_95_interval": [0.238, 0.714], "exact_one_sided_p": 0.119, "frozen_regret_points": 12.5, "regret_95_interval": [6.1, 18.7], "session_inflated_interval": [3.7, 21.0], "regret_counting_suboptimal_success_points": 11.1, "sensitivity_interval": [5.0, 17.3]},
+      "decision": "Add regret with uncertainty and reference population scope; do not infer universal ranking or significant correlation. RoboArena decision-cost analyses remain exploratory.",
+      "availability": "Paper version only; implementation and released artifact claims were not replicated."
+    }
+  ]
+}

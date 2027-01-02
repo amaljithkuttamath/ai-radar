@@ -1,0 +1,2245 @@
+{
+  "status": "exploratory_open_development_redteam_not_held_out",
+  "source_commit": "d390d809",
+  "fixture_sha256": "cfdc15c320149cc5a71707233a2696173ca474f9a1e7b7d89244e8de0c147847",
+  "inherited_fixture_sha256": "7ced807b25be919de03bdd4bda40fa5d481b897998bfd51a2840b73c486c4ddd",
+  "source_checks": 53,
+  "synthetic": {
+    "first_latest": {
+      "latest_query": "What is the latest Blue Widget version?",
+      "latest_rank": [
+        "old",
+        "new"
+      ],
+      "first_query": "What is the first Blue Widget version?",
+      "first_rank": [
+        "old",
+        "new"
+      ],
+      "expected_latest_first": "new",
+      "expected_first_first": "old"
+    },
+    "date_parsing": {
+      "between Dec 28\u201331": [
+        "2026-12-28"
+      ],
+      "between Dec 28 and 31": [
+        "2026-12-28"
+      ],
+      "2026/12/30 vs 2026/12/31": [],
+      "Dec 30, 2026 to Jan 1, 2027": [
+        "2026-12-30",
+        "2027-01-01"
+      ],
+      "Feb 29": [],
+      "December 2026": []
+    },
+    "substring_collision": {
+      "query": "Neural metamodel",
+      "ranked": [
+        "relevant",
+        "unrelated",
+        "irrelevant"
+      ],
+      "aliases": {
+        "relevant": [
+          "metamodel",
+          "neuralmetamodel"
+        ],
+        "irrelevant": [
+          "alienmetamodel",
+          "metamodel"
+        ],
+        "unrelated": [
+          "neuralmeta"
+        ]
+      }
+    }
+  },
+  "variants": {
+    "descriptive": {
+      "queries": [
+        {
+          "question_id": "same-paper-different-feed",
+          "query": "Between 2026-12-30 and 2026-12-31, was regret caused by picking the wrong model in the same publication, or did another result appear?",
+          "eligible": 1854,
+          "bm25_ranked_ids": [
+            "obs:81b7d0fffc046d37adadb6d44d961c7340b55c1687f7c3f00da0e0669fec1102",
+            "obs:fa69ffa02a02c0fff2d64a2c48059d3db516230acc408424df6952b997f7fa8a",
+            "obs:afc69d9923bb0d86a7b2e63341de4546495b4ea031b87f925c583f994cf1f907",
+            "obs:fd6615be19923b7b2de24ea4046763f17945eff43c1be8b8f0389216efadade2",
+            "obs:a72146da6a177669620b854e28d67e02047aaa449811767bcf7b87788bbbb7ed",
+            "obs:f7cdad46cb17d0754cc652ca041c869dac5204e0821271948222a18567c099d9",
+            "obs:243ca62b6ee59cce22836bd90bf74ea7cb92ea0d4eaf6345518da3bfbfc62507",
+            "obs:30ea5b573adb3f4636d1421ed990048b2adf5d7cc51dc9f726d8ace456f49f65",
+            "obs:b74335a5ee51afff54e5daeca5e552c786fb3c8b88b13528208c6bc8be2b6e41",
+            "obs:acc6bb85c720e04a1401a263987a226f049e569393c325c8561a85c15d5be93f"
+          ],
+          "temporal_ranked_ids": [
+            "obs:81b7d0fffc046d37adadb6d44d961c7340b55c1687f7c3f00da0e0669fec1102",
+            "obs:fa69ffa02a02c0fff2d64a2c48059d3db516230acc408424df6952b997f7fa8a",
+            "obs:afc69d9923bb0d86a7b2e63341de4546495b4ea031b87f925c583f994cf1f907",
+            "obs:fd6615be19923b7b2de24ea4046763f17945eff43c1be8b8f0389216efadade2",
+            "obs:a72146da6a177669620b854e28d67e02047aaa449811767bcf7b87788bbbb7ed",
+            "obs:f7cdad46cb17d0754cc652ca041c869dac5204e0821271948222a18567c099d9",
+            "obs:243ca62b6ee59cce22836bd90bf74ea7cb92ea0d4eaf6345518da3bfbfc62507",
+            "obs:30ea5b573adb3f4636d1421ed990048b2adf5d7cc51dc9f726d8ace456f49f65",
+            "obs:b74335a5ee51afff54e5daeca5e552c786fb3c8b88b13528208c6bc8be2b6e41",
+            "obs:acc6bb85c720e04a1401a263987a226f049e569393c325c8561a85c15d5be93f"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "glm-task-tag-change",
+          "query": "What change in task category did zai-org\u2019s GLM 5.4 receive over the last two December captures?",
+          "eligible": 1854,
+          "bm25_ranked_ids": [
+            "obs:1fdada8cd5e28af3e91b658ce36560c9074a9f68ca387cc9b2a030121461ef85",
+            "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+            "obs:e613fe8a183f2b7cb7b5bb3757c63d3e3a2e99ccec0ae9fa065a4b180a47276e",
+            "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe",
+            "obs:12aaab592eccf0aee8ebe6e837fbed311ff1505d63d2cc2ca7c352471bf54340",
+            "obs:8acf9a2139c5296bdababc46551dbd75a2ac274eba3016e8a7843850e0a27b8a",
+            "obs:0364a23f1501cae7d40dbba108bdb0e1d046228a7fec6bdd954608c3de7ca766",
+            "obs:c3334cc03f3a04f2a66fb4024138e72f3822cdfcf56a3c9f5bf1126eac9769f9",
+            "obs:8975e0c4caa721e0f14afad5e7b1cbbde8c1db1781b92e54d876973d486de8d2",
+            "obs:72f9b415d28c1be215303981a644c446bee9788f51922e9ace4b0577f89e8058"
+          ],
+          "temporal_ranked_ids": [
+            "obs:e613fe8a183f2b7cb7b5bb3757c63d3e3a2e99ccec0ae9fa065a4b180a47276e",
+            "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe",
+            "obs:12aaab592eccf0aee8ebe6e837fbed311ff1505d63d2cc2ca7c352471bf54340",
+            "obs:8acf9a2139c5296bdababc46551dbd75a2ac274eba3016e8a7843850e0a27b8a",
+            "obs:0364a23f1501cae7d40dbba108bdb0e1d046228a7fec6bdd954608c3de7ca766",
+            "obs:c3334cc03f3a04f2a66fb4024138e72f3822cdfcf56a3c9f5bf1126eac9769f9",
+            "obs:8975e0c4caa721e0f14afad5e7b1cbbde8c1db1781b92e54d876973d486de8d2",
+            "obs:72f9b415d28c1be215303981a644c446bee9788f51922e9ace4b0577f89e8058",
+            "obs:0eb8398a4b67125935cf3979ff4fae909c66503f67cf57987898fa86a0f9c531",
+            "obs:7cbe585e300e938cf2fc3a8c6db4850a9673851a91073f734c4536395b1c6e7c"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 1,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.5,
+              "known_distractor_hits": 2,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.5,
+              "known_distractor_hits": 2,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.5,
+              "known_distractor_hits": 2,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 1,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.5,
+              "known_distractor_hits": 1,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.5,
+              "known_distractor_hits": 1,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.5,
+              "known_distractor_hits": 1,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "aiskilltree-number-change",
+          "query": "Did unixcodef1wn AI skills hierarchy documentation revise the tally of its learning resources from 2026-12-31 to 2027-01-01?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76",
+            "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+            "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a",
+            "obs:af7bbca64e98c028a19a755215fc20319db6639e97f9f409712b956315424dd0",
+            "obs:ce0036c40f2040f9c1f7eb127426bd09f59cb5f141475bd3817aac2ae63684d2",
+            "obs:36e36b2839b5b712101f0dfbec39ca0ec9134552b80d934ca3ef3b02a23c0166",
+            "obs:b0889167218b26f1a7bbba526e4c5636fced9fcd5f835acd36f184adfee80da2",
+            "obs:8ded4be606cd819fd6bce51674fe1122ca0903929fa6c4c6e68293624f4dd2d2",
+            "obs:38c7a409a9a78421fb637bc17e1a25b33b87c6cb203b9461ae94711f0f9ea59e",
+            "obs:27781fd0d405826299c4cb77b524a1f46798ff191fa27fbb56528ba0dd727c47"
+          ],
+          "temporal_ranked_ids": [
+            "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+            "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76",
+            "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a",
+            "obs:af7bbca64e98c028a19a755215fc20319db6639e97f9f409712b956315424dd0",
+            "obs:ce0036c40f2040f9c1f7eb127426bd09f59cb5f141475bd3817aac2ae63684d2",
+            "obs:36e36b2839b5b712101f0dfbec39ca0ec9134552b80d934ca3ef3b02a23c0166",
+            "obs:b0889167218b26f1a7bbba526e4c5636fced9fcd5f835acd36f184adfee80da2",
+            "obs:8ded4be606cd819fd6bce51674fe1122ca0903929fa6c4c6e68293624f4dd2d2",
+            "obs:38c7a409a9a78421fb637bc17e1a25b33b87c6cb203b9461ae94711f0f9ea59e",
+            "obs:27781fd0d405826299c4cb77b524a1f46798ff191fa27fbb56528ba0dd727c47"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "openfrontier-popularity-not-quality",
+          "query": "Compare download statistics for aimar00\u2019s ten-thousand-record frontier data collection from 28 Dec to 1 Jan. Does the description change?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:3da4385838fb04415a2521566a7c738f3d7a9be5dcecb4c92e9aa88ba2afba3f",
+            "obs:64d3ac567e742467e64699c93293f003745790e00c5360473f19fb2319bfbf12",
+            "obs:ffd940d4f1e8127a01904c270737e9d39ba23af3d793146d29a3abb6adfac7da",
+            "obs:1bbca04414730c863f066021afea642ff71089e6e58c1a2d51cedd9cd47289f0",
+            "obs:35186dd75ad91a7f80ea52788f1c6b189e1214cb561829d14a68186595ac34ce",
+            "obs:9326c9720c19674b3f517c2ad20c9c6c2ab0c0d4945c4a1662c11fad09ff6cdd",
+            "obs:d14808b268cd31d0a9ed38764e7fafdd4eddfa60c01833fa27595d2e8caeff9e",
+            "obs:7dd03b7bba92c169e971d4248b7be71a9c3877bf5ba3da4ea26572fbb7a64c99",
+            "obs:f3f78e91f6ee0476d0744554a26f973a744d82f2af81bc43e7f6da8c8e1e1df9",
+            "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e"
+          ],
+          "temporal_ranked_ids": [
+            "obs:3da4385838fb04415a2521566a7c738f3d7a9be5dcecb4c92e9aa88ba2afba3f",
+            "obs:64d3ac567e742467e64699c93293f003745790e00c5360473f19fb2319bfbf12",
+            "obs:ffd940d4f1e8127a01904c270737e9d39ba23af3d793146d29a3abb6adfac7da",
+            "obs:1bbca04414730c863f066021afea642ff71089e6e58c1a2d51cedd9cd47289f0",
+            "obs:35186dd75ad91a7f80ea52788f1c6b189e1214cb561829d14a68186595ac34ce",
+            "obs:9326c9720c19674b3f517c2ad20c9c6c2ab0c0d4945c4a1662c11fad09ff6cdd",
+            "obs:d14808b268cd31d0a9ed38764e7fafdd4eddfa60c01833fa27595d2e8caeff9e",
+            "obs:7dd03b7bba92c169e971d4248b7be71a9c3877bf5ba3da4ea26572fbb7a64c99",
+            "obs:f3f78e91f6ee0476d0744554a26f973a744d82f2af81bc43e7f6da8c8e1e1df9",
+            "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.1,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.1,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "skycua-not-observed-end-to-end",
+          "query": "What can the archive tell us about the graphical interface agent speedup on Dec 31 and its absence Jan 1?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:dfa66d39f709d1fb1061e32abdd7f9febefe5e354c826adb930dbc2f65e943a2",
+            "obs:d57b05233691e1aa6d7474b4abbe3211f8f6f506b1ce708a13bdc27ac6339822",
+            "obs:a2b6d4657f318346edd73292a64bb9548b28935996c1f4dccd14587cd38cc8e8",
+            "obs:73e66ab3a0390b2c125d4f72c50d5dec27cf18dbe03ca62204b409e8238a3c35",
+            "obs:3325f8c8630ec23be870af05397dc5e3b80c9c4a1d76935ac6372dcb206b9695",
+            "obs:6347ca367d81f05e7a12d3a56e17c5ec1c29db427d67c6a32ef03c0e937265f6",
+            "obs:7c96f412d7af40c58831b76be39f461cc9c3baecbda1b3e22edba6d40c4722c5",
+            "obs:57f6e2a7b5b2b16a149aa398051eeffd343b82a99d4b89ddb4cf8ed621e37974",
+            "obs:8ded4be606cd819fd6bce51674fe1122ca0903929fa6c4c6e68293624f4dd2d2",
+            "obs:5a8849e5167acfcdc6822dce1c3241e6221aaa59393a4a900a3426be71a8c440"
+          ],
+          "temporal_ranked_ids": [
+            "obs:dfa66d39f709d1fb1061e32abdd7f9febefe5e354c826adb930dbc2f65e943a2",
+            "obs:d57b05233691e1aa6d7474b4abbe3211f8f6f506b1ce708a13bdc27ac6339822",
+            "obs:a2b6d4657f318346edd73292a64bb9548b28935996c1f4dccd14587cd38cc8e8",
+            "obs:73e66ab3a0390b2c125d4f72c50d5dec27cf18dbe03ca62204b409e8238a3c35",
+            "obs:3325f8c8630ec23be870af05397dc5e3b80c9c4a1d76935ac6372dcb206b9695",
+            "obs:6347ca367d81f05e7a12d3a56e17c5ec1c29db427d67c6a32ef03c0e937265f6",
+            "obs:7c96f412d7af40c58831b76be39f461cc9c3baecbda1b3e22edba6d40c4722c5",
+            "obs:57f6e2a7b5b2b16a149aa398051eeffd343b82a99d4b89ddb4cf8ed621e37974",
+            "obs:8ded4be606cd819fd6bce51674fe1122ca0903929fa6c4c6e68293624f4dd2d2",
+            "obs:5a8849e5167acfcdc6822dce1c3241e6221aaa59393a4a900a3426be71a8c440"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "hn-code-authorship-unknown",
+          "query": "Was the program that outperformed neural networks authored by people? Check Dec 30.",
+          "eligible": 1259,
+          "bm25_ranked_ids": [
+            "obs:271a661aaac2f9f38c05ba639e1f412ae8ec21b20eca906d2f5e4dbfa85e05b8",
+            "obs:4ffac857178bd8b5dde5e3a984f76da544548a806916ce5de7391bbe91823ea3",
+            "obs:8fe05e34598a8af53e2455f7154f319fac9c0f95f1a372c5646253ea116c7356",
+            "obs:360dcff7ce335ef39886d20ff7aabbb410ffccb4b4a609abdd7033add86f36d2",
+            "obs:3de5bad1ffb2682169a1a8730ce204411a9db06cfb28e78f9ea28ad580003e4b",
+            "obs:9e82ee7594d55551cc1a5a372e844d0c6c7704b5a8aedecd982f3ca2ba786c7e",
+            "obs:5b0b24ddf7b3327bdfffcda2a8320ec8e4e4ea20684b7c241968ac65b323634b",
+            "obs:022bdac5600df0deb4a296c621fc35954d04e41c0a4f644fdc20b9941f8ae962",
+            "obs:3ea7e0b79db97f60d37b31374cf72087fe4c2996d9e4e595b43ebaa871e10556",
+            "obs:c7863a5c54623ed33c5e13fd21b6589815b19fab369c66c0241eb462c525f45e"
+          ],
+          "temporal_ranked_ids": [
+            "obs:271a661aaac2f9f38c05ba639e1f412ae8ec21b20eca906d2f5e4dbfa85e05b8",
+            "obs:4ffac857178bd8b5dde5e3a984f76da544548a806916ce5de7391bbe91823ea3",
+            "obs:8fe05e34598a8af53e2455f7154f319fac9c0f95f1a372c5646253ea116c7356",
+            "obs:360dcff7ce335ef39886d20ff7aabbb410ffccb4b4a609abdd7033add86f36d2",
+            "obs:3de5bad1ffb2682169a1a8730ce204411a9db06cfb28e78f9ea28ad580003e4b",
+            "obs:9e82ee7594d55551cc1a5a372e844d0c6c7704b5a8aedecd982f3ca2ba786c7e",
+            "obs:5b0b24ddf7b3327bdfffcda2a8320ec8e4e4ea20684b7c241968ac65b323634b",
+            "obs:022bdac5600df0deb4a296c621fc35954d04e41c0a4f644fdc20b9941f8ae962",
+            "obs:3ea7e0b79db97f60d37b31374cf72087fe4c2996d9e4e595b43ebaa871e10556",
+            "obs:c7863a5c54623ed33c5e13fd21b6589815b19fab369c66c0241eb462c525f45e"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "instant-rua-wall-time-scope",
+          "query": "What exactly is the denominator for the reported speed-up in the instant reusable attack library study?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:0a595afccf5caa756944b753a5d74204977d749fa96bc46d8c304ed6b5d40180",
+            "obs:9e82ee7594d55551cc1a5a372e844d0c6c7704b5a8aedecd982f3ca2ba786c7e",
+            "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "obs:77f4864d0c3393378d8d0f5f0c4bd31f98f18e2bfd57e6829f4921db3e725abd",
+            "obs:22adc47b4b002159d4f392fe3284f26b8aaab931c2d6c1f7cd6caabd03edbb6a",
+            "obs:44360ab44011b8ca4a410fd735ecd2a21023c18bcf6d9b8c6f6afd2fd91ba66a",
+            "obs:cb885f9ff99c3d3d8555c4ba4d2c6f6db7c801717ce2de001021057d138689ee",
+            "obs:708d475df0a968893455a622e91f9a5ad5d7532a52d4ca073a46e077562a640c",
+            "obs:10b3db0789a8c83d1f683bccb912c9858eb07c8d40dd5ca8796d8e9ab581e044",
+            "obs:1437ea04568c517e3abb47c739f0c72bb0c76407c377250fda4e9a0077a48c05"
+          ],
+          "temporal_ranked_ids": [
+            "obs:0a595afccf5caa756944b753a5d74204977d749fa96bc46d8c304ed6b5d40180",
+            "obs:9e82ee7594d55551cc1a5a372e844d0c6c7704b5a8aedecd982f3ca2ba786c7e",
+            "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "obs:77f4864d0c3393378d8d0f5f0c4bd31f98f18e2bfd57e6829f4921db3e725abd",
+            "obs:22adc47b4b002159d4f392fe3284f26b8aaab931c2d6c1f7cd6caabd03edbb6a",
+            "obs:44360ab44011b8ca4a410fd735ecd2a21023c18bcf6d9b8c6f6afd2fd91ba66a",
+            "obs:cb885f9ff99c3d3d8555c4ba4d2c6f6db7c801717ce2de001021057d138689ee",
+            "obs:708d475df0a968893455a622e91f9a5ad5d7532a52d4ca073a46e077562a640c",
+            "obs:10b3db0789a8c83d1f683bccb912c9858eb07c8d40dd5ca8796d8e9ab581e044",
+            "obs:1437ea04568c517e3abb47c739f0c72bb0c76407c377250fda4e9a0077a48c05"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "lego-training-and-access",
+          "query": "Which component of segment-anything using building blocks is trained, what part requires no training, and can I access the artifacts?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:943f4ec1cf0c3c9069f47dfcc358b79ac9ef23b12d2c063abbed5c9f1a633448",
+            "obs:e1008f50302b0e5e0773c8c148c731df5aa241362fbd3283d97dfb0fcaf4fe54",
+            "obs:e79b4bf1254fab3e2b597bd5546e3b12c24845e2facbcb5f5ec0df4faa3c14b2",
+            "obs:a049762b6bb80fa2423816063b8fd0d18dd7ae15174fece24178ccb58d17fef4",
+            "obs:b63ce154b47431eefc03693e02cf7d0a993d8b207744becf6ba461c26771bfd2",
+            "obs:e936207906c0794abe9aad97d1563e91cd78f4bcf403e056ed6c29cb3dad3e80",
+            "obs:6d537d1e30bc821d13e7b9edf46929ce3fa2907742f0d4148244c156a0b7553a",
+            "obs:8acf9a2139c5296bdababc46551dbd75a2ac274eba3016e8a7843850e0a27b8a",
+            "obs:dfe76fe683384fc3e010b3577167f421bc60ec11c90dce0d5a70af501587e16e",
+            "obs:b137b02140fce098bd641c3daffd455552a108d6e7a2e1826fce4ba715ca5fdf"
+          ],
+          "temporal_ranked_ids": [
+            "obs:943f4ec1cf0c3c9069f47dfcc358b79ac9ef23b12d2c063abbed5c9f1a633448",
+            "obs:e1008f50302b0e5e0773c8c148c731df5aa241362fbd3283d97dfb0fcaf4fe54",
+            "obs:e79b4bf1254fab3e2b597bd5546e3b12c24845e2facbcb5f5ec0df4faa3c14b2",
+            "obs:a049762b6bb80fa2423816063b8fd0d18dd7ae15174fece24178ccb58d17fef4",
+            "obs:b63ce154b47431eefc03693e02cf7d0a993d8b207744becf6ba461c26771bfd2",
+            "obs:6d537d1e30bc821d13e7b9edf46929ce3fa2907742f0d4148244c156a0b7553a",
+            "obs:8acf9a2139c5296bdababc46551dbd75a2ac274eba3016e8a7843850e0a27b8a",
+            "obs:dfe76fe683384fc3e010b3577167f421bc60ec11c90dce0d5a70af501587e16e",
+            "obs:b137b02140fce098bd641c3daffd455552a108d6e7a2e1826fce4ba715ca5fdf",
+            "obs:07dc3ac389ab87d5ec087eddc0a17065f7925a528fd229c94a52f242482d04cb"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "pixelworld-artifacts",
+          "query": "Where can I find the source code and companion project website of the visual task benchmark in pixel-based worlds?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:69c4c88920b5e579a821332fc6dd4ec5ceec918249f6028689728221a934ccdf",
+            "obs:f96c8e97c902afa42fc57a1396b151ad57d299ae88401d27f781606110a126f8",
+            "obs:db22d148199687eabc355013b98f8324195626dca387060882b4996d9e1d64ff",
+            "obs:fc91bd2ec9a700a44d41c7c4c012039aa14a764544b257feaa8d9adb74673640",
+            "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+            "obs:9cff79d57bd7c169dd1a7142a20d320677d7f7434fffe3356e1dc4eeb1bedc5d",
+            "obs:7a530f0bb3c7a7fee286f99a0f84e8a4716a9be389787c38eb614d098bf96e77",
+            "obs:793b52666c596c48c2e01d14fbffce068146e37e2333d3527f2d5a253bea43cf",
+            "obs:19a7372eb7a7588f537af7f3fc557f9eff771b6542a574ca8e8982ce7bf00925",
+            "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+          ],
+          "temporal_ranked_ids": [
+            "obs:69c4c88920b5e579a821332fc6dd4ec5ceec918249f6028689728221a934ccdf",
+            "obs:f96c8e97c902afa42fc57a1396b151ad57d299ae88401d27f781606110a126f8",
+            "obs:db22d148199687eabc355013b98f8324195626dca387060882b4996d9e1d64ff",
+            "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+            "obs:9cff79d57bd7c169dd1a7142a20d320677d7f7434fffe3356e1dc4eeb1bedc5d",
+            "obs:7a530f0bb3c7a7fee286f99a0f84e8a4716a9be389787c38eb614d098bf96e77",
+            "obs:793b52666c596c48c2e01d14fbffce068146e37e2333d3527f2d5a253bea43cf",
+            "obs:19a7372eb7a7588f537af7f3fc557f9eff771b6542a574ca8e8982ce7bf00925",
+            "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8",
+            "obs:265764f652118d4b65a68b04268c2f8e66bf690e62a0402b93a6b240fc5ddd0d"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.1,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.1111111111111111,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "loopnpo-abstract-change",
+          "query": "Does the 62 percent reduction in GPU time change from 31 Dec to 1 Jan for work on nonuniform forgetting with common model parameters?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab",
+            "obs:dc261099f9a780ed15767a27a27ef7b28debe06e29e3bcb300c27795aa0f178a",
+            "obs:cab99337e6180fd7e3387e3afda76bd40ad4548acedbf4a04711d0175ef957a6",
+            "obs:7c8d3a51ac3c869212a01575cc767c40a209b1ad34147e7b714bc02af5cdd671",
+            "obs:4da7c72fc56cb30c9527a51f20ad2823f886751a4f284472e3fd28dbe56ce130",
+            "obs:0eb8398a4b67125935cf3979ff4fae909c66503f67cf57987898fa86a0f9c531",
+            "obs:52cca2cab5e20a5512619468b4dd1432a895e815ee2f94a6cb875d712a9d8f17",
+            "obs:3c5463ed616d7f282f57bdf8b1061462cc19174f270ee5dc28fc98ba683f1d59"
+          ],
+          "temporal_ranked_ids": [
+            "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab",
+            "obs:dc261099f9a780ed15767a27a27ef7b28debe06e29e3bcb300c27795aa0f178a",
+            "obs:cab99337e6180fd7e3387e3afda76bd40ad4548acedbf4a04711d0175ef957a6",
+            "obs:7c8d3a51ac3c869212a01575cc767c40a209b1ad34147e7b714bc02af5cdd671",
+            "obs:4da7c72fc56cb30c9527a51f20ad2823f886751a4f284472e3fd28dbe56ce130",
+            "obs:0eb8398a4b67125935cf3979ff4fae909c66503f67cf57987898fa86a0f9c531",
+            "obs:52cca2cab5e20a5512619468b4dd1432a895e815ee2f94a6cb875d712a9d8f17",
+            "obs:3c5463ed616d7f282f57bdf8b1061462cc19174f270ee5dc28fc98ba683f1d59"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "bm25": {
+          "1": {
+            "gold_hits": 2,
+            "gold_total": 15
+          },
+          "3": {
+            "gold_hits": 6,
+            "gold_total": 15
+          },
+          "5": {
+            "gold_hits": 7,
+            "gold_total": 15
+          },
+          "10": {
+            "gold_hits": 9,
+            "gold_total": 15
+          }
+        },
+        "temporal": {
+          "1": {
+            "gold_hits": 2,
+            "gold_total": 15
+          },
+          "3": {
+            "gold_hits": 6,
+            "gold_total": 15
+          },
+          "5": {
+            "gold_hits": 6,
+            "gold_total": 15
+          },
+          "10": {
+            "gold_hits": 8,
+            "gold_total": 15
+          }
+        }
+      }
+    },
+    "named_formatting": {
+      "queries": [
+        {
+          "question_id": "same-paper-different-feed",
+          "query": "Selection Regret: was it unchanged or re-observed from different feeds, 2026/12/30\u20132026/12/31?",
+          "eligible": 1854,
+          "bm25_ranked_ids": [
+            "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4",
+            "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+            "obs:5b0b24ddf7b3327bdfffcda2a8320ec8e4e4ea20684b7c241968ac65b323634b",
+            "obs:fd6615be19923b7b2de24ea4046763f17945eff43c1be8b8f0389216efadade2",
+            "obs:e5bd981b92a3b82ecb7c75559926f5d7132cf4b610bcac700995f992f30a9f3e",
+            "obs:c15edb2742dc2f7349b833dc80ad25d4090bc949cc226a4bbff858b80630573d",
+            "obs:2bdbe02db3ab5a98e376134b3648d4e58d3c2a257f3a053cb6d79fa75ed0cff8",
+            "obs:c22cec4e29b9bd78fe6da069e7a9d7804fc87456e80a79e8e0f8cceaeb6b2009",
+            "obs:62c1d1e23a5df56abbcb8cfa41a831f18287aeb620a83f90dae6111b6218851d",
+            "obs:75f2163d63691a0cc05c5c97567d9197f7cfa0433e7c2a0c6d03ddcd8766a177"
+          ],
+          "temporal_ranked_ids": [
+            "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4",
+            "obs:5b0b24ddf7b3327bdfffcda2a8320ec8e4e4ea20684b7c241968ac65b323634b",
+            "obs:fd6615be19923b7b2de24ea4046763f17945eff43c1be8b8f0389216efadade2",
+            "obs:e5bd981b92a3b82ecb7c75559926f5d7132cf4b610bcac700995f992f30a9f3e",
+            "obs:c15edb2742dc2f7349b833dc80ad25d4090bc949cc226a4bbff858b80630573d",
+            "obs:2bdbe02db3ab5a98e376134b3648d4e58d3c2a257f3a053cb6d79fa75ed0cff8",
+            "obs:c22cec4e29b9bd78fe6da069e7a9d7804fc87456e80a79e8e0f8cceaeb6b2009",
+            "obs:62c1d1e23a5df56abbcb8cfa41a831f18287aeb620a83f90dae6111b6218851d",
+            "obs:75f2163d63691a0cc05c5c97567d9197f7cfa0433e7c2a0c6d03ddcd8766a177",
+            "obs:8f9f1996979380a353a263ab3d5fea1adc457dfd47ce06e20ab56bd68b199524"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "glm-task-tag-change",
+          "query": "GLM-5.4 task tag on 2026/12/30 versus 2026/12/31: was multimodality released then?",
+          "eligible": 1854,
+          "bm25_ranked_ids": [
+            "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+            "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe",
+            "obs:1fdada8cd5e28af3e91b658ce36560c9074a9f68ca387cc9b2a030121461ef85",
+            "obs:e613fe8a183f2b7cb7b5bb3757c63d3e3a2e99ccec0ae9fa065a4b180a47276e",
+            "obs:72f9b415d28c1be215303981a644c446bee9788f51922e9ace4b0577f89e8058",
+            "obs:a2b6d4657f318346edd73292a64bb9548b28935996c1f4dccd14587cd38cc8e8",
+            "obs:d9ba302750c54c116084761d4fe37679c66f11524f899ef0668af4f0435061f9",
+            "obs:77806f1670d90350104bcf090bad01aba2008ab1ab1e05bda7a2ba5f2050ab4d",
+            "obs:72c2131a7e32fc27855daecbac94987b13cd049f9d37b9f625392b56a33cb23d",
+            "obs:e821826e06ee376315e7050d4820017e66414e8b88e7619add2f498e96a314d9"
+          ],
+          "temporal_ranked_ids": [
+            "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+            "obs:72f9b415d28c1be215303981a644c446bee9788f51922e9ace4b0577f89e8058",
+            "obs:a2b6d4657f318346edd73292a64bb9548b28935996c1f4dccd14587cd38cc8e8",
+            "obs:d9ba302750c54c116084761d4fe37679c66f11524f899ef0668af4f0435061f9",
+            "obs:77806f1670d90350104bcf090bad01aba2008ab1ab1e05bda7a2ba5f2050ab4d",
+            "obs:72c2131a7e32fc27855daecbac94987b13cd049f9d37b9f625392b56a33cb23d",
+            "obs:e821826e06ee376315e7050d4820017e66414e8b88e7619add2f498e96a314d9",
+            "obs:f29685737742af45b8c05e05a046b1a6ead66f13a2dedb85fb9d3d84c70d4528",
+            "obs:b1b648f56f6d5ce674e1bc35b42d8fa5c8380b97ff288835c7079541517d1e87",
+            "obs:b0a369a3443416a8061fe9425b8ea4dd54e2034f321d6125c7f36e8db31825f6"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 1,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 2,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 2,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "aiskilltree-number-change",
+          "query": "AI Skills Tree: compare resource tally on 2026/12/31 and 2027/01/01.",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a",
+            "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76",
+            "obs:28b3683280d8b4258b5ca2a5654d8dc87456dc8ac8bfc7e1b9d5e36c85fc2355",
+            "obs:737a21c7c395e727e996608f74ce207c2043a11cff418be5348e3a87fcc8185d",
+            "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+            "obs:d61042f486d3c216d5a5b8f71a21ad0c674d9e11c8b27d4f44413c6d456c6230",
+            "obs:c529da2a88bc75266ab232c7e30e4cde82c186170d40163237198e09d379c2cc",
+            "obs:ce0036c40f2040f9c1f7eb127426bd09f59cb5f141475bd3817aac2ae63684d2",
+            "obs:52ad41168d7efce66f4a1d34a2da01d179ef51863b31b38c820c6381dcffcf14",
+            "obs:f96f5fde35507333d26aa3754561f4e263edd0415ec4e61654ee58421e68707a"
+          ],
+          "temporal_ranked_ids": [
+            "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a",
+            "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76",
+            "obs:28b3683280d8b4258b5ca2a5654d8dc87456dc8ac8bfc7e1b9d5e36c85fc2355",
+            "obs:737a21c7c395e727e996608f74ce207c2043a11cff418be5348e3a87fcc8185d",
+            "obs:d61042f486d3c216d5a5b8f71a21ad0c674d9e11c8b27d4f44413c6d456c6230",
+            "obs:c529da2a88bc75266ab232c7e30e4cde82c186170d40163237198e09d379c2cc",
+            "obs:ce0036c40f2040f9c1f7eb127426bd09f59cb5f141475bd3817aac2ae63684d2",
+            "obs:52ad41168d7efce66f4a1d34a2da01d179ef51863b31b38c820c6381dcffcf14",
+            "obs:f96f5fde35507333d26aa3754561f4e263edd0415ec4e61654ee58421e68707a",
+            "obs:60191e166a0f8dff0f2e09fcd9effaf32580b155ed79cb9f21e635680d622630"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.5,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.5,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.5,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 2,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.5,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.5,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 0.5,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "openfrontier-popularity-not-quality",
+          "query": "Open Frontier 10K downloads 2026/12/28\u20132027/01/01: description change?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b",
+            "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+            "obs:a8acff8a6d4f4338880c1b29304cbf6cfbc6e79551f45c4822713029b3820164",
+            "obs:f2aabf1d35f6524fdc269eb909a71d5ba5ee8e70f8e5654e0a3442617457def6",
+            "obs:5005432981968120c012e995358c7d34a2f79f60743274161230cbcfbfcdd2d7",
+            "obs:b3f1ddead6316c283b850f2f3e436eaa2df856ecd5fdfd4764069afef3ec89e5",
+            "obs:db7552ef05e4cb382169574b07938379bed204369485b07cb76fc83b65bdc6c3",
+            "obs:c1b0128941878f5e83896dec297e5d3d104b199e2e27cb573eedd8b5fc26b0cb",
+            "obs:7ddd1e8f66823f83d2ef088e162bdd5ed612eba681a62b6ff508e71e5b45d1eb",
+            "obs:fba8d64a820ab6c899364605440b71e46572c5c765d5bc24ba6e54b3dae52ac9"
+          ],
+          "temporal_ranked_ids": [
+            "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+            "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b",
+            "obs:5005432981968120c012e995358c7d34a2f79f60743274161230cbcfbfcdd2d7",
+            "obs:a8acff8a6d4f4338880c1b29304cbf6cfbc6e79551f45c4822713029b3820164",
+            "obs:7fa2a79d8cb86139c1cfa9359b5d59ef8833890f9c91bcabe1ecf2177ba695de",
+            "obs:f2aabf1d35f6524fdc269eb909a71d5ba5ee8e70f8e5654e0a3442617457def6",
+            "obs:b3f1ddead6316c283b850f2f3e436eaa2df856ecd5fdfd4764069afef3ec89e5",
+            "obs:e398e8395c4502e4ef753033eb9b227b97fa00fe8ff4e930914dc67b849acdc6",
+            "obs:7ddd1e8f66823f83d2ef088e162bdd5ed612eba681a62b6ff508e71e5b45d1eb",
+            "obs:db7552ef05e4cb382169574b07938379bed204369485b07cb76fc83b65bdc6c3"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "skycua-not-observed-end-to-end",
+          "query": "Sky CUA: January 1 capture? Exact end to end delay?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:c8343d29f3e08c3c1ca55fa2c0736f01efd9d952b34f55e137aeaadac0ac0b48",
+            "obs:a2d299124c5fdc010faa468fc56ff5fd94db42e50f78c698c93b966bc4620170",
+            "obs:bf3d3f6a0fe076560a21a8ec7f7c979f92b96e9ad18ff10da53e2e483c883f12",
+            "obs:2154cdc68e3c981d2433c3d5402285fae735b7917f5cadbc0228f75e6bb9e22e",
+            "obs:80c0d42580caa2df50af9c39fbf04b0baecf1cf6a5c44a1ad1bebbf50f795811",
+            "obs:bd97d7f8e515b749c280ee0465d3d6724c1caeeb93f6df2d26e1c0a10a8bcb74",
+            "obs:c92f1b0b165cecebb4c58ba3408b089c00e22c6bfdf72eea38b3bf61013b894a",
+            "obs:919b85bc9ba5d35f32ac683f4c7a886592d19fb44bda07e594e16121aa9cf589",
+            "obs:0d02f80f5c8cfa10c0fe0a1ca0e131ec151e15500f3dbede6e0c43dbb21de9bd",
+            "obs:b5a134d029c2d0843387416fcdc7f105d0e500a4881998b75b2de8689290956c"
+          ],
+          "temporal_ranked_ids": [
+            "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa",
+            "obs:c8343d29f3e08c3c1ca55fa2c0736f01efd9d952b34f55e137aeaadac0ac0b48",
+            "obs:a2d299124c5fdc010faa468fc56ff5fd94db42e50f78c698c93b966bc4620170",
+            "obs:bf3d3f6a0fe076560a21a8ec7f7c979f92b96e9ad18ff10da53e2e483c883f12",
+            "obs:2154cdc68e3c981d2433c3d5402285fae735b7917f5cadbc0228f75e6bb9e22e",
+            "obs:80c0d42580caa2df50af9c39fbf04b0baecf1cf6a5c44a1ad1bebbf50f795811",
+            "obs:bd97d7f8e515b749c280ee0465d3d6724c1caeeb93f6df2d26e1c0a10a8bcb74",
+            "obs:c92f1b0b165cecebb4c58ba3408b089c00e22c6bfdf72eea38b3bf61013b894a",
+            "obs:919b85bc9ba5d35f32ac683f4c7a886592d19fb44bda07e594e16121aa9cf589",
+            "obs:0d02f80f5c8cfa10c0fe0a1ca0e131ec151e15500f3dbede6e0c43dbb21de9bd"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "hn-code-authorship-unknown",
+          "query": "Dec 30: Beating Neural Networks with Code \u2014 human-written?",
+          "eligible": 1259,
+          "bm25_ranked_ids": [
+            "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895",
+            "obs:36b8041d4abdce20b60352d580060f9a16e3fd13953d5b9aa7b6722cad867db2",
+            "obs:147e543cf0fc72b379059fcd313c685d2d3398a7fbdaef6e49260623232888e8",
+            "obs:bed9b984084ef2e7e1a8dd26cf1cf6182c4133c1634601eeaa391e3027b3ecb5",
+            "obs:3de5bad1ffb2682169a1a8730ce204411a9db06cfb28e78f9ea28ad580003e4b",
+            "obs:4ffac857178bd8b5dde5e3a984f76da544548a806916ce5de7391bbe91823ea3",
+            "obs:93faad210e8056cc4e4718e37b1973862bac104497fdd1e69345d80169edbba7",
+            "obs:092293ac48f1a95af3995ba234d09a6a499bf2fd9183366e09703b53456a6208",
+            "obs:271a661aaac2f9f38c05ba639e1f412ae8ec21b20eca906d2f5e4dbfa85e05b8",
+            "obs:2a6697a1f256b5adc6443461be005239804de424f3ce43af071e15f26ee936e5"
+          ],
+          "temporal_ranked_ids": [
+            "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895",
+            "obs:36b8041d4abdce20b60352d580060f9a16e3fd13953d5b9aa7b6722cad867db2",
+            "obs:147e543cf0fc72b379059fcd313c685d2d3398a7fbdaef6e49260623232888e8",
+            "obs:bed9b984084ef2e7e1a8dd26cf1cf6182c4133c1634601eeaa391e3027b3ecb5",
+            "obs:3de5bad1ffb2682169a1a8730ce204411a9db06cfb28e78f9ea28ad580003e4b",
+            "obs:4ffac857178bd8b5dde5e3a984f76da544548a806916ce5de7391bbe91823ea3",
+            "obs:93faad210e8056cc4e4718e37b1973862bac104497fdd1e69345d80169edbba7",
+            "obs:092293ac48f1a95af3995ba234d09a6a499bf2fd9183366e09703b53456a6208",
+            "obs:271a661aaac2f9f38c05ba639e1f412ae8ec21b20eca906d2f5e4dbfa85e05b8",
+            "obs:2a6697a1f256b5adc6443461be005239804de424f3ce43af071e15f26ee936e5"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "instant-rua-wall-time-scope",
+          "query": "Instant RUA: how is speedup calculated for fixed versus online library?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "obs:fb1a4256cef78fe39da3e887eea709f596f0faffe2b7b1213488b929d404f739",
+            "obs:9ec79c610a005fb7c04828b92899eca5717ea7a72498616cc5753ff70ad17bb0",
+            "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1",
+            "obs:4b173ef4a70af48bc78f8cbd9c14b964512b23920c16c89fbb7b9815d750f027",
+            "obs:b5c0f0a9e2d9d9422f20b994b8268bb6095b718a60a5f7c8044dd09a9fd7bc4b",
+            "obs:d0dad4f12fbbe3b139fe51a47a8b1702413881be7f46629679f569c13fece15e",
+            "obs:097219ccd14c79d0b0503e7f66a5a99f13e2ef800fa421507bc8f41c27ee90c4",
+            "obs:50bc897b838e4935cb13f568dfd5c86fd40dea6acf37a0791bb950bd62044ea1",
+            "obs:bf0fcf9eff236b9499a55932829076e7b6cb6a3a9018ef435ec504bf1b4bdf1e"
+          ],
+          "temporal_ranked_ids": [
+            "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+            "obs:fb1a4256cef78fe39da3e887eea709f596f0faffe2b7b1213488b929d404f739",
+            "obs:9ec79c610a005fb7c04828b92899eca5717ea7a72498616cc5753ff70ad17bb0",
+            "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1",
+            "obs:4b173ef4a70af48bc78f8cbd9c14b964512b23920c16c89fbb7b9815d750f027",
+            "obs:b5c0f0a9e2d9d9422f20b994b8268bb6095b718a60a5f7c8044dd09a9fd7bc4b",
+            "obs:d0dad4f12fbbe3b139fe51a47a8b1702413881be7f46629679f569c13fece15e",
+            "obs:097219ccd14c79d0b0503e7f66a5a99f13e2ef800fa421507bc8f41c27ee90c4",
+            "obs:50bc897b838e4935cb13f568dfd5c86fd40dea6acf37a0791bb950bd62044ea1",
+            "obs:bf0fcf9eff236b9499a55932829076e7b6cb6a3a9018ef435ec504bf1b4bdf1e"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "lego-training-and-access",
+          "query": "LEGO-SAM: which parts are trained versus training free; are materials available?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0",
+            "obs:6b703f28a1ab8d3bc0ef2c994d15efafd47c162110b50066d0e9887e22398be2",
+            "obs:fa5d390b1e4e18b39ed6c08285e53b53daf02f03c63c231b31c31d88d0dd63cb",
+            "obs:64a7dcac3fb8d4bc0a579d942c89e18816e41484cd324123c5716c51408fc734",
+            "obs:0984cc3eec670f137bec42f11ed8ca0f9414a2f8a4c07f66dc88c72099da1e6c",
+            "obs:ec8bf0e04a60bf49ce6101a31e4db564fa9752105d2ee9981bfa7ec9915fbbd4",
+            "obs:8f4a40305a3d11583ba7f63247f0bdc5b3768d025e4e7bc3a7ea883b9da44c7a",
+            "obs:2e859d835e25656ccc0014af42e8d33a8613db95628287bf22247de83d4dca95",
+            "obs:a0c74d573fedc737e8d701ecb1ac1e2f374dea652183387edeaacb5cbc36132e",
+            "obs:bfdd7b87aa65e629ac1d112e6dd91d26af45c9875dd191e4cb4a7a67cda629d4"
+          ],
+          "temporal_ranked_ids": [
+            "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0",
+            "obs:6b703f28a1ab8d3bc0ef2c994d15efafd47c162110b50066d0e9887e22398be2",
+            "obs:fa5d390b1e4e18b39ed6c08285e53b53daf02f03c63c231b31c31d88d0dd63cb",
+            "obs:64a7dcac3fb8d4bc0a579d942c89e18816e41484cd324123c5716c51408fc734",
+            "obs:0984cc3eec670f137bec42f11ed8ca0f9414a2f8a4c07f66dc88c72099da1e6c",
+            "obs:ec8bf0e04a60bf49ce6101a31e4db564fa9752105d2ee9981bfa7ec9915fbbd4",
+            "obs:8f4a40305a3d11583ba7f63247f0bdc5b3768d025e4e7bc3a7ea883b9da44c7a",
+            "obs:2e859d835e25656ccc0014af42e8d33a8613db95628287bf22247de83d4dca95",
+            "obs:a0c74d573fedc737e8d701ecb1ac1e2f374dea652183387edeaacb5cbc36132e",
+            "obs:bfdd7b87aa65e629ac1d112e6dd91d26af45c9875dd191e4cb4a7a67cda629d4"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "pixelworld-artifacts",
+          "query": "Pixel World: identify implementation repo and demo project website.",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:3e71a9443ff796aeaaeb42640bdcca4fc1748b7ca099a0f8575780a768acbc70",
+            "obs:9cff79d57bd7c169dd1a7142a20d320677d7f7434fffe3356e1dc4eeb1bedc5d",
+            "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8",
+            "obs:140cab73d08514ab2da25309d2a30aad2972ad7eabb92acf6dc58cf5b388503a",
+            "obs:8044d6f2d5755abc76fef48fc4ad23e5d3eb996bfbb8fd64b7a1cf492a03ffc2",
+            "obs:efb12a38e376db85fdfbfcfa314a2f8b3374779eb00f7ef20893f58c8cc8b5df",
+            "obs:59913623a70e023055c44ac4ebf5e46e243fbc0cb76570bd49e0ddde3adb8748",
+            "obs:47862624fe1163bc3ee381a3f764e086c86d5d10ce37ae0b0e6fae4d641761ac",
+            "obs:52a041c72a3a5854733271438e269ea67caba251eb6dbe609ff2c96ef99fad12",
+            "obs:71983328afe00d96e8e96b9e62bb454cff94876dc634bacae45d890bdd8e7458"
+          ],
+          "temporal_ranked_ids": [
+            "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8",
+            "obs:3e71a9443ff796aeaaeb42640bdcca4fc1748b7ca099a0f8575780a768acbc70",
+            "obs:9cff79d57bd7c169dd1a7142a20d320677d7f7434fffe3356e1dc4eeb1bedc5d",
+            "obs:140cab73d08514ab2da25309d2a30aad2972ad7eabb92acf6dc58cf5b388503a",
+            "obs:8044d6f2d5755abc76fef48fc4ad23e5d3eb996bfbb8fd64b7a1cf492a03ffc2",
+            "obs:efb12a38e376db85fdfbfcfa314a2f8b3374779eb00f7ef20893f58c8cc8b5df",
+            "obs:59913623a70e023055c44ac4ebf5e46e243fbc0cb76570bd49e0ddde3adb8748",
+            "obs:47862624fe1163bc3ee381a3f764e086c86d5d10ce37ae0b0e6fae4d641761ac",
+            "obs:52a041c72a3a5854733271438e269ea67caba251eb6dbe609ff2c96ef99fad12",
+            "obs:71983328afe00d96e8e96b9e62bb454cff94876dc634bacae45d890bdd8e7458"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 0,
+              "gold_total": 1,
+              "recall": 0.0,
+              "all_gold": 0,
+              "rr": 0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 0.3333333333333333,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 1,
+              "gold_total": 1,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        },
+        {
+          "question_id": "loopnpo-abstract-change",
+          "query": "Shared Weights, Uneven Forgetting \u2014 62 percent GPU-time saved: any abstract change from 2026/12/31 to 2027/01/01?",
+          "eligible": 2444,
+          "bm25_ranked_ids": [
+            "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab",
+            "obs:322d0618ba900fff8be4a547bc01f230f5f509daf66decd99a7eaf6f69a8288d",
+            "obs:c5c9b8badc57b0001d23586f296ab81143b48ccd78e1898f2fbf5bc1fec5fab8",
+            "obs:0171a02423cb37c1525725cc8daca6c56158c51c53b3d5aa871b52044bce852a",
+            "obs:bb354559897b2876f812f593d601e26a9bd6fcc03f7a17056d9fcd54e2b88ef0",
+            "obs:7c8d3a51ac3c869212a01575cc767c40a209b1ad34147e7b714bc02af5cdd671",
+            "obs:9ec79c610a005fb7c04828b92899eca5717ea7a72498616cc5753ff70ad17bb0",
+            "obs:a0e205231016751fb50e50f52b3617d708bbc64b120b4322c540fafd0e2301d2"
+          ],
+          "temporal_ranked_ids": [
+            "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab",
+            "obs:322d0618ba900fff8be4a547bc01f230f5f509daf66decd99a7eaf6f69a8288d",
+            "obs:c5c9b8badc57b0001d23586f296ab81143b48ccd78e1898f2fbf5bc1fec5fab8",
+            "obs:0171a02423cb37c1525725cc8daca6c56158c51c53b3d5aa871b52044bce852a",
+            "obs:bb354559897b2876f812f593d601e26a9bd6fcc03f7a17056d9fcd54e2b88ef0",
+            "obs:7c8d3a51ac3c869212a01575cc767c40a209b1ad34147e7b714bc02af5cdd671",
+            "obs:9ec79c610a005fb7c04828b92899eca5717ea7a72498616cc5753ff70ad17bb0",
+            "obs:a0e205231016751fb50e50f52b3617d708bbc64b120b4322c540fafd0e2301d2"
+          ],
+          "bm25_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          },
+          "temporal_counts": {
+            "1": {
+              "gold_hits": 1,
+              "gold_total": 2,
+              "recall": 0.5,
+              "all_gold": 0,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "3": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "5": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            },
+            "10": {
+              "gold_hits": 2,
+              "gold_total": 2,
+              "recall": 1.0,
+              "all_gold": 1,
+              "rr": 1.0,
+              "known_distractor_hits": 0,
+              "out_of_cutoff_or_unknown_hits": 0
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "bm25": {
+          "1": {
+            "gold_hits": 7,
+            "gold_total": 15
+          },
+          "3": {
+            "gold_hits": 13,
+            "gold_total": 15
+          },
+          "5": {
+            "gold_hits": 14,
+            "gold_total": 15
+          },
+          "10": {
+            "gold_hits": 14,
+            "gold_total": 15
+          }
+        },
+        "temporal": {
+          "1": {
+            "gold_hits": 9,
+            "gold_total": 15
+          },
+          "3": {
+            "gold_hits": 12,
+            "gold_total": 15
+          },
+          "5": {
+            "gold_hits": 12,
+            "gold_total": 15
+          },
+          "10": {
+            "gold_hits": 12,
+            "gold_total": 15
+          }
+        }
+      }
+    }
+  }
+}

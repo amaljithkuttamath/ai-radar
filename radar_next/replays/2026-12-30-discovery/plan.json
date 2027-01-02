@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "edition": "2026-12-30",
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "items": [
+    {
+      "item_id": "arxiv:2612.46964",
+      "expected_body_sha256": "17fea9caa19ccac2e8dfea68bd2894338793853f8ffc1b2ef57d8631b9f56d4c",
+      "label": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+      "quotes": [
+        "We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions."
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.46239",
+      "expected_body_sha256": "53cb4744566da6f6e14785cc65256b0229f3681cfc7985bb0eca5e878b05cd1d",
+      "label": "Cast",
+      "quotes": [
+        "Across four multi-agent workflows, Cast reduces mean call latency by up to 44% and mean job completion time by up to 42% relative to Agentix."
+      ]
+    },
+    {
+      "item_id": "blog:https://www.anthropic.com/news/model-hardware-standard-arm",
+      "expected_body_sha256": "cbd58eb5f67eb7d5e5e7f7acc4b585eae43e6d414c95aa58c1b4e32ca077ce9c",
+      "label": "Model Hardware Standard",
+      "quotes": [
+        "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.46283",
+      "expected_body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+      "label": "Instant-RUA",
+      "quotes": [
+        "It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails.",
+        "We will release our code at https://github.com/chenkangjie1123/Instant-RUA."
+      ]
+    }
+  ]
+}

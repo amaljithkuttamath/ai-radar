@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "audit_date_utc": "2027-01-02",
+  "status": "post_capture_primary_source_comparison",
+  "source_item": "arxiv:2612.49111",
+  "source_title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+  "observations": [
+    {
+      "archive_sha256": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "archive_artifact_id": 18350484220,
+      "raw_file": "raw/research/2026-12-31/34035201a6ec1ac14cd492f0.json",
+      "observed_at": "2026-12-31T18:20:09.450620+00:00",
+      "declared_source": "arXiv cs.LG",
+      "captured_url": "https://arxiv.org/abs/2612.49111",
+      "captured_body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+      "source_version_abstract_match": "v1",
+      "comparison_url": "https://arxiv.org/abs/2612.49111v1",
+      "source_version_submitted_at": "2026-12-30T18:50:05Z"
+    },
+    {
+      "archive_sha256": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "archive_artifact_id": 18417998738,
+      "raw_file": "raw/research/2027-01-01/34035201a6ec1ac14cd492f0.json",
+      "observed_at": "2027-01-01T18:40:19.882562+00:00",
+      "declared_source": "arXiv cs.CL",
+      "captured_url": "https://arxiv.org/abs/2612.49111",
+      "captured_body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+      "source_version_abstract_match": "v2",
+      "comparison_url": "https://arxiv.org/abs/2612.49111v2",
+      "source_version_submitted_at": "2026-12-31T17:21:03Z"
+    }
+  ],
+  "comparison": {
+    "method": "Read each archive directly by artifact ID and verified archive SHA-256; inspect the raw record's raw_summary, fetched timestamp, declared source and unversioned URL. Compare whitespace-normalized words via SequenceMatcher(autojunk=False) and manually compare displayed abstracts on pinned arXiv pages v1 and v2; confirm source submission history independently. No live abstract-body byte hash computed.",
+    "observed_word_edits": [
+      {"before": "", "after": "thus"},
+      {"before": "therefore suggest", "after": "recommend"}
+    ],
+    "same_numeric_claims_in_captured_abstracts": true,
+    "source_v2_submission_precedes_dec31_capture_by_seconds": 3546.45062,
+    "interpretation": "Dec31 source capture matches the displayed v1 abstract despite v2 being submitted about 59 minutes earlier. Jan1 capture matches the displayed v2 abstract. This is evidence of capture-versus-version time mismatch, not proof of a collector error or a new research result."
+  },
+  "limitations": [
+    "Capture URLs were unversioned; version matching is a later text comparison, not contemporaneous source-version metadata or cryptographic source attestation.",
+    "Submission time is not necessarily public availability or feed propagation time. Collector/source precedence and lag cause unassessed.",
+    "Full-paper revision, independent replication, and global novelty unassessed.",
+    "No live full-body hash is asserted; no earlier replay was modified."
+  ]
+}

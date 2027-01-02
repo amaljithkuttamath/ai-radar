@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "edition": "2026-12-29",
+  "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+  "subject": "AI Radar | Test outcomes, not the proxy",
+  "preheader": "Paired accuracy audits, kernel optimization after first pass, and applicability-gated skills.",
+  "headline": "Test outcomes, not the proxy.",
+  "lead": "Three source-reported studies suggest tests for model evaluation, verified kernel evolution, and applicability-driven skills.",
+  "email_lead": "Three experiments to run. Artifact access is unconfirmed in these captured abstracts.",
+  "reader_trail": "Open-development replay from the frozen December 29 corpus. An in-session agent inspected the shortlist and authored the three decision cards and exact fact templates; extraction and rendering are deterministic. No unattended writer, independent semantic judge, live source-version authentication, or publication.",
+  "edition_links": [
+    {
+      "label": "Original dated issue",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/blob/d390d809d2a581a7d03f8e51c5184f69c282a5f0/reports/2026-12-29-digest.md"
+    }
+  ],
+  "cards": [
+    {
+      "item_id": "arxiv:2612.45380",
+      "expected_body_sha256": "835984d19c2dd0667cb8002a3f4b5da67d01e9f90f0dc7b8dd38e8eb19586b4f",
+      "source_version": {
+        "url": "https://arxiv.org/abs/2612.45380"
+      },
+      "id": "paired-audit",
+      "action": "TEST",
+      "topic": "Evaluation",
+      "title": "Parser-scored answer accuracy can fall as benchmark credit rises",
+      "name": "Paired Acceptance-Correctness Audit (PACA)",
+      "metric_label": "Source-reported parser-scored extracted-answer accuracy change on GSM8K after SFT of Gemma 2 2B",
+      "metric_template": "−{accuracy}",
+      "finding_template": "The authors audit {scope}. On {benchmark}, SFT of {model} raises joint success (accepted and marked correct) by {acceptance}, yet parser-scored extracted-answer accuracy falls by {accuracy} on the same questions.",
+      "caveat_template": "{longer_scope}, the authors report that {reversal}. Extracted-answer scoring does not independently validate reasoning quality. Access is not established by the captured abstract.",
+      "decision": "Pair responses and audit acceptance and parser scores separately; independently verify outcomes with human or executable checks before trusting a score gain.",
+      "email_role": "primary",
+      "email_title": "Audit parser-scored answer accuracy",
+      "email_finding_template": "Authors audited {scope}. On {benchmark}, SFT of {model} raised joint success (accepted and marked correct) by {acceptance} but lowered parser-scored answer accuracy by {accuracy} on the same questions. {longer_scope}, {reversal}.",
+      "email_decision": "Pair outcomes with independent human or executable checks, not parser scores alone.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "critical": true,
+          "anchor": "15 checkpoints (270M-8B) on three English benchmarks with 300 questions",
+          "value": "15 checkpoints (270M-8B) on three English benchmarks with 300 questions"
+        },
+        {
+          "id": "benchmark",
+          "role": "scope",
+          "critical": true,
+          "anchor": "on GSM8K, supervised fine-tuning",
+          "value": "GSM8K"
+        },
+        {
+          "id": "model",
+          "role": "scope",
+          "critical": true,
+          "anchor": "supervised fine-tuning (SFT) of Gemma 2 2B raises joint success",
+          "value": "Gemma 2 2B"
+        },
+        {
+          "id": "acceptance",
+          "role": "result",
+          "critical": true,
+          "anchor": "by 9.11 percentage points, yet lowers",
+          "value": "9.11 percentage points"
+        },
+        {
+          "id": "accuracy",
+          "role": "negative",
+          "critical": true,
+          "anchor": "yet lowers extracted-answer accuracy by 10.89 points on the same questions",
+          "value": "10.89 points"
+        },
+        {
+          "id": "longer_scope",
+          "role": "scope",
+          "critical": true,
+          "anchor": "When five checkpoints are rerun with longer generation limits on two benchmarks",
+          "value": "When five checkpoints are rerun with longer generation limits on two benchmarks"
+        },
+        {
+          "id": "reversal",
+          "role": "limit",
+          "critical": true,
+          "anchor": "the pooled accuracy change turns from positive to negative",
+          "value": "the pooled accuracy change turns from positive to negative"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.44332",
+      "expected_body_sha256": "fbbf52e68ca794dedd3630bb213cfb43d05832065863e1f635ebd6b902df54a5",
+      "source_version": {
+        "url": "https://arxiv.org/abs/2612.44332"
+      },
+      "id": "kernel-evolution",
+      "action": "TEST",
+      "topic": "Agent engineering",
+      "title": "Optimize after first pass without losing verified work",
+      "name": "C2A-Kernel-Bench",
+      "metric_label": "Source-reported geometric-mean speedups over first passing kernels on ultimately successful tasks (four leading agents)",
+      "metric_template": "{speed}",
+      "finding_template": "On {tasks} migrating kernels to {hardware} under a {budget}, the authors evaluate {models}. The {leaders} reached first pass in a median of {time}, then achieved {speed} geometric-mean speedups {passed}.",
+      "caveat_template": "Even with {variability}. Results are specific to this migration setup; artifact access is unconfirmed.",
+      "decision": "Retain the best verified checkpoint; roll back regressions and reserve blind final verification. Compare absolute latency and failures under the fixed budget.",
+      "email_role": "primary",
+      "email_title": "Optimize beyond first pass, safely",
+      "email_finding_template": "On {tasks} migrating kernels to {hardware} under a {budget}, the authors evaluated {models}. The {leaders} first passed at a median of {time}, then recorded {speed} geometric-mean speedups {passed}. Yet even with {variability}.",
+      "email_decision": "Save verified best; roll back regressions, blind-verify final candidates; measure failures and absolute latency.",
+      "facts": [
+        {
+          "id": "tasks",
+          "role": "scope",
+          "critical": true,
+          "anchor": "a benchmark of 115 real-world tasks in which agents start",
+          "value": "115 real-world tasks"
+        },
+        {
+          "id": "hardware",
+          "role": "scope",
+          "critical": true,
+          "anchor": "one or multiple Ascend 910B3 NPUs under a fixed wall-clock budget",
+          "value": "Ascend 910B3 NPUs"
+        },
+        {
+          "id": "budget",
+          "role": "limit",
+          "critical": true,
+          "anchor": "under a fixed wall-clock budget",
+          "value": "fixed wall-clock budget"
+        },
+        {
+          "id": "models",
+          "role": "scope",
+          "critical": true,
+          "anchor": "Evaluating ten frontier models",
+          "value": "ten frontier models"
+        },
+        {
+          "id": "leaders",
+          "role": "scope",
+          "critical": true,
+          "anchor": "the four highest-scoring agents reach a first passing implementation",
+          "value": "four highest-scoring agents"
+        },
+        {
+          "id": "time",
+          "role": "result",
+          "critical": true,
+          "anchor": "median of just 10-23% of the budget",
+          "value": "10-23% of the budget"
+        },
+        {
+          "id": "speed",
+          "role": "result",
+          "critical": true,
+          "anchor": "2.41x-4.05x geometric-mean speedups",
+          "value": "2.41x-4.05x"
+        },
+        {
+          "id": "passed",
+          "role": "limit",
+          "critical": true,
+          "anchor": "over that initial implementation on the tasks they ultimately pass",
+          "value": "over that initial implementation on the tasks they ultimately pass"
+        },
+        {
+          "id": "variability",
+          "role": "negative",
+          "critical": true,
+          "anchor": "similarly high pass rates (91-97%), final kernel performance varies widely",
+          "value": "similarly high pass rates (91-97%), final kernel performance varies widely"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.44826",
+      "expected_body_sha256": "a845492c88b3ff66d38307b6856192759531f871921a530b12366005c6a837c9",
+      "source_version": {
+        "url": "https://arxiv.org/abs/2612.44826"
+      },
+      "id": "skill-monitor",
+      "action": "TEST",
+      "topic": "Agent skills",
+      "title": "Retrieve skills at the moment they apply",
+      "name": "SkillMonitor",
+      "metric_label": "Source-reported token reduction on matched-cost Qwen3.5-9B comparison vs dynamic experience injection",
+      "metric_template": "{tokens}",
+      "finding_template": "SkillMonitor uses a {monitor}, {judge}. The authors tested {models} on {benchmarks}. Separately, matched-cost results on {matched_model} report {tokens} and {time} than {comparison}, with task completion up {gain}.",
+      "caveat_template": "The matched-cost result is specific to {matched_model}; the cost-tested benchmark subset is not established by the captured abstract. Artifact access and deployment readiness are unconfirmed.",
+      "decision": "Compare applicability-gated skills against bare/no-skill, static and dynamic retrieval; count monitor, judge, revision and offline construction overhead alongside completion.",
+      "email_role": "compact",
+      "email_title": "Inject skills at the point of need",
+      "email_finding_template": "A {monitor} selects skills, {judge}. Authors tested {models} on {benchmarks}. Separately, matched-cost results on {matched_model} report {tokens}, {time} than {comparison}, completion up {gain}; the cost-tested subset is unassessed here. Test bare/no-skill and full overhead.",
+      "facts": [
+        {
+          "id": "monitor",
+          "role": "method",
+          "critical": true,
+          "anchor": "training a lightweight 0.6B cross-encoder monitor",
+          "value": "lightweight 0.6B cross-encoder monitor"
+        },
+        {
+          "id": "judge",
+          "role": "limit",
+          "critical": true,
+          "anchor": "with an LLM judge verifying the decision",
+          "value": "with an LLM judge verifying the decision"
+        },
+        {
+          "id": "models",
+          "role": "scope",
+          "critical": true,
+          "anchor": "Qwen3.5-9B and DeepSeek-V4-Flash",
+          "value": "Qwen3.5-9B and DeepSeek-V4-Flash"
+        },
+        {
+          "id": "benchmarks",
+          "role": "scope",
+          "critical": true,
+          "anchor": "AppWorld, GAIA, BFCL-V3, and $τ^2$-bench",
+          "value": "AppWorld, GAIA, BFCL-V3, and $τ^2$-bench"
+        },
+        {
+          "id": "matched_model",
+          "role": "limit",
+          "critical": true,
+          "anchor": "matched cost comparisons on Qwen3.5-9B show",
+          "value": "Qwen3.5-9B"
+        },
+        {
+          "id": "tokens",
+          "role": "cost",
+          "critical": true,
+          "anchor": "22-35% fewer tokens",
+          "value": "22-35% fewer tokens"
+        },
+        {
+          "id": "time",
+          "role": "cost",
+          "critical": true,
+          "anchor": "48-59% less execution time",
+          "value": "48-59% less execution time"
+        },
+        {
+          "id": "gain",
+          "role": "result",
+          "critical": true,
+          "anchor": "improving average task completion rate by 4.70 percentage points",
+          "value": "4.70 percentage points"
+        },
+        {
+          "id": "comparison",
+          "role": "baseline",
+          "critical": true,
+          "anchor": "than a strong dynamic experience-injection baseline",
+          "value": "a strong dynamic experience-injection baseline"
+        }
+      ]
+    }
+  ],
+  "critique": {
+    "summary": "In-session agent-author development replay, not an independent evaluation or holdout. The original December 29 digest explicitly degraded to source excerpts after model HTTP 404. The new selection is intentionally different; its editorial utility needs independent testing. A later primary full-text audit is retained separately; no January 2 source data are represented as frozen December 29 receipts.",
+    "audit": [
+      {
+        "title": "Score versus meaning",
+        "text": "The legacy lead list shows source ranking and truncated descriptions; it does not report the PACA paired parser-scored error or generation-limit sensitivity. Extracted-answer scoring is not independent reasoning-quality validation."
+      },
+      {
+        "title": "Attention is not truth",
+        "text": "The old Marlin item repeats a Hacker News headline and activity counts. The captured record does not establish comparative model performance. This edition does not promote that claim."
+      },
+      {
+        "title": "Actual optimization",
+        "text": "C2A is scoped to CUDA/Triton-to-Ascend kernel migration and ultimately passing tasks, not general coding speed. Proposed test preserves a verified best candidate and blind-verifies before selecting."
+      },
+      {
+        "title": "Skill costs",
+        "text": "The SkillMonitor matched-cost comparison is specific to Qwen; the exact cost-tested subset is not established by the captured abstract. Compare bare/no-skill and all overhead, not only a dynamic injection baseline."
+      }
+    ],
+    "tasks": [
+      "Name the paired joint-success and parser-scored answer-accuracy changes; distinguish them from independently verified outcomes.",
+      "Identify the hardware, wall-clock constraint, denominator and successful-task restriction for the kernel result.",
+      "Identify the model-specific cost comparison, its unassessed benchmark subset and reported task-completion improvement for SkillMonitor.",
+      "Confirm which source lane failed and whether the publication gate is open."
+    ]
+  }
+}

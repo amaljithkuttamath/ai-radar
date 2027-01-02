@@ -1,0 +1,15 @@
+/* Isolated editorial strip: no effects on the briefing cards, inspector or email. */
+.glance{margin:2.1rem 0 1.5rem;padding:1.35rem 0;border-top:1px solid var(--line,#cfd5ca);border-bottom:1px solid var(--line,#cfd5ca)}
+.glance .glance-heading{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:.65rem}
+.glance .glance-heading h2{font:500 clamp(1.65rem,3vw,2.15rem)/1.1 Georgia,serif;margin:0}
+.glance .glance-heading p{color:var(--muted,#4f6255);font-size:.87rem;margin:0}
+.glance .glance-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:2rem}
+.glance .glance-item{min-width:0;border-top:1px solid var(--line,#d7ded3);padding:1rem 0}
+.glance .glance-item h3{margin:0 0 .35rem;line-height:1.35;font-size:1.1rem;font-weight:670}
+.glance .glance-item h3 a,.glance .glance-receipts a{text-decoration:underline;text-decoration-color:currentColor;text-underline-offset:.18em;color:inherit}
+.glance a:hover{text-decoration-thickness:2px}
+.glance a:focus-visible{outline:3px solid #4784d3;outline-offset:4px;border-radius:2px}
+.glance .glance-claim{font-size:1rem;line-height:1.5;overflow-wrap:anywhere;margin:0 0 .45rem}
+.glance .glance-source,.glance .glance-receipts{font-size:.83rem;line-height:1.4;margin:0;color:var(--muted,#506155)}
+.glance .glance-receipts{text-align:right;margin-top:.5rem}
+@media(max-width:700px){.glance .glance-grid{grid-template-columns:1fr}.glance .glance-heading{display:block}.glance .glance-heading p{margin-top:.5rem}.glance .glance-item{padding:.85rem 0}.glance .glance-receipts{text-align:left}}

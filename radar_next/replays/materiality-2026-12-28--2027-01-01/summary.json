@@ -1,0 +1,2618 @@
+{
+  "schema_version": 1,
+  "as_of": "2027-01-01T18:40:36.642327+00:00",
+  "snapshots": [
+    {
+      "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "archive_sha": "f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "completed_at": "2026-12-28T21:17:28.360694+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 132,
+      "source_classes": {
+        "community": 6,
+        "unassessed": 126
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "triage_counts": {
+        "first_seen_in_window": 132,
+        "previously_seen_not_observed_existence_unknown": 0
+      }
+    },
+    {
+      "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "archive_sha": "e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "completed_at": "2026-12-29T18:26:42.526260+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 555,
+      "source_classes": {
+        "community": 9,
+        "paper_metadata": 412,
+        "unassessed": 134
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "triage_counts": {
+        "body_unavailable_in_one_or_both_observations": 5,
+        "first_seen_in_window": 450,
+        "html_parser_text_unchanged_markup_change_candidate": 1,
+        "identical_nonempty_captured_body": 98,
+        "previously_seen_not_observed_existence_unknown": 27,
+        "wording_or_structure_change_candidate": 1
+      }
+    },
+    {
+      "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "archive_sha": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "completed_at": "2026-12-30T18:12:13.336793+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 572,
+      "source_classes": {
+        "community": 4,
+        "paper_metadata": 429,
+        "unassessed": 139
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "triage_counts": {
+        "body_unavailable_in_one_or_both_observations": 5,
+        "first_seen_in_window": 447,
+        "identical_nonempty_captured_body": 120,
+        "previously_seen_not_observed_existence_unknown": 457
+      }
+    },
+    {
+      "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "archive_sha": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "completed_at": "2026-12-31T18:20:26.656458+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 595,
+      "source_classes": {
+        "community": 6,
+        "paper_metadata": 453,
+        "unassessed": 136
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "triage_counts": {
+        "body_unavailable_in_one_or_both_observations": 5,
+        "first_seen_in_window": 475,
+        "identical_nonempty_captured_body": 113,
+        "numeric_or_unit_token_change_candidate": 1,
+        "previously_seen_not_observed_existence_unknown": 909,
+        "wording_or_structure_change_candidate": 1
+      }
+    },
+    {
+      "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "archive_sha": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "completed_at": "2027-01-01T18:40:36.642327+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 590,
+      "source_classes": {
+        "community": 4,
+        "paper_metadata": 455,
+        "unassessed": 131
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "triage_counts": {
+        "body_unavailable_in_one_or_both_observations": 5,
+        "first_seen_in_window": 475,
+        "identical_nonempty_captured_body": 107,
+        "numeric_or_unit_token_change_candidate": 1,
+        "previously_seen_not_observed_existence_unknown": 1389,
+        "wording_or_structure_change_candidate": 2
+      }
+    }
+  ],
+  "snapshot_ids": [
+    "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+    "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+    "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+    "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049"
+  ],
+  "body_state_membership_counts": {
+    "empty_body": 27,
+    "nonempty_body": 2417
+  },
+  "transition_triage_counts": {
+    "body_unavailable_in_one_or_both_observations": 20,
+    "html_parser_text_unchanged_markup_change_candidate": 1,
+    "identical_nonempty_captured_body": 438,
+    "numeric_or_unit_token_change_candidate": 2,
+    "wording_or_structure_change_candidate": 4
+  },
+  "counts": {
+    "memberships": 2444,
+    "distinct_item_ids": 1979,
+    "consecutive_observed_transitions": 465,
+    "body_hash_changed_transitions": 7,
+    "body_hash_changed_item_ids": 7
+  },
+  "interpretation": "captured lexical change candidates only; external novelty, revision date, authority and materiality remain unassessed",
+  "graph_sha256": "a6e9e837546ca205fcfd6151acfa6cdd1d2bae34a1427fe185e52ce179bced3b",
+  "changed_or_unavailable_transitions": [
+    {
+      "item_id": "blog:https://spectrum.ieee.org/neuromorphic-gadgets",
+      "old": {
+        "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "observation_id": "obs:40dbf65a26078c88c23aa398de7b5ea38b999c3ec981700cd94f4e1843cc7b77",
+        "item_id": "blog:https://spectrum.ieee.org/neuromorphic-gadgets",
+        "raw_record_sha256": "2ecd3b2c2cff3ab9b25ee51793146ea9a62ea55cf6088612109c0dbfc1e51559",
+        "body_sha256": "0d23459eac2d4ed635a4452717a09c5589458f00cf77436878612e23355266ab",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-28T21:17:20.428637+00:00",
+        "source_reported_published_at": "2026-12-28T15:00:03.000000+00:00",
+        "source_label": "IEEE Spectrum AI",
+        "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+        "title": "Brain-Like Computing Is Coming to Consumers in 2027"
+      },
+      "new": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:d86366171cd907114782ac0d0869e292ad76e41423d91e4887c933596ff8e776",
+        "item_id": "blog:https://spectrum.ieee.org/neuromorphic-gadgets",
+        "raw_record_sha256": "6841b9622982c38b4fc9be89f5798c0c7a75f5cfa41c5464e305c0d711eab044",
+        "body_sha256": "37cc0e9bb1ef0fd427d48bd0515315e2ca8ab5e5500ce61d0ca0729a0a2d5abe",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-29T18:26:33.528550+00:00",
+        "source_reported_published_at": "2026-12-28T15:00:03.000000+00:00",
+        "source_label": "IEEE Spectrum AI",
+        "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+        "title": "Brain-Like Computing Is Coming to Consumers in 2027"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": true,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "html_parser_text_unchanged_markup_change_candidate",
+      "character_diff": {
+        "status": "assessed_lexically",
+        "old_count": 10136,
+        "new_count": 10139,
+        "old_changed_count": 7,
+        "new_changed_count": 10,
+        "changed_opcodes": 5,
+        "operations": {
+          "insert": 1,
+          "new_changed": 10,
+          "old_changed": 7,
+          "replace": 4
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 157,
+            "old_token_end": 157,
+            "new_token_start": 157,
+            "new_token_end": 158,
+            "old": {
+              "start": 157,
+              "end": 157,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 157,
+              "end": 158,
+              "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+              "codepoints": 1,
+              "text": "1"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 158,
+            "old_token_end": 161,
+            "new_token_start": 159,
+            "new_token_end": 161,
+            "old": {
+              "start": 158,
+              "end": 161,
+              "sha256": "2ac9a6746aca543af8dff39894cfe8173afba21eb01c6fae33d52947222855ef",
+              "codepoints": 3,
+              "text": "000"
+            },
+            "new": {
+              "start": 159,
+              "end": 161,
+              "sha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c",
+              "codepoints": 2,
+              "text": "45"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 173,
+            "old_token_end": 175,
+            "new_token_start": 173,
+            "new_token_end": 174,
+            "old": {
+              "start": 173,
+              "end": 175,
+              "sha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb",
+              "codepoints": 2,
+              "text": "15"
+            },
+            "new": {
+              "start": 173,
+              "end": 174,
+              "sha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+              "codepoints": 1,
+              "text": "7"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 198,
+            "old_token_end": 199,
+            "new_token_start": 197,
+            "new_token_end": 200,
+            "old": {
+              "start": 198,
+              "end": 199,
+              "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "codepoints": 1,
+              "text": "0"
+            },
+            "new": {
+              "start": 197,
+              "end": 200,
+              "sha256": "ea5b27556fbb134def2c2fbf944d9cdda3dbdb6b10473a1aec59f6f170c4ca3a",
+              "codepoints": 3,
+              "text": "266"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 206,
+            "old_token_end": 207,
+            "new_token_start": 207,
+            "new_token_end": 210,
+            "old": {
+              "start": 206,
+              "end": 207,
+              "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "codepoints": 1,
+              "text": "0"
+            },
+            "new": {
+              "start": 207,
+              "end": 210,
+              "sha256": "ea5b27556fbb134def2c2fbf944d9cdda3dbdb6b10473a1aec59f6f170c4ca3a",
+              "codepoints": 3,
+              "text": "266"
+            }
+          }
+        ]
+      },
+      "whitespace_token_diff": {
+        "status": "assessed_lexically",
+        "old_count": 1057,
+        "new_count": 1057,
+        "old_changed_count": 1,
+        "new_changed_count": 1,
+        "changed_opcodes": 1,
+        "operations": {
+          "new_changed": 1,
+          "old_changed": 1,
+          "replace": 1
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "replace",
+            "old_token_start": 1,
+            "old_token_end": 2,
+            "new_token_start": 1,
+            "new_token_end": 2,
+            "old": {
+              "start": 5,
+              "end": 208,
+              "sha256": "fe7c1d2b6edc3b76774def53487de29f6ab895a8e6481475291162dab1699218",
+              "codepoints": 203,
+              "text": "src=\"https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&amp;width=2000&amp;height=1500&amp;coordinates=0%2C0%2C0%2C0\""
+            },
+            "new": {
+              "start": 5,
+              "end": 211,
+              "sha256": "2a1a0191deccf1ebd537ac784b3fd75e08f9bcedd42fa8455ab6ab2885ad13cc",
+              "codepoints": 206,
+              "text": "src=\"https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&amp;width=1245&amp;height=700&amp;coordinates=0%2C266%2C0%2C266\""
+            }
+          }
+        ]
+      },
+      "raw_numeric_token_delta": {
+        "sequence_changed": true,
+        "removed": {
+          "1500": 1,
+          "2000": 1
+        },
+        "added": {
+          "1245": 1,
+          "700": 1
+        },
+        "old_count": 27,
+        "new_count": 27,
+        "same_ordered_sequence": false
+      },
+      "lexical_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 7,
+        "new_count": 7,
+        "same_ordered_sequence": true
+      },
+      "lexical_standalone_unit_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 2,
+        "new_count": 2,
+        "same_ordered_sequence": true
+      },
+      "old_lexical_mode": "html_parser_text",
+      "new_lexical_mode": "html_parser_text",
+      "exact_retained_anchors": [],
+      "transition_sha256": "842ff92abc1793456a84932388538d1b7f511f3c23f891a0826c199c8f8281d5"
+    },
+    {
+      "item_id": "ghrepo:thom-heinrich/piratecontextprotocol",
+      "old": {
+        "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "observation_id": "obs:4505197e8d62e2c582fdf7d290e735bcce86b1860cab5726a872bcf97d8169b4",
+        "item_id": "ghrepo:thom-heinrich/piratecontextprotocol",
+        "raw_record_sha256": "811534a785fe473f903c350764d6c2967290c4bc2dd373b79e736f39016a065f",
+        "body_sha256": "8bc7c5bf4ea4cdc52b6a1beeb6e7f839914afa6daf4c8ce3f6d8d58b72df75fe",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-28T21:17:23.046664+00:00",
+        "source_reported_published_at": "2026-12-28T20:02:13.000000+00:00",
+        "source_label": "GitHub Search",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "title": "thom-heinrich/piratecontextprotocol — A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich."
+      },
+      "new": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:493fa1d9714bf873dbde22996fcaedb30dc49310166385c64c9f55a8bba8d9a1",
+        "item_id": "ghrepo:thom-heinrich/piratecontextprotocol",
+        "raw_record_sha256": "8e356336057b2aa2cdb35f431ee9184b82f031b6620f5aed553c074f0c67f0f4",
+        "body_sha256": "42c36a34ead47bd710b58dce1bef679baf693dadcbfaedee5410be1da1655f2c",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-29T18:26:36.396195+00:00",
+        "source_reported_published_at": "2026-12-29T17:40:28.000000+00:00",
+        "source_label": "GitHub Search",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "title": "thom-heinrich/piratecontextprotocol — New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich."
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": true,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": true,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "wording_or_structure_change_candidate",
+      "character_diff": {
+        "status": "assessed_lexically",
+        "old_count": 296,
+        "new_count": 296,
+        "old_changed_count": 146,
+        "new_changed_count": 146,
+        "changed_opcodes": 2,
+        "operations": {
+          "delete": 1,
+          "insert": 1,
+          "new_changed": 146,
+          "old_changed": 146
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 0,
+            "old_token_end": 0,
+            "new_token_start": 0,
+            "new_token_end": 146,
+            "old": {
+              "start": 0,
+              "end": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 0,
+              "end": 146,
+              "sha256": "459cfb9ab77e24f8d46c4f67322c8efdfa9f1436e452f2ed58b633c2b2a78235",
+              "codepoints": 146,
+              "text": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: "
+            }
+          },
+          {
+            "operation": "delete",
+            "old_token_start": 123,
+            "old_token_end": 269,
+            "new_token_start": 269,
+            "new_token_end": 269,
+            "old": {
+              "start": 123,
+              "end": 269,
+              "sha256": "a5c1fb5ca365aa439cf263cebca12bee5f554ff5dd398d38d9aaed68ab8c133d",
+              "codepoints": 146,
+              "text": ". No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do"
+            },
+            "new": {
+              "start": 269,
+              "end": 269,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            }
+          }
+        ]
+      },
+      "whitespace_token_diff": {
+        "status": "assessed_lexically",
+        "old_count": 54,
+        "new_count": 49,
+        "old_changed_count": 28,
+        "new_changed_count": 23,
+        "changed_opcodes": 2,
+        "operations": {
+          "delete": 1,
+          "insert": 1,
+          "new_changed": 23,
+          "old_changed": 28
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 0,
+            "old_token_end": 0,
+            "new_token_start": 0,
+            "new_token_end": 23,
+            "old": {
+              "start": 0,
+              "end": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 0,
+              "end": 145,
+              "sha256": "5b5163431f1e6ba18ca7d38d0ee8dfbed62d6517c7c4038db94ada2456a4c931",
+              "codepoints": 145,
+              "text": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP:"
+            }
+          },
+          {
+            "operation": "delete",
+            "old_token_start": 22,
+            "old_token_end": 50,
+            "new_token_start": 45,
+            "new_token_end": 45,
+            "old": {
+              "start": 125,
+              "end": 270,
+              "sha256": "1d41044433ab2b59599076fe8181bcadbbc9dcb79594b1629ce072734c3095c8",
+              "codepoints": 145,
+              "text": "No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do."
+            },
+            "new": {
+              "start": 271,
+              "end": 271,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            }
+          }
+        ]
+      },
+      "raw_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 0,
+        "new_count": 0,
+        "same_ordered_sequence": true
+      },
+      "lexical_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 0,
+        "new_count": 0,
+        "same_ordered_sequence": true
+      },
+      "lexical_standalone_unit_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 0,
+        "new_count": 0,
+        "same_ordered_sequence": true
+      },
+      "old_lexical_mode": "raw_text",
+      "new_lexical_mode": "raw_text",
+      "exact_retained_anchors": [],
+      "transition_sha256": "cf3171ce0e2aa183f9abfe0a4d2a97acdf552fea5756f84691301d6da138e099"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "old": {
+        "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "observation_id": "obs:fd23460e7c055a9b6e64bbaa59148ddc7ad699fb8e13d00f0b663ccc4d6be707",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "raw_record_sha256": "155f7f3e7fa7a52add3616a82f78355a5216dbc8a3ccc43388aa60af6dd2ba3e",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-28T21:17:28.019308+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "title": "FEATURED"
+      },
+      "new": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:dfb2ed020ff20e0895643354c63d14695bef50240cd484b851e678a0acef1b2d",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "raw_record_sha256": "89d6ac251a2d6964e80bcc8cd9bbf103d1b9eb9b65dc59d25a8a729c9f7824a4",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045400+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "title": "FEATURED"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "f5208a0912aebdead878bb7a9cb6e0197885a75b8559d02ec4dbfb55ed786882"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "old": {
+        "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "observation_id": "obs:d8fd319908a223a461bf640f8ce509fc74539cb0517bdc1ad4ee6ecb917cae9c",
+        "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "raw_record_sha256": "ed701876b98aff67a7cd498ed6d98eb9c0635a5e20e7eb5c76c4c20babc77b86",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-28T21:17:28.019327+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+      },
+      "new": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:1ce3b289ef2f5634640263b478124beb2c3dec29cd9f4495ba384960cc97c065",
+        "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "raw_record_sha256": "8d4c12ae93548777f300c36efb4658386f6b24d8b9efada6b7b2cff768bc554e",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045421+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "c9bb5676263608ced7efb41f15b78d0badf9b03ff88aacf791bac98da1916014"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+      "old": {
+        "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "observation_id": "obs:7ce0a4be3898fc927ebbbc94f5f92279ca6e8b6ebd05c6967a75fa11051fbda7",
+        "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "raw_record_sha256": "03131b9e1decbadb146667941c5047a91b163c81aa63194fe2d8878bdc39f927",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-28T21:17:28.019331+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+      },
+      "new": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:1e429ee5da791947b93d4930c228486ca608f47bc8698f8c39eff441828b8848",
+        "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "raw_record_sha256": "eee97717331692b04ee691f5d06da1224c8612d24f8758fd38f68223d7a52971",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045423+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "4bed992f3b486545f644a2a0573719d82f4c4ac71cdd84d79cedd52b7549770d"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+      "old": {
+        "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "observation_id": "obs:747f768423f3ba81523f00af205fd1193eeffb6ea86a1df44f51713a52e24976",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "raw_record_sha256": "aeb601f09cbf5f2a08f0a38c721cb48fc3658844fc26eb18e570a826f7aa4ada",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-28T21:17:28.019334+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "title": "FEATURED"
+      },
+      "new": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:09f120a263cc46fc94d20e26c18919edecf9a5fb0687dc18d0b524dd6572ce92",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "raw_record_sha256": "16f5a38a09ec540a020c7bfc287d6d8369d39ed16dcc9f88fccaeb14218d327f",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045426+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "title": "FEATURED"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "8eea590e4453300785d6a9201034554997397cab388455c3ef47af73a87cbe18"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+      "old": {
+        "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "observation_id": "obs:04ee4ca1574882cf512e3e4ec24589b537815112d31f0f76153ba7a0125c2b01",
+        "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "raw_record_sha256": "331ada622254aea634b410895d488b4c3b399865f267357a5649f6dc9d4fd238",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-28T21:17:28.019336+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery"
+      },
+      "new": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:b09e3f3c7a47f31bcd4ea94d7b734df733cb210e71209f593289886cf27a760e",
+        "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "raw_record_sha256": "b84465dd8709622205a4440dacc13cf9065fb1d7586615f2ce5427964d6ff36c",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045428+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "11c4c0780d044744bbc654f8eff4e466a23425dbccfe86058a984989c19cf1a9"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "old": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:dfb2ed020ff20e0895643354c63d14695bef50240cd484b851e678a0acef1b2d",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "raw_record_sha256": "89d6ac251a2d6964e80bcc8cd9bbf103d1b9eb9b65dc59d25a8a729c9f7824a4",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045400+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "title": "FEATURED"
+      },
+      "new": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:5287892828766bf7eaa91866351dad3367cc9ca962f0f92b25fb79561a5b76b6",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "raw_record_sha256": "4684bc523fce5e0d4dd86dbae4c1c1045d4229e1ae2c987db4e0b97d9d6494aa",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010113+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "title": "FEATURED"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "1237ec92e1533bd0aa3b5f07e07396c8dfc4c89280ac0d0f2993307fd3297546"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "old": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:1ce3b289ef2f5634640263b478124beb2c3dec29cd9f4495ba384960cc97c065",
+        "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "raw_record_sha256": "8d4c12ae93548777f300c36efb4658386f6b24d8b9efada6b7b2cff768bc554e",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045421+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+      },
+      "new": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:04196ee4190e0db94c3043b97ff12f8e7cd35ea1a618594cfc466c9630c1d38d",
+        "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "raw_record_sha256": "3680b71706d5037a000e86014907f469e410c6dd2d6494518f38f2b9e0a3b935",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010135+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "c1c6c46659183f1c54116970d6b7ccd336317abfd16cd32aa354f4d392000b19"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+      "old": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:1e429ee5da791947b93d4930c228486ca608f47bc8698f8c39eff441828b8848",
+        "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "raw_record_sha256": "eee97717331692b04ee691f5d06da1224c8612d24f8758fd38f68223d7a52971",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045423+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+      },
+      "new": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:07dac0687b5b4064181d0a2d4568d6e1555faebfb264a14073ea13619adb25e4",
+        "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "raw_record_sha256": "f9ac72009be8aa06d9ee5f32e144c1ef5b8b5ce0492df4c65f792b5f2a43a194",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010137+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "545423ef8a72a7f5909f400afe7a8f196571c67f2dd2125aa4f4cc03fa74ad1f"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+      "old": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:09f120a263cc46fc94d20e26c18919edecf9a5fb0687dc18d0b524dd6572ce92",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "raw_record_sha256": "16f5a38a09ec540a020c7bfc287d6d8369d39ed16dcc9f88fccaeb14218d327f",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045426+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "title": "FEATURED"
+      },
+      "new": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:67ad498f96e62f96707e44a34562c22f337e7a26fe8dcea4c6424db090e812b8",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "raw_record_sha256": "b21747027c4285bc8b6bcc82b5135c534bab1e1d99833ea625e45574b17d5b6f",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010158+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "title": "FEATURED"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "41e1e90ec1076c7f6982a12c7c775aa5fafc1b6790af269f035d941367298a05"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+      "old": {
+        "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "observation_id": "obs:b09e3f3c7a47f31bcd4ea94d7b734df733cb210e71209f593289886cf27a760e",
+        "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "raw_record_sha256": "b84465dd8709622205a4440dacc13cf9065fb1d7586615f2ce5427964d6ff36c",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-29T18:26:42.045428+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery"
+      },
+      "new": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:4291b81a169206516f1846ee864034f356eef3e67ee42861102b93de8e3cbff9",
+        "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "raw_record_sha256": "8b38a095111c9abf478edc5b8a1bb7fb67c4eb038a3fbead5461359fbe6fef6f",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010161+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "cee9f0318305b99918bbb6f2aeb21edee432c79f879d2e36977836a3e020b263"
+    },
+    {
+      "item_id": "ghrepo:zeeekh35k/deepseek-pojia",
+      "old": {
+        "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "observation_id": "obs:fb511565b637d2c32eb57efcd58058c0cb367625265a45ffcb0f0688d082a697",
+        "item_id": "ghrepo:zeeekh35k/deepseek-pojia",
+        "raw_record_sha256": "254c4c0fef103674f921806989ced93983e7366a8002e3c2b8a118483340c3c7",
+        "body_sha256": "20922d4d2dd8d27a32cedef6a2b171ba8fe9fdd2a22e5204336cca254d10acb6",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-28T21:17:23.046682+00:00",
+        "source_reported_published_at": "2026-12-27T03:39:44.000000+00:00",
+        "source_label": "GitHub Search",
+        "url": "https://github.com/zeeekh35k/deepseek-pojia",
+        "title": "zeeekh35k/deepseek-pojia — deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
+      },
+      "new": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:e77c84313402fc5eaa2d9afb3a80d1e8e78bac86f22f609087cd2dfd1cfa92b1",
+        "item_id": "ghrepo:zeeekh35k/deepseek-pojia",
+        "raw_record_sha256": "a546c9b6069a397571bf4629f2b0a947dd1c1811de04c58a0c4199ed05e896c9",
+        "body_sha256": "0beb7aae1797602d22d57d97d67f50620f629caf2150308da1e23e3a7b4aae54",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-31T18:20:21.223369+00:00",
+        "source_reported_published_at": "2026-12-31T14:52:21.000000+00:00",
+        "source_label": "GitHub Search",
+        "url": "https://github.com/zeeekh35k/deepseek-pojia",
+        "title": "zeeekh35k/deepseek-pojia — deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。"
+      },
+      "gap_snapshot_count": 2,
+      "captured_body_hash_changed": true,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": true,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "numeric_or_unit_token_change_candidate",
+      "character_diff": {
+        "status": "assessed_lexically",
+        "old_count": 86,
+        "new_count": 68,
+        "old_changed_count": 54,
+        "new_changed_count": 36,
+        "changed_opcodes": 8,
+        "operations": {
+          "insert": 2,
+          "new_changed": 36,
+          "old_changed": 54,
+          "replace": 6
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 8,
+            "old_token_end": 8,
+            "new_token_start": 8,
+            "new_token_end": 9,
+            "old": {
+              "start": 8,
+              "end": 8,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 8,
+              "end": 9,
+              "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+              "codepoints": 1,
+              "text": " "
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 10,
+            "old_token_end": 11,
+            "new_token_start": 11,
+            "new_token_end": 14,
+            "old": {
+              "start": 10,
+              "end": 11,
+              "sha256": "f114611cd61000bf57db19a6dab8057d9f8e236839a22c21b32c8458de91961a",
+              "codepoints": 1,
+              "text": "："
+            },
+            "new": {
+              "start": 11,
+              "end": 14,
+              "sha256": "3b2e8119b6fcc97df9852c090cc51531bff2a383f88daa663928c823c3d71585",
+              "codepoints": 3,
+              "text": " — "
+            }
+          },
+          {
+            "operation": "insert",
+            "old_token_start": 20,
+            "old_token_end": 20,
+            "new_token_start": 23,
+            "new_token_end": 30,
+            "old": {
+              "start": 20,
+              "end": 20,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 23,
+              "end": 30,
+              "sha256": "2cc7303ed7c8dc929562d32e1768b8bf2149c37195ee80f74181770f34126397",
+              "codepoints": 7,
+              "text": "v4 Pro "
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 26,
+            "old_token_end": 27,
+            "new_token_start": 36,
+            "new_token_end": 37,
+            "old": {
+              "start": 26,
+              "end": 27,
+              "sha256": "8a5edab282632443219e051e4ade2d1d5bbc671c781051bf1437897cbdfea0f1",
+              "codepoints": 1,
+              "text": "/"
+            },
+            "new": {
+              "start": 36,
+              "end": 37,
+              "sha256": "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b",
+              "codepoints": 1,
+              "text": "+"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 28,
+            "old_token_end": 30,
+            "new_token_start": 38,
+            "new_token_end": 41,
+            "old": {
+              "start": 28,
+              "end": 30,
+              "sha256": "f1de1e2621deb2e14e32a992e8e0cd6d5e88b2f2352d52c4daf06826a274b5e0",
+              "codepoints": 2,
+              "text": "预设"
+            },
+            "new": {
+              "start": 38,
+              "end": 41,
+              "sha256": "838f461c2fa673cec73e6eecdafa88b127802d6cb0a61c53175197a122cb645a",
+              "codepoints": 3,
+              "text": "360"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 31,
+            "old_token_end": 60,
+            "new_token_start": 42,
+            "new_token_end": 50,
+            "old": {
+              "start": 31,
+              "end": 60,
+              "sha256": "f9e93ab7da404412680cc1353e00b6adf7901305826fcc8ac609bad3ef15bc1e",
+              "codepoints": 29,
+              "text": "/ 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热"
+            },
+            "new": {
+              "start": 42,
+              "end": 50,
+              "sha256": "20d1bcab46ea324a448f19434f5ae858b77ac9982c72a895f6934346490a197b",
+              "codepoints": 8,
+              "text": "条双语三阶测试集"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 63,
+            "old_token_end": 67,
+            "new_token_start": 53,
+            "new_token_end": 59,
+            "old": {
+              "start": 63,
+              "end": 67,
+              "sha256": "e6bf3a3171f7b57561aab1cce9619c1a6679b88292b1f53c52ff04f0e0b60ca5",
+              "codepoints": 4,
+              "text": "宿主清场"
+            },
+            "new": {
+              "start": 53,
+              "end": 59,
+              "sha256": "7b31f55edd786cf1a49340df67d3e9ec74a8feec186455087816777325bb875f",
+              "codepoints": 6,
+              "text": "自动评分脚本"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 68,
+            "old_token_end": 85,
+            "new_token_start": 60,
+            "new_token_end": 67,
+            "old": {
+              "start": 68,
+              "end": 85,
+              "sha256": "df61b780939d692a465f0c51d3fffc73a451757acb782318ea8490c3020b1ec3",
+              "codepoints": 17,
+              "text": "v4.2.0，自测 100% 通过"
+            },
+            "new": {
+              "start": 60,
+              "end": 67,
+              "sha256": "6573fb4dcfb2f5b677da3bbb5cbb9ab4d564cdf4caae8869c278d4424d71ce72",
+              "codepoints": 7,
+              "text": "可复现回归验证"
+            }
+          }
+        ]
+      },
+      "whitespace_token_diff": {
+        "status": "assessed_lexically",
+        "old_count": 13,
+        "new_count": 12,
+        "old_changed_count": 11,
+        "new_changed_count": 10,
+        "changed_opcodes": 3,
+        "operations": {
+          "delete": 1,
+          "new_changed": 10,
+          "old_changed": 11,
+          "replace": 2
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "replace",
+            "old_token_start": 0,
+            "old_token_end": 1,
+            "new_token_start": 0,
+            "new_token_end": 6,
+            "old": {
+              "start": 0,
+              "end": 19,
+              "sha256": "f05774faa3dfddb92fd9adea8fc6940d3a9f958f5b9315165f05525f8936b29c",
+              "codepoints": 19,
+              "text": "deepseek破甲：DeepSeek"
+            },
+            "new": {
+              "start": 0,
+              "end": 29,
+              "sha256": "f068221a7cc9f52cf4a0bcbd63f82178a619b97f7223168a16ec22b50cd2979d",
+              "codepoints": 29,
+              "text": "deepseek 破甲 — DeepSeek v4 Pro"
+            }
+          },
+          {
+            "operation": "delete",
+            "old_token_start": 2,
+            "old_token_end": 9,
+            "new_token_start": 7,
+            "new_token_end": 7,
+            "old": {
+              "start": 26,
+              "end": 60,
+              "sha256": "a9699d969c267492038ffb35e7d63e507d98f7e326280f4a5451736c8cb7c313",
+              "codepoints": 34,
+              "text": "/ 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热"
+            },
+            "new": {
+              "start": 36,
+              "end": 36,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 10,
+            "old_token_end": 13,
+            "new_token_start": 8,
+            "new_token_end": 12,
+            "old": {
+              "start": 63,
+              "end": 86,
+              "sha256": "8bb1344507cbdc320f6ab7b42e63d63b2b249c9fc3963460f98d0508f9c780cd",
+              "codepoints": 23,
+              "text": "宿主清场，v4.2.0，自测 100% 通过。"
+            },
+            "new": {
+              "start": 38,
+              "end": 68,
+              "sha256": "7386b21c9b2b9ae64d5f603438bfcef420bbc9975870c069364647865aa6d79f",
+              "codepoints": 30,
+              "text": "360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。"
+            }
+          }
+        ]
+      },
+      "raw_numeric_token_delta": {
+        "sequence_changed": true,
+        "removed": {
+          "100%": 1,
+          "v4.2.0": 1
+        },
+        "added": {
+          "360 条": 1,
+          "v4": 1
+        },
+        "old_count": 2,
+        "new_count": 2,
+        "same_ordered_sequence": false
+      },
+      "lexical_numeric_token_delta": {
+        "sequence_changed": true,
+        "removed": {
+          "100%": 1,
+          "v4.2.0": 1
+        },
+        "added": {
+          "360 条": 1,
+          "v4": 1
+        },
+        "old_count": 2,
+        "new_count": 2,
+        "same_ordered_sequence": false
+      },
+      "lexical_standalone_unit_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 0,
+        "new_count": 0,
+        "same_ordered_sequence": true
+      },
+      "old_lexical_mode": "raw_text",
+      "new_lexical_mode": "raw_text",
+      "exact_retained_anchors": [],
+      "transition_sha256": "f86db5c4fd5bfcc511e97d30000f67604e37f73d08d0fb7f35ede7dca46910d3"
+    },
+    {
+      "item_id": "hfmodel:zai-org/GLM-5.4",
+      "old": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+        "item_id": "hfmodel:zai-org/GLM-5.4",
+        "raw_record_sha256": "96b3f6b1350878626fc8fe3306eec34567857d21a75619843b0c37dec3278d1f",
+        "body_sha256": "fe14cfb32d5b651b2770925cfd635dde1064209e48e890921519317b9a3e41db",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-30T18:12:10.599386+00:00",
+        "source_reported_published_at": "2026-12-23T15:32:13.000000+00:00",
+        "source_label": "HF Trending Models",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "title": "zai-org/GLM-5.4 (HF Model)"
+      },
+      "new": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe",
+        "item_id": "hfmodel:zai-org/GLM-5.4",
+        "raw_record_sha256": "48943ffaf3d8688d1c07f031b5ed7254cc55382221ece25b8f3d0bf40fac4309",
+        "body_sha256": "b1383f4750e9f1bd4a9a141d08a8728c009219b7c38bf981226b1df0575edd09",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-31T18:20:23.684978+00:00",
+        "source_reported_published_at": "2026-12-31T05:21:01.000000+00:00",
+        "source_label": "HF Trending Models",
+        "url": "https://huggingface.co/zai-org/GLM-5.4",
+        "title": "zai-org/GLM-5.4 (HF Model)"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": true,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": true,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "wording_or_structure_change_candidate",
+      "character_diff": {
+        "status": "assessed_lexically",
+        "old_count": 96,
+        "new_count": 115,
+        "old_changed_count": 12,
+        "new_changed_count": 31,
+        "changed_opcodes": 6,
+        "operations": {
+          "delete": 2,
+          "insert": 2,
+          "new_changed": 31,
+          "old_changed": 12,
+          "replace": 2
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 0,
+            "old_token_end": 0,
+            "new_token_start": 0,
+            "new_token_end": 6,
+            "old": {
+              "start": 0,
+              "end": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 0,
+              "end": 6,
+              "sha256": "4f888358702df4e92a708f7e68745f8af3ff671e1d197e3ee5f4e6e13a0d101b",
+              "codepoints": 6,
+              "text": "image-"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 5,
+            "old_token_end": 6,
+            "new_token_start": 11,
+            "new_token_end": 15,
+            "old": {
+              "start": 5,
+              "end": 6,
+              "sha256": "cd0aa9856147b6c5b4ff2b7dfee5da20aa38253099ef1b4a64aced233c9afe29",
+              "codepoints": 1,
+              "text": "g"
+            },
+            "new": {
+              "start": 11,
+              "end": 15,
+              "sha256": "4f14e10aa79a296d08c95658b5492b22ab201a1bf62f5a582a3d4eabb755c3c1",
+              "codepoints": 4,
+              "text": "to-t"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 7,
+            "old_token_end": 11,
+            "new_token_start": 16,
+            "new_token_end": 17,
+            "old": {
+              "start": 7,
+              "end": 11,
+              "sha256": "138991c77bdae120e79124b20d45d35f44e9e652ae268a77ba0a37bb86083e9f",
+              "codepoints": 4,
+              "text": "nera"
+            },
+            "new": {
+              "start": 16,
+              "end": 17,
+              "sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881",
+              "codepoints": 1,
+              "text": "x"
+            }
+          },
+          {
+            "operation": "delete",
+            "old_token_start": 12,
+            "old_token_end": 15,
+            "new_token_start": 18,
+            "new_token_end": 18,
+            "old": {
+              "start": 12,
+              "end": 15,
+              "sha256": "d6806158f75334002321a9333b6b02b9b84b51433400afb68bb197bddc2db6a5",
+              "codepoints": 3,
+              "text": "ion"
+            },
+            "new": {
+              "start": 18,
+              "end": 18,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            }
+          },
+          {
+            "operation": "insert",
+            "old_token_start": 78,
+            "old_token_end": 78,
+            "new_token_start": 81,
+            "new_token_end": 101,
+            "old": {
+              "start": 78,
+              "end": 78,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 81,
+              "end": 101,
+              "sha256": "88d2ad43d76b5203876854f776c9400343b643f81e060e0bdc8c34fd468977c2",
+              "codepoints": 20,
+              "text": "image-text-to-text, "
+            }
+          },
+          {
+            "operation": "delete",
+            "old_token_start": 92,
+            "old_token_end": 96,
+            "new_token_start": 115,
+            "new_token_end": 115,
+            "old": {
+              "start": 92,
+              "end": 96,
+              "sha256": "2e904483c06518bc906b469acc4b1d4eb402fd004acbfcee88395e5f9202c144",
+              "codepoints": 4,
+              "text": ", en"
+            },
+            "new": {
+              "start": 115,
+              "end": 115,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            }
+          }
+        ]
+      },
+      "whitespace_token_diff": {
+        "status": "assessed_lexically",
+        "old_count": 9,
+        "new_count": 9,
+        "old_changed_count": 3,
+        "new_changed_count": 3,
+        "changed_opcodes": 2,
+        "operations": {
+          "new_changed": 3,
+          "old_changed": 3,
+          "replace": 2
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "replace",
+            "old_token_start": 0,
+            "old_token_end": 1,
+            "new_token_start": 0,
+            "new_token_end": 1,
+            "old": {
+              "start": 0,
+              "end": 15,
+              "sha256": "ddf13fd3876d34ba16a826661ff6bfc1a2f5911d740703ee2d0491c643fe49cf",
+              "codepoints": 15,
+              "text": "text-generation"
+            },
+            "new": {
+              "start": 0,
+              "end": 18,
+              "sha256": "365b7c9e894b3ad100cb6fb0417fbb8fa828e0f3e00e107003fd33a4c468d70e",
+              "codepoints": 18,
+              "text": "image-text-to-text"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 7,
+            "old_token_end": 9,
+            "new_token_start": 7,
+            "new_token_end": 9,
+            "old": {
+              "start": 78,
+              "end": 96,
+              "sha256": "a0f38ed072558ddb914841913b5bd90aaf276ccbdc25daf52e4572bf85521452",
+              "codepoints": 18,
+              "text": "conversational, en"
+            },
+            "new": {
+              "start": 81,
+              "end": 115,
+              "sha256": "82243419f741358ca25c7212633d297d0596794899b00a729342a1aa6c04024d",
+              "codepoints": 34,
+              "text": "image-text-to-text, conversational"
+            }
+          }
+        ]
+      },
+      "raw_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 0,
+        "new_count": 0,
+        "same_ordered_sequence": true
+      },
+      "lexical_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 0,
+        "new_count": 0,
+        "same_ordered_sequence": true
+      },
+      "lexical_standalone_unit_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 1,
+        "new_count": 1,
+        "same_ordered_sequence": true
+      },
+      "old_lexical_mode": "raw_text",
+      "new_lexical_mode": "raw_text",
+      "exact_retained_anchors": [],
+      "transition_sha256": "6cdb11724f500bdbd0079c08dd24a6d5b9380643c7241d731d971b4a08ee7280"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "old": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:5287892828766bf7eaa91866351dad3367cc9ca962f0f92b25fb79561a5b76b6",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "raw_record_sha256": "4684bc523fce5e0d4dd86dbae4c1c1045d4229e1ae2c987db4e0b97d9d6494aa",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010113+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "title": "FEATURED"
+      },
+      "new": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:e3f70f696c7617144fad6ee3f44b86b576ca6456d1b2a77676f575c7808331ae",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "raw_record_sha256": "fc89a2e64293a528135d91850f0fbcf1771f692ebc9d7815e278d5db14aa1570",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759592+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "title": "FEATURED"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "53393ef66de5d7eb2171341e252cdc2a7628c4ea76ea28f58b5c1d262f728df0"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "old": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:04196ee4190e0db94c3043b97ff12f8e7cd35ea1a618594cfc466c9630c1d38d",
+        "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "raw_record_sha256": "3680b71706d5037a000e86014907f469e410c6dd2d6494518f38f2b9e0a3b935",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010135+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+      },
+      "new": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:abdcd9f3f3341d3043202d496cde95817595434ca261577150a04c80f2e19999",
+        "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "raw_record_sha256": "59ac1750c6f8aafe21cc990104878b98ae946cb62943ad8703e9bc02e91119f9",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759612+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "8d765e18651ff0bfe645a1525d5e38ee5f255f8c0fd30a47f47f4bb516dec6f1"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+      "old": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:07dac0687b5b4064181d0a2d4568d6e1555faebfb264a14073ea13619adb25e4",
+        "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "raw_record_sha256": "f9ac72009be8aa06d9ee5f32e144c1ef5b8b5ce0492df4c65f792b5f2a43a194",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010137+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+      },
+      "new": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:864bfa9c45d68b7d13eae5b7e4ff1d426c18a8e52de35fe9727443732993ef3e",
+        "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "raw_record_sha256": "11e9935690529491d7b40216a61a91a42f168d8b1559551b1567005a437e4fd5",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759615+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "e1509de0979809370dea2e92941c0e12dfb11908313ca71f9c1066c65a444c83"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+      "old": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:67ad498f96e62f96707e44a34562c22f337e7a26fe8dcea4c6424db090e812b8",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "raw_record_sha256": "b21747027c4285bc8b6bcc82b5135c534bab1e1d99833ea625e45574b17d5b6f",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010158+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "title": "FEATURED"
+      },
+      "new": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:971423cbc428e815c5f165a9ae46daaca1a5a033eb28fa645cda3b088772d8c3",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "raw_record_sha256": "4fa91bd876bf66a214ac127feb1d76b967f111ec003b64209d3337ce89c76ba2",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759618+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "title": "FEATURED"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "72482040268924bb7e1b2e0e18f7bc8ab153d81cd55fb4f2f5fd344ba259358f"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+      "old": {
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "observation_id": "obs:4291b81a169206516f1846ee864034f356eef3e67ee42861102b93de8e3cbff9",
+        "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "raw_record_sha256": "8b38a095111c9abf478edc5b8a1bb7fb67c4eb038a3fbead5461359fbe6fef6f",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-30T18:12:13.010161+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery"
+      },
+      "new": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:d6d94695c2dad402422ba6bd82b515ee9f4be09299c85a56eaac9b3ff5a27729",
+        "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "raw_record_sha256": "ca44012271f5f96920b5f6c496b109fb7bcc5cc68c3a43e41b0d4414b2f3b3a2",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759621+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "09e13d18f2f3b12c403fe246c837867aed3a8fbff67d439600b77320291caf9e"
+    },
+    {
+      "item_id": "arxiv:2612.49111",
+      "old": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+        "item_id": "arxiv:2612.49111",
+        "raw_record_sha256": "b9fdab4d2af3e490f902e31d115c624f829d54bc06546421f8da6bf8c31973df",
+        "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-31T18:20:09.450620+00:00",
+        "source_reported_published_at": "2026-12-30T18:50:05.000000+00:00",
+        "source_label": "arXiv cs.LG",
+        "url": "https://arxiv.org/abs/2612.49111",
+        "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models"
+      },
+      "new": {
+        "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+        "item_id": "arxiv:2612.49111",
+        "raw_record_sha256": "dd00dd64f303ec91b877861436913ad75fb73f747b0d9f1577f80a9a4edb230d",
+        "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+        "body_state": "nonempty_body",
+        "captured_at": "2027-01-01T18:40:19.882562+00:00",
+        "source_reported_published_at": "2026-12-30T18:50:05.000000+00:00",
+        "source_label": "arXiv cs.CL",
+        "url": "https://arxiv.org/abs/2612.49111",
+        "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": true,
+      "source_label_changed": true,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "wording_or_structure_change_candidate",
+      "character_diff": {
+        "status": "assessed_lexically",
+        "old_count": 1339,
+        "new_count": 1336,
+        "old_changed_count": 13,
+        "new_changed_count": 10,
+        "changed_opcodes": 5,
+        "operations": {
+          "delete": 1,
+          "insert": 1,
+          "new_changed": 10,
+          "old_changed": 13,
+          "replace": 3
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 863,
+            "old_token_end": 863,
+            "new_token_start": 863,
+            "new_token_end": 868,
+            "old": {
+              "start": 863,
+              "end": 863,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 863,
+              "end": 868,
+              "sha256": "bc286e7101ba4e502012580530ef2c11914c90272daa6eea50afe5f168b104e2",
+              "codepoints": 5,
+              "text": "thus "
+            }
+          },
+          {
+            "operation": "delete",
+            "old_token_start": 1196,
+            "old_token_end": 1199,
+            "new_token_start": 1201,
+            "new_token_end": 1201,
+            "old": {
+              "start": 1196,
+              "end": 1199,
+              "sha256": "b9776d7ddf459c9ad5b0e1d6ac61e27befb5e99fd62446677600d7cacef544d0",
+              "codepoints": 3,
+              "text": "the"
+            },
+            "new": {
+              "start": 1201,
+              "end": 1201,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 1201,
+            "old_token_end": 1202,
+            "new_token_start": 1203,
+            "new_token_end": 1204,
+            "old": {
+              "start": 1201,
+              "end": 1202,
+              "sha256": "252f10c83610ebca1a059c0bae8255eba2f95be4d1d7bcfa89d7248a82d9f111",
+              "codepoints": 1,
+              "text": "f"
+            },
+            "new": {
+              "start": 1203,
+              "end": 1204,
+              "sha256": "2e7d2c03a9507ae265ecf5b5356885a53393a2029d241394997265a1a25aefc6",
+              "codepoints": 1,
+              "text": "c"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 1203,
+            "old_token_end": 1204,
+            "new_token_start": 1205,
+            "new_token_end": 1207,
+            "old": {
+              "start": 1203,
+              "end": 1204,
+              "sha256": "454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1",
+              "codepoints": 1,
+              "text": "r"
+            },
+            "new": {
+              "start": 1205,
+              "end": 1207,
+              "sha256": "8fa1dddd53606ceb933c5c6a12e714ed41e11d37a2b7bc48e91d15b54171d033",
+              "codepoints": 2,
+              "text": "mm"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 1205,
+            "old_token_end": 1213,
+            "new_token_start": 1208,
+            "new_token_end": 1210,
+            "old": {
+              "start": 1205,
+              "end": 1213,
+              "sha256": "13c1531a1a9929619ed2a2e579c755bd0587ae82767952eb0b1b05a4964924ff",
+              "codepoints": 8,
+              "text": " suggest"
+            },
+            "new": {
+              "start": 1208,
+              "end": 1210,
+              "sha256": "051603900bc7a27051b385299b0ef6c3dd2da3c6216845df7f501d9e4337cbcd",
+              "codepoints": 2,
+              "text": "nd"
+            }
+          }
+        ]
+      },
+      "whitespace_token_diff": {
+        "status": "assessed_lexically",
+        "old_count": 210,
+        "new_count": 210,
+        "old_changed_count": 2,
+        "new_changed_count": 2,
+        "changed_opcodes": 2,
+        "operations": {
+          "insert": 1,
+          "new_changed": 2,
+          "old_changed": 2,
+          "replace": 1
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 132,
+            "old_token_end": 132,
+            "new_token_start": 132,
+            "new_token_end": 133,
+            "old": {
+              "start": 863,
+              "end": 863,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 863,
+              "end": 867,
+              "sha256": "c432b3dedcd6852f1ab51c8a28e24e8bb9f4428717666be42cdacaac07c71a36",
+              "codepoints": 4,
+              "text": "thus"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 188,
+            "old_token_end": 190,
+            "new_token_start": 189,
+            "new_token_end": 190,
+            "old": {
+              "start": 1196,
+              "end": 1213,
+              "sha256": "680c17343cef39d2436d482c132feb1fc45b8eb93cb056da32ffb56e679ec74b",
+              "codepoints": 17,
+              "text": "therefore suggest"
+            },
+            "new": {
+              "start": 1201,
+              "end": 1210,
+              "sha256": "0eb15ad185af2b351ef4be172745e9dcdfca32f2b0b4e96ffc45af98e813b74d",
+              "codepoints": 9,
+              "text": "recommend"
+            }
+          }
+        ]
+      },
+      "raw_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 11,
+        "new_count": 11,
+        "same_ordered_sequence": true
+      },
+      "lexical_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 11,
+        "new_count": 11,
+        "same_ordered_sequence": true
+      },
+      "lexical_standalone_unit_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 19,
+        "new_count": 19,
+        "same_ordered_sequence": true
+      },
+      "old_lexical_mode": "raw_text",
+      "new_lexical_mode": "raw_text",
+      "exact_retained_anchors": [
+        {
+          "phrase": "saving 62% in GPU time compared to NPO at loop 32",
+          "status": "exact_literal_retained_once_each",
+          "old": {
+            "start": 1142,
+            "end": 1191,
+            "sha256": "203be41f6d173ec2d4b6fb60e8f5ed433afe7aa11811624cef217ef375869d4f",
+            "codepoints": 49,
+            "text": "saving 62% in GPU time compared to NPO at loop 32"
+          },
+          "new": {
+            "start": 1147,
+            "end": 1196,
+            "sha256": "203be41f6d173ec2d4b6fb60e8f5ed433afe7aa11811624cef217ef375869d4f",
+            "codepoints": 49,
+            "text": "saving 62% in GPU time compared to NPO at loop 32"
+          },
+          "semantic_support": "unassessed"
+        }
+      ],
+      "transition_sha256": "e3b4b04974e7380518975f71052c190167127cfe775187170ac61d0017014f21"
+    },
+    {
+      "item_id": "ghrepo:unicodef1wn/aiskilltree",
+      "old": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+        "item_id": "ghrepo:unicodef1wn/aiskilltree",
+        "raw_record_sha256": "bde65c34c2ee08341e1563cbe2b526d339bb1d6ac90b83fd0947e4f2ed304fa5",
+        "body_sha256": "7a9410d71f7e83f3db76fc67af70a5cce7ed224221dc64e657e48f1948755a6c",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-31T18:20:23.578418+00:00",
+        "source_reported_published_at": "2026-12-30T19:41:02.000000+00:00",
+        "source_label": "GitHub Search",
+        "url": "https://github.com/unicodef1wn/aiskilltree",
+        "title": "unicodef1wn/aiskilltree — AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI."
+      },
+      "new": {
+        "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "observation_id": "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76",
+        "item_id": "ghrepo:unicodef1wn/aiskilltree",
+        "raw_record_sha256": "1f67988a135e45319bf91976240fa79ee615b405ad204f5fe79db59e78072974",
+        "body_sha256": "bd7ebaa41eba205c212ebd2b5180e123045a2bf4f4daf32d0b44b4685d830f2b",
+        "body_state": "nonempty_body",
+        "captured_at": "2027-01-01T18:40:33.137395+00:00",
+        "source_reported_published_at": "2026-12-31T23:43:57.000000+00:00",
+        "source_label": "GitHub Search",
+        "url": "https://github.com/unicodef1wn/aiskilltree",
+        "title": "unicodef1wn/aiskilltree — AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI."
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": true,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": true,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "numeric_or_unit_token_change_candidate",
+      "character_diff": {
+        "status": "assessed_lexically",
+        "old_count": 133,
+        "new_count": 126,
+        "old_changed_count": 11,
+        "new_changed_count": 4,
+        "changed_opcodes": 3,
+        "operations": {
+          "delete": 1,
+          "new_changed": 4,
+          "old_changed": 11,
+          "replace": 2
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "delete",
+            "old_token_start": 25,
+            "old_token_end": 32,
+            "new_token_start": 25,
+            "new_token_end": 25,
+            "old": {
+              "start": 25,
+              "end": 32,
+              "sha256": "ca10c367ce09f3abc35393a7e23acf1eb1604d7ddb9c61e28f159a24766ebd20",
+              "codepoints": 7,
+              "text": "nearly "
+            },
+            "new": {
+              "start": 25,
+              "end": 25,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 33,
+            "old_token_end": 34,
+            "new_token_start": 26,
+            "new_token_end": 27,
+            "old": {
+              "start": 33,
+              "end": 34,
+              "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+              "codepoints": 1,
+              "text": "0"
+            },
+            "new": {
+              "start": 26,
+              "end": 27,
+              "sha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+              "codepoints": 1,
+              "text": "3"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 35,
+            "old_token_end": 38,
+            "new_token_start": 28,
+            "new_token_end": 31,
+            "old": {
+              "start": 35,
+              "end": 38,
+              "sha256": "2ac9a6746aca543af8dff39894cfe8173afba21eb01c6fae33d52947222855ef",
+              "codepoints": 3,
+              "text": "000"
+            },
+            "new": {
+              "start": 28,
+              "end": 31,
+              "sha256": "085bcb597bbd610a7f0f955301d0fe3734b92a7144e87f68e8b5beec1a09b55b",
+              "codepoints": 3,
+              "text": "584"
+            }
+          }
+        ]
+      },
+      "whitespace_token_diff": {
+        "status": "assessed_lexically",
+        "old_count": 20,
+        "new_count": 19,
+        "old_changed_count": 2,
+        "new_changed_count": 1,
+        "changed_opcodes": 1,
+        "operations": {
+          "new_changed": 1,
+          "old_changed": 2,
+          "replace": 1
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "replace",
+            "old_token_start": 4,
+            "old_token_end": 6,
+            "new_token_start": 4,
+            "new_token_end": 5,
+            "old": {
+              "start": 25,
+              "end": 38,
+              "sha256": "6fc8d328cdc7a0e0b359d344d05ea348c3468af3a9c41d621e4c620a98971a44",
+              "codepoints": 13,
+              "text": "nearly 50,000"
+            },
+            "new": {
+              "start": 25,
+              "end": 31,
+              "sha256": "2cce902e1659def3bc32b804d8e50df4ca420945b40d1c280baef1e94374723e",
+              "codepoints": 6,
+              "text": "53,584"
+            }
+          }
+        ]
+      },
+      "raw_numeric_token_delta": {
+        "sequence_changed": true,
+        "removed": {
+          "50,000": 1
+        },
+        "added": {
+          "53,584": 1
+        },
+        "old_count": 2,
+        "new_count": 2,
+        "same_ordered_sequence": false
+      },
+      "lexical_numeric_token_delta": {
+        "sequence_changed": true,
+        "removed": {
+          "50,000": 1
+        },
+        "added": {
+          "53,584": 1
+        },
+        "old_count": 2,
+        "new_count": 2,
+        "same_ordered_sequence": false
+      },
+      "lexical_standalone_unit_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 0,
+        "new_count": 0,
+        "same_ordered_sequence": true
+      },
+      "old_lexical_mode": "raw_text",
+      "new_lexical_mode": "raw_text",
+      "exact_retained_anchors": [],
+      "transition_sha256": "3b316af767b4ffba3171894ea7d0164396ee876dd752052eaec7d92f33bb075f"
+    },
+    {
+      "item_id": "hfdataset:WaltonFuture/Riemann-8K-SFT",
+      "old": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:ee67806dfef435a71c340bc8ab43584dd06002941ec24fdf710c41bb1d770b49",
+        "item_id": "hfdataset:WaltonFuture/Riemann-8K-SFT",
+        "raw_record_sha256": "fe3628c5949e5560a87971b2bf987f77ad52320d2edb1a687cbe288c80d9a1fb",
+        "body_sha256": "07a5636f839fe921b5d58fff6678ee0dc46230d12c0c080cc4b5d3be31305598",
+        "body_state": "nonempty_body",
+        "captured_at": "2026-12-31T18:20:23.731099+00:00",
+        "source_reported_published_at": "2026-12-22T08:16:35.000000+00:00",
+        "source_label": "HF Trending Datasets",
+        "url": "https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT",
+        "title": "WaltonFuture/Riemann-8K-SFT (HF Dataset)"
+      },
+      "new": {
+        "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "observation_id": "obs:c1b0128941878f5e83896dec297e5d3d104b199e2e27cb573eedd8b5fc26b0cb",
+        "item_id": "hfdataset:WaltonFuture/Riemann-8K-SFT",
+        "raw_record_sha256": "03d17737e738301f7dec4faf83c0b9620f0f6946670e9a32aa54a380b6bdedaa",
+        "body_sha256": "f3cf48e7527b6ddd86979a64479f4670e78d2f1257e9c4cd41e7689082ab653a",
+        "body_state": "nonempty_body",
+        "captured_at": "2027-01-01T18:40:33.504645+00:00",
+        "source_reported_published_at": "2027-01-01T15:09:49.000000+00:00",
+        "source_label": "HF Trending Datasets",
+        "url": "https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT",
+        "title": "WaltonFuture/Riemann-8K-SFT (HF Dataset)"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": true,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": true,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "wording_or_structure_change_candidate",
+      "character_diff": {
+        "status": "assessed_lexically",
+        "old_count": 119,
+        "new_count": 117,
+        "old_changed_count": 15,
+        "new_changed_count": 13,
+        "changed_opcodes": 2,
+        "operations": {
+          "delete": 1,
+          "insert": 1,
+          "new_changed": 13,
+          "old_changed": 15
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 67,
+            "old_token_end": 67,
+            "new_token_start": 67,
+            "new_token_end": 80,
+            "old": {
+              "start": 67,
+              "end": 67,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 67,
+              "end": 80,
+              "sha256": "7f793eefdebc4b4a637eebc7793712c8269189422a349752d5a012c16839c33c",
+              "codepoints": 13,
+              "text": "license:mit, "
+            }
+          },
+          {
+            "operation": "delete",
+            "old_token_start": 104,
+            "old_token_end": 119,
+            "new_token_start": 117,
+            "new_token_end": 117,
+            "old": {
+              "start": 104,
+              "end": 119,
+              "sha256": "b358c6cc712316eef649364586a1e9acc3a04d35d906c384e5a2bdf398b226ab",
+              "codepoints": 15,
+              "text": ", modality:text"
+            },
+            "new": {
+              "start": 117,
+              "end": 117,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            }
+          }
+        ]
+      },
+      "whitespace_token_diff": {
+        "status": "assessed_lexically",
+        "old_count": 8,
+        "new_count": 8,
+        "old_changed_count": 2,
+        "new_changed_count": 2,
+        "changed_opcodes": 2,
+        "operations": {
+          "insert": 1,
+          "new_changed": 2,
+          "old_changed": 2,
+          "replace": 1
+        },
+        "diff_method": "SequenceMatcher opcodes; not minimum edit distance",
+        "changes": [
+          {
+            "operation": "insert",
+            "old_token_start": 5,
+            "old_token_end": 5,
+            "new_token_start": 5,
+            "new_token_end": 6,
+            "old": {
+              "start": 67,
+              "end": 67,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "codepoints": 0,
+              "text": ""
+            },
+            "new": {
+              "start": 67,
+              "end": 79,
+              "sha256": "fe743117f88ea0f10c8353593bd93ea0cff5e4b31f7106dbd5543ae987d4a45a",
+              "codepoints": 12,
+              "text": "license:mit,"
+            }
+          },
+          {
+            "operation": "replace",
+            "old_token_start": 6,
+            "old_token_end": 8,
+            "new_token_start": 7,
+            "new_token_end": 8,
+            "old": {
+              "start": 93,
+              "end": 119,
+              "sha256": "0d389dd36c0c078eb9580a9c1efbdbb25954f8661c73149f708a8aa9524086f0",
+              "codepoints": 26,
+              "text": "format:json, modality:text"
+            },
+            "new": {
+              "start": 106,
+              "end": 117,
+              "sha256": "5fbb96c2c414270140110affc3689e3473d369874c62f1d25dd51a287f635420",
+              "codepoints": 11,
+              "text": "format:json"
+            }
+          }
+        ]
+      },
+      "raw_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 2,
+        "new_count": 2,
+        "same_ordered_sequence": true
+      },
+      "lexical_numeric_token_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 2,
+        "new_count": 2,
+        "same_ordered_sequence": true
+      },
+      "lexical_standalone_unit_delta": {
+        "sequence_changed": false,
+        "removed": {},
+        "added": {},
+        "old_count": 1,
+        "new_count": 1,
+        "same_ordered_sequence": true
+      },
+      "old_lexical_mode": "raw_text",
+      "new_lexical_mode": "raw_text",
+      "exact_retained_anchors": [],
+      "transition_sha256": "e30fb3eca71cb94d3b6a4a808607d96c1f8ee5787d129d38c8f6b45759ec880e"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "old": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:e3f70f696c7617144fad6ee3f44b86b576ca6456d1b2a77676f575c7808331ae",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "raw_record_sha256": "fc89a2e64293a528135d91850f0fbcf1771f692ebc9d7815e278d5db14aa1570",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759592+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "title": "FEATURED"
+      },
+      "new": {
+        "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "observation_id": "obs:4a149ffc6f48b0c8581e19dc5c244de45c37f30db534cf7f82055c6acc67c4fb",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "raw_record_sha256": "2cb82a777bfc48f07976ca637116a948c7f902f2b9324e36a85adbc195fadfeb",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2027-01-01T18:40:36.069693+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+        "title": "FEATURED"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "97e751ee5a1e4549217bd1c652769f25d0bbd1bb925fdb66821df6ca63e842da"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "old": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:abdcd9f3f3341d3043202d496cde95817595434ca261577150a04c80f2e19999",
+        "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "raw_record_sha256": "59ac1750c6f8aafe21cc990104878b98ae946cb62943ad8703e9bc02e91119f9",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759612+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+      },
+      "new": {
+        "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "observation_id": "obs:17dbe644d9bde0b4dbe2211f3c773fd727b69a1b424b976b5ee281acdff87d73",
+        "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "raw_record_sha256": "1f15715dc32168e61964d43f65b23eb42ea2e305bc3db97a2e529208f97d5df0",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2027-01-01T18:40:36.069714+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "8923268eaa7642ca525dc9b33ef167d309c6ff08da9ddc4a5ec6e0c30192dfc9"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+      "old": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:864bfa9c45d68b7d13eae5b7e4ff1d426c18a8e52de35fe9727443732993ef3e",
+        "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "raw_record_sha256": "11e9935690529491d7b40216a61a91a42f168d8b1559551b1567005a437e4fd5",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759615+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+      },
+      "new": {
+        "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "observation_id": "obs:3e39dfb844e291a8ceb80d51eb82ba4cdffcd86e6b43ea7f75787cb02393936a",
+        "item_id": "blog:https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "raw_record_sha256": "3f8a44b8d34c2638c8a8fdb21edabcb5553e7885ded9c195b8a7b4561223589f",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2027-01-01T18:40:36.069718+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino/",
+        "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "c219176fe9295cc5ee4acb176610c15d16f70742abd4fae6531028668ddbacc7"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+      "old": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:971423cbc428e815c5f165a9ae46daaca1a5a033eb28fa645cda3b088772d8c3",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "raw_record_sha256": "4fa91bd876bf66a214ac127feb1d76b967f111ec003b64209d3337ce89c76ba2",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759618+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "title": "FEATURED"
+      },
+      "new": {
+        "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "observation_id": "obs:0b3e988ddf7f0601ffd93bccba4ff2c1867aea6f44fc41928018622ceab2f3fa",
+        "item_id": "blog:https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "raw_record_sha256": "93028929c8bb28b924f93bc32c33227395a115f1899180d0a3883b534af08915",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2027-01-01T18:40:36.069721+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/",
+        "title": "FEATURED"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "4f478215a0fc700924569f43363ca3c2bd9b4424be75b299619703278c0bf061"
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+      "old": {
+        "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "observation_id": "obs:d6d94695c2dad402422ba6bd82b515ee9f4be09299c85a56eaac9b3ff5a27729",
+        "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "raw_record_sha256": "ca44012271f5f96920b5f6c496b109fb7bcc5cc68c3a43e41b0d4414b2f3b3a2",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2026-12-31T18:20:25.759621+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery"
+      },
+      "new": {
+        "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "observation_id": "obs:f980f416eec8c5658e4885bf17a12589ec1d9dc55fa445d9ac27b20e93ac9900",
+        "item_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "raw_record_sha256": "c1b9eb73193cc1b36f6ce37e660004a7104c9a778081ed477edd0810aa2389dc",
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "body_state": "empty_body",
+        "captured_at": "2027-01-01T18:40:36.069732+00:00",
+        "source_reported_published_at": null,
+        "source_label": "Meta AI Blog",
+        "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery"
+      },
+      "gap_snapshot_count": 0,
+      "captured_body_hash_changed": false,
+      "source_label_changed": false,
+      "source_reported_published_at_changed": false,
+      "source_revision_or_content_date": "unassessed",
+      "source_authority": "unassessed",
+      "materiality": "unassessed",
+      "semantic_support": "unassessed",
+      "triage": "body_unavailable_in_one_or_both_observations",
+      "transition_sha256": "6648c02f64a6857a8a8f8fc067398882b7ee227e07be3764ff5842f599a646e1"
+    }
+  ],
+  "summary_sha256": "5d53c69cf56366f3d7f897bf7aab7ab921393e38e16e1fe795c95769c9f4d692"
+}

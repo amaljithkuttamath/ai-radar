@@ -1,0 +1,182 @@
+{
+  "status": "exploratory_open_development_redteam_not_held_out",
+  "source_commit": "d390d809",
+  "inherited_fixture_sha256": "7ced807b25be919de03bdd4bda40fa5d481b897998bfd51a2840b73c486c4ddd",
+  "interpretation": "Variants authored independently during red-team review. Semantic descriptions may introduce ambiguity; gold and cutoffs inherited, not independently adjudicated. Preserve exact stress queries, including spelling errors. Not representative or held-out.",
+  "variants": {
+    "descriptive": [
+      {
+        "question_id": "same-paper-different-feed",
+        "query": "Between 2026-12-30 and 2026-12-31, was regret caused by picking the wrong model in the same publication, or did another result appear?",
+        "cutoff": "2026-12-31T18:20:26.656458+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+          "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+        ]
+      },
+      {
+        "question_id": "glm-task-tag-change",
+        "query": "What change in task category did zai-org\u2019s GLM 5.4 receive over the last two December captures?",
+        "cutoff": "2026-12-31T18:20:26.656458+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+          "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+        ]
+      },
+      {
+        "question_id": "aiskilltree-number-change",
+        "query": "Did unixcodef1wn AI skills hierarchy documentation revise the tally of its learning resources from 2026-12-31 to 2027-01-01?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+          "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+        ]
+      },
+      {
+        "question_id": "openfrontier-popularity-not-quality",
+        "query": "Compare download statistics for aimar00\u2019s ten-thousand-record frontier data collection from 28 Dec to 1 Jan. Does the description change?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+          "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+        ]
+      },
+      {
+        "question_id": "skycua-not-observed-end-to-end",
+        "query": "What can the archive tell us about the graphical interface agent speedup on Dec 31 and its absence Jan 1?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+        ]
+      },
+      {
+        "question_id": "hn-code-authorship-unknown",
+        "query": "Was the program that outperformed neural networks authored by people? Check Dec 30.",
+        "cutoff": "2026-12-30T18:12:13.336793+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+        ]
+      },
+      {
+        "question_id": "instant-rua-wall-time-scope",
+        "query": "What exactly is the denominator for the reported speed-up in the instant reusable attack library study?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+        ]
+      },
+      {
+        "question_id": "lego-training-and-access",
+        "query": "Which component of segment-anything using building blocks is trained, what part requires no training, and can I access the artifacts?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+        ]
+      },
+      {
+        "question_id": "pixelworld-artifacts",
+        "query": "Where can I find the source code and companion project website of the visual task benchmark in pixel-based worlds?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+        ]
+      },
+      {
+        "question_id": "loopnpo-abstract-change",
+        "query": "Does the 62 percent reduction in GPU time change from 31 Dec to 1 Jan for work on nonuniform forgetting with common model parameters?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+          "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+        ]
+      }
+    ],
+    "named_formatting": [
+      {
+        "question_id": "same-paper-different-feed",
+        "query": "Selection Regret: was it unchanged or re-observed from different feeds, 2026/12/30\u20132026/12/31?",
+        "cutoff": "2026-12-31T18:20:26.656458+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+          "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+        ]
+      },
+      {
+        "question_id": "glm-task-tag-change",
+        "query": "GLM-5.4 task tag on 2026/12/30 versus 2026/12/31: was multimodality released then?",
+        "cutoff": "2026-12-31T18:20:26.656458+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+          "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+        ]
+      },
+      {
+        "question_id": "aiskilltree-number-change",
+        "query": "AI Skills Tree: compare resource tally on 2026/12/31 and 2027/01/01.",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+          "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+        ]
+      },
+      {
+        "question_id": "openfrontier-popularity-not-quality",
+        "query": "Open Frontier 10K downloads 2026/12/28\u20132027/01/01: description change?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+          "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+        ]
+      },
+      {
+        "question_id": "skycua-not-observed-end-to-end",
+        "query": "Sky CUA: January 1 capture? Exact end to end delay?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+        ]
+      },
+      {
+        "question_id": "hn-code-authorship-unknown",
+        "query": "Dec 30: Beating Neural Networks with Code \u2014 human-written?",
+        "cutoff": "2026-12-30T18:12:13.336793+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+        ]
+      },
+      {
+        "question_id": "instant-rua-wall-time-scope",
+        "query": "Instant RUA: how is speedup calculated for fixed versus online library?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+        ]
+      },
+      {
+        "question_id": "lego-training-and-access",
+        "query": "LEGO-SAM: which parts are trained versus training free; are materials available?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+        ]
+      },
+      {
+        "question_id": "pixelworld-artifacts",
+        "query": "Pixel World: identify implementation repo and demo project website.",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+        ]
+      },
+      {
+        "question_id": "loopnpo-abstract-change",
+        "query": "Shared Weights, Uneven Forgetting \u2014 62 percent GPU-time saved: any abstract change from 2026/12/31 to 2027/01/01?",
+        "cutoff": "2027-01-01T18:40:36.642327+00:00",
+        "inherited_gold_observation_ids": [
+          "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+          "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+        ]
+      }
+    ]
+  }
+}

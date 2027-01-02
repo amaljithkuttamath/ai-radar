@@ -1,0 +1,35 @@
+DEC 29, 2026
+
+AI Radar | Test outcomes, not the proxy
+
+PARTIAL COVERAGE: Import AI: failed · 555 observations · External coverage unassessed
+
+Test outcomes, not the proxy.
+
+Three experiments to run. Artifact access is unconfirmed in these captured abstracts.
+
+TEST | CAPTURED 2026-12-29 · NOVELTY UNASSESSED | Audit parser-scored answer accuracy
+
+Authors audited 15 checkpoints (270M-8B) on three English benchmarks with 300 questions. On GSM8K, SFT of Gemma 2 2B raised joint success (accepted and marked correct) by 9.11 percentage points but lowered parser-scored answer accuracy by 10.89 points on the same questions. When five checkpoints are rerun with longer generation limits on two benchmarks, the pooled accuracy change turns from positive to negative.
+
+Pair outcomes with independent human or executable checks, not parser scores alone.
+
+https://arxiv.org/abs/2612.45380
+
+TEST | CAPTURED 2026-12-29 · NOVELTY UNASSESSED | Optimize beyond first pass, safely
+
+On 115 real-world tasks migrating kernels to Ascend 910B3 NPUs under a fixed wall-clock budget, the authors evaluated ten frontier models. The four highest-scoring agents first passed at a median of 10-23% of the budget, then recorded 2.41x-4.05x geometric-mean speedups over that initial implementation on the tasks they ultimately pass. Yet even with similarly high pass rates (91-97%), final kernel performance varies widely.
+
+Save verified best; roll back regressions, blind-verify final candidates; measure failures and absolute latency.
+
+https://arxiv.org/abs/2612.44332
+
+TEST | CAPTURED 2026-12-29 · NOVELTY UNASSESSED | Inject skills at the point of need
+
+A lightweight 0.6B cross-encoder monitor selects skills, with an LLM judge verifying the decision. Authors tested Qwen3.5-9B and DeepSeek-V4-Flash on AppWorld, GAIA, BFCL-V3, and $τ^2$-bench. Separately, matched-cost results on Qwen3.5-9B report 22-35% fewer tokens, 48-59% less execution time than a strong dynamic experience-injection baseline, completion up 4.70 percentage points; the cost-tested subset is unassessed here. Test bare/no-skill and full overhead.
+
+https://arxiv.org/abs/2612.44826
+
+Development replay · source spans checked, semantic review unassessed · not sent.
+
+Original dated issue: https://github.com/amaljithkuttamath/ai-radar/blob/d390d809d2a581a7d03f8e51c5184f69c282a5f0/reports/2026-12-29-digest.md

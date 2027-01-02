@@ -1,0 +1,143 @@
+{
+  "v2_sha256": "7482a68c7fc156913f007e68a10afa701dde6b2c763cef58f63dd7684155bf37",
+  "cutoff": "2027-01-01T18:00:00Z",
+  "rows": [
+    {
+      "id": "a",
+      "item_id": "repo:team/bluewidget",
+      "title": "Blue Widget",
+      "body": "performance speed and latency",
+      "source": "test",
+      "observed_at": "2026-12-28T12:00:00.000000+00:00",
+      "raw_json": "{\"links\": {}, \"signals\": {}}"
+    },
+    {
+      "id": "b",
+      "item_id": "repo:team/redwidget",
+      "title": "Red Widget",
+      "body": "performance speed latency",
+      "source": "test",
+      "observed_at": "2026-12-29T12:00:00.000000+00:00",
+      "raw_json": "{\"links\": {}, \"signals\": {}}"
+    }
+  ],
+  "queries": [
+    {
+      "query": "What is the difference between Blue Widget and Red Widget?",
+      "intent": {
+        "mode": "abstain",
+        "direction": "relevance",
+        "start": null,
+        "end": null,
+        "exact_dates": [],
+        "content": "",
+        "error": "between requires two date endpoints"
+      },
+      "bm25": [
+        "a",
+        "b"
+      ],
+      "v1": [
+        "a",
+        "b"
+      ],
+      "v2": []
+    },
+    {
+      "query": "Blue Widget and Red Widget latency comparison",
+      "intent": {
+        "mode": "history",
+        "direction": "ends",
+        "start": null,
+        "end": "2027-01-01",
+        "exact_dates": [],
+        "content": "Blue Widget and Red Widget latency comparison",
+        "error": null
+      },
+      "bm25": [
+        "a",
+        "b"
+      ],
+      "v1": [
+        "a",
+        "b"
+      ],
+      "v2": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "query": "Blue Widget since Dec 28",
+      "intent": {
+        "mode": "bounded",
+        "direction": "ends",
+        "start": "2026-12-28",
+        "end": "2027-01-01",
+        "exact_dates": [],
+        "content": "Blue Widget since  ",
+        "error": null
+      },
+      "bm25": [
+        "a",
+        "b"
+      ],
+      "v1": [
+        "a",
+        "b"
+      ],
+      "v2": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "query": "Blue Widget December 2026",
+      "intent": {
+        "mode": "default",
+        "direction": "relevance",
+        "start": null,
+        "end": "2027-01-01",
+        "exact_dates": [],
+        "content": "Blue Widget December 2026",
+        "error": null
+      },
+      "bm25": [
+        "a",
+        "b"
+      ],
+      "v1": [
+        "a",
+        "b"
+      ],
+      "v2": [
+        "b"
+      ]
+    },
+    {
+      "query": "Blue Widget 2026-12-28 and 2027-02-01",
+      "intent": {
+        "mode": "exact_dates",
+        "direction": "relevance",
+        "start": null,
+        "end": "2027-01-01",
+        "exact_dates": [
+          "2026-12-28"
+        ],
+        "content": "Blue Widget   and  ",
+        "error": null
+      },
+      "bm25": [
+        "a",
+        "b"
+      ],
+      "v1": [
+        "a",
+        "b"
+      ],
+      "v2": [
+        "a"
+      ]
+    }
+  ]
+}

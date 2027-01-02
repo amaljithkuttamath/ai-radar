@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "origin": "curated-frozen-discovery-v1",
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "as_of": "2026-12-30T18:12:13.336793+00:00",
+  "collection_status": "degraded",
+  "observations": 572,
+  "source_issues": [
+    {
+      "collector": "lab_blogs",
+      "source": "Import AI",
+      "status": "failed"
+    }
+  ],
+  "plan_sha256": "9227668ee5689976b4b2f2ebe85c07df915a658be4e9fcb62872b21cdb8893be",
+  "lead_exclusions": {
+    "item_ids": [
+      "arxiv:2612.43893",
+      "arxiv:2612.45385",
+      "arxiv:2612.46309",
+      "arxiv:2612.47147",
+      "arxiv:2612.47170"
+    ],
+    "urls": [
+      "https://arxiv.org/abs/2612.43893",
+      "https://arxiv.org/abs/2612.45385",
+      "https://arxiv.org/abs/2612.46309",
+      "https://arxiv.org/abs/2612.47147",
+      "https://arxiv.org/abs/2612.47170"
+    ],
+    "source_proposal_sha256": "16e60bf0a9c0f1ac9ae0755336598c5302e0aa949c21e5e6caa4f9e58261ad39",
+    "curated_packet_sha256": "48f454eeda39fba586aafdc609b3d7c88d227983f472c0f5b88ba3bddaaf98f5"
+  },
+  "items": [
+    {
+      "item_id": "arxiv:2612.46964",
+      "observation_id": "obs:317109c58762b9357b803804d4785d03b16ccbeb64480f7c36bfeb6d0ae48286",
+      "body_sha256": "17fea9caa19ccac2e8dfea68bd2894338793853f8ffc1b2ef57d8631b9f56d4c",
+      "source": "arXiv cs.CL",
+      "source_kind": "paper_metadata",
+      "label": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+      "source_title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+      "url": "https://arxiv.org/abs/2612.46964",
+      "observed_at": "2026-12-30T18:11:58.436745+00:00",
+      "published_at": "2026-12-29T17:06:59.000000+00:00",
+      "provenance_label": "Paper abstract · self-reported · access unverified",
+      "quotes": [
+        {
+          "text": "We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions.",
+          "start": 229,
+          "end": 365,
+          "span_sha256": "f48f3c66c9326efed917f2c6b7838b4b84cc6e308113fb38f68723948c6e7f00"
+        }
+      ],
+      "sponsorship": "unassessed_no_explicit_marker_in_captured_record",
+      "access_status": "unverified",
+      "semantic_support": "unassessed",
+      "publication_eligible": false,
+      "words": 35
+    },
+    {
+      "item_id": "arxiv:2612.46239",
+      "observation_id": "obs:de34a2b056151d735c7c5cd4f0764a30cc7be006c152e3c554b6455dee66af76",
+      "body_sha256": "53cb4744566da6f6e14785cc65256b0229f3681cfc7985bb0eca5e878b05cd1d",
+      "source": "HF Daily Papers",
+      "source_kind": "paper_metadata",
+      "label": "Cast",
+      "source_title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "url": "https://arxiv.org/abs/2612.46239",
+      "observed_at": "2026-12-30T18:11:50.442349+00:00",
+      "published_at": "2026-12-29T00:00:00.000000+00:00",
+      "provenance_label": "Paper abstract · self-reported · access unverified",
+      "quotes": [
+        {
+          "text": "Across four multi-agent workflows, Cast reduces mean call latency by up to 44% and mean job completion time by up to 42% relative to Agentix.",
+          "start": 850,
+          "end": 991,
+          "span_sha256": "6f2e4f06e290448e407b00201898389d3a6044cfa331ce50e933129f43ed0f08"
+        }
+      ],
+      "sponsorship": "unassessed_no_explicit_marker_in_captured_record",
+      "access_status": "unverified",
+      "semantic_support": "unassessed",
+      "publication_eligible": false,
+      "words": 35
+    },
+    {
+      "item_id": "blog:https://www.anthropic.com/news/model-hardware-standard-arm",
+      "observation_id": "obs:2a2c948211da652d36c45d38a9945f09c3da65b204a33429e2c9dea29b824e63",
+      "body_sha256": "cbd58eb5f67eb7d5e5e7f7acc4b585eae43e6d414c95aa58c1b4e32ca077ce9c",
+      "source": "Anthropic News",
+      "source_kind": "unassessed",
+      "label": "Model Hardware Standard",
+      "source_title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "observed_at": "2026-12-30T18:12:11.397673+00:00",
+      "published_at": null,
+      "provenance_label": "Unassessed feed · sponsorship, date/access unverified",
+      "quotes": [
+        {
+          "text": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+          "start": 0,
+          "end": 138,
+          "span_sha256": "cbd58eb5f67eb7d5e5e7f7acc4b585eae43e6d414c95aa58c1b4e32ca077ce9c"
+        }
+      ],
+      "sponsorship": "unassessed_no_explicit_marker_in_captured_record",
+      "access_status": "unverified",
+      "semantic_support": "unassessed",
+      "publication_eligible": false,
+      "words": 34
+    },
+    {
+      "item_id": "arxiv:2612.46283",
+      "observation_id": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+      "body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+      "source": "arXiv cs.RO",
+      "source_kind": "paper_metadata",
+      "label": "Instant-RUA",
+      "source_title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+      "url": "https://arxiv.org/abs/2612.46283",
+      "observed_at": "2026-12-30T18:11:58.873686+00:00",
+      "published_at": "2026-12-29T09:29:57.000000+00:00",
+      "provenance_label": "Paper abstract · self-reported · access unverified",
+      "quotes": [
+        {
+          "text": "It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails.",
+          "start": 241,
+          "end": 373,
+          "span_sha256": "2e5ae85f404e1742fe25110df040395f155325e45b4e4e3d9fad92f0e5dee6a7"
+        },
+        {
+          "text": "We will release our code at https://github.com/chenkangjie1123/Instant-RUA.",
+          "start": 910,
+          "end": 985,
+          "span_sha256": "c3b8874c0f6869471fe9e2feed7ec17194df807f665f7bdcb15e3dda4de15247"
+        }
+      ],
+      "sponsorship": "unassessed_no_explicit_marker_in_captured_record",
+      "access_status": "source_future_statement_included",
+      "semantic_support": "unassessed",
+      "publication_eligible": false,
+      "words": 37
+    }
+  ],
+  "abstained": [],
+  "semantic_support": "unassessed",
+  "publication_eligible": false,
+  "model_calls": 0,
+  "metrics": {
+    "selected": 4,
+    "abstained": 0,
+    "item_words": 141,
+    "paper_metadata": 3,
+    "unassessed_feed": 1,
+    "community": 0
+  },
+  "discovery_sha256": "d0b592adb5c74373da69beefa0eb73efc86d752f85c01a1847501f19702eb84a"
+}
