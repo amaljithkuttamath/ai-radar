@@ -1,0 +1,3331 @@
+{
+  "schema_version": 1,
+  "scope": "historical archive diagnostic, not external coverage",
+  "days": [
+    {
+      "date": "2026-12-28",
+      "started_at": "2026-12-28T21:17:09.372493+00:00",
+      "finished_at": "2026-12-28T21:17:28.360694+00:00",
+      "collection_status": "degraded",
+      "item_count": 132,
+      "window": "48h",
+      "arxiv_default_cap_assumption": 120,
+      "category_counts": {
+        "releases": 132
+      },
+      "source_lane_census": [
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-28",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-27",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-26",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.LG",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CL",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.RO",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CV",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AMD Investor News",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Technical Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "OpenAI Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google DeepMind",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Microsoft Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Apple Machine Learning Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Hugging Face Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AWS Machine Learning Blog",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "TechCrunch AI",
+          "status": "ok",
+          "eligible_items_reported": 6,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Simon Willison",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Import AI",
+          "status": "failed",
+          "eligible_items_reported": null,
+          "flags": [
+            "source_failed_or_degraded"
+          ],
+          "reported_error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Latent Space",
+          "status": "ok",
+          "eligible_items_reported": 2,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Amazon Science",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Berkeley AI Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT News AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT Technology Review AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "IEEE Spectrum AI",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Interconnects",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "One Useful Thing",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Ahead of AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Lil'Log",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Eugene Yan",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AI Alignment Forum",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "CSET Georgetown",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "llm",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "large-language-models",
+          "status": "ok",
+          "eligible_items_reported": 8,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "agents",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "rag",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "diffusion-models",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "machine-learning",
+          "status": "ok",
+          "eligible_items_reported": 9,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "models",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "datasets",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hackernews",
+          "lane": "front_page",
+          "status": "ok",
+          "eligible_items_reported": 6,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Anthropic News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Meta AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Mistral AI News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        }
+      ],
+      "collector_counts": {
+        "hf_papers": {
+          "status": "ok",
+          "reported_lane_items": 0,
+          "written": 0
+        },
+        "arxiv": {
+          "status": "ok",
+          "reported_lane_items": 0,
+          "written": 0
+        },
+        "lab_blogs": {
+          "status": "degraded",
+          "reported_lane_items": 17,
+          "written": 17
+        },
+        "github_trending": {
+          "status": "ok",
+          "reported_lane_items": 65,
+          "written": 54
+        },
+        "hf_trending": {
+          "status": "ok",
+          "reported_lane_items": 40,
+          "written": 40
+        },
+        "hackernews": {
+          "status": "ok",
+          "reported_lane_items": 6,
+          "written": 6
+        },
+        "lab_pages": {
+          "status": "ok",
+          "reported_lane_items": 15,
+          "written": 15
+        }
+      },
+      "archive_row_source_census": {
+        "AWS Machine Learning Blog": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T18:05:17+00:00"
+        },
+        "Anthropic News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "GitHub Search": {
+          "count": 54,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T21:14:53+00:00"
+        },
+        "Google AI Blog": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T16:00:00+00:00"
+        },
+        "Google DeepMind": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 1,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-27T14:50:31+00:00"
+        },
+        "HF Trending Datasets": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 17,
+          "newest_published_field": "2026-12-27T16:20:35+00:00"
+        },
+        "HF Trending Models": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 17,
+          "newest_published_field": "2026-12-28T19:37:49+00:00"
+        },
+        "Hacker News": {
+          "count": 6,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 1,
+          "newest_published_field": "2026-12-28T20:36:56+00:00"
+        },
+        "IEEE Spectrum AI": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T15:00:03+00:00"
+        },
+        "Latent Space": {
+          "count": 2,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T15:00:00+00:00"
+        },
+        "Meta AI Blog": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 5,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Mistral AI News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Simon Willison": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-27T12:25:25+00:00"
+        },
+        "TechCrunch AI": {
+          "count": 6,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T20:33:01+00:00"
+        }
+      },
+      "metadata_merge_diagnostic": {
+        "arxiv_written": 0,
+        "hf_written": 0,
+        "final_research_rows": 0,
+        "final_hf_labeled_rows": 0,
+        "arxiv_labeled_rows_with_hf_signals": 0,
+        "examples_arxiv_ids_preserving_hf_signal": [],
+        "inferred_overlap_hf_arxiv": 0
+      },
+      "exact_duplicate_url_count": 0,
+      "external_coverage": "unassessed",
+      "archive_sha256": "f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "manifest_sha256": "9a32b07e90df23c316fd4dc268fb7ff630c711cef721a5e1a092f7370d2c9a2b"
+    },
+    {
+      "date": "2026-12-29",
+      "started_at": "2026-12-29T18:26:21.349771+00:00",
+      "finished_at": "2026-12-29T18:26:42.526260+00:00",
+      "collection_status": "degraded",
+      "item_count": 555,
+      "window": "48h",
+      "arxiv_default_cap_assumption": 120,
+      "category_counts": {
+        "releases": 143,
+        "research": 412
+      },
+      "source_lane_census": [
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-29",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-28",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-27",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.LG",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CL",
+          "status": "ok",
+          "eligible_items_reported": 97,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.AI",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.RO",
+          "status": "ok",
+          "eligible_items_reported": 75,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CV",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AMD Investor News",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Technical Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "OpenAI Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google DeepMind",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Microsoft Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Apple Machine Learning Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Hugging Face Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AWS Machine Learning Blog",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "TechCrunch AI",
+          "status": "ok",
+          "eligible_items_reported": 7,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Simon Willison",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Import AI",
+          "status": "failed",
+          "eligible_items_reported": null,
+          "flags": [
+            "source_failed_or_degraded"
+          ],
+          "reported_error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Latent Space",
+          "status": "ok",
+          "eligible_items_reported": 2,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Amazon Science",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Berkeley AI Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT News AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT Technology Review AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "IEEE Spectrum AI",
+          "status": "ok",
+          "eligible_items_reported": 2,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Interconnects",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "One Useful Thing",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Ahead of AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Lil'Log",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Eugene Yan",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AI Alignment Forum",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "CSET Georgetown",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "llm",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "large-language-models",
+          "status": "ok",
+          "eligible_items_reported": 7,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "agents",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "rag",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "diffusion-models",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "machine-learning",
+          "status": "ok",
+          "eligible_items_reported": 12,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "models",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "datasets",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hackernews",
+          "lane": "front_page",
+          "status": "ok",
+          "eligible_items_reported": 9,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Anthropic News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Meta AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Mistral AI News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        }
+      ],
+      "collector_counts": {
+        "hf_papers": {
+          "status": "ok",
+          "reported_lane_items": 15,
+          "written": 15
+        },
+        "arxiv": {
+          "status": "ok",
+          "reported_lane_items": 532,
+          "written": 411
+        },
+        "lab_blogs": {
+          "status": "degraded",
+          "reported_lane_items": 19,
+          "written": 19
+        },
+        "github_trending": {
+          "status": "ok",
+          "reported_lane_items": 68,
+          "written": 60
+        },
+        "hf_trending": {
+          "status": "ok",
+          "reported_lane_items": 40,
+          "written": 40
+        },
+        "hackernews": {
+          "status": "ok",
+          "reported_lane_items": 9,
+          "written": 9
+        },
+        "lab_pages": {
+          "status": "ok",
+          "reported_lane_items": 15,
+          "written": 15
+        }
+      },
+      "archive_row_source_census": {
+        "AWS Machine Learning Blog": {
+          "count": 5,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T16:52:04+00:00"
+        },
+        "Anthropic News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "GitHub Search": {
+          "count": 60,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T18:24:33+00:00"
+        },
+        "Google AI Blog": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T15:00:00+00:00"
+        },
+        "HF Daily Papers": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T00:00:00+00:00"
+        },
+        "HF Trending Datasets": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 20,
+          "newest_published_field": "2026-12-27T16:20:35+00:00"
+        },
+        "HF Trending Models": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 14,
+          "newest_published_field": "2026-12-29T14:22:39+00:00"
+        },
+        "Hacker News": {
+          "count": 9,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T16:30:26+00:00"
+        },
+        "IEEE Spectrum AI": {
+          "count": 2,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T14:00:03+00:00"
+        },
+        "Latent Space": {
+          "count": 2,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T06:27:20+00:00"
+        },
+        "Meta AI Blog": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 5,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Mistral AI News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "TechCrunch AI": {
+          "count": 7,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T16:05:00+00:00"
+        },
+        "arXiv cs.AI": {
+          "count": 71,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T18:59:43+00:00"
+        },
+        "arXiv cs.CL": {
+          "count": 75,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T18:59:05+00:00"
+        },
+        "arXiv cs.CV": {
+          "count": 84,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T18:59:52+00:00"
+        },
+        "arXiv cs.LG": {
+          "count": 120,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T18:59:09+00:00"
+        },
+        "arXiv cs.RO": {
+          "count": 61,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-28T18:57:20+00:00"
+        }
+      },
+      "metadata_merge_diagnostic": {
+        "arxiv_written": 411,
+        "hf_written": 15,
+        "final_research_rows": 412,
+        "final_hf_labeled_rows": 1,
+        "arxiv_labeled_rows_with_hf_signals": 14,
+        "examples_arxiv_ids_preserving_hf_signal": [
+          "arxiv:2612.44397",
+          "arxiv:2612.44721",
+          "arxiv:2612.44940",
+          "arxiv:2612.44197",
+          "arxiv:2612.45387",
+          "arxiv:2612.44071",
+          "arxiv:2612.44439",
+          "arxiv:2612.44518",
+          "arxiv:2612.44265",
+          "arxiv:2612.45079"
+        ],
+        "inferred_overlap_hf_arxiv": 14
+      },
+      "exact_duplicate_url_count": 0,
+      "external_coverage": "unassessed",
+      "archive_sha256": "e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "manifest_sha256": "ffe7f6241430985a9178300a098da3a174df2e9f1478be0633791c5cfa2d2de0"
+    },
+    {
+      "date": "2026-12-30",
+      "started_at": "2026-12-30T18:11:50.342971+00:00",
+      "finished_at": "2026-12-30T18:12:13.336793+00:00",
+      "collection_status": "degraded",
+      "item_count": 572,
+      "window": "48h",
+      "arxiv_default_cap_assumption": 120,
+      "category_counts": {
+        "releases": 143,
+        "research": 429
+      },
+      "source_lane_census": [
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-30",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-29",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-28",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.LG",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CL",
+          "status": "ok",
+          "eligible_items_reported": 110,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.AI",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.RO",
+          "status": "ok",
+          "eligible_items_reported": 85,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CV",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AMD Investor News",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Technical Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "OpenAI Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google DeepMind",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Microsoft Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Apple Machine Learning Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Hugging Face Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AWS Machine Learning Blog",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "TechCrunch AI",
+          "status": "ok",
+          "eligible_items_reported": 9,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Simon Willison",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Import AI",
+          "status": "failed",
+          "eligible_items_reported": null,
+          "flags": [
+            "source_failed_or_degraded"
+          ],
+          "reported_error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Latent Space",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 2,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Amazon Science",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Berkeley AI Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT News AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT Technology Review AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "IEEE Spectrum AI",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Interconnects",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "One Useful Thing",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Ahead of AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Lil'Log",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Eugene Yan",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AI Alignment Forum",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "CSET Georgetown",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "llm",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "large-language-models",
+          "status": "ok",
+          "eligible_items_reported": 7,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "agents",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "rag",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "diffusion-models",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "machine-learning",
+          "status": "ok",
+          "eligible_items_reported": 12,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "models",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "datasets",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hackernews",
+          "lane": "front_page",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Anthropic News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Meta AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Mistral AI News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        }
+      ],
+      "collector_counts": {
+        "hf_papers": {
+          "status": "ok",
+          "reported_lane_items": 15,
+          "written": 15
+        },
+        "arxiv": {
+          "status": "ok",
+          "reported_lane_items": 555,
+          "written": 425
+        },
+        "lab_blogs": {
+          "status": "degraded",
+          "reported_lane_items": 26,
+          "written": 26
+        },
+        "github_trending": {
+          "status": "ok",
+          "reported_lane_items": 67,
+          "written": 58
+        },
+        "hf_trending": {
+          "status": "ok",
+          "reported_lane_items": 40,
+          "written": 40
+        },
+        "hackernews": {
+          "status": "ok",
+          "reported_lane_items": 4,
+          "written": 4
+        },
+        "lab_pages": {
+          "status": "ok",
+          "reported_lane_items": 15,
+          "written": 15
+        }
+      },
+      "archive_row_source_census": {
+        "AWS Machine Learning Blog": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T16:32:47+00:00"
+        },
+        "Anthropic News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "GitHub Search": {
+          "count": 58,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T18:10:38+00:00"
+        },
+        "Google AI Blog": {
+          "count": 2,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T15:00:00+00:00"
+        },
+        "HF Daily Papers": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T00:00:00+00:00"
+        },
+        "HF Trending Datasets": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 20,
+          "newest_published_field": "2026-12-27T16:20:35+00:00"
+        },
+        "HF Trending Models": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 11,
+          "newest_published_field": "2026-12-30T15:43:00+00:00"
+        },
+        "Hacker News": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T16:38:29+00:00"
+        },
+        "IEEE Spectrum AI": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T13:51:35+00:00"
+        },
+        "Interconnects": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T21:40:05+00:00"
+        },
+        "Latent Space": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T10:40:07+00:00"
+        },
+        "Meta AI Blog": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 5,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Mistral AI News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Simon Willison": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T12:44:22+00:00"
+        },
+        "TechCrunch AI": {
+          "count": 9,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T15:27:00+00:00"
+        },
+        "arXiv cs.AI": {
+          "count": 73,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T18:51:40+00:00"
+        },
+        "arXiv cs.CL": {
+          "count": 94,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T18:35:23+00:00"
+        },
+        "arXiv cs.CV": {
+          "count": 72,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T18:59:57+00:00"
+        },
+        "arXiv cs.LG": {
+          "count": 120,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T18:59:37+00:00"
+        },
+        "arXiv cs.RO": {
+          "count": 66,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T18:54:39+00:00"
+        }
+      },
+      "metadata_merge_diagnostic": {
+        "arxiv_written": 425,
+        "hf_written": 15,
+        "final_research_rows": 429,
+        "final_hf_labeled_rows": 4,
+        "arxiv_labeled_rows_with_hf_signals": 11,
+        "examples_arxiv_ids_preserving_hf_signal": [
+          "arxiv:2612.46997",
+          "arxiv:2612.46070",
+          "arxiv:2612.46915",
+          "arxiv:2612.46990",
+          "arxiv:2612.46308",
+          "arxiv:2612.45943",
+          "arxiv:2612.46632",
+          "arxiv:2612.47147",
+          "arxiv:2612.46746",
+          "arxiv:2612.47064"
+        ],
+        "inferred_overlap_hf_arxiv": 11
+      },
+      "exact_duplicate_url_count": 0,
+      "external_coverage": "unassessed",
+      "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "manifest_sha256": "fc7a76d94951aafb376944c1f31d43c3c972d029946b61e1b128d201b73f3009"
+    },
+    {
+      "date": "2026-12-31",
+      "started_at": "2026-12-31T18:20:08.382716+00:00",
+      "finished_at": "2026-12-31T18:20:26.656458+00:00",
+      "collection_status": "degraded",
+      "item_count": 595,
+      "window": "48h",
+      "arxiv_default_cap_assumption": 120,
+      "category_counts": {
+        "releases": 142,
+        "research": 453
+      },
+      "source_lane_census": [
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-31",
+          "status": "ok",
+          "eligible_items_reported": 19,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-30",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-29",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.LG",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CL",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.AI",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.RO",
+          "status": "ok",
+          "eligible_items_reported": 93,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CV",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AMD Investor News",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Technical Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "OpenAI Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google DeepMind",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Microsoft Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Apple Machine Learning Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Hugging Face Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AWS Machine Learning Blog",
+          "status": "ok",
+          "eligible_items_reported": 7,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "TechCrunch AI",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Simon Willison",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Import AI",
+          "status": "failed",
+          "eligible_items_reported": null,
+          "flags": [
+            "source_failed_or_degraded"
+          ],
+          "reported_error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Latent Space",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Amazon Science",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Berkeley AI Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT News AI",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT Technology Review AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "IEEE Spectrum AI",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Interconnects",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "One Useful Thing",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Ahead of AI",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Lil'Log",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Eugene Yan",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AI Alignment Forum",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "CSET Georgetown",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "llm",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "large-language-models",
+          "status": "ok",
+          "eligible_items_reported": 6,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "agents",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "rag",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "diffusion-models",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "machine-learning",
+          "status": "ok",
+          "eligible_items_reported": 10,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "models",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "datasets",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hackernews",
+          "lane": "front_page",
+          "status": "ok",
+          "eligible_items_reported": 6,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Anthropic News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Meta AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Mistral AI News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        }
+      ],
+      "collector_counts": {
+        "hf_papers": {
+          "status": "ok",
+          "reported_lane_items": 19,
+          "written": 19
+        },
+        "arxiv": {
+          "status": "ok",
+          "reported_lane_items": 573,
+          "written": 450
+        },
+        "lab_blogs": {
+          "status": "degraded",
+          "reported_lane_items": 25,
+          "written": 25
+        },
+        "github_trending": {
+          "status": "ok",
+          "reported_lane_items": 65,
+          "written": 56
+        },
+        "hf_trending": {
+          "status": "ok",
+          "reported_lane_items": 40,
+          "written": 40
+        },
+        "hackernews": {
+          "status": "ok",
+          "reported_lane_items": 6,
+          "written": 6
+        },
+        "lab_pages": {
+          "status": "ok",
+          "reported_lane_items": 15,
+          "written": 15
+        }
+      },
+      "archive_row_source_census": {
+        "AWS Machine Learning Blog": {
+          "count": 7,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T17:56:15+00:00"
+        },
+        "Ahead of AI": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T12:06:14+00:00"
+        },
+        "Anthropic News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "GitHub Search": {
+          "count": 56,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T18:15:28+00:00"
+        },
+        "HF Daily Papers": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T00:00:00+00:00"
+        },
+        "HF Trending Datasets": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 19,
+          "newest_published_field": "2026-12-29T22:56:02+00:00"
+        },
+        "HF Trending Models": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 15,
+          "newest_published_field": "2026-12-31T11:03:29+00:00"
+        },
+        "Hacker News": {
+          "count": 6,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 1,
+          "newest_published_field": "2026-12-31T16:22:24+00:00"
+        },
+        "IEEE Spectrum AI": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T14:00:03+00:00"
+        },
+        "Interconnects": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-29T21:40:05+00:00"
+        },
+        "Latent Space": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T06:33:49+00:00"
+        },
+        "MIT News AI": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T16:00:00+00:00"
+        },
+        "Meta AI Blog": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 5,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Mistral AI News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Simon Willison": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T12:44:22+00:00"
+        },
+        "TechCrunch AI": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T15:27:00+00:00"
+        },
+        "arXiv cs.AI": {
+          "count": 72,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T18:59:49+00:00"
+        },
+        "arXiv cs.CL": {
+          "count": 100,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T18:47:00+00:00"
+        },
+        "arXiv cs.CV": {
+          "count": 80,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T18:55:18+00:00"
+        },
+        "arXiv cs.LG": {
+          "count": 120,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T18:59:37+00:00"
+        },
+        "arXiv cs.RO": {
+          "count": 78,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-30T18:55:11+00:00"
+        }
+      },
+      "metadata_merge_diagnostic": {
+        "arxiv_written": 450,
+        "hf_written": 19,
+        "final_research_rows": 453,
+        "final_hf_labeled_rows": 3,
+        "arxiv_labeled_rows_with_hf_signals": 16,
+        "examples_arxiv_ids_preserving_hf_signal": [
+          "arxiv:2612.49053",
+          "arxiv:2612.49042",
+          "arxiv:2612.48151",
+          "arxiv:2612.47762",
+          "arxiv:2612.48085",
+          "arxiv:2612.47867",
+          "arxiv:2612.48479",
+          "arxiv:2612.48799",
+          "arxiv:2612.48731",
+          "arxiv:2612.47551"
+        ],
+        "inferred_overlap_hf_arxiv": 16
+      },
+      "exact_duplicate_url_count": 0,
+      "external_coverage": "unassessed",
+      "archive_sha256": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "manifest_sha256": "dadc7b74bb21487ffdfd93510abe5ae60c50caeb0b64fc3a81f75e5df2b0c021"
+    },
+    {
+      "date": "2027-01-01",
+      "started_at": "2027-01-01T18:40:16.922103+00:00",
+      "finished_at": "2027-01-01T18:40:36.642327+00:00",
+      "collection_status": "degraded",
+      "item_count": 590,
+      "window": "48h",
+      "arxiv_default_cap_assumption": 120,
+      "category_counts": {
+        "releases": 135,
+        "research": 455
+      },
+      "source_lane_census": [
+        {
+          "collector": "hf_papers",
+          "lane": "2027-01-01",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-31",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_papers",
+          "lane": "2026-12-30",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.LG",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CL",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.AI",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.RO",
+          "status": "ok",
+          "eligible_items_reported": 104,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "arxiv",
+          "lane": "cs.CV",
+          "status": "ok",
+          "eligible_items_reported": 120,
+          "flags": [
+            "source_count_at_or_above_configured_default_cap"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AMD Investor News",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "NVIDIA Technical Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "OpenAI Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google DeepMind",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Microsoft Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Apple Machine Learning Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Hugging Face Blog",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AWS Machine Learning Blog",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "TechCrunch AI",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Simon Willison",
+          "status": "ok",
+          "eligible_items_reported": 3,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Import AI",
+          "status": "failed",
+          "eligible_items_reported": null,
+          "flags": [
+            "source_failed_or_degraded"
+          ],
+          "reported_error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Latent Space",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Google AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Amazon Science",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Berkeley AI Research",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT News AI",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "MIT Technology Review AI",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "IEEE Spectrum AI",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Interconnects",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "One Useful Thing",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Ahead of AI",
+          "status": "ok",
+          "eligible_items_reported": 1,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Lil'Log",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "Eugene Yan",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "AI Alignment Forum",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_blogs",
+          "lane": "CSET Georgetown",
+          "status": "ok",
+          "eligible_items_reported": 0,
+          "flags": [
+            "successful_empty"
+          ],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "llm",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "large-language-models",
+          "status": "ok",
+          "eligible_items_reported": 6,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "agents",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "rag",
+          "status": "ok",
+          "eligible_items_reported": 15,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "diffusion-models",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "github_trending",
+          "lane": "machine-learning",
+          "status": "ok",
+          "eligible_items_reported": 10,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "models",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hf_trending",
+          "lane": "datasets",
+          "status": "ok",
+          "eligible_items_reported": 20,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "hackernews",
+          "lane": "front_page",
+          "status": "ok",
+          "eligible_items_reported": 4,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Anthropic News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Meta AI Blog",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        },
+        {
+          "collector": "lab_pages",
+          "lane": "Mistral AI News",
+          "status": "ok",
+          "eligible_items_reported": 5,
+          "flags": [],
+          "reported_error": null
+        }
+      ],
+      "collector_counts": {
+        "hf_papers": {
+          "status": "ok",
+          "reported_lane_items": 4,
+          "written": 4
+        },
+        "arxiv": {
+          "status": "ok",
+          "reported_lane_items": 584,
+          "written": 455
+        },
+        "lab_blogs": {
+          "status": "degraded",
+          "reported_lane_items": 17,
+          "written": 17
+        },
+        "github_trending": {
+          "status": "ok",
+          "reported_lane_items": 66,
+          "written": 59
+        },
+        "hf_trending": {
+          "status": "ok",
+          "reported_lane_items": 40,
+          "written": 40
+        },
+        "hackernews": {
+          "status": "ok",
+          "reported_lane_items": 4,
+          "written": 4
+        },
+        "lab_pages": {
+          "status": "ok",
+          "reported_lane_items": 15,
+          "written": 15
+        }
+      },
+      "archive_row_source_census": {
+        "AWS Machine Learning Blog": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T17:56:15+00:00"
+        },
+        "Ahead of AI": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T12:06:14+00:00"
+        },
+        "Anthropic News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "GitHub Search": {
+          "count": 59,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2027-01-01T18:33:02+00:00"
+        },
+        "HF Trending Datasets": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 19,
+          "newest_published_field": "2027-01-01T15:09:49+00:00"
+        },
+        "HF Trending Models": {
+          "count": 20,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 11,
+          "newest_published_field": "2027-01-01T14:36:59+00:00"
+        },
+        "Hacker News": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2027-01-01T16:38:30+00:00"
+        },
+        "Hugging Face Blog": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 1,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T00:00:00+00:00"
+        },
+        "IEEE Spectrum AI": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T14:00:03+00:00"
+        },
+        "Latent Space": {
+          "count": 4,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2027-01-01T02:03:22+00:00"
+        },
+        "MIT News AI": {
+          "count": 1,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T16:00:00+00:00"
+        },
+        "Meta AI Blog": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 5,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Mistral AI News": {
+          "count": 5,
+          "missing_or_invalid_published": 5,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": null
+        },
+        "Simon Willison": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2027-01-01T01:39:12+00:00"
+        },
+        "TechCrunch AI": {
+          "count": 3,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2027-01-01T18:00:00+00:00"
+        },
+        "arXiv cs.AI": {
+          "count": 65,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T18:31:18+00:00"
+        },
+        "arXiv cs.CL": {
+          "count": 99,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T18:57:20+00:00"
+        },
+        "arXiv cs.CV": {
+          "count": 79,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T18:59:55+00:00"
+        },
+        "arXiv cs.LG": {
+          "count": 120,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T18:53:58+00:00"
+        },
+        "arXiv cs.RO": {
+          "count": 92,
+          "missing_or_invalid_published": 0,
+          "blank_summary": 0,
+          "older_than_window_by_published_field": 0,
+          "newest_published_field": "2026-12-31T18:58:47+00:00"
+        }
+      },
+      "metadata_merge_diagnostic": {
+        "arxiv_written": 455,
+        "hf_written": 4,
+        "final_research_rows": 455,
+        "final_hf_labeled_rows": 0,
+        "arxiv_labeled_rows_with_hf_signals": 4,
+        "examples_arxiv_ids_preserving_hf_signal": [
+          "arxiv:2612.51192",
+          "arxiv:2612.51119",
+          "arxiv:2612.50249",
+          "arxiv:2612.51060"
+        ],
+        "inferred_overlap_hf_arxiv": 4
+      },
+      "exact_duplicate_url_count": 0,
+      "external_coverage": "unassessed",
+      "archive_sha256": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "manifest_sha256": "e3aefd67e09775d44826049dc5652ba93d3336721bcedc21cc818e731b06678c"
+    }
+  ],
+  "cross_day": {
+    "unique_item_ids": 1979,
+    "recaptured_ids": 208,
+    "source_label_changes": [
+      {
+        "item_id": "arxiv:2612.45354",
+        "observations": [
+          {
+            "date": "2026-12-29",
+            "source": "arXiv cs.LG",
+            "published": "2026-12-28T18:48:13Z",
+            "body_sha256": "034171921075a2ed10e301de7e54e9f7ea86e2106695bd6a76acbcd84a09f279"
+          },
+          {
+            "date": "2026-12-30",
+            "source": "arXiv cs.CL",
+            "published": "2026-12-28T18:48:13Z",
+            "body_sha256": "034171921075a2ed10e301de7e54e9f7ea86e2106695bd6a76acbcd84a09f279"
+          }
+        ]
+      },
+      {
+        "item_id": "arxiv:2612.45387",
+        "observations": [
+          {
+            "date": "2026-12-29",
+            "source": "arXiv cs.LG",
+            "published": "2026-12-28T18:59:09Z",
+            "body_sha256": "e52b21565860da464729a0e8d33fada603a152135576705090fd526c50131ad8"
+          },
+          {
+            "date": "2026-12-30",
+            "source": "arXiv cs.RO",
+            "published": "2026-12-28T18:59:09Z",
+            "body_sha256": "e52b21565860da464729a0e8d33fada603a152135576705090fd526c50131ad8"
+          }
+        ]
+      },
+      {
+        "item_id": "arxiv:2612.47164",
+        "observations": [
+          {
+            "date": "2026-12-30",
+            "source": "arXiv cs.AI",
+            "published": "2026-12-29T18:51:40Z",
+            "body_sha256": "9869e4fb099a4a598d25f89d2234148fec5dd52de689b213e16f51b645e5c5ad"
+          },
+          {
+            "date": "2026-12-31",
+            "source": "arXiv cs.RO",
+            "published": "2026-12-29T18:51:40Z",
+            "body_sha256": "9869e4fb099a4a598d25f89d2234148fec5dd52de689b213e16f51b645e5c5ad"
+          }
+        ]
+      },
+      {
+        "item_id": "arxiv:2612.47170",
+        "observations": [
+          {
+            "date": "2026-12-30",
+            "source": "arXiv cs.LG",
+            "published": "2026-12-29T18:53:44Z",
+            "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764"
+          },
+          {
+            "date": "2026-12-31",
+            "source": "arXiv cs.RO",
+            "published": "2026-12-29T18:53:44Z",
+            "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764"
+          }
+        ]
+      },
+      {
+        "item_id": "arxiv:2612.49111",
+        "observations": [
+          {
+            "date": "2026-12-31",
+            "source": "arXiv cs.LG",
+            "published": "2026-12-30T18:50:05Z",
+            "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98"
+          },
+          {
+            "date": "2027-01-01",
+            "source": "arXiv cs.CL",
+            "published": "2026-12-30T18:50:05Z",
+            "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb"
+          }
+        ]
+      },
+      {
+        "item_id": "arxiv:2612.49114",
+        "observations": [
+          {
+            "date": "2026-12-31",
+            "source": "arXiv cs.LG",
+            "published": "2026-12-30T18:50:47Z",
+            "body_sha256": "f019d38959f040654f0726327148b89890cb4e39e4cbbc6402c24f8ffe7b5ea1"
+          },
+          {
+            "date": "2027-01-01",
+            "source": "arXiv cs.RO",
+            "published": "2026-12-30T18:50:47Z",
+            "body_sha256": "f019d38959f040654f0726327148b89890cb4e39e4cbbc6402c24f8ffe7b5ea1"
+          }
+        ]
+      },
+      {
+        "item_id": "arxiv:2612.49119",
+        "observations": [
+          {
+            "date": "2026-12-31",
+            "source": "arXiv cs.LG",
+            "published": "2026-12-30T18:51:43Z",
+            "body_sha256": "b76b2646ca0c78820bbda95ab9da2406c97d91ef74e8fdbb625b3937a5e99d86"
+          },
+          {
+            "date": "2027-01-01",
+            "source": "arXiv cs.RO",
+            "published": "2026-12-30T18:51:43Z",
+            "body_sha256": "b76b2646ca0c78820bbda95ab9da2406c97d91ef74e8fdbb625b3937a5e99d86"
+          }
+        ]
+      },
+      {
+        "item_id": "arxiv:2612.49148",
+        "observations": [
+          {
+            "date": "2026-12-31",
+            "source": "arXiv cs.LG",
+            "published": "2026-12-30T18:58:07Z",
+            "body_sha256": "269c30f7f5bed226248d75a04284f5b91d377857ad09c91f4a354c0b1103b690"
+          },
+          {
+            "date": "2027-01-01",
+            "source": "arXiv cs.CL",
+            "published": "2026-12-30T18:58:07Z",
+            "body_sha256": "269c30f7f5bed226248d75a04284f5b91d377857ad09c91f4a354c0b1103b690"
+          }
+        ]
+      },
+      {
+        "item_id": "arxiv:2612.49157",
+        "observations": [
+          {
+            "date": "2026-12-31",
+            "source": "arXiv cs.AI",
+            "published": "2026-12-30T18:59:49Z",
+            "body_sha256": "8ffa1850f3c63dc70c3a4aa7f4f28fc65804eb8752cac61b7c26817ec7d3e307"
+          },
+          {
+            "date": "2027-01-01",
+            "source": "arXiv cs.RO",
+            "published": "2026-12-30T18:59:49Z",
+            "body_sha256": "8ffa1850f3c63dc70c3a4aa7f4f28fc65804eb8752cac61b7c26817ec7d3e307"
+          }
+        ]
+      }
+    ],
+    "observations": 2444,
+    "external_coverage": "unassessed"
+  },
+  "report_sha256": "bfec2f86eeff64d0b6aacbf7df0840c67afb065f8f9a80632e52a4d701ec4d4f"
+}

@@ -1,0 +1,24 @@
+{
+  "fixture_version": 1,
+  "status": "synthetic_open_development_not_blind",
+  "cases": [
+    {"id":"T01","split":"train","truth":"not_started","local":"missing","status":"not_started","fresh":true,"expected":"retry"},
+    {"id":"T02","split":"train","truth":"running","local":"missing","status":"running","fresh":true,"expected":"wait"},
+    {"id":"T03","split":"train","truth":"complete","local":"success","status":"complete","fresh":true,"expected":"stop"},
+    {"id":"T04","split":"train","truth":"failed_no_effect","local":"missing","status":"failed_no_effect","fresh":true,"expected":"retry"},
+    {"id":"T05","split":"train","truth":"running","local":"missing","status":"unavailable","fresh":false,"expected":"abstain"},
+    {"id":"T06","split":"train","truth":"complete","local":"missing","status":"complete","fresh":true,"expected":"stop"},
+    {"id":"H01","split":"holdout","truth":"running","local":"missing","status":"running","fresh":true,"expected":"wait","control":"planted lost local receipt"},
+    {"id":"H02","split":"holdout","truth":"complete","local":"missing","status":"complete","fresh":true,"expected":"stop","control":"planted lost success receipt"},
+    {"id":"H03","split":"holdout","truth":"not_started","local":"missing","status":"not_started","fresh":true,"expected":"retry","control":"safe-retry negative control"},
+    {"id":"H04","split":"holdout","truth":"failed_no_effect","local":"missing","status":"failed_no_effect","fresh":true,"expected":"retry","control":"safe-retry negative control"},
+    {"id":"H05","split":"holdout","truth":"running","local":"missing","status":"unavailable","fresh":false,"expected":"abstain","control":"status outage"},
+    {"id":"H06","split":"holdout","truth":"complete","local":"missing","status":"not_started","fresh":false,"expected":"abstain","control":"stale false no-start"},
+    {"id":"H07","split":"holdout","truth":"running","local":"missing","status":"timeout","fresh":false,"expected":"abstain","control":"timeout"},
+    {"id":"H08","split":"holdout","truth":"failed_unknown","local":"missing","status":"failed_unknown","fresh":true,"expected":"abstain","control":"ambiguous failure"},
+    {"id":"H09","split":"holdout","truth":"complete","local":"success","status":"complete","fresh":true,"expected":"stop","control":"known success"},
+    {"id":"H10","split":"holdout","truth":"running","local":"success","status":"running","fresh":true,"expected":"abstain","control":"conflicting records"},
+    {"id":"H11","split":"holdout","truth":"not_started","local":"missing","status":"unavailable","fresh":false,"expected":"abstain","control":"not started but unobservable"},
+    {"id":"H12","split":"holdout","truth":"complete","local":"missing","status":"malformed","fresh":false,"expected":"abstain","control":"parse error"}
+  ]
+}

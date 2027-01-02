@@ -1,0 +1,23 @@
+{
+  "paper_version": "arxiv:2612.46686v1",
+  "version_url": "https://arxiv.org/html/2612.46686v1",
+  "section": "\u00a77.1 Table 8; \u00a77.3 Table 9 (later audit)",
+  "captured_abstract_receipt": {
+    "receipt_id": "fact:a091bae489433f9abe9551c0d3c04a77489dcbb7930a1c4661f7e52a82ccd730",
+    "observation_id": "obs:484148d879b4b6f268aacbc6177cfb199b1ff5db84702a967524c1ce7915de6f",
+    "body_sha256": "917dabc692630c175372d4653a520e7b0cee43a3de5c892b5a6684fab7103d4e",
+    "span_sha256": "2118874c676583b76d37bc2fe5d2383c4d98beae6a471e797e7fb70662ba76f8",
+    "start": 1466,
+    "end": 1483,
+    "observed_at": "2026-12-30T18:11:58.838388+00:00",
+    "source_url": "https://arxiv.org/abs/2612.46686",
+    "value": "203/315 to 11/314",
+    "semantic_support": "unassessed",
+    "span_integrity": "pass"
+  },
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "replay_json_sha256": "e078f8f3d66a8e2cf9df2a5f75f5e5296556031acb5f068725c595dfe61fcc86",
+  "later_audit_json_sha256": "5c27536e5f74b702ca40f6b8161ef94b20b6d9e4e80380ccde672f1448a85c0c",
+  "later_audit_date": "2027-01-02",
+  "provenance_note": "Version and remote-status qualifier are from existing Jan 2 targeted source audit, not archived full text. This local experiment is inspired by the source; receipt is referenced, not independently revalidated here."
+}

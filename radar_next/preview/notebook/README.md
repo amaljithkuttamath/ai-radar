@@ -81,3 +81,58 @@ reporting, and delayed cross-tab stale state refusal after another tab clears. N
 checked; actual owner-private site desktop/mobile, native file saving and
 assistive-technology behavior remain to test. No hosted preview or deployment
 was attempted.
+
+## Evidence comparison matrix
+
+Pin two or more exact captured identities in the same project, then choose
+2–5 attached items in Compare pinned research. The matrix is built from
+six curated studies (PACA, Selection Regret, HyperCLOVA X OMNI, PixelWorld,
+C2A, SkillMonitor); other attached identities show unknown/unstructured
+rather than fabricated fields. The table keeps task/domain, actor/harness,
+metric/unit, denominator, baseline, conditions, adverse finding and
+uncertainty distinct. No numeric normalization, ranking or inference across
+incompatible metrics and task populations.
+
+Captured cells are shown only if a selected Before or After reference
+matches the catalog's exact observation ID **and** body hash, with the
+captured replay date inside any explicit notebook cutoff. Matching empty
+or different versions remain unstructured; same-body but different
+observations are not automatically credited. Every captured cell exposes
+its exact fact receipt, excerpt range, span hash and source/version basis.
+The selected observation identifiers and cutoff appear in the column
+header rather than silently changing the user's chosen versions.
+
+Independent later targeted full-text reading on Jan 2 is **off by default**.
+A separate explicit checkbox reveals those cells with dated source and
+section links. This is later evidence outside the historical capture
+window, not a frozen observation, independent replication, or proof of
+semantic support. Selected versions may differ. User claims and experiment
+notes are not copied into the matrix as verified results.
+
+Rebuild the small public-source-derived catalog from the existing verified
+replay packets and the separate Dec29/Dec30 Jan2 source audits:
+
+    python -m radar_next.preview.notebook.build_matrix
+    python -m pytest -q radar_next/preview/notebook/test_matrix_catalog.py
+    node radar_next/preview/notebook/test_matrix.js
+    node radar_next/preview/notebook/test_matrix_view.js
+
+The generator verifies both replay packet digests, each captured receipt
+digest, the Dec29 audit file SHA and referenced Dec30 audit file SHA.
+Later numerical cells read structured Dec30 audit fields; Dec29 audited
+scope and caveats are manually curated against fixed source anchors and
+versioned locations. No captured raw body, authenticated model assessment,
+or private user data is included. The generated matrix_catalog.js and
+matrix.js are static source assets; load them before app.js in the same
+Notebook page. The dataset is a narrow diagnostic catalog, not exhaustive
+coverage or a verified universal cross-benchmark comparison.
+
+The actual catalog tests distinguish PACA joint success versus parser
+correctness, Selection Regret's wrong-pick regret versus correlation,
+NAVER policy adherence versus separate task completion, and PixelWorld
+physics versus photographic realism. Synthetic DOM tests 2–5 selection,
+later opt-in, unknown columns, and clear/reset behavior. Matrix control
+selections are ephemeral, pruned when projects are removed, and cleared
+on Notebook clear or external storage reload. Existing no-fetch-on-load,
+local deletion and cross-tab protection tests still pass. No browser
+preview, private corpus access, real reader performance or deployment tested.

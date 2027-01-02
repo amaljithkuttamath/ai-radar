@@ -1,0 +1,25 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Evidence-to-test observed or blocked result",
+  "type":"object",
+  "required":["schema_version","status","accepted_local_gate","production_eligible"],
+  "properties":{
+    "schema_version":{"const":1},
+    "status":{"enum":["observed","failed","abstained"]},
+    "accepted_local_gate":{"type":"boolean"},
+    "production_eligible":{"const":false},
+    "reason":{"type":"string"},
+    "contract_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "fixture_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "runner_sha256":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "environment":{"type":"object"},
+    "network_calls":{"const":0},
+    "real_tool_calls":{"const":0},
+    "actual_policy_decisions":{"type":"integer","minimum":0},
+    "results":{"type":"object","required":["train","holdout"]},
+    "limitations":{"type":"string"}
+  },
+  "if":{"properties":{"status":{"const":"abstained"}}},
+  "then":{"required":["reason"],"properties":{"accepted_local_gate":{"const":false}}},
+  "else":{"required":["contract_sha256","fixture_sha256","runner_sha256","environment","network_calls","real_tool_calls","actual_policy_decisions","results","limitations"]}
+}

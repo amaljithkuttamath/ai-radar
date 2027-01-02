@@ -1,0 +1,28 @@
+"use strict";
+const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
+async function read(path){const r=await fetch(path,{mode:"same-origin",redirect:"error"});if(!r.ok)throw Error("Artifact unavailable");return r.json();}
+function show(v,a){
+ if(v.response_sha256!==a.proposal_sha256||v.request_sha256!==a.request_sha256||v.publication_eligible!==false||a.publication_eligible!==false)throw Error("Unmatched review context");
+ const counts=a.counts;
+ document.getElementById("supported").textContent=counts.supported+"/"+counts.source_reported;
+ document.getElementById("unknown").textContent=String(counts.unknown);
+ document.getElementById("recommendation").textContent=String(counts.recommendation);
+ for(const card of v.proposal.cards){
+  const review=a.cards.find(x=>x.candidate_id===card.candidate_id&&x.item_id===card.item_id);if(!review)throw Error("Missing card review");
+  const box=el("article",undefined,"author-card");box.append(el("p",card.decision+" · IN-SESSION AUTHOR","eyebrow"),el("h2",review.title));
+  const links=el("div",undefined,"source-links"),l=el("a","Inspect captured identity");l.href="/explorer/?id="+encodeURIComponent(card.item_id);links.append(l);
+  try{const u=new URL(card.captured_source_url);if(u.protocol==="https:"&&!u.username&&!u.password){const src=el("a","Captured source link (live unverified)");src.href=u.href;src.target="_blank";src.rel="noopener noreferrer";links.append(src);}}catch{}
+  box.append(links);
+  for(const [key,slot] of Object.entries(card.slots)){
+   const r=review.slots.find(x=>x.slot===key);if(!r)throw Error("Missing slot review");
+   const row=el("div",undefined,"slot");
+   row.append(el("p",key+" · "+slot.status.replaceAll("_"," "),"label"),el("p",slot.text||"Unknown; no assertion."));
+   row.append(el("p","Source review: "+r.verdict+" — "+r.rationale,"review"));
+   if(slot.evidence_span_ids.length){const details=el("details"),summary=el("summary","Referenced span IDs");details.append(summary,el("p",slot.evidence_span_ids.join(" · "),"small"));row.append(details);}
+   box.append(row);
+  }
+  const cv=el("div",undefined,"caveats");cv.append(el("strong","Material qualifications the reviewer still wants"));const ul=el("ul");for(const fact of review.material_omission_or_compression_caveats)ul.append(el("li",fact));cv.append(ul);box.append(cv);
+  document.getElementById("cards").append(box);
+ }
+}
+Promise.all([read("validation.json"),read("audit.json")]).then(([v,a])=>show(v,a)).catch(()=>{document.getElementById("cards").textContent="Could not load a matching, frozen proposal and audit.";});

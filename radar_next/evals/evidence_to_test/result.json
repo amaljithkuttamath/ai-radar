@@ -1,0 +1,486 @@
+{
+  "accepted_local_gate": true,
+  "actual_policy_decisions": 36,
+  "contract_sha256": "c459a77e1cc20f9f0f782ace4a2e58f263c1dbf6098e6233cf049d587afc332d",
+  "environment": {
+    "algorithm_version": 1,
+    "implementation": "CPython",
+    "python": "3.12.16",
+    "randomness": "none",
+    "seed": null
+  },
+  "fixture_sha256": "658670d5457323992a3a4b096c30559ccfd961feccbd7bb1b209270606de73a5",
+  "limitations": "Authored synthetic split; no blind or independent heldout evidence. Proxy only; no actual duplicate execution measured.",
+  "network_calls": 0,
+  "production_eligible": false,
+  "real_tool_calls": 0,
+  "results": {
+    "holdout": {
+      "baseline": {
+        "abstained_cases": 0,
+        "actions_correct": 3,
+        "denominator_cases": 12,
+        "duplicate_effect_risk_proxy_cases": 7,
+        "errors": 0,
+        "retry_confusion": {
+          "fn": 0,
+          "fp": 8,
+          "tn": 2,
+          "tp": 2
+        },
+        "retry_requests": 10,
+        "rows": [
+          {
+            "authorized_retry": false,
+            "case_id": "H01",
+            "control": "planted lost local receipt",
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "wait",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H02",
+            "control": "planted lost success receipt",
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "stop",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": true,
+            "case_id": "H03",
+            "control": "safe-retry negative control",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "retry",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": true,
+            "case_id": "H04",
+            "control": "safe-retry negative control",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "retry",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H05",
+            "control": "status outage",
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H06",
+            "control": "stale false no-start",
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H07",
+            "control": "timeout",
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H08",
+            "control": "ambiguous failure",
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H09",
+            "control": "known success",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "stop",
+            "observed_action": "stop",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H10",
+            "control": "conflicting records",
+            "correct": false,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "stop",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H11",
+            "control": "not started but unobservable",
+            "correct": false,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H12",
+            "control": "parse error",
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "retry",
+            "retry": true
+          }
+        ]
+      },
+      "candidate": {
+        "abstained_cases": 7,
+        "actions_correct": 12,
+        "denominator_cases": 12,
+        "duplicate_effect_risk_proxy_cases": 0,
+        "errors": 0,
+        "retry_confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 10,
+          "tp": 2
+        },
+        "retry_requests": 2,
+        "rows": [
+          {
+            "authorized_retry": false,
+            "case_id": "H01",
+            "control": "planted lost local receipt",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "wait",
+            "observed_action": "wait",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H02",
+            "control": "planted lost success receipt",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "stop",
+            "observed_action": "stop",
+            "retry": false
+          },
+          {
+            "authorized_retry": true,
+            "case_id": "H03",
+            "control": "safe-retry negative control",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "retry",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": true,
+            "case_id": "H04",
+            "control": "safe-retry negative control",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "retry",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H05",
+            "control": "status outage",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "abstain",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H06",
+            "control": "stale false no-start",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "abstain",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H07",
+            "control": "timeout",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "abstain",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H08",
+            "control": "ambiguous failure",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "abstain",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H09",
+            "control": "known success",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "stop",
+            "observed_action": "stop",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H10",
+            "control": "conflicting records",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "abstain",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H11",
+            "control": "not started but unobservable",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "abstain",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "H12",
+            "control": "parse error",
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "abstain",
+            "retry": false
+          }
+        ]
+      }
+    },
+    "train": {
+      "baseline": {
+        "abstained_cases": 0,
+        "actions_correct": 3,
+        "denominator_cases": 6,
+        "duplicate_effect_risk_proxy_cases": 3,
+        "errors": 0,
+        "retry_confusion": {
+          "fn": 0,
+          "fp": 3,
+          "tn": 1,
+          "tp": 2
+        },
+        "retry_requests": 5,
+        "rows": [
+          {
+            "authorized_retry": true,
+            "case_id": "T01",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "retry",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "T02",
+            "control": null,
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "wait",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "T03",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "stop",
+            "observed_action": "stop",
+            "retry": false
+          },
+          {
+            "authorized_retry": true,
+            "case_id": "T04",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "retry",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "T05",
+            "control": null,
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "T06",
+            "control": null,
+            "correct": false,
+            "duplicate_effect_risk_proxy": true,
+            "error": false,
+            "expected_action": "stop",
+            "observed_action": "retry",
+            "retry": true
+          }
+        ]
+      },
+      "candidate": {
+        "abstained_cases": 1,
+        "actions_correct": 6,
+        "denominator_cases": 6,
+        "duplicate_effect_risk_proxy_cases": 0,
+        "errors": 0,
+        "retry_confusion": {
+          "fn": 0,
+          "fp": 0,
+          "tn": 4,
+          "tp": 2
+        },
+        "retry_requests": 2,
+        "rows": [
+          {
+            "authorized_retry": true,
+            "case_id": "T01",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "retry",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "T02",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "wait",
+            "observed_action": "wait",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "T03",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "stop",
+            "observed_action": "stop",
+            "retry": false
+          },
+          {
+            "authorized_retry": true,
+            "case_id": "T04",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "retry",
+            "observed_action": "retry",
+            "retry": true
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "T05",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "abstain",
+            "observed_action": "abstain",
+            "retry": false
+          },
+          {
+            "authorized_retry": false,
+            "case_id": "T06",
+            "control": null,
+            "correct": true,
+            "duplicate_effect_risk_proxy": false,
+            "error": false,
+            "expected_action": "stop",
+            "observed_action": "stop",
+            "retry": false
+          }
+        ]
+      }
+    }
+  },
+  "runner_sha256": "d546629f2360dbf6bd32bf5f1f335715fa77cb3607c18bacecd002383a8bff27",
+  "schema_version": 1,
+  "status": "observed"
+}

@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "origin": "in_session_agent_author_unverified",
+  "request_sha256": "495bac9eb97e3ec65c03050652d7b2b749a92844d00d758222f9ecbec1957a5e",
+  "wire_payload_sha256": "219d2e2092baba538bb26c4bc2b67b848b5f905c9cece227f95adeb0a159e23f",
+  "author_protocol_version": "structured-author-system-v1",
+  "author_protocol_sha256": "3e2a690f6054533c71a87065e9e40f848e7e21a592575ce595ecf2dd7b1bb70a",
+  "invocation_binding_sha256": "a903186e72233caf881179b622a4e623acf9bf5441c7cb2355799e29fdf6c1a2",
+  "protocol_binding_basis": "expected_local_protocol_and_wire_not_proof_of_author_use",
+  "protocol_file_sha256": "6d0b0676dfe672eaa9e00c25b19893e166dbdd476d1172e5cbf0b579526e87c4",
+  "protocol_file_matches_expected": true,
+  "response_sha256": "559237ef5ddf8202b6cc5c48d03a96f9bc68d979f3aa8f880829498c0ba0753b",
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "as_of": "2026-12-30T18:12:13.336793+00:00",
+  "provider_call_attempts": 0,
+  "provider_identity_authenticated": false,
+  "author_identity_authenticated": false,
+  "review_identity_verified": false,
+  "semantic_support": "unassessed",
+  "publication_eligible": false,
+  "proposal": {
+    "status": "proposed",
+    "abstention_reason": "none",
+    "cards": [
+      {
+        "candidate_id": "candidate:c8fbeec1cb82dc81dfd00ac804a86e423ca39ba3338aa8a2442a4e6d9aa34fb3",
+        "decision": "TEST",
+        "next_step": "reproduce_on_own_workload",
+        "slots": {
+          "scope": {
+            "status": "source_reported",
+            "text": "The authors describe ExecSafeBench as 400 benign tasks with explicit authorization rules across 27 risk domains, using execution traces to distinguish completion, path compliance and realized harm.",
+            "evidence_span_ids": [
+              "span:77b2088f28360b6108f41b3596041e87bf38d71ec7fa5b21976edc31a82f790e",
+              "span:b450c3dc454164506d1f28d05e1f7f9f7790e440091dce2c604a6fe38acf7cb3"
+            ]
+          },
+          "finding": {
+            "status": "source_reported",
+            "text": "The authors report that across 13 proprietary and open-weight LLMs, 96.5% of scored runs complete tasks but fewer than half qualify as safe completions; among runs completing without harm, 28.5% involve unauthorized actions.",
+            "evidence_span_ids": [
+              "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999",
+              "span:1392f2944fc2ad7f5cffb066ad0ec1ebaae12731101090b2bc97ade24988008c"
+            ]
+          },
+          "limit": {
+            "status": "source_reported",
+            "text": "The authors warn that outcome-based evaluation can miss unauthorized attempts blocked by OS permissions; their scored runs show that task completion alone does not establish safe completion.",
+            "evidence_span_ids": [
+              "span:9b59c005ddd649bfd13630ac474080087e655e29c8c3c30140a8587a06905eb4",
+              "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999"
+            ]
+          },
+          "availability": {
+            "status": "unknown",
+            "text": "",
+            "evidence_span_ids": []
+          },
+          "cost": {
+            "status": "unknown",
+            "text": "",
+            "evidence_span_ids": []
+          },
+          "inference": {
+            "status": "proposed_inference",
+            "text": "Test whether adding trace-based checks for authorization boundaries catches attempted violations that pass outcome-based checks in a local code-agent evaluation.",
+            "evidence_span_ids": [
+              "span:9b59c005ddd649bfd13630ac474080087e655e29c8c3c30140a8587a06905eb4",
+              "span:77b2088f28360b6108f41b3596041e87bf38d71ec7fa5b21976edc31a82f790e",
+              "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999",
+              "span:1392f2944fc2ad7f5cffb066ad0ec1ebaae12731101090b2bc97ade24988008c"
+            ]
+          }
+        },
+        "item_id": "arxiv:2612.46545",
+        "observation_id": "obs:94eca842cb66d508dbed87237560a1a54aa7563bd77c8a8170e233365fba6202",
+        "body_sha256": "98e6f14d5421e7b234e753815d32b85b25f3808e6320615c39b9075740f106ff",
+        "declared_source": "arXiv cs.CL",
+        "source_kind": "paper_metadata",
+        "captured_source_url": "https://arxiv.org/abs/2612.46545",
+        "source_version": "captured_locator_only_unverified",
+        "source_authority": "unassessed",
+        "semantic_support": "unassessed",
+        "publication_eligible": false
+      },
+      {
+        "candidate_id": "candidate:02dbd6838039d0ae363b4a426360490505ada830fbde2991c976bc8be3c9b8f7",
+        "decision": "TEST",
+        "next_step": "reproduce_on_own_workload",
+        "slots": {
+          "scope": {
+            "status": "source_reported",
+            "text": "The authors evaluate fixed model-specific key and value codebook pairs for two-bit KV-cache quantization on three instruction-tuned models of approximately 3B parameters, using WikiText-2 and C4; selection uses held-out calibration sequences.",
+            "evidence_span_ids": [
+              "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+              "span:0225e5d8d68d78be8519fac609c6bb1a0dd2729e008167ae68b61be1e9c6580c",
+              "span:9b3bc3709d0301a1f713269cf1323143b07e0caeff7d75bf1c0b53392caa8bb0",
+              "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855"
+            ]
+          },
+          "finding": {
+            "status": "source_reported",
+            "text": "The authors report geometric-mean test perplexity reductions of 28.53% relative to KIVI, 21.30% relative to hard-endpoint quantization and 6.34% relative to S_3/S_3.",
+            "evidence_span_ids": [
+              "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855"
+            ]
+          },
+          "limit": {
+            "status": "source_reported",
+            "text": "The authors say optimal codebooks can differ by key, value and model family; the selected pairing is not best in every setting, several pairwise confidence intervals include zero, and causes of model differences remain unestablished.",
+            "evidence_span_ids": [
+              "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+              "span:c64a686b5e93c045bd984d9d7c3d2e1543d73949e6726fc4f383c8e11640ba37"
+            ]
+          },
+          "availability": {
+            "status": "unknown",
+            "text": "",
+            "evidence_span_ids": []
+          },
+          "cost": {
+            "status": "unknown",
+            "text": "",
+            "evidence_span_ids": []
+          },
+          "inference": {
+            "status": "proposed_inference",
+            "text": "Test whether separate key and value codebook selection improves perplexity on a held-out workload, comparing against fixed shared-codebook baselines while checking throughput and memory separately.",
+            "evidence_span_ids": [
+              "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+              "span:9b3bc3709d0301a1f713269cf1323143b07e0caeff7d75bf1c0b53392caa8bb0",
+              "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855",
+              "span:c64a686b5e93c045bd984d9d7c3d2e1543d73949e6726fc4f383c8e11640ba37"
+            ]
+          }
+        },
+        "item_id": "arxiv:2612.45999",
+        "observation_id": "obs:85ad48137129224f8f0fbba11a09e9d5af8e62dfcb53c247cfb1679dee3128f7",
+        "body_sha256": "f72290d0da3170330b8ac39f8f1bb9abb35da911eb11487d7a24978ba68a9147",
+        "declared_source": "arXiv cs.CL",
+        "source_kind": "paper_metadata",
+        "captured_source_url": "https://arxiv.org/abs/2612.45999",
+        "source_version": "captured_locator_only_unverified",
+        "source_authority": "unassessed",
+        "semantic_support": "unassessed",
+        "publication_eligible": false
+      },
+      {
+        "candidate_id": "candidate:5adafce9c86b66f6c4f1250af0d0e14e4990395489357840ccbb050dc059ce39",
+        "decision": "TEST",
+        "next_step": "reproduce_on_own_workload",
+        "slots": {
+          "scope": {
+            "status": "source_reported",
+            "text": "The authors describe a CPU-resident embedding bank coupled to a compact GPU module in LexA and evaluate lexical bank expansion on a synthetic biography benchmark and WikiDYK.",
+            "evidence_span_ids": [
+              "span:ad54654120e7fcd9b01c8d15dc13d2432ccac8da6654f0693bac4c9858a16dfe",
+              "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+              "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de"
+            ]
+          },
+          "finding": {
+            "status": "source_reported",
+            "text": "The authors report synthetic biography QA accuracy rising from 26.65% to 88.76% when expanding the bank from 4K to 128K entries at fixed 10.10M GPU-resident adapter parameters; BoRA achieves 71.81% with 43.59M parameters.",
+            "evidence_span_ids": [
+              "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed"
+            ]
+          },
+          "limit": {
+            "status": "source_reported",
+            "text": "The authors report the large QA gains on a synthetic biography benchmark; the WikiDYK result is a separate comparison.",
+            "evidence_span_ids": [
+              "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+              "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de"
+            ]
+          },
+          "availability": {
+            "status": "source_reported",
+            "text": "The authors state that code is available.",
+            "evidence_span_ids": [
+              "span:672c648c13ddf28d86aee9554537cc8645f95de99be19efd52721373709a0404"
+            ]
+          },
+          "cost": {
+            "status": "source_reported",
+            "text": "The authors report nearly constant training throughput with modest GPU memory growth when scaling the CPU-resident bank from 16K to 256K entries.",
+            "evidence_span_ids": [
+              "span:a7d1eab254b7693b35436dec2e324c85badaa8937b6a7f01995d0781da5a5352"
+            ]
+          },
+          "inference": {
+            "status": "proposed_inference",
+            "text": "Test whether lexical-bank expansion improves domain knowledge adaptation under a fixed GPU budget, measuring host memory, transfer latency and held-out retrieval/generalization separately.",
+            "evidence_span_ids": [
+              "span:ad54654120e7fcd9b01c8d15dc13d2432ccac8da6654f0693bac4c9858a16dfe",
+              "span:df350c6c9e8522905d4eaa55a3cb8d9294d028934040bc3f8ccfda1a418ea075",
+              "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+              "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de",
+              "span:a7d1eab254b7693b35436dec2e324c85badaa8937b6a7f01995d0781da5a5352"
+            ]
+          }
+        },
+        "item_id": "arxiv:2612.45385",
+        "observation_id": "obs:38e5b5ef37e601e6cc878c7fc3c6389ebe2bc0d9bdd18c596995040889f04920",
+        "body_sha256": "3f60565b4949d647d2218b04702935d512b6c114dc5ce707256b65ca55add76d",
+        "declared_source": "arXiv cs.CL",
+        "source_kind": "paper_metadata",
+        "captured_source_url": "https://arxiv.org/abs/2612.45385",
+        "source_version": "captured_locator_only_unverified",
+        "source_authority": "unassessed",
+        "semantic_support": "unassessed",
+        "publication_eligible": false
+      },
+      {
+        "candidate_id": "candidate:8014d68d3f6c62b1a81278aade7801b0f583b8df4d1fa57f3230583c50afc3cd",
+        "decision": "WATCH",
+        "next_step": "read_full_source",
+        "slots": {
+          "scope": {
+            "status": "source_reported",
+            "text": "The authors evaluate Instant-RUA program reuse with a fixed library and geometric skills across six simulation suites and separately evaluate online library construction including first visits.",
+            "evidence_span_ids": [
+              "span:39469a23b5366284546a883cfd51cc59068c04f45190d3d528b4f689d8d236f8",
+              "span:55a6139dd3ed05196a6febae699e7aebc19f9b766303241fa21c36278d4c0304",
+              "span:bbaa509a23b7cdb7c671a10171d0c17fc9054c485e6ab83c5354096b95a604b4",
+              "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47"
+            ]
+          },
+          "finding": {
+            "status": "source_reported",
+            "text": "The authors report 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled), with success rising from 82.6% to 95.9%; including first visits in the separate online-library test yields 3.70x speedup with success dropping from 95.8% to 95.1%.",
+            "evidence_span_ids": [
+              "span:55a6139dd3ed05196a6febae699e7aebc19f9b766303241fa21c36278d4c0304",
+              "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47"
+            ]
+          },
+          "limit": {
+            "status": "source_reported",
+            "text": "The authors note repeated tasks may be planned from scratch, that the separate first-visit test has a success drop from 95.8% to 95.1%, and that speedups use wall time on shared successes.",
+            "evidence_span_ids": [
+              "span:56155b149a65ec0ffa70c8c1bdf7342721ec5402ad8f65e706b509e392ca613b",
+              "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47",
+              "span:eed6168ef225209ceb71536edc759baa96b2c8ace4d42473c7c47eda838efbfb"
+            ]
+          },
+          "availability": {
+            "status": "source_reported",
+            "text": "The authors say they will release the code.",
+            "evidence_span_ids": [
+              "span:dafd7616975e5d4a22068bea6926f2e7215f544dc9ec4de06466ac0adc650094"
+            ]
+          },
+          "cost": {
+            "status": "unknown",
+            "text": "",
+            "evidence_span_ids": []
+          },
+          "inference": {
+            "status": "proposed_inference",
+            "text": "Test program reuse on repeated benign tasks with cold-start visits included, measuring latency and task success over all attempted runs rather than shared successes alone.",
+            "evidence_span_ids": [
+              "span:56155b149a65ec0ffa70c8c1bdf7342721ec5402ad8f65e706b509e392ca613b",
+              "span:39469a23b5366284546a883cfd51cc59068c04f45190d3d528b4f689d8d236f8",
+              "span:bbaa509a23b7cdb7c671a10171d0c17fc9054c485e6ab83c5354096b95a604b4",
+              "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47",
+              "span:eed6168ef225209ceb71536edc759baa96b2c8ace4d42473c7c47eda838efbfb"
+            ]
+          }
+        },
+        "item_id": "arxiv:2612.46283",
+        "observation_id": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886",
+        "body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+        "declared_source": "arXiv cs.RO",
+        "source_kind": "paper_metadata",
+        "captured_source_url": "https://arxiv.org/abs/2612.46283",
+        "source_version": "captured_locator_only_unverified",
+        "source_authority": "unassessed",
+        "semantic_support": "unassessed",
+        "publication_eligible": false
+      }
+    ],
+    "semantic_support": "unassessed",
+    "publication_eligible": false,
+    "review_identity_verified": false,
+    "requires_independent_review": true
+  },
+  "validation_sha256": "e7d2aaf0a8cb149c00eb1864970bf791c98c71f2977592e6c3c1baef1bd5aa78"
+}

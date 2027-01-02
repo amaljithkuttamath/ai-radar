@@ -1,0 +1,143 @@
+"""Read-only archived collector census, separate from production collection.
+
+Successful-empty, cap-hit and missing-date signals are observations; none is
+by itself evidence of a failed source, missing paper, or external recall.
+"""
+from __future__ import annotations
+
+import argparse
+from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
+import json
+from pathlib import Path
+import zipfile
+
+from .ledger import canonical, sha
+
+
+def dt(value):
+    if not value:
+        return None
+    try:
+        d = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return d.astimezone(timezone.utc) if d.tzinfo else None
+
+
+def analyze(manifest: dict, rows: list[dict], *, arxiv_default_cap: int = 120) -> dict:
+    ids = [r["id"] for r in rows]
+    if (len(set(ids)) != len(ids) or len(rows) != manifest["item_count"]
+            or len(set(manifest["item_ids"])) != len(manifest["item_ids"]) or set(ids) != set(manifest["item_ids"])):
+        raise ValueError("archive membership mismatch")
+    finished = dt(manifest["finished_at"])
+    if not finished:
+        raise ValueError("missing manifest cutoff")
+    window = manifest["window"]
+    if not window.endswith("h") or not window[:-1].isdigit():
+        raise ValueError("audit requires explicit hour window")
+    horizon = timedelta(hours=int(window[:-1]))
+    sources = defaultdict(list)
+    for r in rows:
+        sources[r["source"]].append(r)
+    row_census = {}
+    for name, rs in sorted(sources.items()):
+        dated = [dt(r.get("published")) for r in rs]
+        row_census[name] = {"count":len(rs), "missing_or_invalid_published":sum(v is None for v in dated),
+            "blank_summary":sum(not str(r.get("raw_summary") or "").strip() for r in rs),
+            "older_than_window_by_published_field":sum(finished-v > horizon for v in dated if v),
+            "newest_published_field":max((v.isoformat() for v in dated if v),default=None)}
+    lane_census = []
+    collector_counts = {}
+    for collector in manifest["collectors"]:
+        name = collector["collector"]
+        lanes = collector.get("sources", [])
+        reported = sum(s.get("items",0) for s in lanes)
+        written = collector["written"]
+        collector_counts[name] = {"status":collector["status"],"reported_lane_items":reported,"written":written}
+        for lane in lanes:
+            item_count = lane.get("items")
+            flags = []
+            if lane["status"] == "ok" and item_count == 0:
+                flags.append("successful_empty")
+            if lane["status"] != "ok":
+                flags.append("source_failed_or_degraded")
+            if name == "arxiv" and item_count is not None and item_count >= arxiv_default_cap:
+                flags.append("source_count_at_or_above_configured_default_cap")
+            lane_census.append({"collector":name,"lane":lane["source"],"status":lane["status"],
+                "eligible_items_reported":item_count,"flags":flags,
+                "reported_error":lane.get("error")})
+    arxiv = collector_counts.get("arxiv", {})
+    hf = collector_counts.get("hf_papers", {})
+    category_counts = dict(sorted(Counter(r["category"] for r in rows).items()))
+    research_count = category_counts.get("research",0)
+    research_collectors = ("arxiv" in collector_counts and "hf_papers" in collector_counts)
+    final_hf_rows = row_census.get("HF Daily Papers",{}).get("count",0)
+    arxiv_hf_signals = [r["id"] for r in rows if r["source"].startswith("arXiv")
+                       and "hf_upvotes" in (r.get("signals") or {})]
+    provenance = {"arxiv_written":arxiv.get("written",0),"hf_written":hf.get("written",0),
+                  "final_research_rows":research_count, "final_hf_labeled_rows":final_hf_rows,
+                  "arxiv_labeled_rows_with_hf_signals":len(arxiv_hf_signals),
+                  "examples_arxiv_ids_preserving_hf_signal":arxiv_hf_signals[:10],
+                  "inferred_overlap_hf_arxiv":arxiv.get("written",0)+hf.get("written",0)-research_count
+                  if research_collectors else None}
+    return {"date":finished.date().isoformat(),"started_at":manifest.get("started_at"),
+            "finished_at":manifest["finished_at"],"collection_status":manifest["status"],
+            "item_count":len(rows),"window":window,"arxiv_default_cap_assumption":arxiv_default_cap,
+            "category_counts":category_counts,"source_lane_census":lane_census,"collector_counts":collector_counts,
+            "archive_row_source_census":row_census,"metadata_merge_diagnostic":provenance,
+            "exact_duplicate_url_count":sum(1 for n in Counter(r["url"] for r in rows).values() if n>1),
+            "external_coverage":"unassessed"}
+
+
+def inspect_archive(path: Path) -> tuple[dict,list[dict]]:
+    archive = path.read_bytes()
+    with zipfile.ZipFile(path) as z:
+        names=z.namelist()
+        if len(names)!=len(set(names)) or names.count("collection.json")!=1:
+            raise ValueError("invalid archive manifest")
+        if sum(i.file_size for i in z.infolist())>100_000_000:
+            raise ValueError("audit archive byte cap exceeded")
+        raw=z.read("collection.json")
+        manifest=json.loads(raw)
+        rows=[json.loads(z.read(n)) for n in names if n.startswith("raw/") and n.endswith(".json")]
+    result=analyze(manifest,rows)
+    result["archive_sha256"]=sha(archive)
+    result["manifest_sha256"]=sha(raw)
+    return result,rows
+
+
+def cross_day(reports: list[dict], observations: list[list[dict]]) -> dict:
+    identities=defaultdict(list)
+    for report,rows in zip(reports,observations):
+        for r in rows:
+            identities[r["id"]].append({"date":report["date"],"source":r["source"],
+                                       "published":r.get("published"),"body_sha256":sha(r["raw_summary"].encode())})
+    flips=[{"item_id":key,"observations":items} for key,items in sorted(identities.items())
+           if len({i["source"] for i in items})>1]
+    return {"unique_item_ids":len(identities),"recaptured_ids":sum(len(x)>1 for x in identities.values()),
+            "source_label_changes":flips,"observations":sum(len(r) for r in observations),
+            "external_coverage":"unassessed"}
+
+
+def main() -> int:
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--archive",action="append",required=True,type=Path)
+    p.add_argument("--out",required=True,type=Path)
+    a=p.parse_args()
+    results=[inspect_archive(path) for path in a.archive]
+    reports,rows=zip(*results)
+    chronology=sorted(zip(reports,rows),key=lambda x:x[0]["finished_at"])
+    reports,rows=zip(*chronology)
+    report={"schema_version":1,"scope":"historical archive diagnostic, not external coverage",
+            "days":reports,"cross_day":cross_day(list(reports),list(rows))}
+    report["report_sha256"]=sha(canonical(report))
+    a.out.parent.mkdir(parents=True,exist_ok=True)
+    a.out.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
+    print(json.dumps({"report_sha256":report["report_sha256"],"days":[d["date"] for d in reports],
+                      "observations":report["cross_day"]["observations"],"unique_ids":report["cross_day"]["unique_item_ids"]}))
+    return 0
+
+
+if __name__=="__main__":
+    raise SystemExit(main())

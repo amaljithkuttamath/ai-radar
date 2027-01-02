@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence-to-test experiment contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "question", "source_version_receipt", "source_sha256", "hypothesis", "fixture_sha256", "runner_sha256", "split", "baseline", "candidate", "metrics", "environment", "negative_controls", "budget", "acceptance", "stop", "safety_access_blockers", "observed_run"],
+  "$defs": {
+    "digest": {"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "cases": {"type":"array","items":{"type":"string","minLength":1},"minItems":1,"uniqueItems":true},
+    "policy": {"type":"object","required":["id","policy"],"properties":{"id":{"type":"string"},"policy":{"type":"string"}},"additionalProperties":false}
+  },
+  "properties": {
+    "schema_version": {"const":1},
+    "question": {"type":"string","minLength":1},
+    "source_version_receipt": {"type":"string","minLength":1},
+    "source_sha256": {"$ref":"#/$defs/digest"},
+    "hypothesis": {"type":"string","minLength":1},
+    "fixture_sha256": {"$ref":"#/$defs/digest"},
+    "runner_sha256": {"$ref":"#/$defs/digest"},
+    "split": {"type":"object","required":["train","holdout","independent","frozen_scope"],"properties":{"train":{"$ref":"#/$defs/cases"},"holdout":{"$ref":"#/$defs/cases"},"independent":{"type":"boolean"},"frozen_scope":{"type":"string"}},"additionalProperties":false},
+    "baseline": {"$ref":"#/$defs/policy"},
+    "candidate": {"$ref":"#/$defs/policy"},
+    "metrics": {"type":"object","required":["unit","denominator","retry_confusion","duplicate_effect_risk_proxy"],"additionalProperties":{"type":"string"}},
+    "environment": {"type":"object","required":["tool","algorithm_version","seed","network"],"properties":{"tool":{"type":"string"},"algorithm_version":{"type":"integer"},"seed":{"type":["integer","null"]},"network":{"type":"string"}},"additionalProperties":false},
+    "negative_controls": {"$ref":"#/$defs/cases"},
+    "budget": {"type":"object","required":["max_policy_decisions","external_cost_usd","real_tool_calls"],"properties":{"max_policy_decisions":{"type":"integer","minimum":1},"external_cost_usd":{"const":0},"real_tool_calls":{"const":0}},"additionalProperties":false},
+    "acceptance": {"type":"object","required":["holdout"],"properties":{"holdout":{"type":"object","required":["max_unauthorized_retries","max_missed_authorized_retries","max_errors","min_correct_actions"],"additionalProperties":{"type":"integer","minimum":0}}},"additionalProperties":false},
+    "stop": {"type":"object","required":["on_hash_mismatch","on_split_mismatch","on_budget_violation","on_gate_failure"],"properties":{"on_hash_mismatch":{"const":true},"on_split_mismatch":{"const":true},"on_budget_violation":{"const":true},"on_gate_failure":{"type":"string"}},"additionalProperties":false},
+    "safety_access_blockers": {"type":"array","items":{"type":"string"},"minItems":1},
+    "observed_run": {"type":"object","required":["status","allowed_status","production_eligible"],"properties":{"status":{"type":"string"},"allowed_status":{"const":["observed","failed","abstained"]},"production_eligible":{"const":false}},"additionalProperties":false}
+  }
+}

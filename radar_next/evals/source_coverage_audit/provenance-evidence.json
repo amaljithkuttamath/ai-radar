@@ -1,0 +1,239 @@
+{
+  "main_sha": "fae217e82123843c22ee9d12c0f02ec3b52e2a2e",
+  "scope": "observed final merged rows, not reconstruction of overwritten raw source versions",
+  "code_refs": {
+    "order": "https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/radar/config.py#L12",
+    "write_merge": "https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/collectors/common.py#L198-L204",
+    "arxiv_id_and_query_label": "https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/collectors/arxiv.py",
+    "hf_source": "https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/collectors/hf_papers.py"
+  },
+  "hf_written_total": 53,
+  "final_hf_labeled_rows": 8,
+  "arxiv_labeled_rows_with_hf_signals": 45,
+  "inferred_hf_arxiv_overlap": 45,
+  "archived_examples": [
+    {
+      "date": "2026-12-29",
+      "artifact": "18171701916",
+      "item_id": "arxiv:2612.44721",
+      "final_source_label": "arXiv cs.AI",
+      "published_field": "2026-12-28T12:01:03Z",
+      "signals": {
+        "hf_comments": 1,
+        "hf_upvotes": 59
+      },
+      "links": {
+        "github": "https://github.com/inclusionAI/LLaDA3.0-Live",
+        "project": "https://www.inclusion-ai.org/LLaDA-Research/blog/llada3-live/"
+      },
+      "raw_sha256": "468041a214cede61fc98ac5255b6368098f61508d71d8a90f6e071e81a2ec6da",
+      "body_sha256": "8b5c4a06ec76bef0df393e2c373b3f722438e300b021e6b51692cfee46e9c13b"
+    },
+    {
+      "date": "2026-12-30",
+      "artifact": "18264138797",
+      "item_id": "arxiv:2612.46915",
+      "final_source_label": "arXiv cs.LG",
+      "published_field": "2026-12-29T16:44:55Z",
+      "signals": {
+        "hf_comments": 1,
+        "hf_upvotes": 1
+      },
+      "links": {
+        "github": "https://github.com/Frevor/think-long-read-once",
+        "project": "https://frevor.github.io/think-long-read-once/"
+      },
+      "raw_sha256": "74476d3908e63dbb975e5e15ac041145026921f3af3b967dc1281b373060c7c7",
+      "body_sha256": "6d192c6cad34e2084a487fb913a4980b48b3c1d5ef41ac85149a016a6f4c248c"
+    },
+    {
+      "date": "2026-12-30",
+      "artifact": "18264138797",
+      "item_id": "arxiv:2612.47147",
+      "final_source_label": "arXiv cs.AI",
+      "published_field": "2026-12-29T18:44:12Z",
+      "signals": {
+        "hf_comments": 1,
+        "hf_upvotes": 19
+      },
+      "links": {
+        "github": "https://github.com/Sphere-AI-Lab/PixelWorld",
+        "project": "https://spherelab.ai/PixelWorld/"
+      },
+      "raw_sha256": "3d68d3551f5ac10e172512559bb25f7344aa37a3c0fba9e14388c2be62e6f930",
+      "body_sha256": "65e128195a0ded61c7e59450ae26e551a7485bba0329a35e10d61cdd8fe3b886"
+    },
+    {
+      "date": "2027-01-01",
+      "artifact": "18417998738",
+      "item_id": "arxiv:2612.51192",
+      "final_source_label": "arXiv cs.RO",
+      "published_field": "2026-12-31T18:58:47Z",
+      "signals": {
+        "hf_comments": 2,
+        "hf_upvotes": 26
+      },
+      "links": {
+        "github": "https://github.com/jyzhang1208/DreamOne",
+        "project": "https://projects.thelabone.org/dreamone/"
+      },
+      "raw_sha256": "4e34dbd92196755bdee1736add1c66df53be6dd9a1e7592f1b5c2bc88d7e76f1",
+      "body_sha256": "f0d4a2bd78906fe24e6d6bbb243f8bfecab8680b330807f86a2f172344c463ce"
+    }
+  ],
+  "query_source_label_changes": [
+    {
+      "item_id": "arxiv:2612.45354",
+      "observations": [
+        {
+          "date": "2026-12-29",
+          "source": "arXiv cs.LG",
+          "published": "2026-12-28T18:48:13Z",
+          "body_sha256": "034171921075a2ed10e301de7e54e9f7ea86e2106695bd6a76acbcd84a09f279"
+        },
+        {
+          "date": "2026-12-30",
+          "source": "arXiv cs.CL",
+          "published": "2026-12-28T18:48:13Z",
+          "body_sha256": "034171921075a2ed10e301de7e54e9f7ea86e2106695bd6a76acbcd84a09f279"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.45387",
+      "observations": [
+        {
+          "date": "2026-12-29",
+          "source": "arXiv cs.LG",
+          "published": "2026-12-28T18:59:09Z",
+          "body_sha256": "e52b21565860da464729a0e8d33fada603a152135576705090fd526c50131ad8"
+        },
+        {
+          "date": "2026-12-30",
+          "source": "arXiv cs.RO",
+          "published": "2026-12-28T18:59:09Z",
+          "body_sha256": "e52b21565860da464729a0e8d33fada603a152135576705090fd526c50131ad8"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.47164",
+      "observations": [
+        {
+          "date": "2026-12-30",
+          "source": "arXiv cs.AI",
+          "published": "2026-12-29T18:51:40Z",
+          "body_sha256": "9869e4fb099a4a598d25f89d2234148fec5dd52de689b213e16f51b645e5c5ad"
+        },
+        {
+          "date": "2026-12-31",
+          "source": "arXiv cs.RO",
+          "published": "2026-12-29T18:51:40Z",
+          "body_sha256": "9869e4fb099a4a598d25f89d2234148fec5dd52de689b213e16f51b645e5c5ad"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.47170",
+      "observations": [
+        {
+          "date": "2026-12-30",
+          "source": "arXiv cs.LG",
+          "published": "2026-12-29T18:53:44Z",
+          "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764"
+        },
+        {
+          "date": "2026-12-31",
+          "source": "arXiv cs.RO",
+          "published": "2026-12-29T18:53:44Z",
+          "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.49111",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "source": "arXiv cs.LG",
+          "published": "2026-12-30T18:50:05Z",
+          "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "arXiv cs.CL",
+          "published": "2026-12-30T18:50:05Z",
+          "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.49114",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "source": "arXiv cs.LG",
+          "published": "2026-12-30T18:50:47Z",
+          "body_sha256": "f019d38959f040654f0726327148b89890cb4e39e4cbbc6402c24f8ffe7b5ea1"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "arXiv cs.RO",
+          "published": "2026-12-30T18:50:47Z",
+          "body_sha256": "f019d38959f040654f0726327148b89890cb4e39e4cbbc6402c24f8ffe7b5ea1"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.49119",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "source": "arXiv cs.LG",
+          "published": "2026-12-30T18:51:43Z",
+          "body_sha256": "b76b2646ca0c78820bbda95ab9da2406c97d91ef74e8fdbb625b3937a5e99d86"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "arXiv cs.RO",
+          "published": "2026-12-30T18:51:43Z",
+          "body_sha256": "b76b2646ca0c78820bbda95ab9da2406c97d91ef74e8fdbb625b3937a5e99d86"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.49148",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "source": "arXiv cs.LG",
+          "published": "2026-12-30T18:58:07Z",
+          "body_sha256": "269c30f7f5bed226248d75a04284f5b91d377857ad09c91f4a354c0b1103b690"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "arXiv cs.CL",
+          "published": "2026-12-30T18:58:07Z",
+          "body_sha256": "269c30f7f5bed226248d75a04284f5b91d377857ad09c91f4a354c0b1103b690"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.49157",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "source": "arXiv cs.AI",
+          "published": "2026-12-30T18:59:49Z",
+          "body_sha256": "8ffa1850f3c63dc70c3a4aa7f4f28fc65804eb8752cac61b7c26817ec7d3e307"
+        },
+        {
+          "date": "2027-01-01",
+          "source": "arXiv cs.RO",
+          "published": "2026-12-30T18:59:49Z",
+          "body_sha256": "8ffa1850f3c63dc70c3a4aa7f4f28fc65804eb8752cac61b7c26817ec7d3e307"
+        }
+      ]
+    }
+  ]
+}

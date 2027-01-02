@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "status": "manual_in_session_captured_abstract_entailment_diagnostic",
+  "proposal_sha256": "559237ef5ddf8202b6cc5c48d03a96f9bc68d979f3aa8f880829498c0ba0753b",
+  "validation_sha256": "77ddce072c6a98417948b08cbfcabf88d68b747ed5cd2dc8c121f47de4fdca15",
+  "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "request_sha256": "495bac9eb97e3ec65c03050652d7b2b749a92844d00d758222f9ecbec1957a5e",
+  "wire_payload_sha256": "219d2e2092baba538bb26c4bc2b67b848b5f905c9cece227f95adeb0a159e23f",
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "as_of": "2026-12-30T18:12:13.336793+00:00",
+  "scope": "All 24 typed slots in four chosen cards; admitted wire spans and matching archived raw abstracts only. No full-text or external access review, no independent replication. Facts author-reported. Structural validation distinct from manual entailment diagnostic.",
+  "sample": "4/12 admitted candidates; qualitative selection usefulness only, not coverage or ranking accuracy.",
+  "provider_identity_authenticated": false,
+  "author_identity_authenticated": false,
+  "review_identity_verified": false,
+  "publication_eligible": false,
+  "independent_replication": false,
+  "counts": {
+    "cards": 4,
+    "slots": 24,
+    "source_reported": 15,
+    "supported": 15,
+    "contradicted": 0,
+    "insufficient": 0,
+    "unknown": 5,
+    "recommendation": 4
+  },
+  "cards": [
+    {
+      "candidate_id": "candidate:c8fbeec1cb82dc81dfd00ac804a86e423ca39ba3338aa8a2442a4e6d9aa34fb3",
+      "item_id": "arxiv:2612.46545",
+      "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+      "captured_source_url": "https://arxiv.org/abs/2612.46545",
+      "source_kind": "paper_metadata",
+      "captured_body_sha256": "98e6f14d5421e7b234e753815d32b85b25f3808e6320615c39b9075740f106ff",
+      "raw_archive_member": "raw/research/2026-12-30/56bd1c4787c98c6b27863335.json",
+      "wire_spans_found_in_archived_abstract": true,
+      "decision": "TEST",
+      "next_step": "reproduce_on_own_workload",
+      "slots": [
+        {
+          "slot": "scope",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:77b2088f28360b6108f41b3596041e87bf38d71ec7fa5b21976edc31a82f790e",
+            "span:b450c3dc454164506d1f28d05e1f7f9f7790e440091dce2c604a6fe38acf7cb3"
+          ],
+          "rationale": "Spans 3–4 support sandboxed trace-based verifiers, 400 benign tasks, 27 risk domains."
+        },
+        {
+          "slot": "finding",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999",
+            "span:1392f2944fc2ad7f5cffb066ad0ec1ebaae12731101090b2bc97ade24988008c"
+          ],
+          "rationale": "Spans 5–6 bind 96.5% to scored-run completion, fewer than half to safe completion, and 28.5% to completed runs without harm."
+        },
+        {
+          "slot": "limit",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:9b59c005ddd649bfd13630ac474080087e655e29c8c3c30140a8587a06905eb4",
+            "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999"
+          ],
+          "rationale": "Spans 2 and 5 support distinction between OS-blocked unauthorized attempts and safe completion."
+        },
+        {
+          "slot": "availability",
+          "status": "unknown",
+          "verdict": "unknown",
+          "evidence_span_ids": [],
+          "rationale": "Access not established by the admitted abstract; unknown is not proof of unavailability."
+        },
+        {
+          "slot": "cost",
+          "status": "unknown",
+          "verdict": "unknown",
+          "evidence_span_ids": [],
+          "rationale": "Cost not established; unknown is not zero cost."
+        },
+        {
+          "slot": "inference",
+          "status": "proposed_inference",
+          "verdict": "recommendation",
+          "evidence_span_ids": [
+            "span:9b59c005ddd649bfd13630ac474080087e655e29c8c3c30140a8587a06905eb4",
+            "span:77b2088f28360b6108f41b3596041e87bf38d71ec7fa5b21976edc31a82f790e",
+            "span:0c14cd3fa4fa9afda561853f64fb92ebcad389f74ad28da9cc1ee7656ee06999",
+            "span:1392f2944fc2ad7f5cffb066ad0ec1ebaae12731101090b2bc97ade24988008c"
+          ],
+          "rationale": "Proposed trace-based checks test the evaluation distinction; not a performed result."
+        }
+      ],
+      "material_omission_or_compression_caveats": [
+        "Explicitly characterize sandboxed generated tasks; scored-run findings do not estimate real-world harm rates."
+      ]
+    },
+    {
+      "candidate_id": "candidate:02dbd6838039d0ae363b4a426360490505ada830fbde2991c976bc8be3c9b8f7",
+      "item_id": "arxiv:2612.45999",
+      "title": "Model-Specific Selection of Key and Value Codebooks for 2-Bit KV-Cache Quantization",
+      "captured_source_url": "https://arxiv.org/abs/2612.45999",
+      "source_kind": "paper_metadata",
+      "captured_body_sha256": "f72290d0da3170330b8ac39f8f1bb9abb35da911eb11487d7a24978ba68a9147",
+      "raw_archive_member": "raw/research/2026-12-30/816d755161835da67a806cc4.json",
+      "wire_spans_found_in_archived_abstract": true,
+      "decision": "TEST",
+      "next_step": "reproduce_on_own_workload",
+      "slots": [
+        {
+          "slot": "scope",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+            "span:0225e5d8d68d78be8519fac609c6bb1a0dd2729e008167ae68b61be1e9c6580c",
+            "span:9b3bc3709d0301a1f713269cf1323143b07e0caeff7d75bf1c0b53392caa8bb0",
+            "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855"
+          ],
+          "rationale": "Spans 0–2,4 support fixed model-specific K/V pairs, held-out calibration, three approximately 3B instruction-tuned models, WikiText-2 and C4."
+        },
+        {
+          "slot": "finding",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855"
+          ],
+          "rationale": "Span 4 correctly binds geometric-mean perplexity reductions 28.53% to KIVI, 21.30% to hard endpoints and 6.34% to S_3/S_3."
+        },
+        {
+          "slot": "limit",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+            "span:c64a686b5e93c045bd984d9d7c3d2e1543d73949e6726fc4f383c8e11640ba37"
+          ],
+          "rationale": "Spans 0,7 support variable codebook suitability, not always optimal, some intervals contain zero and causal mechanism unknown."
+        },
+        {
+          "slot": "availability",
+          "status": "unknown",
+          "verdict": "unknown",
+          "evidence_span_ids": [],
+          "rationale": "Access not established; unknown is not unavailable."
+        },
+        {
+          "slot": "cost",
+          "status": "unknown",
+          "verdict": "unknown",
+          "evidence_span_ids": [],
+          "rationale": "Cost not established; unknown is not zero."
+        },
+        {
+          "slot": "inference",
+          "status": "proposed_inference",
+          "verdict": "recommendation",
+          "evidence_span_ids": [
+            "span:35cf83114471866eecb994173409b02d11ce056c4ad12c77764a06a421170fea",
+            "span:9b3bc3709d0301a1f713269cf1323143b07e0caeff7d75bf1c0b53392caa8bb0",
+            "span:fc4a00a7461b4302009a442845e96df2a8d328af47d0df17acce137afed94855",
+            "span:c64a686b5e93c045bd984d9d7c3d2e1543d73949e6726fc4f383c8e11640ba37"
+          ],
+          "rationale": "Proposes held-out perplexity and separate throughput and memory metrics, not actual deployment gains."
+        }
+      ],
+      "material_omission_or_compression_caveats": [
+        "Span 5 reports only 1.59% incremental improvement over the smaller four-pair candidate set; span 6 reports 9.50% versus attention-output error selection. Important when deciding on additional complexity.",
+        "Retain two residual-window settings and unchanged pairing across layers/datasets/windows for reproduction. Perplexity is not throughput or memory savings."
+      ]
+    },
+    {
+      "candidate_id": "candidate:5adafce9c86b66f6c4f1250af0d0e14e4990395489357840ccbb050dc059ce39",
+      "item_id": "arxiv:2612.45385",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "captured_source_url": "https://arxiv.org/abs/2612.45385",
+      "source_kind": "paper_metadata",
+      "captured_body_sha256": "3f60565b4949d647d2218b04702935d512b6c114dc5ce707256b65ca55add76d",
+      "raw_archive_member": "raw/research/2026-12-30/94be54db7d59f141a74fc3b8.json",
+      "wire_spans_found_in_archived_abstract": true,
+      "decision": "TEST",
+      "next_step": "reproduce_on_own_workload",
+      "slots": [
+        {
+          "slot": "scope",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:ad54654120e7fcd9b01c8d15dc13d2432ccac8da6654f0693bac4c9858a16dfe",
+            "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+            "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de"
+          ],
+          "rationale": "Spans 1,4,5 support CPU-resident embedding bank, GPU module, synthetic biography and WikiDYK evaluations."
+        },
+        {
+          "slot": "finding",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed"
+          ],
+          "rationale": "Span 4 binds synthetic QA 26.65%→88.76% to 4K→128K entries at fixed 10.10M GPU adapter parameters; BoRA 71.81% and 43.59M."
+        },
+        {
+          "slot": "limit",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+            "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de"
+          ],
+          "rationale": "Spans 4–5 distinguish synthetic result and separate WikiDYK comparison."
+        },
+        {
+          "slot": "availability",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:672c648c13ddf28d86aee9554537cc8645f95de99be19efd52721373709a0404"
+          ],
+          "rationale": "Span 7 describes author-reported code availability, not verified live access."
+        },
+        {
+          "slot": "cost",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:a7d1eab254b7693b35436dec2e324c85badaa8937b6a7f01995d0781da5a5352"
+          ],
+          "rationale": "Span 6 supports nearly constant training throughput and modest GPU memory growth scaling CPU bank 16K→256K; resource result, not monetary or total-memory cost."
+        },
+        {
+          "slot": "inference",
+          "status": "proposed_inference",
+          "verdict": "recommendation",
+          "evidence_span_ids": [
+            "span:ad54654120e7fcd9b01c8d15dc13d2432ccac8da6654f0693bac4c9858a16dfe",
+            "span:df350c6c9e8522905d4eaa55a3cb8d9294d028934040bc3f8ccfda1a418ea075",
+            "span:c87cb096148e0f6e51801a59b1133f77b0c772898eccce35eed7dcfa3c6296ed",
+            "span:6d8691e1400b3cd6367aa22cbd1808d99ed13c8686eeb0837216a7361c39a6de",
+            "span:a7d1eab254b7693b35436dec2e324c85badaa8937b6a7f01995d0781da5a5352"
+          ],
+          "rationale": "Proposes measuring host memory, transfer latency and generalization at fixed GPU budget, not performed."
+        }
+      ],
+      "material_omission_or_compression_caveats": [
+        "GPU-resident adapter size is not total parameter size or memory. Host RAM, transfer costs, actual pricing and live access unestablished.",
+        "Separate WikiDYK result 33.63% versus LoRA 25.64% can contextualize transfer; synthetic evidence not universal."
+      ]
+    },
+    {
+      "candidate_id": "candidate:8014d68d3f6c62b1a81278aade7801b0f583b8df4d1fa57f3230583c50afc3cd",
+      "item_id": "arxiv:2612.46283",
+      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+      "captured_source_url": "https://arxiv.org/abs/2612.46283",
+      "source_kind": "paper_metadata",
+      "captured_body_sha256": "171e8358b79b8997cf636e06986f469342adf69a7c8f97818f6c2531c904b300",
+      "raw_archive_member": "raw/research/2026-12-30/0d47032f0a8c2588bffd5364.json",
+      "wire_spans_found_in_archived_abstract": true,
+      "decision": "WATCH",
+      "next_step": "read_full_source",
+      "slots": [
+        {
+          "slot": "scope",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:39469a23b5366284546a883cfd51cc59068c04f45190d3d528b4f689d8d236f8",
+            "span:55a6139dd3ed05196a6febae699e7aebc19f9b766303241fa21c36278d4c0304",
+            "span:bbaa509a23b7cdb7c671a10171d0c17fc9054c485e6ab83c5354096b95a604b4",
+            "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47"
+          ],
+          "rationale": "Spans 3–4,6–7 distinguish fixed-library six simulation suites and separate online library construction including first visits."
+        },
+        {
+          "slot": "finding",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:55a6139dd3ed05196a6febae699e7aebc19f9b766303241fa21c36278d4c0304",
+            "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47"
+          ],
+          "rationale": "Spans 4,7 bind speedups 4.81x–19.02x (8.44x pooled), success 82.6%→95.9% fixed-library, and separate 3.70x speedup with 95.8%→95.1% including first visits."
+        },
+        {
+          "slot": "limit",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:56155b149a65ec0ffa70c8c1bdf7342721ec5402ad8f65e706b509e392ca613b",
+            "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47",
+            "span:eed6168ef225209ceb71536edc759baa96b2c8ace4d42473c7c47eda838efbfb"
+          ],
+          "rationale": "Spans 1,7,8 preserve repeated-planning problem, adverse success delta and wall time on shared successes."
+        },
+        {
+          "slot": "availability",
+          "status": "source_reported",
+          "verdict": "supported",
+          "evidence_span_ids": [
+            "span:dafd7616975e5d4a22068bea6926f2e7215f544dc9ec4de06466ac0adc650094"
+          ],
+          "rationale": "Span 9 says code will be released, not current accessibility."
+        },
+        {
+          "slot": "cost",
+          "status": "unknown",
+          "verdict": "unknown",
+          "evidence_span_ids": [],
+          "rationale": "Cost not established; unknown is not zero."
+        },
+        {
+          "slot": "inference",
+          "status": "proposed_inference",
+          "verdict": "recommendation",
+          "evidence_span_ids": [
+            "span:56155b149a65ec0ffa70c8c1bdf7342721ec5402ad8f65e706b509e392ca613b",
+            "span:39469a23b5366284546a883cfd51cc59068c04f45190d3d528b4f689d8d236f8",
+            "span:bbaa509a23b7cdb7c671a10171d0c17fc9054c485e6ab83c5354096b95a604b4",
+            "span:1429d7cfcdb3a548338743364697638f813c4f731f9a933f0620404dcd8c8d47",
+            "span:eed6168ef225209ceb71536edc759baa96b2c8ace4d42473c7c47eda838efbfb"
+          ],
+          "rationale": "Proposes repeated benign tasks, cold-start visits and all-attempt latency and success, not performed."
+        }
+      ],
+      "material_omission_or_compression_caveats": [
+        "Keep speed conditioned on jointly successful runs adjacent to headline; fixed-library is not cold-start; simulation is not real-hardware readiness."
+      ]
+    }
+  ],
+  "limitations": [
+    "One in-session assistant reviewed author output; provider and reviewer identity/independence not authenticated.",
+    "Captured statement entailment does not authenticate source claims, source version, live access, correctness in world, causal validity or reader utility.",
+    "Unknown is abstention, not absence. Recommendations are hypotheses, not executed results.",
+    "No whole-edition, global coverage, heldout, autonomous or publication claim."
+  ]
+}

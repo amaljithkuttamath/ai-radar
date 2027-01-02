@@ -11,7 +11,7 @@ function storageLine(message){
 }
 function invalidateExternal(raw){
  lastStored=raw;try{state=RadarNotebook.load(raw);canSave=true}catch{state=RadarNotebook.load(null);canSave=false;}
- catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;
+ if(typeof RadarMatrix!=="undefined")RadarMatrix.clear();catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;
  drawProjects();drawProject();storageLine("Another tab changed Notebook storage. Reloaded the current saved state (or session-only if unavailable); stale edits were not written. Close other Notebook tabs before clearing.");
 }
 function persist(){
@@ -58,7 +58,7 @@ function removeConfirmed(action,description){
 function clearNotebook(){
  if(!confirm("Clear ALL Radar Notebook questions, claims, evidence references and notes from this browser profile and this site? Close other Notebook tabs first: an active tab may retain unsaved state. No undo. Exported files, the Explorer shortlist and source corpus are not affected."))return;
  try{const actual=localStorage.getItem(KEY);if(lastStored!==undefined&&actual!==lastStored){invalidateExternal(actual);return}localStorage.removeItem(KEY);lastStored=null}catch{storageLine("Could not confirm clearing stored notebook data. No deletion was reported. Use browser site-data settings for this origin.");return}
- state=RadarNotebook.load(null);canSave=true;catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;
+ state=RadarNotebook.load(null);canSave=true;if(typeof RadarMatrix!=="undefined")RadarMatrix.clear();catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;
  drawProjects();drawProject();storageLine("Notebook storage cleared for this browser profile and site. Exported files and Explorer data were not affected.");
 }
 function drawProjects(){
@@ -129,6 +129,7 @@ function downloads(project,format){
  const url=URL.createObjectURL(blob),a=el("a");a.href=url;a.download="radar-investigation."+(format==="json"?"json":"md");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 function drawProject(){
+ if(typeof RadarMatrix!=="undefined"){RadarMatrix.prune(state.projects.map(p=>p.id));RadarMatrix.resetLater();}
  const root=$("project"),p=active();root.replaceChildren();
  if(!p){const empty=el("div",undefined,"empty");empty.append(el("h2","Start with one question."),el("p","Pin exact captured identities, compare versions, and write your own hypotheses. No corpus fetch until you choose to attach or load an item."));root.append(empty);return}
  const top=el("div",undefined,"project-top"),q=el("div"),label=el("label","Investigation question");label.htmlFor="edit-question";const input=el("textarea");input.id="edit-question";input.className="question-edit";input.rows=2;input.maxLength=1000;input.value=p.question;input.addEventListener("change",()=>{if(input.value.trim()){p.question=input.value.trim();persist();drawProjects()}else input.value=p.question});q.append(label,input);
@@ -159,6 +160,7 @@ function drawProject(){
    const grid=el("div",undefined,"field-grid");RadarNotebook.CLAIM.forEach(key=>grid.append(field(claimLabels[key],entry.claim[key],"claim-"+key,v=>entry.claim[key]=v)));claim.append(grid);evidence.append(claim);
  }else evidence.append(el("p","No evidence pinned yet. Browse Explorer to choose an item, then attach its exact ID here.","sub"));
  root.append(evidence);
+ if(typeof RadarMatrix!=="undefined"&&typeof RadarMatrixCatalog!=="undefined")root.append(RadarMatrix.view(p,RadarMatrixCatalog));
  const exp=detail("Proposed experiment (not executed)");exp.append(el("p","Record the next test and stopping condition. Nothing here executes a model, purchases compute, or verifies your claim.","claim-note"));
  const expGrid=el("div",undefined,"field-grid");RadarNotebook.EXPERIMENT.forEach(key=>expGrid.append(field(experimentLabels[key],p.experiment[key],"exp-"+key,v=>p.experiment[key]=v)));exp.append(expGrid);root.append(exp);
  const actions=el("div",undefined,"actions");
