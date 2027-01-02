@@ -1,0 +1,65 @@
+{
+  "candidate_counts": {
+    "2026-12-28": 0,
+    "2026-12-29": 412,
+    "2026-12-30": 429
+  },
+  "candidate_pairs": 80,
+  "direct_queries_at_cutoff": {
+    "1": 4,
+    "10": 7,
+    "3": 7,
+    "5": 7
+  },
+  "evidence_anchors_verified": 48,
+  "excerpt_characters": 94670,
+  "intended_at_cutoff": {
+    "1": 4,
+    "10": 7,
+    "3": 7,
+    "5": 7
+  },
+  "intended_mrr": 0.6958333333333333,
+  "intended_not_selected": 1,
+  "intended_rank_histogram": {
+    "1": 4,
+    "15": 1,
+    "2": 3
+  },
+  "intended_selected_relevance": {
+    "direct": 7,
+    "none": 0,
+    "partial": 0,
+    "unknown": 0
+  },
+  "missing_source_slots": 4,
+  "other_retrieved_relevance": {
+    "direct": 2,
+    "none": 32,
+    "partial": 39,
+    "unknown": 0
+  },
+  "overall_relevance": {
+    "direct": 9,
+    "none": 32,
+    "partial": 39,
+    "unknown": 0
+  },
+  "partial_queries_at_cutoff": {
+    "1": 2,
+    "10": 8,
+    "3": 6,
+    "5": 8
+  },
+  "planned_source_slots": 12,
+  "previous_source_named": {
+    "queries": 24,
+    "rank1": 24
+  },
+  "queries": 8,
+  "rank_receipt_sha256": "a7b3ed8fa117f662d097b049ed515119d02d720ecc74bbaa5caa928cd2f15889",
+  "rank_rows_verified": 3364,
+  "relevance_receipt_sha256": "af0499eca7e03608e452af00898b83846ca3cbe06a9b7e1feec7ef2109454623",
+  "scope": "Retrospective generic-intent rank diagnostic and one blinded excerpt-only relevance review; no external recall, held-out or human performance claim.",
+  "truncated_candidate_pairs": 71
+}

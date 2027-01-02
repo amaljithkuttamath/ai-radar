@@ -185,6 +185,7 @@ def render(d):
         f"(baseline {baseline_sentence['strict_joint']}/{baseline_sentence['n']}); "
         f"{drop:.1f}% fewer actual selected characters, not tokens or cost. "
         '<a href="#sentence-semantic-grade">Inspect the sentence-aware comparison</a>.</p>'
+        '<p><b>DISCOVERY: generic intent ranked a direct excerpt first for 4/8 queries.</b> <a href="#generic-intent">Inspect the blind relevance review</a>. No ranker promotion.</p>'
         "<p><b>HOLD rare/numeric rank boost.</b> Keep BM25 as baseline; "
         f"{delta['boundary_char_coverage_regressed']} boundary-character regressions, "
         f'{delta["boundary_char_coverage_improved"]} gains in this diagnostic. <a href="#rank-title">Inspect rank comparison</a>.</p>'
@@ -247,6 +248,7 @@ def render(d):
     )
     page_html = "\n".join(parts) + "\n"
     fragments = (
+        ("generic-intent-aggregate", "400482376d0112de13b8cfb3cd337998c1460f83d1b8033bb40372bfff44398d"),
         ("semantic-recovery-aggregate", "329ec762c2cfaad6d60f7584b71942daff6f707d2a6d6fab8644842fec3089c1"),
         ("matched-boundary-aggregate", "74de85085ad69fe950cf8a1d22aed938db8db646ebd0d70f465f2dfb115a2079"),
         ("centered-semantic-aggregate", "b1e8ba2c61c553244279021b37f99c07cb1aa8cf81fa6d41431aa1a2d1e80997"),

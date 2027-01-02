@@ -53,6 +53,7 @@ PYTHON_GROUPS = (
     "radar_next/preview/crossdate-semantic-aggregate",
     "radar_next/preview/captured-day-boundary-aggregate",
     "radar_next/preview/captured-day-semantic-aggregate",
+    "radar_next/preview/generic-intent-aggregate",
     "radar_next/preview/workspace",
     "radar_next/preview/discovery",
     "radar_next/preview/explorer",
