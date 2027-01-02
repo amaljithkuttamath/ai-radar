@@ -1,0 +1,160 @@
+{
+  "archive_row_source_census": {
+    "arXiv fixture": {
+      "blank_summary": 0,
+      "count": 1,
+      "missing_or_invalid_published": 0,
+      "newest_published_field": "2026-01-01T12:00:00+00:00",
+      "older_than_window_by_published_field": 0
+    }
+  },
+  "arxiv_default_cap_assumption": 120,
+  "category_counts": {
+    "research": 1
+  },
+  "collection_status": "degraded",
+  "collector_counts": {
+    "arxiv": {
+      "reported_lane_items": 603,
+      "status": "degraded",
+      "written": 1
+    }
+  },
+  "date": "2026-01-01",
+  "exact_duplicate_url_count": 0,
+  "external_coverage": "unassessed",
+  "finished_at": "2026-01-01T13:01:00Z",
+  "item_count": 1,
+  "metadata_merge_diagnostic": {
+    "arxiv_labeled_rows_with_hf_signals": 0,
+    "arxiv_written": 1,
+    "examples_arxiv_ids_preserving_hf_signal": [],
+    "final_hf_labeled_rows": 0,
+    "final_research_rows": 1,
+    "hf_written": 0,
+    "inferred_overlap_hf_arxiv": null
+  },
+  "source_lane_census": [
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 120,
+      "lane": "fixture-0",
+      "reported_error": null,
+      "status": "ok"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-1",
+      "reported_error": null,
+      "status": "ok"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-2",
+      "reported_error": null,
+      "status": "success"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 1,
+      "lane": "fixture-3",
+      "reported_error": null,
+      "status": "complete"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-4",
+      "reported_error": null,
+      "status": "failed"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 2,
+      "lane": "fixture-5",
+      "reported_error": null,
+      "status": "degraded"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-6",
+      "reported_error": null,
+      "status": "error"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-7",
+      "reported_error": null,
+      "status": "timeout"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-8",
+      "reported_error": null,
+      "status": "disabled"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 120,
+      "lane": "fixture-9",
+      "reported_error": null,
+      "status": "skipped"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 120,
+      "lane": "fixture-10",
+      "reported_error": null,
+      "status": "partial"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-11",
+      "reported_error": null,
+      "status": "unavailable"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 120,
+      "lane": "fixture-12",
+      "reported_error": null,
+      "status": "truncated"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-13",
+      "reported_error": null,
+      "status": "unknown"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 120,
+      "lane": "fixture-14",
+      "reported_error": null,
+      "status": "unsupported-label"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": 0,
+      "lane": "fixture-15",
+      "reported_error": null,
+      "status": "empty"
+    },
+    {
+      "collector": "arxiv",
+      "eligible_items_reported": null,
+      "lane": "fixture-16",
+      "reported_error": null,
+      "status": "ok"
+    }
+  ],
+  "started_at": "2026-01-01T13:00:00Z",
+  "window": "48h"
+}

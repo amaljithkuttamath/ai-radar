@@ -1,0 +1,445 @@
+{
+  "baseline_false_complete": 2,
+  "baseline_matches": 10,
+  "baseline_sha256": "b25836d10ef934b8f508e737a688d93ae847c7d77472d20388974658c3fe1d7e",
+  "candidate_false_complete": 0,
+  "candidate_matches": 12,
+  "candidate_sha256": "6d982cfa4d842273fcda39921c880e140929da3b4de3d0a393e4e8d4cf2ef73b",
+  "case_count": 12,
+  "fixture_sha256": "c5439486049f6e81c4b6d434e1dad1212f60c069ad73c45f3903665743d58d0f",
+  "rows": [
+    {
+      "baseline": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 4,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "8f7e4f1f0489230a0d92a5c0fe63a1fe948e974c65fee82e91ca187b1ea9107c",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15",
+          "5b852ac2d858a64c0a2ad45b0b763fc69428bf1b73cd2f777215d4820d7ea285"
+        ],
+        "reason": "reported result set exhausted",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "complete"
+      },
+      "candidate": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 4,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "8f7e4f1f0489230a0d92a5c0fe63a1fe948e974c65fee82e91ca187b1ea9107c",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15",
+          "5b852ac2d858a64c0a2ad45b0b763fc69428bf1b73cd2f777215d4820d7ea285"
+        ],
+        "reason": "reported result set exhausted",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "complete"
+      },
+      "gold": "complete",
+      "id": "complete_at_cap"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 4,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "86e132a10c29ca71185c77c8f9606065f67071bc6cb0598315b4030c0de5e3bf",
+        "raw_page_sha256": [
+          "ee2113c9f2555e5e6485498594e5ef9844770d370e2f95c34e7eed2136cdedce",
+          "bcaef86a8e51a15f02f0a8fa0a963a06a4e3bf18c8c31fa30a9e7f27f2bbc982"
+        ],
+        "reason": "page_cap",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "truncated"
+      },
+      "candidate": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 4,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "86e132a10c29ca71185c77c8f9606065f67071bc6cb0598315b4030c0de5e3bf",
+        "raw_page_sha256": [
+          "ee2113c9f2555e5e6485498594e5ef9844770d370e2f95c34e7eed2136cdedce",
+          "bcaef86a8e51a15f02f0a8fa0a963a06a4e3bf18c8c31fa30a9e7f27f2bbc982"
+        ],
+        "reason": "page_cap",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "truncated"
+      },
+      "gold": "truncated",
+      "id": "reported_remaining_at_cap"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 2,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 2,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "ed6b62330ab1edb02bf2d4d7f05f6d876f15ef0d7679eba6103d36b7895e0fc2",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15"
+        ],
+        "reason": "ValueError: invalid paging metadata",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "partial_failure"
+      },
+      "candidate": {
+        "accepted_observation_count": 2,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 2,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "ed6b62330ab1edb02bf2d4d7f05f6d876f15ef0d7679eba6103d36b7895e0fc2",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15"
+        ],
+        "reason": "ValueError: invalid paging metadata",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "partial_failure"
+      },
+      "gold": "partial_failure",
+      "id": "cursor_repeat"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 2,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 2,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "ed6b62330ab1edb02bf2d4d7f05f6d876f15ef0d7679eba6103d36b7895e0fc2",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15"
+        ],
+        "reason": "OSError: fixture",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "partial_failure"
+      },
+      "candidate": {
+        "accepted_observation_count": 2,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 2,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "ed6b62330ab1edb02bf2d4d7f05f6d876f15ef0d7679eba6103d36b7895e0fc2",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15"
+        ],
+        "reason": "OSError: fixture",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "partial_failure"
+      },
+      "gold": "partial_failure",
+      "id": "transport_error_after_page"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 0,
+        "accepted_pages": 0,
+        "distinct_canonical_ids": 0,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "raw_page_sha256": [],
+        "reason": "OSError: fixture",
+        "requested_offsets": [
+          0
+        ],
+        "status": "failed"
+      },
+      "candidate": {
+        "accepted_observation_count": 0,
+        "accepted_pages": 0,
+        "distinct_canonical_ids": 0,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "raw_page_sha256": [],
+        "reason": "OSError: fixture",
+        "requested_offsets": [
+          0
+        ],
+        "status": "failed"
+      },
+      "gold": "failed",
+      "id": "first_transport_error"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 4,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "9359cc7387fb51c3bd2803347a41ddbf273eb28f8eb8ab3e3f437b1b9987ef0c",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15",
+          "bcaef86a8e51a15f02f0a8fa0a963a06a4e3bf18c8c31fa30a9e7f27f2bbc982"
+        ],
+        "reason": "result set changed or repeated canonical ID within lane",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "inconsistent"
+      },
+      "candidate": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 4,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "9359cc7387fb51c3bd2803347a41ddbf273eb28f8eb8ab3e3f437b1b9987ef0c",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15",
+          "bcaef86a8e51a15f02f0a8fa0a963a06a4e3bf18c8c31fa30a9e7f27f2bbc982"
+        ],
+        "reason": "result set changed or repeated canonical ID within lane",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "inconsistent"
+      },
+      "gold": "inconsistent",
+      "id": "changed_total"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 3,
+        "duplicate_canonical_observations": 1,
+        "membership_sha256": "5f0b92177205cf4f32d7edcd734e887bb8f10b525504421c5e0d1a029702c2a5",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15",
+          "3d8a34124ef11844e6c6ad8509dac4aaadbab568f99209d54eba3dd1a017b6d1"
+        ],
+        "reason": "result set changed or repeated canonical ID within lane",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "inconsistent"
+      },
+      "candidate": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 3,
+        "duplicate_canonical_observations": 1,
+        "membership_sha256": "5f0b92177205cf4f32d7edcd734e887bb8f10b525504421c5e0d1a029702c2a5",
+        "raw_page_sha256": [
+          "15373758a1a179587486f358210bae75fdfac8fdbb775652c7beab09d1fe9a15",
+          "3d8a34124ef11844e6c6ad8509dac4aaadbab568f99209d54eba3dd1a017b6d1"
+        ],
+        "reason": "result set changed or repeated canonical ID within lane",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "inconsistent"
+      },
+      "gold": "inconsistent",
+      "id": "canonical_repeat_version"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 0,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 0,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "raw_page_sha256": [
+          "a6bb4566e74530d65085464279a79c1c289e6e8d616ff5f4411fb2707520e8ad"
+        ],
+        "reason": "reported zero results",
+        "requested_offsets": [
+          0
+        ],
+        "status": "successful_empty"
+      },
+      "candidate": {
+        "accepted_observation_count": 0,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 0,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "raw_page_sha256": [
+          "a6bb4566e74530d65085464279a79c1c289e6e8d616ff5f4411fb2707520e8ad"
+        ],
+        "reason": "reported zero results",
+        "requested_offsets": [
+          0
+        ],
+        "status": "successful_empty"
+      },
+      "gold": "successful_empty",
+      "id": "empty_zero"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 0,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 0,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "raw_page_sha256": [
+          "2934b289660e9a888a181e9e1d8b8541eb249b45d57d2fb945b381ae487a9c24"
+        ],
+        "reason": "short page before reported end",
+        "requested_offsets": [
+          0
+        ],
+        "status": "inconsistent"
+      },
+      "candidate": {
+        "accepted_observation_count": 0,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 0,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "raw_page_sha256": [
+          "2934b289660e9a888a181e9e1d8b8541eb249b45d57d2fb945b381ae487a9c24"
+        ],
+        "reason": "short page before reported end",
+        "requested_offsets": [
+          0
+        ],
+        "status": "inconsistent"
+      },
+      "gold": "inconsistent",
+      "id": "empty_nonzero"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 2,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 2,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "fe101d78181939a311897bb91cfb5d6d89c6df733f96132b508692d99f353d78",
+        "raw_page_sha256": [
+          "9664b3a9168d793521fcac8dfb8145f88f8340c4a72087ce750b45217e48e0b3"
+        ],
+        "reason": "reported result set exhausted",
+        "requested_offsets": [
+          0
+        ],
+        "status": "complete"
+      },
+      "candidate": {
+        "accepted_observation_count": 2,
+        "accepted_pages": 1,
+        "distinct_canonical_ids": 2,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "fe101d78181939a311897bb91cfb5d6d89c6df733f96132b508692d99f353d78",
+        "raw_page_sha256": [
+          "9664b3a9168d793521fcac8dfb8145f88f8340c4a72087ce750b45217e48e0b3"
+        ],
+        "reason": "submittedDate descending order violated",
+        "requested_offsets": [
+          0
+        ],
+        "status": "inconsistent"
+      },
+      "gold": "inconsistent",
+      "id": "ascending_inside_page"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 4,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "789f3e8ebc89bdfc8e89f870bd632b717fc48c13560a1eb8dc72eddeebd452fd",
+        "raw_page_sha256": [
+          "17f55e322984caab8961dfffb1a8fae4b92b79437a9d4dd2e0f4f92d68b0ae56",
+          "dcb1af81adc0cc07cc6d457a2aefe28b3ca6d22e901d25e7e673fb4b798b6d6f"
+        ],
+        "reason": "reported result set exhausted",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "complete"
+      },
+      "candidate": {
+        "accepted_observation_count": 4,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 4,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "789f3e8ebc89bdfc8e89f870bd632b717fc48c13560a1eb8dc72eddeebd452fd",
+        "raw_page_sha256": [
+          "17f55e322984caab8961dfffb1a8fae4b92b79437a9d4dd2e0f4f92d68b0ae56",
+          "dcb1af81adc0cc07cc6d457a2aefe28b3ca6d22e901d25e7e673fb4b798b6d6f"
+        ],
+        "reason": "submittedDate descending order violated",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "inconsistent"
+      },
+      "gold": "inconsistent",
+      "id": "ascending_cross_page"
+    },
+    {
+      "baseline": {
+        "accepted_observation_count": 3,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 3,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "1736d969b26781f949cac9762b52e823e0f38ad9b2dd4525ef573378810cf33b",
+        "raw_page_sha256": [
+          "eeae15f969aa173af3abdadc9eb226b7af46080a7f71a54cc9fda5a8f9ba6e23",
+          "1b8e194ad04fba3b511f06f284acb98a558ea2ad04ed98a3409664d4b44800ad"
+        ],
+        "reason": "reported result set exhausted",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "complete"
+      },
+      "candidate": {
+        "accepted_observation_count": 3,
+        "accepted_pages": 2,
+        "distinct_canonical_ids": 3,
+        "duplicate_canonical_observations": 0,
+        "membership_sha256": "1736d969b26781f949cac9762b52e823e0f38ad9b2dd4525ef573378810cf33b",
+        "raw_page_sha256": [
+          "eeae15f969aa173af3abdadc9eb226b7af46080a7f71a54cc9fda5a8f9ba6e23",
+          "1b8e194ad04fba3b511f06f284acb98a558ea2ad04ed98a3409664d4b44800ad"
+        ],
+        "reason": "reported result set exhausted",
+        "requested_offsets": [
+          0,
+          2
+        ],
+        "status": "complete"
+      },
+      "gold": "complete",
+      "id": "timezone_exact_cutoff_with_tie"
+    }
+  ],
+  "scope": "Synthetic predeclared statuses for a single submittedDate descending lane; not claims of source coverage"
+}

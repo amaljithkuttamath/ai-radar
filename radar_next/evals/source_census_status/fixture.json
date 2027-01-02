@@ -1,0 +1,22 @@
+{
+  "scope": "Synthetic source-reported status classification; no real outage or external recall evidence",
+  "lanes": [
+    {"status":"ok","items":120,"gold":["source_count_at_or_above_configured_default_cap"]},
+    {"status":"ok","items":0,"gold":["successful_empty"]},
+    {"status":"success","items":0,"gold":["successful_empty"]},
+    {"status":"complete","items":1,"gold":[]},
+    {"status":"failed","items":0,"gold":["source_failed_or_degraded"]},
+    {"status":"degraded","items":2,"gold":["source_failed_or_degraded"]},
+    {"status":"error","items":0,"gold":["source_failed_or_degraded"]},
+    {"status":"timeout","items":0,"gold":["source_failed_or_degraded"]},
+    {"status":"disabled","items":0,"gold":["source_disabled_or_skipped"]},
+    {"status":"skipped","items":120,"gold":["source_disabled_or_skipped"]},
+    {"status":"partial","items":120,"gold":["source_incomplete_or_unavailable"]},
+    {"status":"unavailable","items":0,"gold":["source_incomplete_or_unavailable"]},
+    {"status":"truncated","items":120,"gold":["source_incomplete_or_unavailable"]},
+    {"status":"unknown","items":0,"gold":["source_status_or_count_unknown"]},
+    {"status":"unsupported-label","items":120,"gold":["source_status_or_count_unknown"]},
+    {"status":"empty","items":0,"gold":["source_status_or_count_unknown"]},
+    {"status":"ok","gold":["source_status_or_count_unknown"]}
+  ]
+}

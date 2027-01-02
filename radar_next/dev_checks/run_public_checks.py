@@ -28,6 +28,7 @@ PYTHON_GROUPS = (
     "radar_next/evals/review_execution_receipt",
     "radar_next/evals/blood_shadow",
     "radar_next/evals/release_event_falsification",
+    "radar_next/evals/source_census_status",
     "radar_next/evals/decision_revision",
     "radar_next/evals/applied-research-demo/blind_recovery_0707",
     "radar_next/evals/applied-research-demo/synthetic_recovery",

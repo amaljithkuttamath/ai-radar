@@ -1,0 +1,249 @@
+{
+  "baseline_matches": 6,
+  "baseline_sha256": "ec0bf5d172bf86c83624e89fe26e6d14e3f582a3e1bed6bf8c38218a8155e48a",
+  "candidate_matches": 17,
+  "candidate_sha256": "38768be80fc3f44edf1129131db47c47582e9656cb0ac6cfe1030626e3492c4b",
+  "case_count": 17,
+  "decisions": [
+    {
+      "baseline": [
+        "source_count_at_or_above_configured_default_cap"
+      ],
+      "candidate": [
+        "source_count_at_or_above_configured_default_cap"
+      ],
+      "gold": [
+        "source_count_at_or_above_configured_default_cap"
+      ],
+      "items": 120,
+      "status": "ok"
+    },
+    {
+      "baseline": [
+        "successful_empty"
+      ],
+      "candidate": [
+        "successful_empty"
+      ],
+      "gold": [
+        "successful_empty"
+      ],
+      "items": 0,
+      "status": "ok"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "successful_empty"
+      ],
+      "gold": [
+        "successful_empty"
+      ],
+      "items": 0,
+      "status": "success"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [],
+      "gold": [],
+      "items": 1,
+      "status": "complete"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "source_failed_or_degraded"
+      ],
+      "gold": [
+        "source_failed_or_degraded"
+      ],
+      "items": 0,
+      "status": "failed"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "source_failed_or_degraded"
+      ],
+      "gold": [
+        "source_failed_or_degraded"
+      ],
+      "items": 2,
+      "status": "degraded"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "source_failed_or_degraded"
+      ],
+      "gold": [
+        "source_failed_or_degraded"
+      ],
+      "items": 0,
+      "status": "error"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "source_failed_or_degraded"
+      ],
+      "gold": [
+        "source_failed_or_degraded"
+      ],
+      "items": 0,
+      "status": "timeout"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "source_disabled_or_skipped"
+      ],
+      "gold": [
+        "source_disabled_or_skipped"
+      ],
+      "items": 0,
+      "status": "disabled"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded",
+        "source_count_at_or_above_configured_default_cap"
+      ],
+      "candidate": [
+        "source_disabled_or_skipped"
+      ],
+      "gold": [
+        "source_disabled_or_skipped"
+      ],
+      "items": 120,
+      "status": "skipped"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded",
+        "source_count_at_or_above_configured_default_cap"
+      ],
+      "candidate": [
+        "source_incomplete_or_unavailable"
+      ],
+      "gold": [
+        "source_incomplete_or_unavailable"
+      ],
+      "items": 120,
+      "status": "partial"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "source_incomplete_or_unavailable"
+      ],
+      "gold": [
+        "source_incomplete_or_unavailable"
+      ],
+      "items": 0,
+      "status": "unavailable"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded",
+        "source_count_at_or_above_configured_default_cap"
+      ],
+      "candidate": [
+        "source_incomplete_or_unavailable"
+      ],
+      "gold": [
+        "source_incomplete_or_unavailable"
+      ],
+      "items": 120,
+      "status": "truncated"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "source_status_or_count_unknown"
+      ],
+      "gold": [
+        "source_status_or_count_unknown"
+      ],
+      "items": 0,
+      "status": "unknown"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded",
+        "source_count_at_or_above_configured_default_cap"
+      ],
+      "candidate": [
+        "source_status_or_count_unknown"
+      ],
+      "gold": [
+        "source_status_or_count_unknown"
+      ],
+      "items": 120,
+      "status": "unsupported-label"
+    },
+    {
+      "baseline": [
+        "source_failed_or_degraded"
+      ],
+      "candidate": [
+        "source_status_or_count_unknown"
+      ],
+      "gold": [
+        "source_status_or_count_unknown"
+      ],
+      "items": 0,
+      "status": "empty"
+    },
+    {
+      "baseline": [],
+      "candidate": [
+        "source_status_or_count_unknown"
+      ],
+      "gold": [
+        "source_status_or_count_unknown"
+      ],
+      "items": null,
+      "status": "ok"
+    }
+  ],
+  "fixture_sha256": "5c3989a5984fe94a7bd33b17b656155241c1ba940eb8d2a997d84921207e604d",
+  "historical_metadata_only_parity": {
+    "aggregate_sha256": "cc6bc03be682a092867ca3469f8720dbf2b486520ba0abb001e95d1445d557fc",
+    "all_rows_and_flags_unchanged": true,
+    "capture_count": 5,
+    "captured_item_counts": [
+      132,
+      555,
+      572,
+      595,
+      590
+    ],
+    "flag_counts": {
+      "source_count_at_or_above_configured_default_cap": 14,
+      "source_failed_or_degraded": 5,
+      "successful_empty": 111
+    },
+    "reported_lane_count": 235
+  },
+  "same_inventory_and_all_nonflag_metadata": true,
+  "scope": "Synthetic source-reported status classification; no real outage or external recall evidence"
+}

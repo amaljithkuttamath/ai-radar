@@ -1,0 +1,20 @@
+{
+  "scope": "Synthetic predeclared statuses for a single submittedDate descending lane; not claims of source coverage",
+  "window": ["2026-01-01T00:00:00+00:00", "2026-01-02T00:00:00+00:00"],
+  "page_size": 2,
+  "max_pages": 2,
+  "cases": [
+    {"id":"complete_at_cap","gold":"complete","pages":[{"total":4,"entries":[["1","2026-01-01T18:00:00Z"],["2","2026-01-01T12:00:00Z"]]},{"total":4,"entries":[["3","2026-01-01T06:00:00Z"],["4","2026-01-01T00:00:00Z"]]}]},
+    {"id":"reported_remaining_at_cap","gold":"truncated","pages":[{"total":5,"entries":[["1","2026-01-01T18:00:00Z"],["2","2026-01-01T12:00:00Z"]]},{"total":5,"entries":[["3","2026-01-01T06:00:00Z"],["4","2026-01-01T00:00:00Z"]]}]},
+    {"id":"cursor_repeat","gold":"partial_failure","pages":[{"total":4,"entries":[["1","2026-01-01T18:00:00Z"],["2","2026-01-01T12:00:00Z"]]},{"start":0,"total":4,"entries":[["3","2026-01-01T06:00:00Z"],["4","2026-01-01T00:00:00Z"]]}]},
+    {"id":"transport_error_after_page","gold":"partial_failure","pages":[{"total":4,"entries":[["1","2026-01-01T18:00:00Z"],["2","2026-01-01T12:00:00Z"]]},{"error":true}]},
+    {"id":"first_transport_error","gold":"failed","pages":[{"error":true}]},
+    {"id":"changed_total","gold":"inconsistent","pages":[{"total":4,"entries":[["1","2026-01-01T18:00:00Z"],["2","2026-01-01T12:00:00Z"]]},{"total":5,"entries":[["3","2026-01-01T06:00:00Z"],["4","2026-01-01T00:00:00Z"]]}]},
+    {"id":"canonical_repeat_version","gold":"inconsistent","pages":[{"total":4,"entries":[["1","2026-01-01T18:00:00Z"],["2","2026-01-01T12:00:00Z"]]},{"total":4,"entries":[["2v2","2026-01-01T12:00:00Z"],["3","2026-01-01T06:00:00Z"]]}]},
+    {"id":"empty_zero","gold":"successful_empty","pages":[{"total":0,"entries":[]}]},
+    {"id":"empty_nonzero","gold":"inconsistent","pages":[{"total":2,"entries":[]}]},
+    {"id":"ascending_inside_page","gold":"inconsistent","pages":[{"total":2,"entries":[["1","2026-01-01T06:00:00Z"],["2","2026-01-01T12:00:00Z"]]}]},
+    {"id":"ascending_cross_page","gold":"inconsistent","pages":[{"total":4,"entries":[["1","2026-01-01T18:00:00Z"],["2","2026-01-01T06:00:00Z"]]},{"total":4,"entries":[["3","2026-01-01T12:00:00Z"],["4","2026-01-01T00:00:00Z"]]}]},
+    {"id":"timezone_exact_cutoff_with_tie","gold":"complete","pages":[{"total":3,"entries":[["1","2026-01-02T05:30:00+05:30"],["2","2026-01-01T19:00:00-05:00"]]},{"total":3,"entries":[["3","2025-12-31T19:00:00-05:00"]]}]}
+  ]
+}

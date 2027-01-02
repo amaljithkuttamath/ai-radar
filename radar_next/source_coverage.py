@@ -25,6 +25,30 @@ def dt(value):
     return d.astimezone(timezone.utc) if d.tzinfo else None
 
 
+def lane_flags(collector, status, item_count, arxiv_default_cap):
+    """Classify reported status, not real outage, truncation, or actual recall."""
+    flags = []
+    if status in ("disabled", "skipped"):
+        flags.append("source_disabled_or_skipped")
+    elif status in ("failed", "degraded", "error", "timeout"):
+        flags.append("source_failed_or_degraded")
+    elif status in ("partial", "truncated", "unavailable"):
+        flags.append("source_incomplete_or_unavailable")
+    elif status in ("ok", "success", "complete"):
+        if type(item_count) is not int or item_count < 0:
+            flags.append("source_status_or_count_unknown")
+        elif item_count == 0:
+            flags.append("successful_empty")
+        elif (collector == "arxiv" and type(arxiv_default_cap) is int
+              and arxiv_default_cap > 0 and item_count >= arxiv_default_cap):
+            flags.append("source_count_at_or_above_configured_default_cap")
+    else:
+        # "empty" alone, unknown, and unrecognized statuses do not prove a
+        # successful query or a failure. Keep the original status in the row.
+        flags.append("source_status_or_count_unknown")
+    return flags
+
+
 def analyze(manifest: dict, rows: list[dict], *, arxiv_default_cap: int = 120) -> dict:
     ids = [r["id"] for r in rows]
     if (len(set(ids)) != len(ids) or len(rows) != manifest["item_count"]
@@ -57,13 +81,7 @@ def analyze(manifest: dict, rows: list[dict], *, arxiv_default_cap: int = 120) -
         collector_counts[name] = {"status":collector["status"],"reported_lane_items":reported,"written":written}
         for lane in lanes:
             item_count = lane.get("items")
-            flags = []
-            if lane["status"] == "ok" and item_count == 0:
-                flags.append("successful_empty")
-            if lane["status"] != "ok":
-                flags.append("source_failed_or_degraded")
-            if name == "arxiv" and item_count is not None and item_count >= arxiv_default_cap:
-                flags.append("source_count_at_or_above_configured_default_cap")
+            flags = lane_flags(name, lane["status"], item_count, arxiv_default_cap)
             lane_census.append({"collector":name,"lane":lane["source"],"status":lane["status"],
                 "eligible_items_reported":item_count,"flags":flags,
                 "reported_error":lane.get("error")})

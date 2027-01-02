@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from hashlib import sha256
+from itertools import pairwise
 import re
 from threading import Lock
 import time
@@ -195,6 +196,7 @@ def collect(start: datetime, end: datetime, *, fetch: Callable[[Request], bytes]
         offset = 0
         seen = set()
         fresh = outside = 0
+        previous_published = None
         for _ in range(max_pages):
             url = ENDPOINT + "?" + urlencode({
                 "search_query": query, "sortBy": "submittedDate", "sortOrder": "descending",
@@ -223,6 +225,16 @@ def collect(start: datetime, end: datetime, *, fetch: Callable[[Request], bytes]
             if outside:
                 status, reason = "inconsistent", "entry outside submittedDate window"
                 break
+            # Descending order is explicitly requested; inversions disprove consistent paging.
+            # UTC-equivalent ties are allowed. This does not prove API snapshot consistency.
+            published = [_timestamp(o.published) for o in observations]
+            if previous_published is not None:
+                published.insert(0, previous_published)
+            if any(a < b for a, b in pairwise(published)):
+                status, reason = "inconsistent", "submittedDate descending order violated"
+                break
+            if published:
+                previous_published = published[-1]
             if page.total_results == 0:
                 status, reason = "successful_empty", "reported zero results"
                 break
