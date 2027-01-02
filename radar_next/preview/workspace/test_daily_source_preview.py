@@ -1,5 +1,4 @@
-"""Static daily-first editorial and email parity checks. No browser/network."""
-
+"""Pinned issue, attribution boundaries, exact render and preserved routes."""
 import json
 from html.parser import HTMLParser
 from pathlib import Path
@@ -35,95 +34,72 @@ class DailySourcePreview(unittest.TestCase):
     def test_exact_render_and_email_mirror(self):
         for name, value in daily.outputs().items():
             self.assertEqual((HERE / name).read_text(), value, name)
-        self.assertEqual(self.section.strip(), daily.render(self.data))
-        email = (HERE / "daily-preview-email.txt").read_text()
-        email_html = (HERE / "daily-preview-email.html").read_text()
-        page_text = VisibleText(self.section).text
-        email_visible = VisibleText(email_html).text
-        for key in ("title", "preview_status", "archive_status", "lead", "coverage", "archive_context"):
-            for text in (page_text, email, email_visible):
-                self.assertIn(self.data[key], text)
-        previous = -1
-        for item in self.data["research"] + self.data["items"]:
-            for key in ("title", "event", "finding", "why", "limit"):
-                for text in (page_text, email, email_visible):
-                    self.assertIn(item[key], text)
-            pos = email.index(item["title"])
-            self.assertGreater(pos, previous)
-            previous = pos
-            for source in item["sources"]:
+        email = daily.email_text(self.data)
+        email_html = daily.email_html(self.data)
+        full = VisibleText(self.section).text
+        mail = VisibleText(email_html).text
+        for r in self.data["current"] + self.data["research"] + self.data["items"] + self.data["field_notes"]:
+            for key in ("finding", "limit"):
+                self.assertIn(r[key], full)
+            for source in r["sources"]:
                 self.assertIn(source["url"], self.section)
-                self.assertIn(source["url"], email)
-                self.assertIn(source["url"], email_html)
-        self.assertEqual(self.section.count('class="daily-item"'), 4)
+        for r in self.data["current"] + self.data["research"]:
+            for key in ("finding", "limit", "why"):
+                for text in (full, email, mail):
+                    self.assertIn(r[key], text)
+                self.assertEqual(mail.count(r[key]), 1)
+            for text in (email, email_html):
+                self.assertIn(r["sources"][0]["url"], text)
+        self.assertIn(self.data["current"][0]["sources"][1]["url"], email)
+        for r in self.data["items"]:
+            for text in (full, email, mail):
+                self.assertIn(r["brief"], text)
+                self.assertIn(r["project"], text)
+            for src in r["sources"]:
+                self.assertIn(src["url"], email)
+                self.assertIn(src["url"], email_html)
+            self.assertNotIn(r["finding"], mail)
+        self.assertIn(self.data["preview_status"], mail)
+        self.assertIn(daily.ISSUE_URL, email)
+        self.assertIn(daily.ISSUE_URL, email_html)
+        self.assertNotIn("Confrac", mail)
+        self.assertNotIn("TOTS-97M", mail)
+        self.assertNotIn("Two reports, in sequence", mail)
+        self.assertGreaterEqual(len(mail.split()), 250)
+        self.assertLessEqual(len(mail.split()), 400)
         self.assertNotIn("<script", email_html)
+        self.assertNotIn("<details", email_html)
+        self.assertNotIn("bar-track", self.section)
         self.assertNotIn("<iframe", self.section)
-        self.assertNotIn("<img", self.section)
 
-    def test_daily_first_hierarchy_and_routes(self):
-        prior = json.loads((HERE / "daily_prior_hierarchy.json").read_text())
-        self.assertEqual(prior["commit"], "a7532aa48cd7613b959c74f57ed51edb51d2e1c2")
-        self.assertTrue(prior["briefs_after_build"])
-        self.assertEqual(self.html.split("<main>", 1)[1].lstrip().split("\n", 1)[0], daily.START)
+    def test_dated_editorial_sequence(self):
         self.assertEqual(self.html.count("<h1"), 1)
-        self.assertLess(self.html.index('id="daily-title"'), self.html.index('id="daily-magi2"'))
-        self.assertLess(self.html.index('id="daily-llamacpp"'), self.html.index('id="daily-coverage"'))
-        self.assertLess(self.html.index('id="daily-coverage"'), self.html.index('id="daily-archive-context"'))
-        self.assertLess(
-            self.html.index('href="/research/jan1-brief/"'), self.html.index('class="tools-intro"')
-        )
-        self.assertLess(self.html.index('class="tools-intro"'), self.html.index('action="explorer/"'))
+        ids = ["daily-title", "daily-today", "daily-codex-analytics", "daily-research", "daily-abforge",
+               "daily-webprogrambench", "daily-engineering", "daily-magi2", "daily-llamacpp",
+               "daily-confrac", "daily-tots", "daily-coverage", "daily-archive-context"]
+        self.assertEqual([self.section.index(f'id="{i}"') for i in ids],
+                         sorted(self.section.index(f'id="{i}"') for i in ids))
+        self.assertLess(self.html.index('id="daily-coverage"'), self.html.index('class="tools-intro"'))
+        self.assertIn("follow-ups to Dec 31", self.section)
+        self.assertIn("No major new paper verified in this scan.", self.section)
+        for claim in ("not a new incident", "opt-out gating", "62% of ABForge-8B", "versus 40% for base Qwen3-8B", "38% still failed", "not executed experiments", "not executed experiments or independent replication",
+                      "Dec 29 revision", "Earlier papers", "none of five coding agents reached 95% pass",
+                      "40 real web apps and 14,302 tests", "Jan 2 capture pending"):
+            self.assertIn(claim.lower(), VisibleText(self.section).text.lower())
+
+    def test_routes_and_disclosures(self):
+        prior = json.loads((HERE / "daily_prior_hierarchy.json").read_text())
         old = set(prior["destinations"])
         new = {e["attrs"]["href"] for e in self.page.links} | {e["attrs"]["action"] for e in self.page.forms}
-        self.assertEqual(new - old, set(daily.PUBLIC_LINKS) | {"/research/jan1-brief/", "#daily-title", "#daily-research", "#daily-engineering"})
+        self.assertEqual(new - old, set(daily.PUBLIC_LINKS) |
+                         {"/research/jan1-brief/", "#daily-title", "#daily-research", "#daily-engineering"})
         self.assertTrue(old <= new)
-        links = [e for e in self.page.links if ancestor(e, "daily-preview")]
-        self.assertTrue(all(not closed_disclosures(e) for e in links))
-
-    def test_status_and_scope(self):
-        self.assertIn("Jan 2 ordinary capture is pending", self.section)
-        self.assertIn("Engineering scan · Jan 1 ~18:40 to Jan 2 ~10:18 UTC", self.section)
-        self.assertIn("Research notes rechecked ~10:35 UTC", self.section)
-        self.assertIn("between the Dec 31 and Jan 1 capture cutoffs", self.section)
-        for scoped in ("separate from the daily archive", "No major new paper or model launch was verified in this scan",
-                       "not a census of all new research", "A first capture is not a publication or launch date",
-                       "not measured generation speed", "only when the compacted request fits",
-                       "bundled server 2.7.0", "no general speedup established"):
-            self.assertIn(scoped, self.section)
-        self.assertNotIn("TODAY’S", self.section)
-        self.assertEqual(
-            {s["url"] for i in self.data["research"] + self.data["items"] for s in i["sources"]}
-            | {self.data["coverage_source"]["url"]},
-            daily.PUBLIC_LINKS,
-        )
-        self.assertNotIn("obs:", self.section)
-        self.assertNotIn("PRIVATE", self.section)
-
-    def test_visible_research_order_and_measured_chart(self):
-        self.assertLess(self.section.index('id="daily-research"'), self.section.index('id="daily-engineering"'))
-        for item in self.data["research"]:
-            self.assertFalse(closed_disclosures(self.page.ids["daily-" + item["id"]]))
-            for text in (self.section, daily.email_text(self.data), VisibleText(daily.email_html(self.data)).text):
-                self.assertIn(item["resources"], text)
-        bench = self.data["research"][0]["benchmark"]
-        self.assertEqual((bench["total"], [r["passed"] for r in bench["rows"]]), (164, [20, 46]))
-        self.assertEqual(self.section.count('class="bar-track"'), 2)
-        for val in (20, 46):
-            pct = f"{val / 164:.2%}"
-            self.assertIn('width:' + pct, self.section)
-            for text in (self.section, daily.email_text(self.data), daily.email_html(self.data)):
-                self.assertIn(f"{val}/164", text)
-                self.assertIn(pct, text)
-        self.assertIn("different training stages", self.section)
-        self.assertIn("six zero-shot tasks", self.section)
-        selected = self.data["research"][1]["selection"]["rows"]
-        self.assertEqual([(r["name"], r["loss"]) for r in selected], [("Checkpoint 7", "2.6784"), ("Checkpoint 8", "2.6628")])
-        for r in selected:
-            for text in (self.section, daily.email_text(self.data), daily.email_html(self.data)):
-                for key in ("name", "loss", "verdict"):
-                    self.assertIn(r[key], text)
-        self.assertNotIn("bar-track", daily.email_html(self.data))
-        self.assertFalse(any(closed_disclosures(self.page.ids["daily-" + item["id"]]) for item in self.data["items"]))
+        for r in self.data["current"] + self.data["research"]:
+            self.assertFalse(closed_disclosures(self.page.ids["daily-" + r["id"]]))
+            for s in r["sources"]:
+                matching = [entry for entry in self.page.links if ancestor(entry, "daily-" + r["id"])
+                            and entry["attrs"]["href"] == s["url"]]
+                self.assertTrue(any(not closed_disclosures(entry) for entry in matching))
 
 
 if __name__ == "__main__":
