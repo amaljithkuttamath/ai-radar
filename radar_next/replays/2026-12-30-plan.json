@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "edition": "2026-12-30",
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "subject": "AI Radar | Audit the decision, not the leaderboard",
+  "preheader": "Web-agent cost, unreliable evaluator rankings, and code-driven physics.",
+  "headline": "Audit the decision, not the leaderboard.",
+  "lead": "Three papers suggest a direction for agent builders: evaluate costs with their denominator, check which action a grader selects, and test executable artifacts.",
+  "email_lead": "What to test today: cost and control, evaluator decisions, and executable video generation.",
+  "reader_trail": "Development replay from the archived December 30 corpus. The source bodies are captured observations, not today's web. Selection and wording are curated; fact tokens and evidence receipts are generated from the ledger.",
+  "edition_links": [
+    {
+      "label": "Original dated issue",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/reports/2026-12-30-digest.md"
+    },
+    {
+      "label": "Decision Desk preview",
+      "url": "https://radar-next-decision-desk.akuttama.chatgpt.site/replays/2026-12-30/"
+    }
+  ],
+  "cards": [
+    {
+      "id": "naver-omni",
+      "item_id": "arxiv:2612.43893",
+      "expected_body_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+      "source_version": {
+        "url": "https://arxiv.org/abs/2612.43893v2",
+        "version_at": "2026-12-29T18:57:32Z"
+      },
+      "action": "TEST",
+      "topic": "Agent systems",
+      "title": "Cheap task completion is not safe control",
+      "name": "HyperCLOVA X OMNI",
+      "metric_label": "Source-reported task completion on the team's benchmark",
+      "metric_template": "{score}",
+      "finding_template": "On its {scope}, the authors report {score} completion {mode}; one task costs {cost}. The authors report that {policy_condition}, the model {policy}.",
+      "caveat_template": "Internal benchmark and modeled rental cost, not a retail price. The technical report says it {availability}, not that you can deploy it now.",
+      "decision": "Benchmark cost and policy adherence separately on your own approved workflows; confirm access before adoption.",
+      "email_role": "primary",
+      "email_title": "Cheap completion is not safe control",
+      "email_finding_template": "NAVER reports {score} completion {mode} on its {scope}, costing {cost} per task. The authors report that {policy_condition}, it {policy}; it {availability}.",
+      "email_decision": "Test price and policy separately; wait for confirmed access.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "critical": true,
+          "anchor": "internal web agent benchmark of 692 tasks on 24 live Korean sites",
+          "value": "internal web agent benchmark of 692 tasks on 24 live Korean sites"
+        },
+        {
+          "id": "score",
+          "role": "result",
+          "critical": true,
+          "anchor": "it completes 88.3% in a vision-based mode",
+          "value": "88.3%"
+        },
+        {
+          "id": "mode",
+          "role": "scope",
+          "critical": true,
+          "anchor": "88.3% in a vision-based mode",
+          "value": "in a vision-based mode"
+        },
+        {
+          "id": "cost",
+          "role": "cost",
+          "critical": true,
+          "anchor": "0.46 US cents at the GPU rental price",
+          "value": "0.46 US cents at the GPU rental price"
+        },
+        {
+          "id": "policy_condition",
+          "role": "limit",
+          "critical": true,
+          "anchor": "with the facts of a request stated first",
+          "value": "with the facts of a request stated first"
+        },
+        {
+          "id": "policy",
+          "role": "limit",
+          "critical": true,
+          "anchor": "follows the policy in 47.2% of episodes, up from 34.4%",
+          "value": "follows the policy in 47.2% of episodes, up from 34.4%"
+        },
+        {
+          "id": "availability",
+          "role": "availability",
+          "critical": true,
+          "anchor": "will be available in NAVER services",
+          "value": "will be available in NAVER services"
+        }
+      ]
+    },
+    {
+      "id": "selection-regret",
+      "item_id": "arxiv:2612.47170",
+      "expected_body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+      "source_version": {
+        "url": "https://arxiv.org/abs/2612.47170v1",
+        "version_at": "2026-12-29T18:53:44Z"
+      },
+      "action": "ADOPT",
+      "topic": "Evaluation",
+      "title": "Grade the choice, not the rank correlation",
+      "name": "Selection Regret",
+      "metric_label": "Reported loss for the poorer selected policy on ArmnetBench",
+      "metric_template": "{regret}",
+      "finding_template": "Across {scope}, the authors find overlapping correlation intervals yet different choices on ArmnetBench: the winner versus a policy {regret}.",
+      "caveat_template": "{uncertainty} under permutation testing; {exploratory}.",
+      "decision": "Evaluate which policy an evaluator chooses and the observed cost of its wrong picks, with uncertainty.",
+      "email_role": "primary",
+      "email_title": "Grade the choice, not rank correlation",
+      "email_finding_template": "Selection Regret audits {scope}. On ArmnetBench, two evaluators with overlapping correlation intervals selected the winner and a policy {regret}. {uncertainty}; {exploratory}.",
+      "email_decision": "Measure decision regret alongside grader correlation.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "critical": true,
+          "anchor": "eight open-weight evaluator configurations on two real-robot benchmarks",
+          "value": "eight open-weight evaluator configurations on two real-robot benchmarks"
+        },
+        {
+          "id": "regret",
+          "role": "result",
+          "critical": true,
+          "anchor": "a policy 12.5 success points worse",
+          "value": "12.5 success points worse"
+        },
+        {
+          "id": "uncertainty",
+          "role": "uncertainty",
+          "critical": true,
+          "anchor": "Neither correlation is significant under an exact permutation test",
+          "value": "Neither correlation is significant"
+        },
+        {
+          "id": "exploratory",
+          "role": "limit",
+          "critical": true,
+          "anchor": "the RoboArena cost analyses are exploratory",
+          "value": "the RoboArena cost analyses are exploratory"
+        }
+      ]
+    },
+    {
+      "id": "pixelworld",
+      "item_id": "arxiv:2612.47147",
+      "expected_body_sha256": "65e128195a0ded61c7e59450ae26e551a7485bba0329a35e10d61cdd8fe3b886",
+      "source_version": {
+        "url": "https://arxiv.org/abs/2612.47147v1",
+        "version_at": "2026-12-29T18:44:12Z"
+      },
+      "action": "TEST",
+      "topic": "World modeling",
+      "title": "Try programming video instead of denoising it",
+      "name": "PixelWorld",
+      "metric_label": "Reported evaluation breadth",
+      "metric_template": "{scope_short}",
+      "finding_template": "PixelWorld uses an LLM that {method} to output frames. Across {scope}, the authors report {model} {result} {limit}.",
+      "caveat_template": "The comparative result is {limit}, not general physical realism or universal superiority.",
+      "decision": "Test procedural video on a small suite of measurable physics constraints.",
+      "email_role": "compact",
+      "email_title": "Try executable video",
+      "email_finding_template": "PixelWorld {method}; the authors report {model} {result} {limit} across {scope}. Test a physics suite.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "critical": true,
+          "anchor": "9 benchmarks covering physical video, embodied video, and image tasks",
+          "value": "9 benchmarks covering physical video, embodied video, and image tasks"
+        },
+        {
+          "id": "scope_short",
+          "role": "scope",
+          "critical": false,
+          "anchor": "9 benchmarks covering physical video",
+          "value": "9 benchmarks"
+        },
+        {
+          "id": "method",
+          "role": "method",
+          "critical": true,
+          "anchor": "an LLM writes and executes Python code",
+          "value": "writes and executes Python code"
+        },
+        {
+          "id": "model",
+          "role": "baseline",
+          "critical": true,
+          "anchor": "PixelWorld with GPT-6.3-Astra outperforms",
+          "value": "GPT-6.3-Astra"
+        },
+        {
+          "id": "result",
+          "role": "result",
+          "critical": true,
+          "anchor": "outperforms all compared diffusion and hybrid baselines on primary metrics",
+          "value": "outperforms all compared diffusion and hybrid baselines"
+        },
+        {
+          "id": "limit",
+          "role": "limit",
+          "critical": true,
+          "anchor": "baselines on primary metrics",
+          "value": "on primary metrics"
+        }
+      ]
+    }
+  ],
+  "critique": {
+    "summary": "Open development replay, not a chronological holdout or automatically selected edition. Compare the same archived observations and dated production digest.",
+    "audit": [
+      {
+        "title": "Deployment implication",
+        "text": "The original NAVER card says engineers can now deploy; captured primary text says it will be available. The replay keeps this limitation."
+      },
+      {
+        "title": "Cost without denominator",
+        "text": "The old top line gives under half a cent but not the GPU rental basis, benchmark size or policy-adherence result."
+      },
+      {
+        "title": "Decision consequence",
+        "text": "The evaluator story omits the measured policy-selection loss; the replay includes the 12.5 success-point regret and statistical caveat."
+      },
+      {
+        "title": "Community claims",
+        "text": "The original hand-written-code claim was unsupported by the HN title/points evidence. This replay does not promote that claim."
+      }
+    ],
+    "tasks": [
+      "Name the internal benchmark population and priced resource.",
+      "Tell whether NAVER established current deployability or safe policy compliance.",
+      "Name the consequence of an incorrect evaluator pick and statistical limitation.",
+      "Check the source receipt for a quantitative result."
+    ]
+  }
+}

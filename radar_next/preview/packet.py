@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from datetime import date
 import math
+import hashlib
+import json
 import re
 from urllib.parse import urlsplit
 
@@ -13,6 +15,13 @@ COLLECTION_STATES = {
     "failed": "COLLECTION FAILED",
     "unknown": "COVERAGE UNASSESSED",
 }
+
+
+
+def packet_digest(packet: dict) -> str:
+    value = {k: v for k, v in packet.items() if k != "packet_sha256"}
+    data = json.dumps(value, sort_keys=True, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    return hashlib.sha256(data.encode()).hexdigest()
 
 
 def require_https(url: str) -> str:
@@ -33,6 +42,19 @@ def string_fields(obj, fields):
 def validate(packet: dict) -> dict:
     if packet.get("schema_version") != 2:
         raise ValueError("unsupported reader packet version")
+    origin = packet.get("origin")
+    if origin not in {"manual_preview", "curated_source_span_preview"}:
+        raise ValueError("explicit packet origin required")
+    if origin == "curated_source_span_preview":
+        receipt = packet.get("provenance")
+        if (not isinstance(receipt, dict) or receipt.get("mode") != origin
+                or receipt.get("publication_eligible") is not False
+                or receipt.get("semantic_support") != "unassessed"
+                or receipt.get("review_identity_verified") is not False
+                or packet.get("packet_sha256") != packet_digest(packet)):
+            raise ValueError("untrusted or modified source-span preview packet")
+    elif "provenance" in packet or "packet_sha256" in packet:
+        raise ValueError("manual sample cannot carry ledger receipt claims")
     if date.fromisoformat(packet["edition"]).isoformat() != packet["edition"]:
         raise ValueError("edition date must be YYYY-MM-DD")
     string_fields(packet, ("subject", "preheader", "headline", "lead", "email_lead", "status",
@@ -66,6 +88,14 @@ def validate(packet: dict) -> dict:
             string_fields(card, ("email_decision",))
         if not card["sources"]:
             raise ValueError("card missing source")
+        if origin == "curated_source_span_preview":
+            if not card.get("receipts") or any(
+                r.get("span_integrity") != "pass" or r.get("semantic_support") != "unassessed"
+                or r.get("review_identity_verified") is not False for r in card["receipts"]
+            ):
+                raise ValueError("source-span preview is missing a valid local receipt")
+        elif "receipts" in card:
+            raise ValueError("manual sample cannot carry ledger fact receipts")
         for source in card["sources"]:
             string_fields(source, ("label", "url"))
             require_https(source["url"])

@@ -1,0 +1,37 @@
+DEC 30, 2026
+
+AI Radar | Audit the decision, not the leaderboard
+
+PARTIAL COVERAGE: Import AI: failed · 572 observations · External coverage unassessed
+
+Audit the decision, not the leaderboard.
+
+What to test today: cost and control, evaluator decisions, and executable video generation.
+
+TEST | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Cheap completion is not safe control
+
+NAVER reports 88.3% completion in a vision-based mode on its internal web agent benchmark of 692 tasks on 24 live Korean sites, costing 0.46 US cents at the GPU rental price per task. The authors report that with the facts of a request stated first, it follows the policy in 47.2% of episodes, up from 34.4%; it will be available in NAVER services.
+
+Test price and policy separately; wait for confirmed access.
+
+https://arxiv.org/abs/2612.43893v2
+
+ADOPT | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Grade the choice, not rank correlation
+
+Selection Regret audits eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators with overlapping correlation intervals selected the winner and a policy 12.5 success points worse. Neither correlation is significant; the RoboArena cost analyses are exploratory.
+
+Measure decision regret alongside grader correlation.
+
+https://arxiv.org/abs/2612.47170v1
+
+TEST | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Try executable video
+
+PixelWorld writes and executes Python code; the authors report GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics across 9 benchmarks covering physical video, embodied video, and image tasks. Test a physics suite.
+
+https://arxiv.org/abs/2612.47147v1
+
+Development replay · source spans checked, semantic review unassessed · not sent.
+
+Original dated issue: https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/reports/2026-12-30-digest.md
+
+Decision Desk preview: https://radar-next-decision-desk.akuttama.chatgpt.site/replays/2026-12-30/

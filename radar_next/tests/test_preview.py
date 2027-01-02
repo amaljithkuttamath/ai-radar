@@ -72,6 +72,7 @@ def synthetic_packet():
     """Synthetic changed edition, deliberately reuses skycua ID, no real source assertion."""
     return {
         "schema_version": 2,
+        "origin": "manual_preview",
         "edition": "2031-02-03",
         "subject": "SYNTHETIC · Changed packet",
         "preheader": "Fixture-only comparison",

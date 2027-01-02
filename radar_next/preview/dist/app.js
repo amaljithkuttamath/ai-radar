@@ -21,6 +21,16 @@ function updateInspector(c){
  document.querySelector('#inspect-evidence').textContent=c.evidence;
  document.querySelector('#inspect-limit').textContent=c.caveat;
  document.querySelector('#inspect-next').textContent=c.decision;
+ const receiptHost=document.querySelector('#inspect-receipts');
+ if(receiptHost){
+   receiptHost.replaceChildren();
+   if(c.receipts?.length){
+     const block=document.createElement('div');block.className='fact-receipts';
+     const heading=document.createElement('p');heading.className='eyebrow';heading.textContent='CAPTURED EVIDENCE RECEIPTS · '+c.receipts.length+' SPANS';block.append(heading);
+     const note=document.createElement('p');note.className='receipt-note';note.textContent='Exact excerpt hashes and offsets in the frozen source body. Semantic support and reviewer identity unassessed.';block.append(note);
+     const ul=document.createElement('ul');c.receipts.forEach(r=>{const li=document.createElement('li');const strong=document.createElement('strong');strong.textContent=r.role.replaceAll('_',' ')+': ';li.append(strong,document.createTextNode(r.value));const meta=document.createElement('small');meta.textContent='Span '+r.start+'–'+r.end+' · body '+r.body_sha256.slice(0,12)+' · span '+r.span_sha256.slice(0,12);li.append(meta);ul.append(li)});block.append(ul);receiptHost.append(block);
+   }
+ }
  const el=document.querySelector('#inspect-links');el.replaceChildren();
  c.sources.forEach((s,i)=>{if(i)el.append(document.createTextNode(' · '));const a=document.createElement('a');a.href=s.url;a.textContent=s.label;a.target='_blank';a.rel='noopener noreferrer';el.append(a)});
 }

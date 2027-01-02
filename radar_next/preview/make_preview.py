@@ -7,6 +7,8 @@ e=validate(json.loads((d/"edition.json").read_text()))
 date_label=issue_date(e)
 coverage_label=COLLECTION_STATES[e["collection"]["status"]]
 coverage_text=scope_line(e)
+ledger_backed=e["origin"] == "curated_source_span_preview"
+preview_label="Ledger-span replay" if ledger_backed else "Manual preview"
 empty=not e["cards"]
 subject=e["subject"] if not empty else f"AI Radar | No decisions available | {date_label}"
 headline=e["headline"] if not empty else "No evidence-backed decisions available"
@@ -64,6 +66,12 @@ def chart_html(c):
         return ""
     return '<div class="chart" aria-label="Paired benchmark comparison"><div class="chart-caption">REPORTED % · BASELINE / CANDIDATE</div>'+''.join(rows)+'</div>'
 
+def fact_receipts(c):
+    if not c.get("receipts"):
+        return ""
+    rows="".join(f'<li><strong>{esc(r["role"].replace("_"," ").title())}:</strong> {esc(r["value"])}<small>Span {r["start"]}–{r["end"]} · body {esc(r["body_sha256"][:12])} · span {esc(r["span_sha256"][:12])}</small></li>' for r in c["receipts"])
+    return f'<div class="fact-receipts"><p class="eyebrow">CAPTURED EVIDENCE RECEIPTS · {len(c["receipts"])} SPANS</p><p class="receipt-note">Exact excerpt hashes and offsets in the frozen source body. Semantic support and reviewer identity unassessed.</p><ul>{rows}</ul></div>'
+
 def website_card(c):
     chart=chart_html(c)
     return f"""<article class="decision-card" data-action="{esc(c['action'])}" id="{esc(c['id'])}">
@@ -74,7 +82,7 @@ def website_card(c):
       <div class="action-box"><span>DECISION</span><p>{esc(c['decision'])}</p></div>
       <p class="limit"><strong>LIMIT</strong> {esc(c['caveat'])}</p>
       <div class="card-foot"><button class="evidence-button" data-select="{esc(c['id'])}" aria-expanded="false">Inspect evidence</button><div>{links(c)}</div></div>
-      <div class="mobile-receipt" id="receipt-{esc(c['id'])}" hidden><h3>Source evidence</h3><p>{esc(c['evidence'])}</p><p class="receipt-note">Author-reported or first-party. Reader preview, no independent replication.</p>{links(c)}</div>
+      <div class="mobile-receipt" id="receipt-{esc(c['id'])}" hidden><h3>Source evidence</h3><p>{esc(c['evidence'])}</p><p class="receipt-note">Author-reported or first-party. Reader preview, no independent replication.</p>{links(c)}{fact_receipts(c)}</div>
     </article>"""
 def corr(c): return f'<div class="correction"><h3>{esc(c["title"])}</h3><p>{esc(c["text"])}</p><a href="{esc(c["source"])}" target="_blank" rel="noopener noreferrer">Check primary source</a></div>'
 cards=''.join(website_card(c) for c in e["cards"]) if not empty else f'<article class="decision-card empty"><h2>No publishable decisions</h2><p>{esc(e["empty_message"])}</p></article>'
@@ -91,20 +99,20 @@ if empty:
     inspector='<aside class="inspector" id="inspector"><h2>No evidence cards</h2><p>Unavailable; publication blocked in this preview.</p></aside>'
 else:
     initial=e['cards'][0]
-    inspector=f"""<aside class="inspector" id="inspector"><div class="inspector-head"><div class="eyebrow">SOURCE DESK</div><span class="chip neutral">MANUAL AUDIT</span></div><h2 id="inspect-title">{esc(initial['name'])}</h2><p class="meta" id="inspect-fresh">{esc(initial['freshness'])}</p><div class="rule"></div><p class="eyebrow">WHAT THE SOURCE SAYS</p><p class="receipt-text" id="inspect-evidence">{esc(initial['evidence'])}</p><p class="eyebrow">WHAT IT DOES NOT ESTABLISH</p><p class="receipt-text" id="inspect-limit">{esc(initial['caveat'])}</p><div class="rule"></div><p class="eyebrow">PRIMARY SOURCES</p><div class="inspect-links" id="inspect-links">{links(initial)}</div><p class="receipt-note">Author-reported or first-party source. No independent replication. Exact source version where provided; no fabricated evidence hashes or review score.</p><div class="next-step"><p class="eyebrow">NEXT EXPERIMENT</p><p id="inspect-next">{esc(initial['decision'])}</p></div></aside>"""
+    inspector=f"""<aside class="inspector" id="inspector"><div class="inspector-head"><div class="eyebrow">SOURCE DESK</div><span class="chip neutral">{"SPAN CHECKED" if ledger_backed else "MANUAL AUDIT"}</span></div><h2 id="inspect-title">{esc(initial['name'])}</h2><p class="meta" id="inspect-fresh">{esc(initial['freshness'])}</p><div class="rule"></div><p class="eyebrow">WHAT THE SOURCE SAYS</p><p class="receipt-text" id="inspect-evidence">{esc(initial['evidence'])}</p><p class="eyebrow">WHAT IT DOES NOT ESTABLISH</p><p class="receipt-text" id="inspect-limit">{esc(initial['caveat'])}</p><div class="rule"></div><p class="eyebrow">PRIMARY SOURCES</p><div class="inspect-links" id="inspect-links">{links(initial)}</div><p class="receipt-note">Author-reported or first-party source. No independent replication. Exact source version where provided; no fabricated evidence hashes or review score.</p><div id="inspect-receipts">{fact_receipts(initial)}</div><div class="next-step"><p class="eyebrow">NEXT EXPERIMENT</p><p id="inspect-next">{esc(initial['decision'])}</p></div></aside>"""
 filters=''.join(f'<button aria-pressed="{str(action=="ALL").lower()}" data-filter="{action}">{action.title()} <span>{len(e["cards"]) if action=="ALL" else counts[action]}</span></button>' for action in ("ALL",*ACTIONS))
 html=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Radar Next decision intelligence preview"><title>Radar / Next — Decision Desk</title><link rel="stylesheet" href="style.css"></head>
 <body><header class="masthead"><div class="brand"><span class="mark">R</span><span>RADAR<span class="subbrand"> / NEXT</span><small>Research intelligence</small></span></div>
 <nav aria-label="Preview views"><button data-view="desk" aria-pressed="true">Website</button><button data-view="email" aria-pressed="false">Email</button><button data-view="critique" aria-pressed="false">Critique</button></nav>
-<div class="date"><strong>{esc(date_label)}</strong><small>Manual preview</small></div></header>
+<div class="date"><strong>{esc(date_label)}</strong><small>{esc(preview_label)}</small></div></header>
 <main id="main"><div class="statusbar"><span class="status-dot"></span><strong>{esc(coverage_label)}</strong><span>{esc(coverage_text)}</span></div>
-<section id="desk" data-panel><div class="hero"><p class="eyebrow">{esc(e['hero_label'])}</p><h1>{esc(headline)}</h1><p>{esc(web_lead)}</p><div class="hero-bottom"><span>{len(e["cards"])} decision cards · {counts["WATCH"]} watch</span><span>Source-checked editorial preview</span></div></div>
+<section id="desk" data-panel><div class="hero"><p class="eyebrow">{esc(e['hero_label'])}</p><h1>{esc(headline)}</h1><p>{esc(web_lead)}</p><div class="hero-bottom"><span>{len(e["cards"])} decision cards · {counts["WATCH"]} watch</span><span>{esc(preview_label)} · not sent</span></div></div>
 <div class="toolbar"><span class="eyebrow">DECISION QUEUE</span><div class="filters" aria-label="Filter decisions">{filters}</div></div>
 <div class="desk-grid"><div id="card-list">{cards}</div>{inspector}</div>
 <section class="bottom"><h2>Reader's trail</h2><p>{esc(e['reader_trail'])}</p><div>{links({"sources":e["edition_links"]})}</div></section>
 </section>
 <section id="email" data-panel hidden><div class="email-top"><div><p class="eyebrow">INBOX PREVIEW</p><h1>One email. One thesis.</h1><p>Same evidence, tighter format. No star scores, repeated lead, or hidden caveats.</p></div><div class="email-controls"><button id="phone-mode" aria-pressed="false">Phone width</button> <a class="outline" href="email.html" target="_blank">Open email HTML</a></div></div>
-<div class="mail-envelope" id="mail-envelope"><div class="mail-heading"><span>SUBJECT</span><strong>{esc(subject)}</strong><span>PREHEADER</span><p>{esc(preheader)}</p><span>STATUS</span><p>{"NOT SENDABLE · NO DECISION CARDS" if empty else "Manually edited sample · not sent"}</p></div><iframe title="Radar Next actual email HTML preview" src="email.html"></iframe></div></section>
+<div class="mail-envelope" id="mail-envelope"><div class="mail-heading"><span>SUBJECT</span><strong>{esc(subject)}</strong><span>PREHEADER</span><p>{esc(preheader)}</p><span>STATUS</span><p>{"NOT SENDABLE · NO DECISION CARDS" if empty else "Ledger-span replay · not sent" if ledger_backed else "Manually edited sample · not sent"}</p></div><iframe title="Radar Next actual email HTML preview" src="email.html"></iframe></div></section>
 <section id="critique" data-panel hidden>{critique}</section>
 </main><footer><span>RADAR / NEXT</span><span>Preview only · main publication unchanged · {esc(date_label)}</span></footer><script src="app.js"></script></body></html>"""
 (d/"index.html").write_text(html)
