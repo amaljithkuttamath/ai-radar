@@ -1,0 +1,3045 @@
+{
+  "capture_dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "day_summary": [
+    {
+      "archive_sha256": "f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "captured_rows": 132,
+      "collection_status": "degraded",
+      "date": "2026-12-28",
+      "external_coverage": "unassessed",
+      "lane_state_counts": {
+        "failed_or_degraded": 1,
+        "ok_empty": 27,
+        "ok_nonempty_cap_unknown": 19
+      },
+      "manifest_sha256": "9a32b07e90df23c316fd4dc268fb7ff630c711cef721a5e1a092f7370d2c9a2b"
+    },
+    {
+      "archive_sha256": "e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "captured_rows": 555,
+      "collection_status": "degraded",
+      "date": "2026-12-29",
+      "external_coverage": "unassessed",
+      "lane_state_counts": {
+        "default_cap_candidate": 3,
+        "failed_or_degraded": 1,
+        "ok_empty": 23,
+        "ok_nonempty_cap_unknown": 20
+      },
+      "manifest_sha256": "ffe7f6241430985a9178300a098da3a174df2e9f1478be0633791c5cfa2d2de0"
+    },
+    {
+      "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "captured_rows": 572,
+      "collection_status": "degraded",
+      "date": "2026-12-30",
+      "external_coverage": "unassessed",
+      "lane_state_counts": {
+        "default_cap_candidate": 3,
+        "failed_or_degraded": 1,
+        "ok_empty": 21,
+        "ok_nonempty_cap_unknown": 22
+      },
+      "manifest_sha256": "fc7a76d94951aafb376944c1f31d43c3c972d029946b61e1b128d201b73f3009"
+    },
+    {
+      "archive_sha256": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "captured_rows": 595,
+      "collection_status": "degraded",
+      "date": "2026-12-31",
+      "external_coverage": "unassessed",
+      "lane_state_counts": {
+        "default_cap_candidate": 4,
+        "failed_or_degraded": 1,
+        "ok_empty": 20,
+        "ok_nonempty_cap_unknown": 22
+      },
+      "manifest_sha256": "dadc7b74bb21487ffdfd93510abe5ae60c50caeb0b64fc3a81f75e5df2b0c021"
+    },
+    {
+      "archive_sha256": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "captured_rows": 590,
+      "collection_status": "degraded",
+      "date": "2027-01-01",
+      "external_coverage": "unassessed",
+      "lane_state_counts": {
+        "default_cap_candidate": 4,
+        "failed_or_degraded": 1,
+        "ok_empty": 20,
+        "ok_nonempty_cap_unknown": 22
+      },
+      "manifest_sha256": "e3aefd67e09775d44826049dc5652ba93d3336721bcedc21cc818e731b06678c"
+    }
+  ],
+  "discover_policy": "Enumerate all captured eligible identities without arbitrary display cap; paginate interface if needed without omitting membership. This report does not change collection or UI.",
+  "external_coverage": "unassessed",
+  "input_census_sha256": "cc6bc03be682a092867ca3469f8720dbf2b486520ba0abb001e95d1445d557fc",
+  "lane_count": 51,
+  "lane_histories": [
+    {
+      "collector": "arxiv",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        }
+      ],
+      "lane": "cs.AI",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "default_cap_candidate": 4,
+        "ok_empty": 1
+      }
+    },
+    {
+      "collector": "arxiv",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 97,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 110,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        }
+      ],
+      "lane": "cs.CL",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "default_cap_candidate": 2,
+        "ok_empty": 1,
+        "ok_nonempty_cap_unknown": 2
+      }
+    },
+    {
+      "collector": "arxiv",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        }
+      ],
+      "lane": "cs.CV",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "default_cap_candidate": 4,
+        "ok_empty": 1
+      }
+    },
+    {
+      "collector": "arxiv",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "default_cap_assumption": 120,
+          "eligible_items_reported": 120,
+          "reported_status": "ok",
+          "state": "default_cap_candidate"
+        }
+      ],
+      "lane": "cs.LG",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "default_cap_candidate": 4,
+        "ok_empty": 1
+      }
+    },
+    {
+      "collector": "arxiv",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 75,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 85,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 93,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 104,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "cs.RO",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 1,
+        "ok_nonempty_cap_unknown": 4
+      }
+    },
+    {
+      "collector": "github_trending",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "agents",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "github_trending",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "diffusion-models",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "github_trending",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 8,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 7,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 7,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 6,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 6,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "large-language-models",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "github_trending",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "llm",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "github_trending",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 9,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 12,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 12,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 10,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 10,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "machine-learning",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "github_trending",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "rag",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "hackernews",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 6,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 9,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 6,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "front_page",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "hf_papers",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "2026-12-26",
+      "missing_capture_dates": [
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "observed_capture_count": 1,
+      "states": {
+        "ok_empty": 1
+      }
+    },
+    {
+      "collector": "hf_papers",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "2026-12-27",
+      "missing_capture_dates": [
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "observed_capture_count": 2,
+      "states": {
+        "ok_empty": 2
+      }
+    },
+    {
+      "collector": "hf_papers",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "2026-12-28",
+      "missing_capture_dates": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "observed_capture_count": 3,
+      "states": {
+        "ok_empty": 3
+      }
+    },
+    {
+      "collector": "hf_papers",
+      "history": [
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "2026-12-29",
+      "missing_capture_dates": [
+        "2026-12-28",
+        "2027-01-01"
+      ],
+      "observed_capture_count": 3,
+      "states": {
+        "ok_empty": 2,
+        "ok_nonempty_cap_unknown": 1
+      }
+    },
+    {
+      "collector": "hf_papers",
+      "history": [
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 15,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "2026-12-30",
+      "missing_capture_dates": [
+        "2026-12-28",
+        "2026-12-29"
+      ],
+      "observed_capture_count": 3,
+      "states": {
+        "ok_empty": 2,
+        "ok_nonempty_cap_unknown": 1
+      }
+    },
+    {
+      "collector": "hf_papers",
+      "history": [
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 19,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "2026-12-31",
+      "missing_capture_dates": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
+      ],
+      "observed_capture_count": 2,
+      "states": {
+        "ok_empty": 1,
+        "ok_nonempty_cap_unknown": 1
+      }
+    },
+    {
+      "collector": "hf_papers",
+      "history": [
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "2027-01-01",
+      "missing_capture_dates": [
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31"
+      ],
+      "observed_capture_count": 1,
+      "states": {
+        "ok_nonempty_cap_unknown": 1
+      }
+    },
+    {
+      "collector": "hf_trending",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "datasets",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "hf_trending",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 20,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "models",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "AI Alignment Forum",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "AMD Investor News",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 7,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "AWS Machine Learning Blog",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "Ahead of AI",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 3,
+        "ok_nonempty_cap_unknown": 2
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Amazon Science",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Apple Machine Learning Research",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Berkeley AI Research",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "CSET Georgetown",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Eugene Yan",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 2,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Google AI Blog",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 2,
+        "ok_nonempty_cap_unknown": 3
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Google DeepMind",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 4,
+        "ok_nonempty_cap_unknown": 1
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Google Research",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "Hugging Face Blog",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 4,
+        "ok_nonempty_cap_unknown": 1
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 2,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "IEEE Spectrum AI",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": null,
+          "reported_http_status": 403,
+          "reported_status": "failed",
+          "state": "failed_or_degraded"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": null,
+          "reported_http_status": 403,
+          "reported_status": "failed",
+          "state": "failed_or_degraded"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": null,
+          "reported_http_status": 403,
+          "reported_status": "failed",
+          "state": "failed_or_degraded"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": null,
+          "reported_http_status": 403,
+          "reported_status": "failed",
+          "state": "failed_or_degraded"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": null,
+          "reported_http_status": 403,
+          "reported_status": "failed",
+          "state": "failed_or_degraded"
+        }
+      ],
+      "lane": "Import AI",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "failed_or_degraded": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Interconnects",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 3,
+        "ok_nonempty_cap_unknown": 2
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 2,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 2,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "Latent Space",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Lil'Log",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 1,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "MIT News AI",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 3,
+        "ok_nonempty_cap_unknown": 2
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "MIT Technology Review AI",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "Microsoft Research",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "NVIDIA Blog",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "NVIDIA Technical Blog",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "One Useful Thing",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        }
+      ],
+      "lane": "OpenAI Blog",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 5
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 0,
+          "reported_status": "ok",
+          "state": "ok_empty"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "Simon Willison",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_empty": 1,
+        "ok_nonempty_cap_unknown": 4
+      }
+    },
+    {
+      "collector": "lab_blogs",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 6,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 7,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 9,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 4,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 3,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "TechCrunch AI",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "lab_pages",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "Anthropic News",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "lab_pages",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "Meta AI Blog",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    },
+    {
+      "collector": "lab_pages",
+      "history": [
+        {
+          "capture_date": "2026-12-28",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-29",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-30",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2026-12-31",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        },
+        {
+          "capture_date": "2027-01-01",
+          "eligible_items_reported": 5,
+          "reported_status": "ok",
+          "state": "ok_nonempty_cap_unknown"
+        }
+      ],
+      "lane": "Mistral AI News",
+      "missing_capture_dates": [],
+      "observed_capture_count": 5,
+      "states": {
+        "ok_nonempty_cap_unknown": 5
+      }
+    }
+  ],
+  "membership_diagnostics": {
+    "collector_totals": {
+      "arxiv": {
+        "hit_minus_written": 503,
+        "reported_lane_hits": 2244,
+        "written": 1741
+      },
+      "github_trending": {
+        "hit_minus_written": 44,
+        "reported_lane_hits": 331,
+        "written": 287
+      },
+      "hf_papers": {
+        "hit_minus_written": 0,
+        "reported_lane_hits": 53,
+        "written": 53
+      }
+    },
+    "hf_arxiv_inferred_overlap_sum": 45,
+    "meaning": "Reported hit/write differences and recaptures are captured membership diagnostics, not external recall or missing documents.",
+    "observations": 2444,
+    "per_capture": [
+      {
+        "arxiv": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 0,
+          "written": 0
+        },
+        "date": "2026-12-28",
+        "github_trending": {
+          "hit_minus_written": 11,
+          "reported_lane_hits": 65,
+          "written": 54
+        },
+        "hf_arxiv_inferred_overlap": 0,
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 0,
+          "written": 0
+        }
+      },
+      {
+        "arxiv": {
+          "hit_minus_written": 121,
+          "reported_lane_hits": 532,
+          "written": 411
+        },
+        "date": "2026-12-29",
+        "github_trending": {
+          "hit_minus_written": 8,
+          "reported_lane_hits": 68,
+          "written": 60
+        },
+        "hf_arxiv_inferred_overlap": 14,
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 15,
+          "written": 15
+        }
+      },
+      {
+        "arxiv": {
+          "hit_minus_written": 130,
+          "reported_lane_hits": 555,
+          "written": 425
+        },
+        "date": "2026-12-30",
+        "github_trending": {
+          "hit_minus_written": 9,
+          "reported_lane_hits": 67,
+          "written": 58
+        },
+        "hf_arxiv_inferred_overlap": 11,
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 15,
+          "written": 15
+        }
+      },
+      {
+        "arxiv": {
+          "hit_minus_written": 123,
+          "reported_lane_hits": 573,
+          "written": 450
+        },
+        "date": "2026-12-31",
+        "github_trending": {
+          "hit_minus_written": 9,
+          "reported_lane_hits": 65,
+          "written": 56
+        },
+        "hf_arxiv_inferred_overlap": 16,
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 19,
+          "written": 19
+        }
+      },
+      {
+        "arxiv": {
+          "hit_minus_written": 129,
+          "reported_lane_hits": 584,
+          "written": 455
+        },
+        "date": "2027-01-01",
+        "github_trending": {
+          "hit_minus_written": 7,
+          "reported_lane_hits": 66,
+          "written": 59
+        },
+        "hf_arxiv_inferred_overlap": 4,
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 4,
+          "written": 4
+        }
+      }
+    ],
+    "recaptured_ids": 208,
+    "source_label_change_count": 9,
+    "unique_item_ids": 1979
+  },
+  "policy_order": [
+    {
+      "diagnostic": "observed_failure",
+      "next_investigation": "Inspect failed source trace and configuration; preserve failure visibility. Do not activate alternatives automatically.",
+      "priority": 1
+    },
+    {
+      "diagnostic": "unknown_lane_state",
+      "next_investigation": "Inspect missing or inconsistent status/count metadata; do not infer success or failure.",
+      "priority": 2
+    },
+    {
+      "diagnostic": "known_runtime_cap_reached",
+      "next_investigation": "Review explicit cap, pagination and total-results receipts; retain all captured identities in Discover.",
+      "priority": 3
+    },
+    {
+      "diagnostic": "default_cap_candidate",
+      "next_investigation": "Verify resolved runtime cap and page totals before declaring truncation; compare captured count to documented default only.",
+      "priority": 4
+    },
+    {
+      "diagnostic": "membership_provenance",
+      "next_investigation": "Retain per-lane memberships and source-version receipts before deduplication; never count overlap as external misses.",
+      "priority": 5
+    },
+    {
+      "diagnostic": "repeated_successful_empty",
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "diagnostic": "metadata_freshness",
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "diagnostic": "external_coverage_unassessed",
+      "next_investigation": "Measure publisher feed inventory and eligibility independently under a frozen time window; no external recall denominator is currently present.",
+      "priority": 8
+    }
+  ],
+  "prioritized_diagnostics": [
+    {
+      "automatic_action": false,
+      "diagnostic": "observed_failure",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": [
+          403
+        ]
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Import AI"
+      },
+      "next_investigation": "Inspect failed source trace and configuration; preserve failure visibility. Do not activate alternatives automatically.",
+      "priority": 1
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "default_cap_candidate",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 4,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "arxiv",
+        "lane": "cs.AI"
+      },
+      "next_investigation": "Verify resolved runtime cap and page totals before declaring truncation; compare captured count to documented default only.",
+      "priority": 4
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "default_cap_candidate",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 4,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "arxiv",
+        "lane": "cs.CV"
+      },
+      "next_investigation": "Verify resolved runtime cap and page totals before declaring truncation; compare captured count to documented default only.",
+      "priority": 4
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "default_cap_candidate",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 4,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "arxiv",
+        "lane": "cs.LG"
+      },
+      "next_investigation": "Verify resolved runtime cap and page totals before declaring truncation; compare captured count to documented default only.",
+      "priority": 4
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "default_cap_candidate",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 2,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "arxiv",
+        "lane": "cs.CL"
+      },
+      "next_investigation": "Verify resolved runtime cap and page totals before declaring truncation; compare captured count to documented default only.",
+      "priority": 4
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "membership_provenance",
+      "evidence": {
+        "collector_totals": {
+          "arxiv": {
+            "hit_minus_written": 503,
+            "reported_lane_hits": 2244,
+            "written": 1741
+          },
+          "github_trending": {
+            "hit_minus_written": 44,
+            "reported_lane_hits": 331,
+            "written": 287
+          },
+          "hf_papers": {
+            "hit_minus_written": 0,
+            "reported_lane_hits": 53,
+            "written": 53
+          }
+        },
+        "hf_arxiv_inferred_overlap_sum": 45
+      },
+      "lane": {
+        "collector": "cross_collector",
+        "lane": "identity_and_membership"
+      },
+      "next_investigation": "Retain per-lane memberships and source-version receipts before deduplication; never count overlap as external misses.",
+      "priority": 5
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "AI Alignment Forum"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "AMD Investor News"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Amazon Science"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Apple Machine Learning Research"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Berkeley AI Research"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "CSET Georgetown"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Eugene Yan"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Google Research"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Lil'Log"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "MIT Technology Review AI"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Microsoft Research"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "NVIDIA Blog"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "NVIDIA Technical Blog"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "One Useful Thing"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 5,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "OpenAI Blog"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 4,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Google DeepMind"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30",
+          "2026-12-31"
+        ],
+        "matching_capture_count": 4,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Hugging Face Blog"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30"
+        ],
+        "matching_capture_count": 3,
+        "missing_capture_dates": [
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "observed_capture_count": 3,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "hf_papers",
+        "lane": "2026-12-28"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30"
+        ],
+        "matching_capture_count": 3,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Ahead of AI"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2027-01-01"
+        ],
+        "matching_capture_count": 3,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "Interconnects"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "repeated_successful_empty",
+      "evidence": {
+        "capture_dates": [
+          "2026-12-28",
+          "2026-12-29",
+          "2026-12-30"
+        ],
+        "matching_capture_count": 3,
+        "missing_capture_dates": [],
+        "observed_capture_count": 5,
+        "reported_http_statuses": []
+      },
+      "lane": {
+        "collector": "lab_blogs",
+        "lane": "MIT News AI"
+      },
+      "next_investigation": "Inspect feed/parser timestamps, query window, eligibility and response item counts. Empty success does not establish outage or completeness.",
+      "priority": 6
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "metadata_freshness",
+      "evidence": {
+        "blank_summary": 0,
+        "count": 25,
+        "missing_or_invalid_published": 25,
+        "older_than_window_by_published_field": 0
+      },
+      "lane": {
+        "collector": "archive_row_source_census",
+        "lane": "Anthropic News"
+      },
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "metadata_freshness",
+      "evidence": {
+        "blank_summary": 1,
+        "count": 1,
+        "missing_or_invalid_published": 0,
+        "older_than_window_by_published_field": 0
+      },
+      "lane": {
+        "collector": "archive_row_source_census",
+        "lane": "Google DeepMind"
+      },
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "metadata_freshness",
+      "evidence": {
+        "blank_summary": 0,
+        "count": 100,
+        "missing_or_invalid_published": 0,
+        "older_than_window_by_published_field": 95
+      },
+      "lane": {
+        "collector": "archive_row_source_census",
+        "lane": "HF Trending Datasets"
+      },
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "metadata_freshness",
+      "evidence": {
+        "blank_summary": 0,
+        "count": 100,
+        "missing_or_invalid_published": 0,
+        "older_than_window_by_published_field": 68
+      },
+      "lane": {
+        "collector": "archive_row_source_census",
+        "lane": "HF Trending Models"
+      },
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "metadata_freshness",
+      "evidence": {
+        "blank_summary": 0,
+        "count": 29,
+        "missing_or_invalid_published": 0,
+        "older_than_window_by_published_field": 2
+      },
+      "lane": {
+        "collector": "archive_row_source_census",
+        "lane": "Hacker News"
+      },
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "metadata_freshness",
+      "evidence": {
+        "blank_summary": 1,
+        "count": 1,
+        "missing_or_invalid_published": 0,
+        "older_than_window_by_published_field": 0
+      },
+      "lane": {
+        "collector": "archive_row_source_census",
+        "lane": "Hugging Face Blog"
+      },
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "metadata_freshness",
+      "evidence": {
+        "blank_summary": 25,
+        "count": 25,
+        "missing_or_invalid_published": 25,
+        "older_than_window_by_published_field": 0
+      },
+      "lane": {
+        "collector": "archive_row_source_census",
+        "lane": "Meta AI Blog"
+      },
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "metadata_freshness",
+      "evidence": {
+        "blank_summary": 0,
+        "count": 25,
+        "missing_or_invalid_published": 25,
+        "older_than_window_by_published_field": 0
+      },
+      "lane": {
+        "collector": "archive_row_source_census",
+        "lane": "Mistral AI News"
+      },
+      "next_investigation": "Verify publisher timestamps and parsing; missing dates or summaries are not fresh publication evidence.",
+      "priority": 7
+    },
+    {
+      "automatic_action": false,
+      "diagnostic": "external_coverage_unassessed",
+      "evidence": {
+        "captured_days": 5,
+        "external_denominator": null
+      },
+      "lane": {
+        "collector": "all",
+        "lane": "publisher_feed_parser_inventory"
+      },
+      "next_investigation": "Measure publisher feed inventory and eligibility independently under a frozen time window; no external recall denominator is currently present.",
+      "priority": 8
+    }
+  ],
+  "scope": "historical_metadata_only_no_external_recall"
+}

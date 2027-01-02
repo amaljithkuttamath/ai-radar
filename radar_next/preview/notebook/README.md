@@ -217,3 +217,38 @@ reader-written revisit criterion, and export it. Each Notebook requests the
 synthetic corpus exactly once, only on explicit attachment. This is an event
 count, not browser timing or a user study. `node test_guided_app.js` verifies
 the new path, alternate target, denied write, and clear during attachment.
+
+### Local evidence receipt (no personal notes)
+Use **Export evidence receipt (no personal notes)** to download a separate
+`radar-evidence-receipt.json` file. It is not a Notebook project export/import,
+not sharing, not fact proof, and does not fetch anything. The default excludes
+question, project ID, notes, claims, conditions, experiment details, decision
+rationale/criterion and raw source text. The optional unchecked direction
+box includes only the saved action enum (adopt/test/watch/reject), explicitly
+unverified. A receipt can still disclose research interests and chosen dates:
+review it before sharing.
+
+A receipt resolves only exact selected Before/After references from a corpus
+already loaded by the user. If not loaded, outside a represented snapshot
+cutoff, unavailable, malformed or mismatched, it retains attachment/slot and
+scope status but does not echo unverified imported identity/title/URLs.
+Conservative metadata admission currently supports only bounded numeric
+arXiv IDs and numeric Hacker News IDs; HF slugs and all generic or opaque
+identities are unsupported rather than inferred public. No free-text title or
+source label is exported, even from a matched capture: source/category labels
+are fixed enum literals. The only URL copied is an exact captured arXiv
+locator matching the numeric ID, with optional bounded numeric version (no
+query, fragment, credentials, trailing controls or other domain). HN external
+locator omitted. Syntax is not proof of actual public access. Every exported
+cutoff, capture date and observation timestamp is validated against strict
+calendar/UTC formats. Malformed metadata stays unknown; no value is echoed.
+Body SHA-256 is reported capture metadata, not locally rehashed bytes;
+withheld fingerprints are not exported. No source version is inferred.
+Collection and body status are captured metadata, not semantic validation.
+No raw corpus, private workspace URL, authentication tokens, auto monitoring
+or extra local state is written. Original Markdown/JSON export remains unchanged.
+
+Synthetic tests: `node test_receipt.js` and `node test_receipt_app.js` verify
+exact matched metadata, unresolved/untrusted placeholders, structured-only URL and identity handling, Unicode/opaque IDs, malformed calendar or UTC values, reported-only hashes,
+withheld hashes, opt-in direction, constant filename, unchanged project
+exports and no extra fetch or storage mutation.

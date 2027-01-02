@@ -285,6 +285,25 @@ function investigationGuide(p){
  const hint=el("p",p.evidence.length<2?"In Explorer, set a capture cutoff and select 2–5 papers. Returning shows the exact IDs and asks before attaching to your current local question. Your question isn’t sent to Explorer.":"Review selected captured versions and the cross-paper matrix before recording a reader decision; unknown metrics remain unassessed.","sub");
  const box=el("div",undefined,"guide");box.append(nav,hint);return box;
 }
+function evidenceReceiptExport(p){
+ const wrap=el("section",undefined,"receipt-export section");
+ wrap.append(el("h3","Evidence receipt · no personal notes"),el("p","Download selected public-source capture metadata only. Nothing is shared or fetched. The file may still reveal which topics and capture dates you selected; review it before sharing. All free-text titles, your question, notes, claims, rationale, criterion, project ID and private links are excluded. Only bounded numeric arXiv/HN identifiers; other source identities stay unsupported. Body hashes are reported metadata, not locally rehashed.","sub"),
+ el("p",catalog?"Already loaded frozen captures are matched to exact saved Before/After references. Unknown, unsupported source types or mismatches stay explicit; no fact verification.":"No corpus loaded. Export marks unavailable receipts as unknown without copying unverified imported metadata. To include matching public metadata, explicitly Load captured evidence first.","sub"));
+ const label=el("label",undefined,"receipt-opt-in"),check=el("input");check.type="checkbox";check.id="receipt-decision-direction";check.checked=false;check.disabled=!p.decision;
+ label.append(check,document.createTextNode(" Include saved decision direction only (Adopt / Test / Watch / Reject; not verified)."));wrap.append(label);
+ const button=el("button","Export evidence receipt (no personal notes)");button.id="export-receipt";button.type="button";button.disabled=!p.evidence.length;
+ const feedback=el("p",undefined,"status-line");feedback.id="receipt-feedback";feedback.setAttribute("role","status");
+ button.addEventListener("click",()=>{
+   if(!state.projects.includes(p)||state.active!==p.id||!p.evidence.length)return;
+   try{
+     const payload=JSON.stringify(RadarReceipt.build(p,catalog,check.checked===true),null,2);
+     const blob=new Blob([payload],{type:"application/json"}),url=URL.createObjectURL(blob),a=el("a");
+     a.href=url;a.download="radar-evidence-receipt.json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+     message(feedback,"Receipt download requested locally. No data was sent or fetched; review the downloaded file before sharing.");
+   }catch(error){message(feedback,"Evidence receipt unavailable: "+error.message,true)}
+ });
+ wrap.append(button,feedback);return wrap;
+}
 function drawProject(){
  if(typeof RadarMatrix!=="undefined"){RadarMatrix.prune(state.projects.map(p=>p.id));RadarMatrix.resetLater();}
  const root=$("project"),p=active();root.replaceChildren();
@@ -326,7 +345,7 @@ function drawProject(){
  const expGrid=el("div",undefined,"field-grid");RadarNotebook.EXPERIMENT.forEach(key=>expGrid.append(field(experimentLabels[key],p.experiment[key],"exp-"+key,v=>p.experiment[key]=v)));exp.append(expGrid);root.append(exp);
  const actions=el("div",undefined,"actions");actions.id="export-project";actions.tabIndex=-1;
  for(const [format,label] of [["md","Export Markdown"],["json","Export JSON"]]){const b=el("button",label);b.type="button";b.addEventListener("click",()=>downloads(p,format));actions.append(b)}
- const deleteProject=el("button","Delete project","danger");deleteProject.type="button";deleteProject.addEventListener("click",()=>removeConfirmed(()=>RadarNotebook.removeProject(state,p.id),"Delete this investigation and all its pinned evidence, claims, decisions, notes and proposed experiments?"));actions.append(deleteProject);root.append(actions);
+ const deleteProject=el("button","Delete project","danger");deleteProject.type="button";deleteProject.addEventListener("click",()=>removeConfirmed(()=>RadarNotebook.removeProject(state,p.id),"Delete this investigation and all its pinned evidence, claims, decisions, notes and proposed experiments?"));actions.append(deleteProject);root.append(actions);if(typeof RadarReceipt!=="undefined")root.append(evidenceReceiptExport(p));
 }
 $("create").addEventListener("submit",event=>{event.preventDefault();try{
  const id=typeof crypto.randomUUID==="function"?crypto.randomUUID():"project-"+Date.now()+"-"+state.projects.length;
