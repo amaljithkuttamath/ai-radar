@@ -202,3 +202,52 @@ def test_github_strict_rfc3339():
 def test_rss_item_count_budget():
     out = inspect(PYTORCH, rss(real_rss_metadata() * 51))
     assert out.status == "failed" and not out.observations
+
+
+def _actual_channel_shape(rows):
+    # Shape only: actual accepted feed had a plain RSS link, the official namespaced
+    # Atom self-link and a present empty description. Never copy real fulltext.
+    return (rss(rows).replace(b"<rss version='2.0'>",
+                              b'<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">')
+            .replace(b"<link>https://pytorch.org/blog/</link>",
+                     b'<atom:link href="https://pytorch.org/feed/" rel="self" type="application/rss+xml"/>'
+                     b"<link>https://pytorch.org/blog/</link>", 1)
+            .replace(b"<description>Synthetic fixture</description>", b"<description/>", 1))
+
+
+def test_exact_vendor_channel_extension_shape_accepted():
+    body = _actual_channel_shape(real_rss_metadata())
+    out = inspect(PYTORCH, body)
+    assert out.status == "in_window_items" and len(out.observations) == 2
+    assert out.coverage == "rolling_feed_coverage_unassessed"
+    assert inspect(PYTORCH, _actual_channel_shape([])).status == "successful_empty"
+
+
+def test_channel_compatibility_exception_is_narrow():
+    body = _actual_channel_shape(real_rss_metadata())
+    actual = b'<atom:link href="https://pytorch.org/feed/" rel="self" type="application/rss+xml"/>'
+    cases = [
+        body.replace(actual, actual+actual),
+        body.replace(actual, actual.replace(b"https://pytorch.org/feed/", b"https://evil.example/feed/")),
+        body.replace(actual, actual.replace(b'rel="self"', b'rel="alternate"')),
+        body.replace(actual, actual.replace(b'type="application/rss+xml"', b'type="text/html"')),
+        body.replace(actual, actual.replace(b"/>", b">unexpected</atom:link>")),
+        body.replace(b"<description/>", b"<description/><description/>", 1),
+        body.replace(b"<description/>", b"", 1),
+        body.replace(b"<description/>", b"<description><child/></description>", 1),
+        body.replace(b"<link>https://pytorch.org/blog/</link>",
+                     b"<link>https://pytorch.org/blog/</link><link>https://pytorch.org/also/</link>", 1),
+        body.replace(actual, actual.replace(b"atom:link", b"bad:link")).replace(
+            b"<rss version=", b'<rss xmlns:bad="https://example.org/other" version=', 1),
+        body.replace(b"<item>", b"<wrapper><item>").replace(b"</item>", b"</item></wrapper>"),
+    ]
+    for malformed in cases:
+        result = inspect(PYTORCH, malformed)
+        assert result.status == "failed" and not result.observations
+
+
+def test_item_cannot_use_channel_exception():
+    body = _actual_channel_shape(real_rss_metadata()[:1]).replace(
+        b"</item>", b'<atom:link href="https://pytorch.org/feed/" rel="self" type="application/rss+xml"/></item>')
+    result = inspect(PYTORCH, body)
+    assert result.status == "partial_or_inconsistent" and result.rejected_rows == 1

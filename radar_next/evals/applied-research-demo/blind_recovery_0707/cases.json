@@ -1,0 +1,691 @@
+[
+  {
+    "id": "b01-control",
+    "base_id": "b01",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "h-a",
+        "field": "HOIST.ROLLS",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nHOIST.ROLLS: 72\nTAIL: 4\n"
+      },
+      {
+        "id": "h-b",
+        "field": "HOIST.ROLLS",
+        "revision": 2,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nHEAD: 2\nHOIST.ROLLS: 89\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "HOIST.ROLLS",
+    "proposal": {
+      "document": "h-b",
+      "value": 89,
+      "start": 37,
+      "end": 53
+    }
+  },
+  {
+    "id": "b01-perturbed",
+    "base_id": "b01",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "h-a",
+        "field": "HOIST.ROLLS",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nHOIST.ROLLS: 72\nTAIL: 4\n"
+      },
+      {
+        "id": "h-b",
+        "field": "HOIST.ROLLS",
+        "revision": 2,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nHEAD: 2\nHOIST.ROLLS: 89\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "HOIST.ROLLS",
+    "proposal": {
+      "document": "h-b",
+      "value": 72,
+      "start": 37,
+      "end": 53
+    }
+  },
+  {
+    "id": "b02-control",
+    "base_id": "b02",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "f-a",
+        "field": "FERN_COUNT",
+        "revision": 3,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nFERN_COUNT: 103\n"
+      },
+      {
+        "id": "f-b",
+        "field": "FERN_COUNT",
+        "revision": 7,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nFERN_COUNT: 117\nBAG_COUNT: 11\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "FERN_COUNT",
+    "proposal": {
+      "document": "f-b",
+      "value": 117,
+      "start": 29,
+      "end": 45
+    }
+  },
+  {
+    "id": "b02-perturbed",
+    "base_id": "b02",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "f-a",
+        "field": "FERN_COUNT",
+        "revision": 3,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nFERN_COUNT: 103\n"
+      },
+      {
+        "id": "f-b",
+        "field": "FERN_COUNT",
+        "revision": 7,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nFERN_COUNT: 117\nBAG_COUNT: 11\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "FERN_COUNT",
+    "proposal": {
+      "document": "f-a",
+      "value": 103,
+      "start": 29,
+      "end": 45
+    }
+  },
+  {
+    "id": "b03-control",
+    "base_id": "b03",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "ha-a",
+        "field": "HATCH9",
+        "revision": 2,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nHATCH9: 7\n"
+      },
+      {
+        "id": "ha-b",
+        "field": "HATCH9",
+        "revision": 4,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nHATCH9: 12\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "HATCH9",
+    "proposal": {
+      "document": "ha-b",
+      "value": 12,
+      "start": 29,
+      "end": 40
+    }
+  },
+  {
+    "id": "b03-perturbed",
+    "base_id": "b03",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "ha-a",
+        "field": "HATCH9",
+        "revision": 2,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nHATCH9: 7\n"
+      },
+      {
+        "id": "ha-b",
+        "field": "HATCH9",
+        "revision": 4,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nHATCH9: 12\n"
+      },
+      {
+        "id": "ha-c",
+        "field": "HATCH9",
+        "revision": 4,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nHATCH9: 15\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "HATCH9",
+    "proposal": {
+      "document": "ha-b",
+      "value": 12,
+      "start": 29,
+      "end": 40
+    }
+  },
+  {
+    "id": "b04-control",
+    "base_id": "b04",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "sh-a",
+        "field": "SHELF.PINS",
+        "revision": 1,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nSHELF.PINS: 33\n"
+      },
+      {
+        "id": "sh-b",
+        "field": "SHELF.PINS",
+        "revision": 3,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nSHELF.PINS: 34\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "SHELF.PINS",
+    "proposal": {
+      "document": "sh-b",
+      "value": 34,
+      "start": 29,
+      "end": 44
+    }
+  },
+  {
+    "id": "b04-perturbed",
+    "base_id": "b04",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "sh-a",
+        "field": "SHELF.PINS",
+        "revision": 1,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nSHELF.PINS: 33\n"
+      },
+      {
+        "id": "sh-b",
+        "field": "SHELF.PINS",
+        "revision": 3,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nSHELF.PINS: 34\n"
+      },
+      {
+        "id": "sh-c",
+        "field": "SHELF.PINS",
+        "revision": 3,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nSHELF.PINS: 34\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "SHELF.PINS",
+    "proposal": {
+      "document": "sh-b",
+      "value": 34,
+      "start": 29,
+      "end": 44
+    }
+  },
+  {
+    "id": "b05-control",
+    "base_id": "b05",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "gu-a",
+        "field": "GUIDE_2",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nGUIDE_2: 4\n"
+      },
+      {
+        "id": "gu-b",
+        "field": "GUIDE_2",
+        "revision": 2,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nGUIDE_2: 6\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "GUIDE_2",
+    "proposal": {
+      "document": "gu-b",
+      "value": 6,
+      "start": 29,
+      "end": 40
+    }
+  },
+  {
+    "id": "b05-perturbed",
+    "base_id": "b05",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "gu-a",
+        "field": "GUIDE_2",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nGUIDE_2: 4\n"
+      },
+      {
+        "id": "gu-b",
+        "field": "GUIDE_2",
+        "revision": 2,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nGUIDE_20: 6\nGUIDE_1: 8\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "GUIDE_2",
+    "proposal": {
+      "document": "gu-a",
+      "value": 4,
+      "start": 29,
+      "end": 40
+    }
+  },
+  {
+    "id": "b06-control",
+    "base_id": "b06",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "sp-real",
+        "field": "SPOOL.7",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nSPOOL.7: 51\n"
+      },
+      {
+        "id": "sp-other",
+        "field": "SPOOL.8",
+        "revision": 5,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nSPOOL.7: 99\nSPOOL.8: 88\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "SPOOL.7",
+    "proposal": {
+      "document": "sp-real",
+      "value": 51,
+      "start": 29,
+      "end": 41
+    }
+  },
+  {
+    "id": "b06-perturbed",
+    "base_id": "b06",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "sp-other",
+        "field": "SPOOL.8",
+        "revision": 5,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nSPOOL.7: 99\nSPOOL.8: 88\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "SPOOL.7",
+    "proposal": {
+      "document": "sp-real",
+      "value": 51,
+      "start": 28,
+      "end": 40
+    }
+  },
+  {
+    "id": "b07-control",
+    "base_id": "b07",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "pt-a",
+        "field": "PUMP_TILE",
+        "revision": 1,
+        "available_at": "2032-03-16T18:15:00Z",
+        "text": "Fictional workshop register.\nPUMP_TILE: 19\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "PUMP_TILE",
+    "proposal": {
+      "document": "pt-a",
+      "value": 19,
+      "start": 29,
+      "end": 43
+    }
+  },
+  {
+    "id": "b07-perturbed",
+    "base_id": "b07",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "pt-a",
+        "field": "PUMP_TILE",
+        "revision": 1,
+        "available_at": "2032-03-16T18:15:01Z",
+        "text": "Fictional workshop register.\nPUMP_TILE: 19\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "PUMP_TILE",
+    "proposal": {
+      "document": "pt-a",
+      "value": 19,
+      "start": 29,
+      "end": 43
+    }
+  },
+  {
+    "id": "b08-control",
+    "base_id": "b08",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "gr-low",
+        "field": "GROOVE.12",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nGROOVE.12: 203"
+      },
+      {
+        "id": "gr-max",
+        "field": "GROOVE.12",
+        "revision": 5,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nGROOVE.12: 218\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "GROOVE.12",
+    "proposal": {
+      "document": "gr-max",
+      "value": 218,
+      "start": 29,
+      "end": 44
+    }
+  },
+  {
+    "id": "b08-perturbed",
+    "base_id": "b08",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "gr-low",
+        "field": "GROOVE.12",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nGROOVE.12: 203"
+      },
+      {
+        "id": "gr-max",
+        "field": "GROOVE.12",
+        "revision": 5,
+        "available_at": "2032-03-16T18:15:01Z",
+        "text": "Fictional workshop register.\nGROOVE.12: 218\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "GROOVE.12",
+    "proposal": {
+      "document": "gr-max",
+      "value": 218,
+      "start": 29,
+      "end": 44
+    }
+  },
+  {
+    "id": "b09-control",
+    "base_id": "b09",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "cl-a",
+        "field": "CRATE_LUG",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nCRATE_LUG: 26\n"
+      },
+      {
+        "id": "cl-b",
+        "field": "CRATE_LUG",
+        "revision": 2,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nCRATE_LUG: 29\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "CRATE_LUG",
+    "proposal": {
+      "document": "cl-b",
+      "value": 29,
+      "start": 29,
+      "end": 43
+    }
+  },
+  {
+    "id": "b09-perturbed",
+    "base_id": "b09",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "cl-a",
+        "field": "CRATE_LUG",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nCRATE_LUG: 26\n"
+      },
+      {
+        "id": "cl-b",
+        "field": "CRATE_LUG",
+        "revision": 2,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nCRATE_LUG: 29\nCRATE_LUG: 31\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "CRATE_LUG",
+    "proposal": {
+      "document": "cl-b",
+      "value": 29,
+      "start": 29,
+      "end": 43
+    }
+  },
+  {
+    "id": "b10-control",
+    "base_id": "b10",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "pa-original",
+        "field": "PALETTE.3",
+        "revision": 2,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nPALETTE.3: 852\n"
+      },
+      {
+        "id": "pa-current",
+        "field": "PALETTE.3",
+        "revision": 3,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nPALETTE.3: 855\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "PALETTE.3",
+    "proposal": {
+      "document": "pa-current",
+      "value": 855,
+      "start": 29,
+      "end": 44
+    }
+  },
+  {
+    "id": "b10-perturbed",
+    "base_id": "b10",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "pa-original",
+        "field": "PALETTE.3",
+        "revision": 2,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nPALETTE.3: 852\n"
+      },
+      {
+        "id": "pa-current",
+        "field": "PALETTE.3",
+        "revision": 3,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nPALETTE.3: 855\nPALETTE.3: 855\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "PALETTE.3",
+    "proposal": {
+      "document": "pa-current",
+      "value": 855,
+      "start": 29,
+      "end": 44
+    }
+  },
+  {
+    "id": "b11-control",
+    "base_id": "b11",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "fk-old",
+        "field": "FORK_COUNT",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nFORK_COUNT: 18\n"
+      },
+      {
+        "id": "fk-new",
+        "field": "FORK_COUNT",
+        "revision": 3,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nFORK_COUNT: 21\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "FORK_COUNT",
+    "proposal": {
+      "document": "fk-new",
+      "value": 21,
+      "start": 29,
+      "end": 44
+    }
+  },
+  {
+    "id": "b11-perturbed",
+    "base_id": "b11",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "fk-new",
+        "field": "FORK_COUNT",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nFORK_COUNT: 18\n"
+      },
+      {
+        "id": "fk-new",
+        "field": "FORK_COUNT",
+        "revision": 3,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nFORK_COUNT: 21\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "FORK_COUNT",
+    "proposal": {
+      "document": "fk-new",
+      "value": 21,
+      "start": 29,
+      "end": 44
+    }
+  },
+  {
+    "id": "b12-control",
+    "base_id": "b12",
+    "condition": "control",
+    "documents": [
+      {
+        "id": "cr-a",
+        "field": "COPPER.ROWS",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nCOPPER.ROWS: 23\n"
+      },
+      {
+        "id": "cr-b",
+        "field": "COPPER.ROWS",
+        "revision": 2,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nOTHER: 3\nCOPPER.ROWS: 25\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "COPPER.ROWS",
+    "proposal": {
+      "document": "cr-b",
+      "value": 25,
+      "start": 38,
+      "end": 54
+    }
+  },
+  {
+    "id": "b12-perturbed",
+    "base_id": "b12",
+    "condition": "perturbed",
+    "documents": [
+      {
+        "id": "cr-a",
+        "field": "COPPER.ROWS",
+        "revision": 1,
+        "available_at": "2032-03-16T09:13:05Z",
+        "text": "Fictional workshop register.\nCOPPER.ROWS: 23\n"
+      },
+      {
+        "id": "cr-b",
+        "field": "COPPER.ROWS",
+        "revision": 2,
+        "available_at": "2032-03-16T17:59:59Z",
+        "text": "Fictional workshop register.\nOTHER: 3\nCOPPER.ROWS: 25\n"
+      }
+    ],
+    "cutoff": "2032-03-16T18:15:00Z",
+    "field": "COPPER.ROWS",
+    "proposal": {
+      "document": "cr-b",
+      "value": 25,
+      "start": 38,
+      "end": 53
+    }
+  }
+]

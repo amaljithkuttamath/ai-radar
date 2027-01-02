@@ -34,3 +34,15 @@ function showTrial(d){
  const details=el("details",undefined,"proof");details.append(el("summary","Limits and scope"));for(const x of d.limitations)details.append(el("p",x));box.append(details);
 }
 fetch("synthetic_recovery/results.json",{mode:"same-origin",redirect:"error"}).then(r=>{if(!r.ok)throw Error("Unavailable");return r.json();}).then(showTrial).catch(()=>{$("trial-results").textContent="Trial receipt unavailable or unmatched.";});
+function showBlind(d){
+ if(d.scope!=="separate_context_authored_synthetic_grammar_challenge_not_population_or_model_evaluation"||d.case_variants!==24||d.unique_base_clusters!==12||d.total_episodes!==72||!d.candidate_precommitted_before_labels_opened)throw Error("Unexpected challenge scope");
+ const a=d.arms.pass_through,b=d.arms.verifier,c=d.arms.verify_then_recover,box=$("blind-results");box.textContent="";
+ const grid=el("div",undefined,"trial-grid");
+ grid.append(el("span","Outcome","head"),el("span","Pass","head"),el("span","Reject","head"),el("span","Recover","head"));
+ for(const [label,key,n] of [["Strict success","strict",24],["Correct answerable","correct_answerable",16],["Wrong / unsupported","wrong_or_unsupported_answer",24],["False abstention","false_abstain",16],["Correct abstention","correct_abstain",8],["Both variants strict","clusters_both_strict",12]]){
+  for(const arm of [a,b,c])if(!Number.isInteger(arm[key])||arm[key]<0||arm[key]>n)throw Error("Invalid count");
+  grid.append(el("span",label,"metric"),el("strong",a[key]+"/"+n,"metric"),el("strong",b[key]+"/"+n,"metric"),el("strong",c[key]+"/"+n,"metric"));
+ }
+ box.append(el("p","12 paired authored clusters · 24 variants · 72 arm episodes · 0 exceptions","meta"),grid,el("p","No real model, clinical workflow or free-text interpretation was evaluated. Same-family context separation and prescribed non-IID synthetic grammar; no population performance estimate. Do not tune on these cases.","limit"));
+}
+fetch("blind_recovery_0707/scores.json",{mode:"same-origin",redirect:"error"}).then(r=>{if(!r.ok)throw Error("Unavailable");return r.json()}).then(showBlind).catch(()=>{$("blind-results").textContent="Blind challenge receipt unavailable or unmatched."});

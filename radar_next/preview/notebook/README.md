@@ -197,3 +197,23 @@ Older schema-version-1 projects have no decision until saved; JSON import
 validates any optional decision/ref against the attached evidence, Markdown
 labels it unverified, and Clear decision / Clear notebook deletes it locally.
 Synthetic tests: `node test_decision.js`, `node test_decision_app.js`.
+
+### Question-first investigation
+Create a question, then use **Find 2–5 papers** to open Explorer without
+transmitting that question. Choose an actual capture cutoff and select papers.
+On return, the pending panel displays the current local question, exact IDs
+and cutoff, with **Attach selected to this question** as one explicit target +
+attach action. The separate target selector remains if another project is
+wanted; no attachment or corpus fetch occurs on arrival. The shortcut uses
+the same atomic preflight/persistence path and in-flight-clear fence.
+Use the existing Review captures / Compare pinned research / Record decision /
+Export project anchors to resume steps; no workflow-completion claims.
+
+Offline synthetic question-first workflow at the base commit required one
+target selection change event plus one attach click event. The same workflow
+with the shortcut requires one explicit attach click, zero target selection
+change events. Both open a two-column matrix at the exact cutoff, save a
+reader-written revisit criterion, and export it. Each Notebook requests the
+synthetic corpus exactly once, only on explicit attachment. This is an event
+count, not browser timing or a user study. `node test_guided_app.js` verifies
+the new path, alternate target, denied write, and clear during attachment.

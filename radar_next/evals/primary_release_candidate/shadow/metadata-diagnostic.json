@@ -1,0 +1,97 @@
+{
+  "scope": "Manual local metadata-only diagnostic from same bytes, NOT passing adapter observations",
+  "response_sha256": "2df3c68a239bd8f1fba5cce496a1f9ffeb943956bbd636b6b1a856e6f1d56645",
+  "failure": "ambiguous or missing RSS field link",
+  "channel_extensions": {
+    "atom_link": {
+      "href": "https://pytorch.org/feed/",
+      "rel": "self",
+      "type": "application/rss+xml"
+    },
+    "plain_link": "https://pytorch.org/",
+    "description_present": true,
+    "description_empty": true
+  },
+  "metadata_rows": [
+    {
+      "entry_index": 0,
+      "native_id": "https://pytorch.org/?p=223642",
+      "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+      "link": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+      "published_at": "2026-12-30T17:00:07+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 1,
+      "native_id": "https://pytorch.org/?p=221805",
+      "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch\u2019s index_select Backward on AMD GPUs",
+      "link": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+      "published_at": "2026-12-29T17:55:00+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 2,
+      "native_id": "https://pytorch.org/?p=221533",
+      "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+      "link": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+      "published_at": "2026-12-21T14:03:10+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 3,
+      "native_id": "https://pytorch.org/?p=220683",
+      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
+      "link": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "published_at": "2026-12-18T21:55:35+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 4,
+      "native_id": "https://pytorch.org/?p=220681",
+      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
+      "link": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "published_at": "2026-12-18T18:57:04+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 5,
+      "native_id": "https://pytorch.org/?p=220327",
+      "title": "PyTorch 2.16 Release Blog",
+      "link": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "published_at": "2026-12-17T17:45:48+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 6,
+      "native_id": "https://pytorch.org/?p=220490",
+      "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+      "link": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
+      "published_at": "2026-12-17T12:27:20+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 7,
+      "native_id": "https://pytorch.org/?p=219616",
+      "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
+      "link": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+      "published_at": "2026-12-16T18:50:09+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 8,
+      "native_id": "https://pytorch.org/?p=218891",
+      "title": "Save the Dates for PyTorch Conferences in 2027",
+      "link": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
+      "published_at": "2026-12-11T19:27:20+00:00",
+      "within_48h": false
+    },
+    {
+      "entry_index": 9,
+      "native_id": "https://pytorch.org/?p=218244",
+      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4\u00d7 on Vera Rubin NVL72 with TorchTitan",
+      "link": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+      "published_at": "2026-12-10T16:52:32+00:00",
+      "within_48h": false
+    }
+  ]
+}

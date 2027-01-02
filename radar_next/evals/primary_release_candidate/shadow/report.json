@@ -1,0 +1,27 @@
+{
+  "scope": "One-off current public source check, not historical recall or deployment",
+  "requested_url": "https://pytorch.org/feed/",
+  "started_at": "2027-01-02T07:07:36.986474+00:00",
+  "redirect_policy": "refuse all redirects",
+  "max_bytes": 1000000,
+  "attempts": 1,
+  "status": 200,
+  "final_url": "https://pytorch.org/feed/",
+  "content_type": "application/rss+xml; charset=UTF-8",
+  "content_encoding": null,
+  "redirect_location": null,
+  "content_length_header": "222060",
+  "observed_at": "2027-01-02T07:07:40.325094+00:00",
+  "bytes": 222060,
+  "sha256": "2df3c68a239bd8f1fba5cce496a1f9ffeb943956bbd636b6b1a856e6f1d56645",
+  "window_start": "2026-12-31T07:07:40.325094+00:00",
+  "window_end": "2027-01-02T07:07:40.325094+00:00",
+  "parsed_status": "failed",
+  "coverage": "unassessed",
+  "rejected_rows": 0,
+  "reasons": [
+    "invalid body: ValueError"
+  ],
+  "observations": [],
+  "elapsed_seconds": 3.346568
+}

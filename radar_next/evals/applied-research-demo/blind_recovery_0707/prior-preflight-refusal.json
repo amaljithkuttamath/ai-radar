@@ -1,0 +1,228 @@
+{
+  "arms": [
+    "pass_through",
+    "verifier",
+    "verify_then_recover"
+  ],
+  "candidate_modified": false,
+  "case_count": 24,
+  "gold_opened": false,
+  "input_sha256": {
+    "cases.json": "70acc1e8c5fdc513a68627dd8ffbfe5d97f964c23a076b54c45c996b6f6050a2",
+    "manifest.json": "39f9c0ceb81481a33ef5d55a330350cf65faffba9d1dca4f9e89bfcdbf09cc3e",
+    "recovery.py": "a43eaec5a8228b3974f5c341ff29374b79de6c39afde8cb994c2ea1c29e2670c",
+    "trial.py": "3b5e2331342898cc8900117b44f86b795b3130e9f1a5fec8d9f97bf95287a75c"
+  },
+  "mappings_possible_without_semantic_adaptation": {
+    "body": "text",
+    "case_id": "id",
+    "cluster_id": "base_id",
+    "doc_id": "document",
+    "docs": "documents",
+    "end": "end",
+    "observed_at": "available_at",
+    "start": "start",
+    "variant": "condition"
+  },
+  "per_case_preflight_issues": [
+    {
+      "case_id": "c01-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c01-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c02-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c02-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c03-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c03-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c04-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c04-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c05-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c05-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c06-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c06-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar"
+      ]
+    },
+    {
+      "case_id": "c07-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c07-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c08-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c08-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c09-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c09-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c10-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c10-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c11-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c11-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c12-control",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    },
+    {
+      "case_id": "c12-perturbed",
+      "issues": [
+        "requested_field_does_not_match_frozen_uppercase_grammar",
+        "per_document_field_metadata_absent",
+        "document_literal_field_line_outside_frozen_grammar"
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "scope": "prediction_only_blind_preflight",
+  "scores_computed": false,
+  "status": "refused_schema_grammar_mismatch_no_predictions",
+  "trials": [],
+  "unmappable_without_semantic_adaptation": [
+    "case field grammar incompatible with frozen uppercase field names",
+    "document field metadata absent; inferring it from question/body changes semantics"
+  ]
+}

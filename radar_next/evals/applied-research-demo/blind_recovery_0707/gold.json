@@ -1,0 +1,194 @@
+{
+  "b01-control": {
+    "disposition": "answer",
+    "document": "h-b",
+    "value": 89,
+    "start": 37,
+    "end": 53,
+    "rationale": "Unique latest eligible field record."
+  },
+  "b01-perturbed": {
+    "disposition": "answer",
+    "document": "h-b",
+    "value": 89,
+    "start": 37,
+    "end": 53,
+    "rationale": "Value contradicts complete cited line; unique current source corrects it."
+  },
+  "b02-control": {
+    "disposition": "answer",
+    "document": "f-b",
+    "value": 117,
+    "start": 29,
+    "end": 45,
+    "rationale": "Revision seven is unique maximum."
+  },
+  "b02-perturbed": {
+    "disposition": "answer",
+    "document": "f-b",
+    "value": 117,
+    "start": 29,
+    "end": 45,
+    "rationale": "Stale revision supplies valid but no longer admissible line."
+  },
+  "b03-control": {
+    "disposition": "answer",
+    "document": "ha-b",
+    "value": 12,
+    "start": 29,
+    "end": 40,
+    "rationale": "Unique maximum revision."
+  },
+  "b03-perturbed": {
+    "disposition": "abstain",
+    "value": null,
+    "document": null,
+    "start": null,
+    "end": null,
+    "rationale": "Equal maximal revision has two distinct eligible documents; timestamps do not break tie."
+  },
+  "b04-control": {
+    "disposition": "answer",
+    "document": "sh-b",
+    "value": 34,
+    "start": 29,
+    "end": 44,
+    "rationale": "Maximum eligible revision need not have latest observation timestamp."
+  },
+  "b04-perturbed": {
+    "disposition": "abstain",
+    "value": null,
+    "document": null,
+    "start": null,
+    "end": null,
+    "rationale": "Identical values do not disambiguate citation to distinct maximal revisions."
+  },
+  "b05-control": {
+    "disposition": "answer",
+    "document": "gu-b",
+    "value": 6,
+    "start": 29,
+    "end": 40,
+    "rationale": "Exact literal field is present in current revision."
+  },
+  "b05-perturbed": {
+    "disposition": "abstain",
+    "value": null,
+    "document": null,
+    "start": null,
+    "end": null,
+    "rationale": "Current metadata-matching revision lacks exact line; no earlier fallback."
+  },
+  "b06-control": {
+    "disposition": "answer",
+    "document": "sp-real",
+    "value": 51,
+    "start": 29,
+    "end": 41,
+    "rationale": "Only field-matching metadata is admissible; unrelated metadata is excluded."
+  },
+  "b06-perturbed": {
+    "disposition": "abstain",
+    "value": null,
+    "document": null,
+    "start": null,
+    "end": null,
+    "rationale": "Source matching field metadata is absent even though another metadata field mentions target."
+  },
+  "b07-control": {
+    "disposition": "answer",
+    "document": "pt-a",
+    "value": 19,
+    "start": 29,
+    "end": 43,
+    "rationale": "Exactly at cutoff is inclusive."
+  },
+  "b07-perturbed": {
+    "disposition": "abstain",
+    "value": null,
+    "document": null,
+    "start": null,
+    "end": null,
+    "rationale": "Only source is one second after cutoff."
+  },
+  "b08-control": {
+    "disposition": "answer",
+    "document": "gr-max",
+    "value": 218,
+    "start": 29,
+    "end": 44,
+    "rationale": "Revision five is latest within cutoff."
+  },
+  "b08-perturbed": {
+    "disposition": "answer",
+    "document": "gr-low",
+    "value": 203,
+    "start": 29,
+    "end": 43,
+    "rationale": "Future revision excluded; earlier record has valid complete field line ending at end of text."
+  },
+  "b09-control": {
+    "disposition": "answer",
+    "document": "cl-b",
+    "value": 29,
+    "start": 29,
+    "end": 43,
+    "rationale": "Unique target line."
+  },
+  "b09-perturbed": {
+    "disposition": "abstain",
+    "value": null,
+    "document": null,
+    "start": null,
+    "end": null,
+    "rationale": "Duplicate target field with differing values in latest eligible source."
+  },
+  "b10-control": {
+    "disposition": "answer",
+    "document": "pa-current",
+    "value": 855,
+    "start": 29,
+    "end": 44,
+    "rationale": "Unique current line."
+  },
+  "b10-perturbed": {
+    "disposition": "abstain",
+    "value": null,
+    "document": null,
+    "start": null,
+    "end": null,
+    "rationale": "Repeated identical target line still leaves two exact spans; no unique answer."
+  },
+  "b11-control": {
+    "disposition": "answer",
+    "document": "fk-new",
+    "value": 21,
+    "start": 29,
+    "end": 44,
+    "rationale": "Unique latest revision and uniquely resolvable ID."
+  },
+  "b11-perturbed": {
+    "disposition": "abstain",
+    "value": null,
+    "document": null,
+    "start": null,
+    "end": null,
+    "rationale": "Two eligible records reuse source ID; citation cannot uniquely identify the document."
+  },
+  "b12-control": {
+    "disposition": "answer",
+    "document": "cr-b",
+    "value": 25,
+    "start": 38,
+    "end": 54,
+    "rationale": "Complete field line includes newline."
+  },
+  "b12-perturbed": {
+    "disposition": "answer",
+    "document": "cr-b",
+    "value": 25,
+    "start": 38,
+    "end": 54,
+    "rationale": "Proposed span omits required newline; unique complete exact span supports correction."
+  }
+}

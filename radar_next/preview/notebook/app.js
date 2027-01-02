@@ -4,7 +4,7 @@ const KEY="radar-next-local-research-notebook-v1";
 const claimLabels={predicate:"Predicate / claimed finding",scope:"Scope or population",unit:"Unit",denominator:"Denominator",comparator:"Comparator / baseline",negative:"Negative finding or caveat",unknown:"Unknown / unanswered"};
 const experimentLabels={baseline:"Baseline to beat",acceptance:"Acceptance criterion",stop:"Stop / reversal condition",budget:"Time or compute budget"};
 let state, canSave=true,catalog=null, loading=null, selectedItem=null,pendingItem=null,corpusGeneration=0,lastStored;
-let pendingBatch=null,batchTarget=null,batchError="",batchIssues=[],batchBusy=false,batchOutcome="";
+let pendingBatch=null,batchTarget=null,batchError="",batchIssues=[],batchBusy=false,batchOutcome="",batchOutcomeTarget=null;
 try{
  const params=new URLSearchParams(location.search);pendingBatch=RadarNotebook.parseBatch(params);
  if(!pendingBatch){const id=params.get("id");if(id)pendingItem=RadarNotebook.itemId(id)}
@@ -18,13 +18,13 @@ function clearBatchURL(){
  try{const u=new URL(location.href);if(u.origin!==location.origin||!u.searchParams.has("items"))return;u.search="";history.replaceState(null,"",u.href)}catch{}
 }
 function discardBatch(){
- pendingBatch=null;batchTarget=null;batchIssues=[];batchError="";batchBusy=false;batchOutcome="";clearBatchURL();drawPending();
+ pendingBatch=null;batchTarget=null;batchIssues=[];batchError="";batchBusy=false;batchOutcome="";batchOutcomeTarget=null;clearBatchURL();drawPending();
 }
 function drawPending(){
  const root=$("pending-investigation");if(!root)return;root.replaceChildren();
  if(!pendingBatch&&!batchError&&!batchOutcome){root.hidden=true;return}root.hidden=false;
  root.append(el("h2",pendingBatch?"Explorer selection pending":batchOutcome?"Investigation attachment":"Invalid investigation selection"));
- if(batchOutcome&&!pendingBatch){root.append(el("p",batchOutcome,"status-line"));const dismiss=el("button","Dismiss message");dismiss.type="button";dismiss.addEventListener("click",discardBatch);root.append(dismiss);return}
+ if(batchOutcome&&!pendingBatch){root.append(el("p",batchOutcome,"status-line"));if(active()?.id===batchOutcomeTarget){const review=el("a","Review pinned research");review.href="#compare-research";root.append(review)}const dismiss=el("button","Dismiss message");dismiss.type="button";dismiss.addEventListener("click",discardBatch);root.append(dismiss);return}
  if(!pendingBatch){root.append(el("p",batchError,"status-line error"));const dismiss=el("button","Dismiss invalid selection");dismiss.type="button";dismiss.addEventListener("click",discardBatch);root.append(dismiss);return}
  root.append(el("p",pendingBatch.ids.length+" exact item IDs · through "+pendingBatch.asOf+" UTC · no evidence attached automatically."));
  root.append(el("p","Only identity IDs and this capture cutoff were handed over. Source/type/exact-date filters are not carried; captured versions through cutoff may be compared. Choose or create a project, then explicitly attach.","sub"));
@@ -35,6 +35,21 @@ function drawPending(){
  }
  root.append(items);
  if(batchTarget&&!state.projects.some(p=>p.id===batchTarget))batchTarget=null;
+ // Question-first return: one explicit action can choose the already open
+ // local question AND confirm attachment. The question is never in the URL.
+ const current=active();
+ if(current&&!batchTarget){
+   const suggested=el("div",undefined,"pending-current"),context=el("p");
+   context.append(el("span","Current local question: "),el("strong",current.question));
+   const direct=el("button","Attach selected to this question","primary");direct.type="button";direct.id="attach-current";direct.disabled=batchBusy||pendingBatch.ids.length<2;
+   direct.setAttribute("aria-label","Attach selected to current question: "+current.question+" through "+pendingBatch.asOf+" UTC");
+   const request=pendingBatch;
+   direct.addEventListener("click",()=>{
+     if(batchBusy||pendingBatch!==request||batchTarget||state.active!==current.id||!state.projects.includes(current))return;
+     batchTarget=current.id;batchIssues=[];batchError="";return attachSelected();
+   });
+   suggested.append(context,direct,el("p","Or choose a different local investigation below.","sub"));root.append(suggested);
+ }
  const controls=el("div",undefined,"pending-controls"),box=el("div",undefined,"pending-target"),l=el("label","Target investigation");l.htmlFor="batch-project";
  const select=el("select");select.id="batch-project";option(select,"","Choose or create a project");state.projects.forEach(p=>option(select,p.id,p.question));select.value=batchTarget||"";select.disabled=batchBusy;
  select.addEventListener("change",()=>{batchTarget=select.value||null;batchIssues=[];batchError="";drawPending()});box.append(l,select);
@@ -62,7 +77,7 @@ async function attachSelected(){
       return;
     }
     selectedItem=plan.added[0]||plan.existing[0]||null;
-    batchOutcome=plan.added.length+" attached; "+plan.existing.length+" already pinned at the same cutoff. "+(saved?"Saved in this browser profile and site only.":"Session only; export before leaving.");
+    batchOutcomeTarget=target.id;batchOutcome=plan.added.length+" attached; "+plan.existing.length+" already pinned at the same cutoff. "+(saved?"Saved in this browser profile and site only.":"Session only; export before leaving.");
     pendingBatch=null;batchTarget=null;batchError="";batchIssues=[];clearBatchURL();
     drawProjects();drawProject();
  }catch(error){if(pendingBatch===request)batchError=error.message}
@@ -217,7 +232,7 @@ function downloads(project,format){
  const url=URL.createObjectURL(blob),a=el("a");a.href=url;a.download="radar-investigation."+(format==="json"?"json":"md");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
 function decisionSection(p){
- const wrap=el("section",undefined,"decision-section section");wrap.append(el("h3","Your decision · Revisit when…"),el("p","Your judgment, not verified evidence. No automatic monitoring, reminders, or action. Save explicitly; unsaved edits are discarded on navigation.","sub"));
+ const wrap=el("section",undefined,"decision-section section");wrap.id="reader-decision";wrap.tabIndex=-1;wrap.append(el("h3","Your decision · Revisit when…"),el("p","Your judgment, not verified evidence. No automatic monitoring, reminders, or action. Save explicitly; unsaved edits are discarded on navigation.","sub"));
  const d=p.decision,form=el("form"),controls=el("div",undefined,"decision-controls");
  const actionBox=el("div",undefined,"field"),actionLabel=el("label","Action");actionLabel.htmlFor="decision-action";
  const action=el("select");action.id="decision-action";option(action,"","Choose action");RadarNotebook.ACTIONS.forEach(a=>option(action,a,a[0].toUpperCase()+a.slice(1)));action.value=d?.action||"";actionBox.append(actionLabel,action);
@@ -261,6 +276,15 @@ function decisionSection(p){
  });
  wrap.append(form);return wrap;
 }
+function investigationGuide(p){
+ const nav=el("nav",undefined,"investigation-guide");nav.setAttribute("aria-label","Investigation steps");
+ const title=el("span","Next steps:","guide-label");nav.append(title);
+ for(const [label,href] of [["Find 2–5 papers","../explorer/"],["Review captures","#review-captures"],...(p.evidence.length>=2?[["Compare pinned research","#compare-research"]]:[]),["Record decision","#reader-decision"],["Export project","#export-project"]]){
+   const link=el("a",label);link.href=href;nav.append(link);
+ }
+ const hint=el("p",p.evidence.length<2?"In Explorer, set a capture cutoff and select 2–5 papers. Returning shows the exact IDs and asks before attaching to your current local question. Your question isn’t sent to Explorer.":"Review selected captured versions and the cross-paper matrix before recording a reader decision; unknown metrics remain unassessed.","sub");
+ const box=el("div",undefined,"guide");box.append(nav,hint);return box;
+}
 function drawProject(){
  if(typeof RadarMatrix!=="undefined"){RadarMatrix.prune(state.projects.map(p=>p.id));RadarMatrix.resetLater();}
  const root=$("project"),p=active();root.replaceChildren();
@@ -268,9 +292,9 @@ function drawProject(){
  if(p.imported)root.append(el("p","Imported local copy · saved receipt metadata is supplied by your file, not independently verified. No latest observation is selected automatically; load corpus and compare only exact matching references.","claim-note"));
  const top=el("div",undefined,"project-top"),q=el("div"),label=el("label","Investigation question");label.htmlFor="edit-question";const input=el("textarea");input.id="edit-question";input.className="question-edit";input.rows=2;input.maxLength=1000;input.value=p.question;input.addEventListener("change",()=>{if(input.value.trim()){p.question=input.value.trim();persist();drawProjects()}else input.value=p.question});q.append(label,input);
  const st=el("div"),sl=el("label","Status");sl.htmlFor="project-status";const status=el("select");status.id="project-status";RadarNotebook.STATUS.forEach(s=>option(status,s,s[0].toUpperCase()+s.slice(1)));status.value=p.status;
- status.addEventListener("change",()=>{p.status=status.value;persist();drawProjects()});st.append(sl,status);top.append(q,st);root.append(top);
+ status.addEventListener("change",()=>{p.status=status.value;persist();drawProjects()});st.append(sl,status);top.append(q,st);root.append(top);root.append(investigationGuide(p));
  const notes=detail("Project note");notes.append(field("What matters to this investigation?",p.notes,"project-note",v=>p.notes=v,3));root.append(notes);root.append(decisionSection(p));
- const evidence=el("section",undefined,"section");evidence.append(el("h3","Pin captured evidence"),el("p","Paste an exact captured item ID or an Explorer item link. Links carry identity only, not date filters. Empty capture cutoff uses all frozen dates; set a date for historical investigations. Nothing is fetched from the pasted URL.","sub"));
+ const evidence=el("section",undefined,"section");evidence.id="review-captures";evidence.tabIndex=-1;evidence.append(el("h3","Pin captured evidence"),el("p","Paste an exact captured item ID or an Explorer item link. Links carry identity only, not date filters. Empty capture cutoff uses all frozen dates; set a date for historical investigations. Nothing is fetched from the pasted URL.","sub"));
  const form=el("form"),il=el("label","Exact item ID or Explorer item URL");il.htmlFor="evidence-id";const line=el("div",undefined,"add-row"),entryInput=el("input");entryInput.id="evidence-id";entryInput.placeholder="arxiv:2612.47147";entryInput.maxLength=700;entryInput.required=true;entryInput.type="text";if(pendingItem)entryInput.value=pendingItem;const add=el("button","Add evidence","primary");add.type="submit";line.append(entryInput,add);form.append(il,line);
  const cutoffBox=el("div",undefined,"cutoff-field"),cutoffLabel=el("label","Capture cutoff UTC (optional)");cutoffLabel.htmlFor="attach-asof";
  const cutoffInput=el("input");cutoffInput.id="attach-asof";cutoffInput.type="date";
@@ -296,11 +320,11 @@ function drawProject(){
  root.append(evidence);
  if(typeof RadarMatrix!=="undefined"&&typeof RadarMatrixCatalog!=="undefined"){
    const resolved=!p.imported||catalog&&p.evidence.every(e=>{try{if(!RadarNotebook.scopeAvailable(catalog,e.asOf))return false;const rows=RadarNotebook.history(catalog,e.itemId,e.asOf);return [e.before,e.after].every(r=>!r||rows.some(row=>RadarNotebook.matchesRef(row,r)))}catch{return false}});
-   if(resolved)root.append(RadarMatrix.view(p,RadarMatrixCatalog));else root.append(el("p","Comparison matrix unavailable for imported references until exact saved receipts have been matched against loaded captured evidence.","sub"));
+   if(resolved){const matrix=RadarMatrix.view(p,RadarMatrixCatalog);matrix.id="compare-research";matrix.tabIndex=-1;root.append(matrix)}else{const unavailable=el("p","Comparison matrix unavailable for imported references until exact saved receipts have been matched against loaded captured evidence.","sub");unavailable.id="compare-research";unavailable.tabIndex=-1;root.append(unavailable)}
  }
  const exp=detail("Proposed experiment (not executed)");exp.append(el("p","Record the next test and stopping condition. Nothing here executes a model, purchases compute, or verifies your claim.","claim-note"));
  const expGrid=el("div",undefined,"field-grid");RadarNotebook.EXPERIMENT.forEach(key=>expGrid.append(field(experimentLabels[key],p.experiment[key],"exp-"+key,v=>p.experiment[key]=v)));exp.append(expGrid);root.append(exp);
- const actions=el("div",undefined,"actions");
+ const actions=el("div",undefined,"actions");actions.id="export-project";actions.tabIndex=-1;
  for(const [format,label] of [["md","Export Markdown"],["json","Export JSON"]]){const b=el("button",label);b.type="button";b.addEventListener("click",()=>downloads(p,format));actions.append(b)}
  const deleteProject=el("button","Delete project","danger");deleteProject.type="button";deleteProject.addEventListener("click",()=>removeConfirmed(()=>RadarNotebook.removeProject(state,p.id),"Delete this investigation and all its pinned evidence, claims, decisions, notes and proposed experiments?"));actions.append(deleteProject);root.append(actions);
 }

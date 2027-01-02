@@ -1,0 +1,24 @@
+{
+  "fixture": "sealed synthetic 0707",
+  "provenance": "Independently created fictional nonclinical integer workshop records, not empirical population or model-performance data. No project, candidate, other fixture or candidate results inspected; no candidate run.",
+  "cluster_ids": [
+    "b01",
+    "b02",
+    "b03",
+    "b04",
+    "b05",
+    "b06",
+    "b07",
+    "b08",
+    "b09",
+    "b10",
+    "b11",
+    "b12"
+  ],
+  "case_count": 24,
+  "grammar": "Field matches [A-Z][A-Z0-9_.]*. UTC cutoff inclusive. Exact metadata, unique max eligible revision, exact target line and unique source ID required. Offsets zero-based and end-exclusive, newline included if present. Proposal always an answer.",
+  "sha256": {
+    "cases.json": "63ec898fcbe64be7b653c75b61548621fc17715b43c07a57d97168bbff5cd661",
+    "gold.json": "533711652d91e88453a49515e06d0ed7ffa35d5663c19a9fd9ff138db195e598"
+  }
+}

@@ -169,8 +169,19 @@ def _load_bounded_json(body):
     return json.loads(text, object_pairs_hook=unique_pairs, parse_constant=invalid_constant)
 
 
-def _singular_text(node, name, *, required=False):
+def _singular_text(node, name, *, required=False, allow_empty=False, allow_feed_self_link=False):
     candidates = [child for child in node if child.tag.rsplit("}", 1)[-1].lower() == name.lower()]
+    if allow_feed_self_link:
+        # Narrow compatibility: the official feed's Atom self-link is an extension,
+        # not a second RSS publisher link. Do not ignore arbitrary namespace collisions.
+        extensions = [child for child in candidates if child.tag == "{http://www.w3.org/2005/Atom}link"]
+        if len(extensions) > 1 or any(
+            child.attrib != {"href": PYTORCH, "rel": "self", "type": "application/rss+xml"}
+            or len(child) or (child.text or "").strip()
+            for child in extensions
+        ):
+            raise ValueError("ambiguous or invalid RSS Atom self-link")
+        candidates = [child for child in candidates if child not in extensions]
     if len(candidates) > 1 or (required and not candidates):
         raise ValueError(f"ambiguous or missing RSS field {name}")
     if not candidates:
@@ -179,7 +190,7 @@ def _singular_text(node, name, *, required=False):
     if child.tag != name or len(child):
         raise ValueError(f"unexpected RSS field structure {name}")
     text = (child.text or "").strip()
-    if required and not text:
+    if required and not text and not allow_empty:
         raise ValueError(f"empty RSS field {name}")
     return text or None
 
@@ -198,8 +209,9 @@ def _rss_rows(body, capture, start, end, digest):
         raise ValueError("RSS must have exactly one direct channel")
     channel = channels[0]
     # RSS 2.0 channel metadata fields are required, including for an empty feed.
-    for name in ("title", "link", "description"):
-        _singular_text(channel, name, required=True)
+    _singular_text(channel, "title", required=True)
+    _singular_text(channel, "link", required=True, allow_feed_self_link=True)
+    _singular_text(channel, "description", required=True, allow_empty=True)
     items = channel.findall("./item")
     if len(items) > MAX_RSS_ROWS:
         raise ValueError("RSS item count exceeds limit")
