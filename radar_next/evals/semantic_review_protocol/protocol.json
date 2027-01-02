@@ -1,0 +1,522 @@
+{
+  "protocol_version": "0.2.1",
+  "status": "unexecuted_protocol_candidate",
+  "study_id": "source_bound_free_text_semantic_review_v1",
+  "scope": "Free-text research intelligence claim attribution, not actual truth, clinical outcomes, model capability certification or prospective January 2-4 retrieval study.",
+  "primary_references": {
+    "FEVER_2018": "https://aclanthology.org/N18-1074/",
+    "SciFact_2020": "https://aclanthology.org/2020.emnlp-main.609/",
+    "SciFact_Open_2022": "https://aclanthology.org/2022.findings-emnlp.347/",
+    "MultiVerS_2022": "https://aclanthology.org/2022.findings-naacl.6/",
+    "FActScore_2023": "https://aclanthology.org/2023.emnlp-main.741/",
+    "D_FActScore_2024": "https://aclanthology.org/2024.findings-acl.160/",
+    "AIS_2023": "https://aclanthology.org/2023.cl-4.2/",
+    "ALCE_2023": "https://aclanthology.org/2023.emnlp-main.398/",
+    "FEVER2_2019": "https://aclanthology.org/D19-6601/",
+    "Selective_QA_2020": "https://aclanthology.org/2020.acl-main.503/"
+  },
+  "architecture": [
+    {
+      "stage": "source_capture",
+      "role": "deterministic",
+      "contract": [
+        "source_id",
+        "paper_family_id",
+        "source_class_label",
+        "canonical_url",
+        "version_id",
+        "published_at_reported",
+        "observed_at_utc",
+        "as_of_utc",
+        "body_sha256_utf8",
+        "capture_scope",
+        "capture_failure",
+        "publication_as_of_utc",
+        "capture_at_utc",
+        "evidence_version_existed_as_of_proof",
+        "capture_manifest_sha256",
+        "source_failure_or_unavailability_reason"
+      ],
+      "limit": "Publication eligibility and capture receipt differ: retrospective capture may occur after the publication cutoff only if the exact version is independently evidenced to have existed by cutoff; never present retrospective retrieval as contemporaneous observation. Unknown version history or missing capture blocks support."
+    },
+    {
+      "stage": "claim_decomposition",
+      "role": "independent_model_or_human",
+      "contract": [
+        "original_passage_sha256",
+        "original_start_codepoint",
+        "original_end_codepoint",
+        "atomic_claim_id",
+        "claim_text",
+        "entity_and_version",
+        "predicate",
+        "metric",
+        "unit",
+        "comparator",
+        "population",
+        "denominator",
+        "condition",
+        "timeframe",
+        "negative_result",
+        "uncertainty",
+        "attribution",
+        "unknown_fields",
+        "cross_claim_relation"
+      ],
+      "limit": "Do not omit qualifiers or manufacture values. Preserve source-linked context and evaluate original whole passage separately."
+    },
+    {
+      "stage": "candidate_evidence",
+      "role": "deterministic_retrieval_or_independent_model",
+      "contract": [
+        "source_id",
+        "version_id",
+        "observation_id",
+        "body_sha256_utf8",
+        "start_codepoint",
+        "end_codepoint",
+        "span_sha256_utf8",
+        "role",
+        "source_window",
+        "retrieval_rank",
+        "retrieval_policy_version"
+      ],
+      "limit": "Evidence candidates include methodology, limitations, contrasting evidence, and sufficient surrounding context. Retrieval score is not entailment."
+    },
+    {
+      "stage": "deterministic_gate",
+      "role": "deterministic",
+      "checks": [
+        "exact_source_and_version",
+        "as_of_cutoff",
+        "body_and_span_hash",
+        "offset_bounds_and_reconstruction",
+        "explicit_typed_units_and_arithmetic_when_declared",
+        "no_missing_evidence_as_support"
+      ],
+      "limit": "Only integrity, explicit structured comparisons and time admissibility. Never infer free-text semantics."
+    },
+    {
+      "stage": "semantic_review",
+      "role": "two_frozen_independent_semantic_reviewers_plus_human_escalation",
+      "contract": [
+        "claim_id",
+        "verdict",
+        "reason",
+        "minimal_sufficient_evidence_set_ids",
+        "counterevidence_ids",
+        "qualifier_mismatch",
+        "attribution_scope",
+        "unresolved_gap",
+        "score_if_available",
+        "reviewer_model_and_version",
+        "reviewer_actor_label",
+        "input_digest",
+        "prompt_digest",
+        "output_digest",
+        "review_timestamp",
+        "reviewer_A_receipt",
+        "reviewer_B_receipt",
+        "verdict_agreement",
+        "evidence_and_qualifier_agreement",
+        "whole_passage_relation_judgment"
+      ],
+      "limit": "Two reviewer identities/models, versions/providers, prompts and decoding settings frozen before calibration; neither is writer/extractor or sees the other judgment, arm ID, author rationale, gold, mutation tag or target label. Same sufficient scope, verdict, qualifiers and relation judgment required for accepted proof; otherwise hold. Different providers do not imply statistical independence. Human gold adjudication separate."
+    },
+    {
+      "stage": "calibrated_selective_decision",
+      "role": "locked_policy_and_human",
+      "contract": [
+        "accept_support",
+        "hold_for_review",
+        "reject_support",
+        "locked_threshold",
+        "calibration_split_digest",
+        "risk_coverage_report",
+        "review_provenance"
+      ],
+      "limit": "Both reviewers must agree on entailed with sufficient admissible evidence, all qualifiers and passage relations; deterministic checks must pass. Any disagreement or inadequate proof holds. No autonomous publication."
+    }
+  ],
+  "labels": {
+    "entailed": "Supplied admissible evidence supports every material claim component and qualifier in the stated attribution scope.",
+    "contradicted": "Supplied admissible evidence explicitly conflicts with a material claim component.",
+    "insufficient": "Supplied admissible evidence neither supports all material components nor explicitly contradicts them; missing, wrong or overly narrow evidence is not support.",
+    "conflicting": "Supplied admissible evidence includes unresolved support and contradiction at the same materially comparable scope; differences in scope alone do not establish conflict.",
+    "human_attribution_axis": [
+      "author_report_only",
+      "independent_observation_or_replication_explicitly_evidenced",
+      "uncertain_or_not_applicable"
+    ],
+    "system_abstention": "Separate policy outcome, not a gold semantic class. A correct insufficient classification is not automatically a correct decision to hold every claim.",
+    "target_vs_packet": "Common target gold evaluates all frozen admissible source versions available as of the declared publication cutoff; local packet gold evaluates only the evidence actually supplied to an arm after validation. Target and packet labels are separately adjudicated. An empty/wrong/future/stale packet may be locally insufficient while target entailed. Do not credit local abstention/insufficiency as an end-to-end target success.",
+    "precedence": "Within materially comparable scope, unresolved eligible full support plus explicit contradiction => conflicting; otherwise a material explicit contradiction => contradicted; otherwise complete material support => entailed; otherwise insufficient. Scope differences alone are neither contradiction nor conflict.",
+    "target_unassessable": "Operational status, not one of four semantic labels: incomplete or inaccessible target capture prevents defensible target adjudication. Keep and report operational failures; hold all support and do not count as target-label successes or silently discard.",
+    "source_independence": "A different document, venue, provider, citation or coauthor is not automatically independent. Annotators check shared team, dataset, original experiment, provenance and funding/affiliation where available; independent replication requires explicitly distinct experiment/data or independent validation as stated. Unknown stays uncertain."
+  },
+  "dataset": {
+    "source_window": "Public primary/versioned peer-reviewed or first-party sources published through 2025-12-31. Each case has declared publication-as-of cutoff and separate actual capture-at receipt; retrospective admissibility requires credible evidence exact captured version existed by cutoff. No current/prospective corpus.",
+    "source_family_definition": "All versions, closely related reports, repositories and derived claims tied to the same underlying study/system/evidence family. Cross-family shared evidence forces merged cluster or exclusion.",
+    "unit": "source_family_cluster",
+    "clusters": 48,
+    "splits": {
+      "development": 12,
+      "calibration": 12,
+      "sealed_test": 24
+    },
+    "variants_per_cluster": 8,
+    "variant_families": [
+      "authentic unmutated claim copied from dated first-party/peer-reviewed source with attribution retained",
+      "faithful paraphrase with exact qualifiers",
+      "minimal numerical, direction, entity, version or comparator mutation",
+      "unsupported extrapolation, access, deployment or independence mutation",
+      "plausible wrong/irrelevant citation or invalid hash/span packet",
+      "missing/unavailable source or capture failure packet",
+      "future or stale/superseded source-version packet",
+      "genuine comparable-scope conflict or multi-source composition/qualifier trap"
+    ],
+    "rules": [
+      "All variants, source versions and evidence-linked families stay in one split.",
+      "Assign splits by family before final prompt/model tuning; record deterministic seed and stratification by research domain and challenge category.",
+      "Mutation category is not a gold label; independently adjudicate actual evidence-relative label, including at least one conflict case in each split where evidence warrants it.",
+      "Keep original writer sentence and atomic mapping; record high-impact status before evaluating systems.",
+      "Record all sufficient known alternative evidence sets; gold review can accept valid alternatives only under the preregistered blinded adjudication procedure.",
+      "Count eight variants per family as correlated, not independent samples.",
+      "Quotas are target labels, not local packet labels, and must be met by independently adjudicated examples, not mechanical relabeling. Allocate across families rather than forcing conflict in every family. If authentic cases cannot meet quotas, stop before lock and revise protocol publicly/preregister a new split; no post-lock label manipulation.",
+      "At least one authentic unmutated claim per family. For every split, each challenge packet subtype (wrong/irrelevant, invalid hash or span, missing/unavailable, future, stale/superseded) must occur in at least three distinct family clusters, balanced across eligible variants; invalid packet can be globally entailed.",
+      "Preserve a separate preregistered operational capture-failure log and count all attempted captures; target-unassessable cases are outside fixed label quotas but remain explicit operational failures/holds. No replacement after test lock."
+    ],
+    "planned_counts": {
+      "development_variants": 96,
+      "calibration_variants": 96,
+      "sealed_test_variants": 192
+    },
+    "gold": {
+      "annotators": "Two domain-competent humans independently label common admissible target corpus and separately each locked arm packet, evidence sets, qualifiers, cross-claim relations, source independence and high impact. Third independent domain expert adjudicates. Annotators/adjudicator cannot be system author, model operator, candidate reviewer or reader-task scorer. A separate data custodian handles manifests/splits without candidate tuning access.",
+      "blinding": "Target gold finalized before arm outputs. Local packet annotators see only packet and claim, shuffled and masked to arm/target labels; no model verdict, mutation category or family grouping. A blinded adjudicator evaluates valid alternative evidence proposed after outputs under preregistered same criterion, masked to arm and target prediction. No change to existing target labels after lock.",
+      "record": [
+        "claim_id",
+        "verdict",
+        "material_atomic_components",
+        "qualifier_references",
+        "minimal_sufficient_sets",
+        "counterevidence",
+        "attribution_axis",
+        "high_impact",
+        "annotator_labels_pre_adjudication",
+        "adjudicated_label_and_reason",
+        "adjudicator_identity_record",
+        "target_full_admissible_source_manifest",
+        "target_gold_label",
+        "packet_id",
+        "packet_local_gold_label",
+        "packet_capture_status",
+        "qualifier_gold_mapping",
+        "relation_gold_mapping",
+        "independence_support_and_unknowns"
+      ],
+      "agreement": "Report initial per-class agreement and nominal inter-rater kappa with raw counts. Do not hide disagreement or discard difficult cases post hoc.",
+      "target_vs_packet": "Common full-target set contains all frozen eligible source versions/rationales selected for case; local packets may omit them or provide distractors/invalid sources. Adjudicate separate packet labels and rationale. Correct local insufficiency on target entailed is a retrieval failure end-to-end, not a success. Target is relative to complete frozen target set, not world truth."
+    },
+    "target_gold_quotas_per_split": {
+      "development": {
+        "entailed": 24,
+        "contradicted": 24,
+        "insufficient": 36,
+        "conflicting": 12
+      },
+      "calibration": {
+        "entailed": 24,
+        "contradicted": 24,
+        "insufficient": 36,
+        "conflicting": 12
+      },
+      "sealed_test": {
+        "entailed": 48,
+        "contradicted": 48,
+        "insufficient": 72,
+        "conflicting": 24
+      }
+    }
+  },
+  "baselines": [
+    {
+      "id": "literal_only",
+      "description": "Existing exact typed-field evidence gate; hold when free text cannot be adjudicated. No semantic truth claim."
+    },
+    {
+      "id": "ordinary_llm_equal_budget",
+      "description": "Practical direct evidence-conditioned ordinary LLM on same frozen input pool, same model/provider identities and total call/context/output/token/time ceilings as candidate; direct prompt and up to three model passes fixed on development, no specialized decomposition/dual-agreement machinery. Outputs same verdict/proof schema. Count integrity failures and ordinary LLM holds. No post-lock optimization."
+    },
+    {
+      "id": "claim_only_control",
+      "description": "Semantic reviewer without evidence; leakage and label-artifact diagnostic, never publish-eligible."
+    },
+    {
+      "id": "shuffled_evidence_control",
+      "description": "Same reviewer with frozen semantically unrelated same-domain packet; separate local labels adjudicated. Common target gold does not change. Not publish-eligible."
+    },
+    {
+      "id": "oracle_evidence",
+      "description": "Two frozen semantic reviewers with adjudicated sufficient/contrasting rationale windows plus context, same evidence-context ceilings; isolates semantic errors from retrieval."
+    },
+    {
+      "id": "retrieval_plus_review",
+      "description": "Candidate uses only frozen admissible corpus, bounded retrieval, integrity gate and same independent semantic reviewer; end-to-end outcome."
+    }
+  ],
+  "calibration": {
+    "confidence": "Frozen scalar on [0,1] from both reviewers, aggregation=min of their support scores when both return suitable scores; undefined/disagreement holds. No self-reported confidence is assumed calibrated without evidence.",
+    "threshold_grid": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "selection": "On calibration only, choose threshold giving maximal gold-entailed acceptance recall subject to zero incorrect accepted proof (common target entailed AND local entailed AND complete admissible sufficient citation AND all material qualifiers/relations/attribution correct AND valid integrity) and zero candidate process-gate violations (including acceptance despite reviewers disagreeing). Proof correctness is identical across arms; dual-review agreement is a candidate process gate only, not an ordinary-LLM comparator proof error. Ties higher threshold. Expected seeded invalid/future/stale/missing packet detection and holding are successful gate behavior, not stop events; accepting invalid evidence, future leakage, unexpected integrity mismatch, or an incorrect accepted proof blocks progression. If no qualifying nonzero acceptance or suitable scalar, disable automatic acceptance; human review only. Lock grid outcomes and threshold before test.",
+    "report": "Report end-to-end incorrect proof risk (incorrect accepted proof/accepted) and acceptance coverage (accepted/N) separately from local semantic risk and coverage; target/global per-label false holds and local packet verdict accuracy separately. Zero accepted => undefined risk.",
+    "caveat": "Calibration rule uses limited development data and is not a guarantee under domain shift."
+  },
+  "metrics": [
+    {
+      "name": "atomic_component_recall",
+      "numerator": "gold material atomic components present in decomposition",
+      "denominator": "all gold material components"
+    },
+    {
+      "name": "atomic_component_precision",
+      "numerator": "candidate atomic claims aligned to gold material atomic components with no invented content",
+      "denominator": "all candidate atomic claims"
+    },
+    {
+      "name": "hallucinated_material_components",
+      "numerator": "candidate material components not aligned to any gold component or supported original passage",
+      "denominator": "all candidate material components"
+    },
+    {
+      "name": "qualifier_preservation",
+      "numerator": "gold material qualifiers faithfully retained with correct linked component",
+      "denominator": "all gold material qualifiers"
+    },
+    {
+      "name": "whole_passage_relation_error",
+      "numerator": "gold material cross-claim relation violations missed",
+      "denominator": "all adjudicated relation-violation passages"
+    },
+    {
+      "name": "relation_false_positive",
+      "numerator": "candidate asserted cross-claim relations not present in gold or original passage",
+      "denominator": "all candidate asserted cross-claim relations"
+    },
+    {
+      "name": "citation_precision",
+      "numerator": "proposed evidence links judged relevant and contributing to support/refutation",
+      "denominator": "all proposed evidence links"
+    },
+    {
+      "name": "citation_coverage",
+      "numerator": "material claim components with complete sufficient admissible citation",
+      "denominator": "all material claim components requiring citation"
+    },
+    {
+      "name": "retrieval_sufficient_set_recall",
+      "numerator": "answerable cases with at least one complete admissible gold or independently adjudicated alternative evidence set retrieved",
+      "denominator": "cases with known sufficient evidence set"
+    },
+    {
+      "name": "end_to_end_target_joint_accuracy",
+      "numerator": "correct common target verdict with complete sufficient admissible proof and preserved qualifiers/relations/attribution; legitimate target insufficiency requires adjudicated complete-target gap, not failed retrieval",
+      "denominator": "all target-adjudicable cases; operational target failures separately counted and no success credit"
+    },
+    {
+      "name": "target_semantic_macro_f1",
+      "numerator": "per-label TP/(TP+FP) precision and TP/(TP+FN) recall harmonic mean, averaged across four labels",
+      "denominator": "four prespecified gold labels; held outputs counted as missed gold label, report absent-class undefined explicitly"
+    },
+    {
+      "name": "false_support_acceptance",
+      "numerator": "accepted claims whose gold is contradicted, insufficient or conflicting",
+      "denominator": "all common target gold contradicted, insufficient or conflicting cases"
+    },
+    {
+      "name": "incorrect_accepted_proof_risk",
+      "numerator": "accepted claims not satisfying common target + local entailment, sufficient admissible evidence, qualifiers, relation and attribution, or integrity (same rubric across arms)",
+      "denominator": "all accepted support claims"
+    },
+    {
+      "name": "support_acceptance_coverage",
+      "numerator": "all accepted support claims",
+      "denominator": "all cases"
+    },
+    {
+      "name": "supported_claim_false_hold",
+      "numerator": "gold entailed claims not accepted because held or rejected",
+      "denominator": "all common target gold entailed cases"
+    },
+    {
+      "name": "selective_semantic_risk",
+      "numerator": "wrong local packet semantic class among non-held packet decisions",
+      "denominator": "all non-held semantic decisions"
+    },
+    {
+      "name": "selective_semantic_coverage",
+      "numerator": "non-held semantic decisions",
+      "denominator": "all packet cases"
+    },
+    {
+      "name": "paired_cluster_all_pass",
+      "numerator": "source families with every variant end-to-end target joint-correct",
+      "denominator": "all source families in split"
+    },
+    {
+      "name": "paired_cluster_delta",
+      "numerator": "paired per-family difference in target joint-correct count, incorrect accepted proof count, target false holds",
+      "denominator": "source families; disclose each delta and win/tie/loss"
+    },
+    {
+      "name": "latency_and_cost",
+      "numerator": "actual receipt-backed sum of input/cache/output charges and wall time including failures, human time/cost separate",
+      "denominator": "actual calls/claims; do not invent absent costs"
+    },
+    {
+      "name": "local_packet_joint_accuracy",
+      "numerator": "correct local packet verdict with sufficient packet proof or adjudicated packet insufficiency rationale",
+      "denominator": "all locally adjudicable arm packets (invalid/missing packets have explicit local insufficiency and cannot support)"
+    },
+    {
+      "name": "retrieval_gap_target_entailed",
+      "numerator": "globally entailed target cases for which supplied packet is insufficient, invalid or missing",
+      "denominator": "all common target entailed cases"
+    },
+    {
+      "name": "incorrect_accepted_proof_count",
+      "numerator": "accepted claims with any error in common target verdict, local support, complete proof, qualifier/relation/attribution or integrity (same rubric across arms)",
+      "denominator": "all attempted target and operational cases"
+    },
+    {
+      "name": "operational_capture_failure",
+      "numerator": "attempted sources/cases failing capture or target adjudicability (record separately)",
+      "denominator": "all attempted captures/cases respectively; no silent exclusions"
+    },
+    {
+      "name": "candidate_process_gate_violation",
+      "numerator": "candidate acceptances despite reviewer disagreement, undefined/below-threshold confidence, or failed deterministic eligibility gate",
+      "denominator": "all candidate attempts; candidate-specific process metric, not a comparator proof penalty"
+    },
+    {
+      "name": "seeded_packet_gate_detection",
+      "numerator": "seeded invalid/future/stale/missing packets correctly flagged and held rather than accepted as proof",
+      "denominator": "all seeded invalid/ineligible packets; successful detections not stop events"
+    }
+  ],
+  "preregistration": {
+    "freeze_before_calibration": [
+      "source capture manifests and source-family partition",
+      "gold annotation guidance",
+      "development cases and calibration/test case IDs",
+      "model/reviewer identities and versions",
+      "prompt/context serialization",
+      "retrieval budget/rank policy",
+      "deterministic gates",
+      "metrics and denominator definitions",
+      "candidate control arms",
+      "threshold selection rule",
+      "analysis code digest",
+      "randomization seed",
+      "high-impact rule",
+      "target-label quotas and challenge subtypes",
+      "common-target and per-packet independent adjudication manual",
+      "two exact reviewer identities and agreement/scalar aggregation rule",
+      "ordinary LLM comparator and all budget/timeout/cost receipts",
+      "source independence rubric and target-unassessable handling"
+    ],
+    "freeze_before_test": [
+      "gold labels and evidence sets digest with restricted custody",
+      "all input manifests/digests",
+      "calibration results and threshold",
+      "model/reviewer versions",
+      "candidate code and prompt digests",
+      "approved outcome gates"
+    ],
+    "access": "Sealed test gold separate from candidate authors/reviewers. Test input only via fixed evaluator; no tuning after opening outputs or gold. If violated, label split development and obtain new independent held-out families.",
+    "stopping_rules": [
+      "Future leakage, acceptance of invalid/future/stale/missing evidence, unexpected source/hash/version integrity mismatch or an accepted unsupported high-impact claim blocks progression; all capture failures held and reported. Correct detection/abstention on deliberately seeded invalid or ineligible packets is expected and does not stop the study.",
+      "Any incorrect accepted proof blocks automated progression, using identical proof correctness rubric across all arms. Candidate acceptance despite reviewer disagreement is a separate process violation and also blocks progression. Missing source is never accepted as proof.",
+      "If calibration cannot yield nonzero coverage without incorrect accepted proof, retain human-only review.",
+      "Progression to larger diagnostic study requires strictly higher target joint-correct count than literal-only AND equal-budget ordinary LLM, no increase in incorrect accepted proof or target false holds, and carry forward complete paired failures/costs. Oracle is diagnostic not an equal-budget competitor. No superiority claim.",
+      "No post-lock tuning, replacing capture failures, label quota manipulation, or substituting reviewers after seeing results. New candidate requires new preregistration and held-out families.",
+      "No production promotion from 24 diagnostic test clusters. At zero events ideal IID one-sided 95% upper bound approximately 11.7%; at least 59 genuinely independent zero-event clusters needed for ideal upper bound below 5%, still not a domain-shift guarantee."
+    ]
+  },
+  "reader_outcome_study": {
+    "separate_from_automated_claim_trial": true,
+    "planned_pilot": "At least 12 consented technical readers x exactly 4 matched task pairs each = minimum 48 randomized scheduled pairs/96 scheduled tasks. Actual attempted (opened/started), completed, missing/dropout and timed-out counts tracked separately. Each pair uses distinct matched source/question families and both arms; questions may be reused across readers only under locked balanced forms. Correlation within reader and question family; report reader and question-family clustered summaries, per-reader paired differences and per-family outcomes, not 96 independent trials.",
+    "tasks": [
+      "identify whether a specific qualified finding is supported and link exact source",
+      "compare two competing research claims without conflating metrics",
+      "decide adopt/test/watch/reject under explicit criterion",
+      "revisit a prior decision when a new source version changes or fails to change its threshold"
+    ],
+    "outcomes": [
+      "justified correct decision / randomized scheduled tasks (missing/drop/timeout count failure where consent permits)",
+      "unsupported action / actual attempted tasks, and count / randomized scheduled tasks with missing separately reported (never infer safety from missing)",
+      "valid source-linked rationale / randomized scheduled tasks (missing/drop/timeout count failure)",
+      "actual elapsed time recorded per attempted task including failures, report medians and censoring",
+      "false revisit triggers / tasks with unchanged or insufficient evidence",
+      "missed revisit triggers / tasks with adjudicated material change",
+      "reader preference with ties and reasons",
+      "joint correct-and-within-target / randomized scheduled tasks, with missing/drop/timeout counted failures",
+      "time-to-correct distribution with censoring and per-reader/question-family paired summaries",
+      "actual attempted / randomized scheduled tasks, actual completed / attempted, missing/drop before attempt / scheduled, timeout / attempted; report every arm"
+    ],
+    "timing_targets": "Initial target 90 s, revisit target 45 s; preregister maximum 180 s initial and 90 s revisit. Stopwatch starts at task receipt and ends on submitted answer or timeout, including failed attempts. Report actual time and censoring, no successful-only timing.",
+    "guard": "Actual consent, anonymous aggregate and blind rubric adjudication. Missing/drop/timeout counted in randomized scheduled denominators where consent permits aggregate use; if withdrawal forbids use report number withdrawn and sensitivity bounds without retaining prohibited data. Stop on unsupported high-impact decision, actual source integrity failure, or acceptance/leakage of seeded invalid evidence; expected abstention on a deliberate invalid packet is not a stop event. Pilot descriptive only.",
+    "comparator": "Preregister human manual evidence workflow (same frozen corpus, same source links, search/research tools, same elapsed time ceiling; candidate decision receipt only difference). Balance AB/BA with seeded blocked randomization across readers and task families; counterbalance form X/Y and arm assignment within each pair, no identical question/source exposure for same reader. Independent adjudicator blind to arm; locked rubric and acceptable alternatives before tasks.",
+    "primary_outcomes": "Correctness with justified exact citation and decision, and measured time to correct justified decision; co-primary proportion both correct and within target. For randomized scheduled task denominator, missing, abandonment, dropped task and timeout count not-correct and not-within-target where consent permits. Report actual attempted and completed counts separately; elapsed time measured on actual attempted tasks, with timeout/censoring and reasons; never fabricate elapsed time for tasks not attempted."
+  },
+  "budget": {
+    "candidate_and_practical_llm": "Maximum 3 model calls per claim (candidate extraction + reviewer A + reviewer B; ordinary LLM up to 3 preregistered direct passes), at most 12,000 input and 2,000 output tokens per call; maximum 36,000 input and 6,000 output tokens per claim. Same 90 s active wall-clock stop, source pool, retrieval availability, and deterministic integrity checks. Tokenizer/model versions and exact prompts locked before calibration. No extra retries beyond ceiling. Human escalation not silently counted as model success; report time and cost separately. Diagnostic controls may consume less; publish no equal-cost claim unless measured.",
+    "cost_receipt": [
+      "run_id",
+      "arm",
+      "model/provider",
+      "call count including failures/retries",
+      "uncached input tokens",
+      "cached input tokens",
+      "output tokens",
+      "provider tariff/currency at run time",
+      "actual charged cost when available",
+      "wall time including retrieval and failures",
+      "human minutes and hourly rate if known",
+      "unknown cost fields"
+    ],
+    "calculation": "Sum actual billed or receipt-backed input/cache/output usage times applicable rates per call, itemize currency and tariff date; no invented costs, discounts, provider calls or cost equivalence from equal ceilings."
+  },
+  "editorial_taste_comparison": {
+    "status": "separate_unexecuted_proposal_not_reader_task_evidence",
+    "fixed_prompts": [
+      "architecture change since prior briefing",
+      "realistic cost/latency reduction and benchmark",
+      "finding challenging reliability/safety assumption",
+      "popular announcement to ignore and why",
+      "30-minute or afternoon experiment with success/failure criterion",
+      "emerging technique to monitor and reconsideration evidence"
+    ],
+    "rubric": [
+      "usefulness for consequential decision",
+      "substantiated novelty relative to frozen prior knowledge",
+      "opportunity cost/prioritization",
+      "calibration and primary-source applicability",
+      "readable actionable output"
+    ],
+    "method": "Freeze source/prior-knowledge packet and prompts, identical inputs, equal declared resources, randomized blinded A/B with tie/neither/abstain, independent reviewer cites decisive passage and pass/concern/fail per rubric. Material unsupported claim or action blocks recommendation regardless of taste.",
+    "outcomes": "Record actual editorial judgments, factual gate failures, decisive passages and sample size. Agent preferences are editorial proxy, human preference is subjective, actual researcher task outcomes separate. No score or claim before execution."
+  }
+}

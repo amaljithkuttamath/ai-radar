@@ -1,0 +1,9 @@
+# Actual historical excerpt-relative free-text diagnostic
+
+Six selected captured Dec 30 research sources, two author-written claims per source, 12 opaque shuffled challenge IDs. Separate gold (6 entailed / 4 contradicted / 2 insufficient) and exact short source excerpts with offsets and UTF-8 hashes were frozen before the reader saw the unlabeled challenges. A fresh-context same-family reader made predictions solely from supplied excerpts. An independent context-separated reviewer reconstructed all labels, verified complete sentence composition and all 24 span occurrences (12 unique exact spans), body hashes and metadata against the authorized source packet. Raw full source bodies are not included.
+
+- **12/12** label matches, **12/12** gold minimum sufficient evidence sets covered, **4/4** decisive contradiction span sets matched, **6/6** paired source clusters.
+- Conditional denominator broadened to all runs: insufficient, not contradicted. Separate raw decode measurement and maximum context residency: insufficient for simultaneous throughput, not contradicted.
+- Unknown outcome versus known failure, current active requirements versus eventual requirements, significance inversion, and strict promotion versus ties are explicit contradictions.
+
+The task supplies known evidence, not retrieval. A negative decisive span need not prove every unchanged clause; complete claim meaning judged against both supplied spans. Six curated sources and author-written minimal mutations are open-development historical, same-family context-separated proxies, neither human-adjudicated gold nor an independently authenticated provider. No generalization, model efficacy, full-paper validation or publication decision is implied. This is distinct from the unexecuted 48-family semantic-review protocol and distinct from the prospective Jan2–4 retrieval study. No tuning on these twelve scored claims for a claimed blind benefit.

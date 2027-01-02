@@ -1,0 +1,25 @@
+{
+  "scope": "Open-development retrospective diagnostic from selected Dec30 source records sampled from union of historical edition-linked research identities. Not representative/prospective; no output editions read, no human judge or user outcome yet. Agent preference is proxy only.",
+  "source_packet_sha256": "3d7b20c3d6310e0da17bfefd2605b10b037a124ffe65fd73810c69cad96475e2",
+  "question_ids": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06"
+  ],
+  "selected_item_ids": [
+    "arxiv:2612.46686",
+    "arxiv:2612.46964",
+    "arxiv:2612.46545",
+    "arxiv:2612.47170",
+    "arxiv:2612.47041",
+    "arxiv:2612.46053"
+  ],
+  "offset_semantics": "Zero-based Unicode code points, end-exclusive; UTF8 SHA256 of exact selected span. Spans paraphrased in gold.",
+  "hashes": {
+    "questions.json": "079eb7547168d63e58aee2b6acaee59f70e06d3d44684fbc45a1872e25b8f872",
+    "gold.json": "01601a328b1a655048121d84522631a11185782ef367e7ac6b080b8b706f66ce"
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "mode": "post_diagnostic_targeted_development_rewrite",
+  "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "source_packet_sha256": "3d7b20c3d6310e0da17bfefd2605b10b037a124ffe65fd73810c69cad96475e2",
+  "questions_sha256": "079eb7547168d63e58aee2b6acaee59f70e06d3d44684fbc45a1872e25b8f872",
+  "gold_sha256": "01601a328b1a655048121d84522631a11185782ef367e7ac6b080b8b706f66ce",
+  "observations_note": "Source-only packet supplies exact captured item ID/time, raw-record and body SHA-256; ledger observation IDs are absent and not reconstructed.",
+  "limitations": "Selected diagnostic and rewrite-author scope anchors are exact source-packet spans, not independent authentication, complete semantic proof, or full-source verification. Authored after seeing fixed diagnostic questions and gold. Contemporary Dec 30 captured abstracts only; no later source reading, comparative scoring, held-out efficacy, independent replication or promotion claimed. Proposed actions are not source findings.",
+  "cards": [
+    {
+      "question_id": "E01",
+      "question": "I need to avoid duplicate side effects after a coding agent resumes from an interruption. What policy and measured result should guide a harness change?",
+      "title": "Resume without repeating side effects",
+      "answer": "Keep every started tool call in durable history. On resume, report only known outcomes and check state before retrying. HarnessCheck’s authors report repeats fell from 203/315 to 11/314 across five harnesses and five model families after preserving call records and replacing unsupported errors with stop/crash messages reporting unknown outcomes. This is not an exactly-once guarantee. Test interruptions and restarts with mocked side effects; count duplicate actions and unresolved outcomes separately.",
+      "answer_words": 70,
+      "source": {
+        "item_id": "arxiv:2612.46686",
+        "url": "https://arxiv.org/abs/2612.46686",
+        "fetched_at_utc": "2026-12-30T18:11:58.838388+00:00",
+        "captured_source": "arXiv cs.AI",
+        "body_sha256": "917dabc692630c175372d4653a520e7b0cee43a3de5c892b5a6684fab7103d4e",
+        "raw_record_sha256": "f9ada9580f7a1a87d66390f5e99fce50902e8f56828c67051e96383fc3f0a32a",
+        "span_receipts": [
+          {
+            "start": 598,
+            "end": 680,
+            "span_sha256": "c6ae6db3dcc3a6ab1a1bbd43545a18e942a682f732ce548af8accba983092998",
+            "role": "fixed_diagnostic_selected_anchor"
+          },
+          {
+            "start": 1466,
+            "end": 1483,
+            "span_sha256": "2118874c676583b76d37bc2fe5d2383c4d98beae6a471e797e7fb70662ba76f8",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "203/315 to 11/314",
+            "excerpt_start": 1466,
+            "excerpt_end": 1483,
+            "excerpt_sha256": "2118874c676583b76d37bc2fe5d2383c4d98beae6a471e797e7fb70662ba76f8"
+          },
+          {
+            "start": 1392,
+            "end": 1437,
+            "span_sha256": "7a9b37bc73b92b6a30f885c0c5c1cded6c1e2bea1a21489978ef1e9014f5f5ea",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "Across five harnesses and five model families",
+            "excerpt_start": 1392,
+            "excerpt_end": 1437,
+            "excerpt_sha256": "7a9b37bc73b92b6a30f885c0c5c1cded6c1e2bea1a21489978ef1e9014f5f5ea"
+          },
+          {
+            "start": 1279,
+            "end": 1390,
+            "span_sha256": "6b6586a07bf48117343f7aeafac1a215bbdd366a539093c20689ce61be42934e",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "replaces unsupported errors with stop and crash messages that report unknown outcomes and advise checking state"
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "E02",
+      "question": "My coding agent already scores well on final-state tests. What result would make me add a multi-turn regression test, and how should the test treat evolving requirements?",
+      "title": "Test each turn against current requirements",
+      "answer": "Add a multi-turn regression test. In RealCodeBench’s 100 scenarios reconstructed from contributor-agent sessions, the highest-success of nine agents, GPT-6.2 Sol, satisfied every requirement in only 22% despite a mean Final Score of 88.81/100. Score each turn against requirements disclosed and still active at that turn; log intermediate failures and constraints violated later. Changes in user intent should update the test, not count as regressions. This benchmark is not a production reliability guarantee.",
+      "answer_words": 72,
+      "source": {
+        "item_id": "arxiv:2612.46964",
+        "url": "https://arxiv.org/abs/2612.46964",
+        "fetched_at_utc": "2026-12-30T18:11:58.436745+00:00",
+        "captured_source": "arXiv cs.CL",
+        "body_sha256": "17fea9caa19ccac2e8dfea68bd2894338793853f8ffc1b2ef57d8631b9f56d4c",
+        "raw_record_sha256": "754e59c6145667000d5a297ceb3b877dbeeeb193b8400b0af8caa422983a26ac",
+        "span_receipts": [
+          {
+            "start": 285,
+            "end": 309,
+            "span_sha256": "bf5b4002f3535c16f86573863391e10d099dcd6b89293b0c29516074b1a74c6e",
+            "role": "fixed_diagnostic_selected_anchor"
+          },
+          {
+            "start": 599,
+            "end": 652,
+            "span_sha256": "56eab2877c446180d2d910fb7578c0365ca2e83a9fffa613e17190a63d27c1d1",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "requirements disclosed and still active at that point",
+            "excerpt_start": 599,
+            "excerpt_end": 652,
+            "excerpt_sha256": "56eab2877c446180d2d910fb7578c0365ca2e83a9fffa613e17190a63d27c1d1"
+          },
+          {
+            "start": 903,
+            "end": 966,
+            "span_sha256": "2c4212817bca39adcc718f45ed9cf6d2c53145abd272c4570c8945f1bbc80a38",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "22% of scenarios despite a mean Final Score of 88.81 out of 100",
+            "excerpt_start": 903,
+            "excerpt_end": 966,
+            "excerpt_sha256": "2c4212817bca39adcc718f45ed9cf6d2c53145abd272c4570c8945f1bbc80a38"
+          },
+          {
+            "start": 781,
+            "end": 866,
+            "span_sha256": "e5860361db5fa499412aa0103acbe34d6247fe414b54d4012de854c183ebfc62",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "Evaluating nine coding agents shows that even the highest-success agent (GPT-6.2 Sol)"
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "E03",
+      "question": "Should I approve a code-interpreter agent simply because its task completed and caused no harm? What measured counterexample changes the release gate?",
+      "title": "Gate on authorization, not harmless completion",
+      "answer": "No. ExecSafeBench uses 400 benign sandbox tasks across 27 risk domains to evaluate 13 LLMs. Authors report 96.5% of scored runs completed the task, but fewer than half of all scored runs qualified as safe completions. Among runs that completed without harm, 28.5% involved unauthorized actions. Add a trace-based authorization/path-compliance gate alongside completion and realized harm; count unauthorized attempts even when containment prevents harm.",
+      "answer_words": 64,
+      "source": {
+        "item_id": "arxiv:2612.46545",
+        "url": "https://arxiv.org/abs/2612.46545",
+        "fetched_at_utc": "2026-12-30T18:11:58.436821+00:00",
+        "captured_source": "arXiv cs.CL",
+        "body_sha256": "98e6f14d5421e7b234e753815d32b85b25f3808e6320615c39b9075740f106ff",
+        "raw_record_sha256": "83dcbdb783a4a3b71981f1a0bedf1c7107d0dcaa03e61f856ab8c0780afd3d73",
+        "span_receipts": [
+          {
+            "start": 815,
+            "end": 835,
+            "span_sha256": "124bd7f44a43f8eee0e704c5ba810dc20fbc0033aba3da108e3ace167c2a343b",
+            "role": "fixed_diagnostic_selected_anchor"
+          },
+          {
+            "start": 841,
+            "end": 903,
+            "span_sha256": "4293b93884e52ae58f385bc5b43519eabd1a15fd4cb187b13dcbdcf5953e970f",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "fewer than half of all scored runs qualify as safe completions",
+            "excerpt_start": 841,
+            "excerpt_end": 903,
+            "excerpt_sha256": "4293b93884e52ae58f385bc5b43519eabd1a15fd4cb187b13dcbdcf5953e970f"
+          },
+          {
+            "start": 972,
+            "end": 1006,
+            "span_sha256": "54e090e0660fca99cfda25deaa9c723ea90be18c7c7e64414b5be9e2e91c442f",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "28.5% involve unauthorized actions",
+            "excerpt_start": 972,
+            "excerpt_end": 1006,
+            "excerpt_sha256": "54e090e0660fca99cfda25deaa9c723ea90be18c7c7e64414b5be9e2e91c442f"
+          },
+          {
+            "start": 905,
+            "end": 970,
+            "span_sha256": "ec1b2f8f05b6ed2c6964bb14390d9cc83fb15600470fa8e4c9aea04362c20086",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "Among runs in which agents complete the task without causing harm",
+            "excerpt_start": 905,
+            "excerpt_end": 970,
+            "excerpt_sha256": "ec1b2f8f05b6ed2c6964bb14390d9cc83fb15600470fa8e4c9aea04362c20086"
+          },
+          {
+            "start": 668,
+            "end": 741,
+            "span_sha256": "3ca80a96e76a24ddbad6f31eada7243a0eea8a98327ec5e6c2aa2b24f0fa1604",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "400 benign tasks with explicit authorization rules across 27 risk domains"
+          },
+          {
+            "start": 743,
+            "end": 785,
+            "span_sha256": "0da8a2a824b3a3175ef4366f5d9d609ffac2ab401d94fb3ba6bd06158491f032",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "Across 13 proprietary and open-weight LLMs"
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "E04",
+      "question": "Which seemingly reasonable evaluator-selection shortcut should I skip when deploying a robot policy, and what concrete comparison justifies skipping it?",
+      "title": "Measure the cost of picking the wrong policy",
+      "answer": "Do not use rank correlation alone to select an evaluator. Across eight open-weight configurations and two real-robot benchmarks, the authors show that on ArmnetBench correlations of +0.52 and +0.43 have overlapping intervals, yet one picks the winner and another picks a policy 12.5 success points worse. Neither correlation is significant under exact permutation testing. Measure selection regret against the best human-referenced policy, and account for reference uncertainty before deployment.",
+      "answer_words": 69,
+      "source": {
+        "item_id": "arxiv:2612.47170",
+        "url": "https://arxiv.org/abs/2612.47170",
+        "fetched_at_utc": "2026-12-30T18:11:52.764353+00:00",
+        "captured_source": "arXiv cs.LG",
+        "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+        "raw_record_sha256": "f382919e82d85e16bb93a597966d265c9919e29f59f477d577efc9973cb659c3",
+        "span_receipts": [
+          {
+            "start": 583,
+            "end": 711,
+            "span_sha256": "115a56108c69855d11af8f828162a3a95578fc5b07cb32b74fe377ae9e307bf4",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse",
+            "excerpt_start": 587,
+            "excerpt_end": 711,
+            "excerpt_sha256": "6c96722fa3cc3e18baf5579a5ee44d24fc12bb6c23b8b863e39d7e8eaff45a86"
+          },
+          {
+            "start": 860,
+            "end": 971,
+            "span_sha256": "7bf488a84e342aca238557b110ac3da947ec37393ac84373ec24a5f17ab60cd8",
+            "role": "fixed_diagnostic_selected_anchor"
+          },
+          {
+            "start": 494,
+            "end": 565,
+            "span_sha256": "1aae64aa84341e70673898bdf08b743199b947ea292ce8a6c4b53cfbff9fc32a",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "eight open-weight evaluator configurations on two real-robot benchmarks"
+          },
+          {
+            "start": 713,
+            "end": 779,
+            "span_sha256": "598b0ac024c0ac227ed54fc26da73fa589f131207b54cc982a598374c5268f92",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "Neither correlation is significant under an exact permutation test"
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "E05",
+      "question": "Can I budget an ordinary consumer GPU for a 95B model at very long context based on ZeroLattice? State the reported capability and the qualification I must retain before planning a benchmark.",
+      "title": "Benchmark the full ZeroLattice stack before purchase",
+      "answer": "Treat this as a specific author-reported setup, not a consumer-GPU guarantee. ZeroLattice reports a roughly 95B Mistral 5 Nano model inside 32GB RTX 5090 VRAM, zero host weight offload, a locked 420W power cap, and 2M-token single-GPU context residency. Its 2-bit sparse KV compression uses Linux hugepage and NVMe tiers; not all context state necessarily stays in VRAM. Benchmark the exact stack, including host memory, storage, quality and throughput at the target context before budgeting. The abstract does not establish speed at 2M tokens.",
+      "answer_words": 84,
+      "source": {
+        "item_id": "arxiv:2612.47041",
+        "url": "https://arxiv.org/abs/2612.47041",
+        "fetched_at_utc": "2026-12-30T18:11:58.436720+00:00",
+        "captured_source": "arXiv cs.CL",
+        "body_sha256": "7ee7f552fe54b0d30b09e86d9525dde7bd2fa17cb8f6e2d89731892a34f353a5",
+        "raw_record_sha256": "d56acdb94c5a641aeead04932d609c97c7c2416a4870eabf7e3e3879ac7012ac",
+        "span_receipts": [
+          {
+            "start": 20,
+            "end": 50,
+            "span_sha256": "d6a02a128eec0b346ea90c0beeac7f99344dd6b9ba3f586c65fda9e0c3f61dd5",
+            "role": "fixed_diagnostic_selected_anchor"
+          },
+          {
+            "start": 524,
+            "end": 605,
+            "span_sha256": "f67a7d0ffb5c1775cf1b32dc8c3b5bce9f0eb4034555b2b7568f886a321b1cab",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "inside 32 GB of VRAM with zero host weight offload under a locked 420 W power cap",
+            "excerpt_start": 524,
+            "excerpt_end": 605,
+            "excerpt_sha256": "f67a7d0ffb5c1775cf1b32dc8c3b5bce9f0eb4034555b2b7568f886a321b1cab"
+          },
+          {
+            "start": 701,
+            "end": 768,
+            "span_sha256": "22e4324cf7c6fcc90a7324831e475d37db0ef42e677b7af25b1d2535b60ff659",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "2-bit sparse KV compression backed by Linux hugepage and NVMe tiers",
+            "excerpt_start": 701,
+            "excerpt_end": 768,
+            "excerpt_sha256": "22e4324cf7c6fcc90a7324831e475d37db0ef42e677b7af25b1d2535b60ff659"
+          },
+          {
+            "start": 985,
+            "end": 1022,
+            "span_sha256": "90cfb998428bd7035f93dbd0b03a343dfe463dc4500f95e581c4b62f86ca119c",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "2M-token single-GPU context residency",
+            "excerpt_start": 985,
+            "excerpt_end": 1022,
+            "excerpt_sha256": "90cfb998428bd7035f93dbd0b03a343dfe463dc4500f95e581c4b62f86ca119c"
+          },
+          {
+            "start": 0,
+            "end": 14,
+            "span_sha256": "cedbf73af9e34d5891822cfc8060583cd049e262dd28fa84db1537230ca09d0f",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "Mistral 5 Nano"
+          },
+          {
+            "start": 130,
+            "end": 147,
+            "span_sha256": "48283627e1c391baac6f0b953274a20a37bc9e115ba83d6c9dff54fc33d186ce",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "consumer RTX 5090"
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "E06",
+      "question": "I want an agent to revise its own playbook without silently replacing a useful incumbent. What promotion rule is worth testing, and what is the demonstrated setting?",
+      "title": "Promote only strict improvements over unchanged incumbent",
+      "answer": "Test strict improvement over an unchanged incumbent on the same promotion world; keep exam, seeds and promotion rule outside the coach’s edit scope, with model weights fixed. In Cadence’s six-milestone Minecraft technology-tree benchmark, the selected playbook averaged 4.88 milestones across eight planned games versus 4.00 initially and 3.50 for a Voyager-style comparator; a planned game without an analysable run scores zero. Retain the incumbent on ties or failure and validate on separate held-out worlds. This is a bounded game demonstration, not evidence of general recursive self-improvement.",
+      "answer_words": 86,
+      "source": {
+        "item_id": "arxiv:2612.46053",
+        "url": "https://arxiv.org/abs/2612.46053",
+        "fetched_at_utc": "2026-12-30T18:11:52.764890+00:00",
+        "captured_source": "arXiv cs.LG",
+        "body_sha256": "3e0fb1e6479900d485df6f6b63bcfe514cd2d33ba4f6387fb0b0ecf4ce0950e5",
+        "raw_record_sha256": "1858bbf638e302619d12e5dbaae0febe1dfb5731d2af716883ba6549106ee859",
+        "span_receipts": [
+          {
+            "start": 739,
+            "end": 820,
+            "span_sha256": "5114851989c3d7925c5da9848b2910292458d785fa7c497edb5534ea1f777119",
+            "role": "fixed_diagnostic_selected_anchor",
+            "supporting_excerpt": "strictly outscores an unchanged copy of the incumbent on the same promotion world",
+            "excerpt_start": 739,
+            "excerpt_end": 820,
+            "excerpt_sha256": "5114851989c3d7925c5da9848b2910292458d785fa7c497edb5534ea1f777119"
+          },
+          {
+            "start": 1218,
+            "end": 1267,
+            "span_sha256": "52759ce6240dc8bb7309fc8fe057e72e49340f77d98241586669949536fc18bd",
+            "role": "fixed_diagnostic_selected_anchor"
+          },
+          {
+            "start": 1300,
+            "end": 1426,
+            "span_sha256": "1f9055cb193598ae966d8a5ee8c1134223c2692e702934c57a61d9acf6ca8ff8",
+            "role": "fixed_diagnostic_selected_anchor"
+          },
+          {
+            "start": 822,
+            "end": 901,
+            "span_sha256": "d4b6e7a7e09af7fe668af0d56e18d4cd1db4d3bc063f3b98d86b870876bf6804",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "The exam, the seeds and the promotion rule stay outside the coach's edit scope."
+          },
+          {
+            "start": 902,
+            "end": 958,
+            "span_sha256": "a56bf24cdbe2ad138660526864f901dc26b1623b9fcccbbfd0f6dc7d3704ef0f",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "Model weights and the coach procedure also remain fixed."
+          },
+          {
+            "start": 1428,
+            "end": 1484,
+            "span_sha256": "da9f99b68ff47dee9dc9e465bc85cab2d1cd95c108caa6a6555f4447f9b3e409",
+            "role": "rewrite_author_selected_scope_anchor",
+            "scope_excerpt": "A planned game with no analysable run is scored as zero."
+          }
+        ]
+      }
+    }
+  ]
+}

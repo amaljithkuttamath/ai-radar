@@ -1,0 +1,90 @@
+{
+  "challenge_sha256": "205c92b2a8ec1fa020ee454bb32be5037f5e7a7043a80ab09edc57a353b990f3",
+  "scope": "historical_Dec30_open_development_excerpt_relative",
+  "predictions": [
+    {
+      "id": "69c8abf3e340a4b0",
+      "verdict": "entailed",
+      "minimal_span_ids": ["2964697a3eb4", "b55d41591bf8"],
+      "contradiction_span_ids": [],
+      "reason": "The first span reports the model size, memory, offload and power constraints. The second separately reports raw decode and context residency; the claim does not assert simultaneous performance."
+    },
+    {
+      "id": "9d923e5a04b4ce8d",
+      "verdict": "contradicted",
+      "minimal_span_ids": ["51f320ce32a1"],
+      "contradiction_span_ids": ["51f320ce32a1"],
+      "reason": "Strictly outscores excludes a tie; the benchmark figures are supported by 55b7294fd06c. The promotion rule must retain the strict-outperformance condition."
+    },
+    {
+      "id": "a05170550431183a",
+      "verdict": "insufficient",
+      "minimal_span_ids": ["b55d41591bf8"],
+      "contradiction_span_ids": [],
+      "reason": "The decode rate and context residency are separately listed. The excerpt does not establish that decode was measured at the full 2M-token context. The memory and power claims are supported by 2964697a3eb4."
+    },
+    {
+      "id": "76a9056fe969a492",
+      "verdict": "entailed",
+      "minimal_span_ids": ["51f320ce32a1", "55b7294fd06c"],
+      "contradiction_span_ids": [],
+      "reason": "The strict promotion comparison and unchanged incumbent match; the selected-playbook eight-planned-game average and initial average also match."
+    },
+    {
+      "id": "d3950d03946c3198",
+      "verdict": "contradicted",
+      "minimal_span_ids": ["363ac896f249"],
+      "contradiction_span_ids": ["363ac896f249"],
+      "reason": "Neither correlation is significant, directly opposing both significant. The evaluator selection comparison is supported by c1c4789cb673."
+    },
+    {
+      "id": "fc57ed26fa61a332",
+      "verdict": "entailed",
+      "minimal_span_ids": ["c3a7641e5f24", "884b7f782775"],
+      "contradiction_span_ids": [],
+      "reason": "Both scored-run completion figures and the 28.5% rate restricted to harm-free completed runs match the claimed populations."
+    },
+    {
+      "id": "a82fda8a999b6c9e",
+      "verdict": "contradicted",
+      "minimal_span_ids": ["e14ad9e158a6"],
+      "contradiction_span_ids": ["e14ad9e158a6"],
+      "reason": "The fix reports unknown outcomes and advises checking state, not confirmed failures. The repeat counts and study scope are supported by a246a3ad3071."
+    },
+    {
+      "id": "4f0ea6200fefaec6",
+      "verdict": "entailed",
+      "minimal_span_ids": ["e14ad9e158a6", "a246a3ad3071"],
+      "contradiction_span_ids": [],
+      "reason": "The record-preserving fix communicates unknown outcomes and advises a state check; the reported repeat counts and study scope match."
+    },
+    {
+      "id": "11ca411ff1305251",
+      "verdict": "entailed",
+      "minimal_span_ids": ["513a00e3d1bd", "58c028643bf2"],
+      "contradiction_span_ids": [],
+      "reason": "The turn-level eligibility rule and named agent's every-requirement rate and mean final score are all directly reported."
+    },
+    {
+      "id": "5b3fbecc7416b471",
+      "verdict": "contradicted",
+      "minimal_span_ids": ["513a00e3d1bd"],
+      "contradiction_span_ids": ["513a00e3d1bd"],
+      "reason": "Evaluation is expressly limited to requirements disclosed and still active at that turn, excluding not-yet-active requirements. The agent statistics are supported by 58c028643bf2."
+    },
+    {
+      "id": "ad696150b92beb03",
+      "verdict": "insufficient",
+      "minimal_span_ids": ["884b7f782775"],
+      "contradiction_span_ids": [],
+      "reason": "The reported 28.5% denominator is runs completing without harm, not all scored runs. The all-run rate is unestablished and could coincidentally be equal; the first two figures are supported by c3a7641e5f24. The missing qualifier is completion without harm."
+    },
+    {
+      "id": "6cf8b289cc41e085",
+      "verdict": "entailed",
+      "minimal_span_ids": ["c1c4789cb673", "363ac896f249"],
+      "contradiction_span_ids": [],
+      "reason": "The benchmark, overlapping intervals, winner versus 12.5-point-worse selection, and lack of significance for both correlations match."
+    }
+  ]
+}

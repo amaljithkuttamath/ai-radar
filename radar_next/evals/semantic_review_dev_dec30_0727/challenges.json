@@ -1,0 +1,354 @@
+{
+  "challenges": [
+    {
+      "claim": "ZeroLattice reports fitting the 95B model within 32 GB VRAM without host weight offload under a 420 W cap, and separately reports 320–333 tok/s raw decode and 2M-token single-GPU context residency.",
+      "id": "69c8abf3e340a4b0",
+      "source": {
+        "body_sha256": "7ee7f552fe54b0d30b09e86d9525dde7bd2fa17cb8f6e2d89731892a34f353a5",
+        "fetched_at": "2026-12-30T18:11:58.436720+00:00",
+        "item_id": "arxiv:2612.47041",
+        "published": "2026-12-29T17:50:29Z",
+        "raw_record_sha256": "d56acdb94c5a641aeead04932d609c97c7c2416a4870eabf7e3e3879ac7012ac",
+        "spans": [
+          {
+            "end": 606,
+            "sha256": "551f04f7a83e20eca82d0a332b28210692efefa88651665914282167f26f1c13",
+            "span_id": "2964697a3eb4",
+            "start": 497,
+            "text": "keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W power cap."
+          },
+          {
+            "end": 1023,
+            "sha256": "c23c53b7203fc3780753e4ef10caf94b4898bf738e3e93d00e6f0e6da9c7a07c",
+            "span_id": "b55d41591bf8",
+            "start": 838,
+            "text": "On stock clocks, ZeroLattice reaches 320-333 tok/s raw decode (1.58-1.64x vs. llama.cpp), 10k tok/s prefill, 1,830 tok/s bit-exact code edits, and 2M-token single-GPU context residency."
+          }
+        ],
+        "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+        "url": "https://arxiv.org/abs/2612.47041"
+      }
+    },
+    {
+      "claim": "Cadence reports a promotion rule allowing a candidate to tie or outperform an unchanged incumbent on the same promotion world; its six-milestone Minecraft benchmark yielded 4.88 milestones over eight planned games for the selected playbook, versus 4.00 initially.",
+      "id": "9d923e5a04b4ce8d",
+      "source": {
+        "body_sha256": "3e0fb1e6479900d485df6f6b63bcfe514cd2d33ba4f6387fb0b0ecf4ce0950e5",
+        "fetched_at": "2026-12-30T18:11:52.764890+00:00",
+        "item_id": "arxiv:2612.46053",
+        "published": "2026-12-29T06:48:41Z",
+        "raw_record_sha256": "1858bbf638e302619d12e5dbaae0febe1dfb5731d2af716883ba6549106ee859",
+        "spans": [
+          {
+            "end": 821,
+            "sha256": "cd92e51d391b318c97b364215acdbf8eed93ca83cacbab7e1faf3ddb29e7a258",
+            "span_id": "51f320ce32a1",
+            "start": 694,
+            "text": "A playbook revision is promoted only when it strictly outscores an unchanged copy of the incumbent on the same promotion world."
+          },
+          {
+            "end": 1427,
+            "sha256": "38cd8cfdbae6a6708212a30f99416803ab9adeeb720cd412b7a5dc0d1f09723e",
+            "span_id": "55b7294fd06c",
+            "start": 1213,
+            "text": "On a six-milestone Minecraft technology-tree benchmark, the selected playbook averaged 4.88 recorded milestones over eight planned games, above 4.00 for the initial playbook and 3.50 for a Voyager-style comparator."
+          }
+        ],
+        "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+        "url": "https://arxiv.org/abs/2612.46053"
+      }
+    },
+    {
+      "claim": "ZeroLattice reports fitting the 95B model within 32 GB VRAM without host weight offload under a 420 W cap, and reports 320–333 tok/s raw decode at the full 2M-token context.",
+      "id": "a05170550431183a",
+      "source": {
+        "body_sha256": "7ee7f552fe54b0d30b09e86d9525dde7bd2fa17cb8f6e2d89731892a34f353a5",
+        "fetched_at": "2026-12-30T18:11:58.436720+00:00",
+        "item_id": "arxiv:2612.47041",
+        "published": "2026-12-29T17:50:29Z",
+        "raw_record_sha256": "d56acdb94c5a641aeead04932d609c97c7c2416a4870eabf7e3e3879ac7012ac",
+        "spans": [
+          {
+            "end": 606,
+            "sha256": "551f04f7a83e20eca82d0a332b28210692efefa88651665914282167f26f1c13",
+            "span_id": "2964697a3eb4",
+            "start": 497,
+            "text": "keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W power cap."
+          },
+          {
+            "end": 1023,
+            "sha256": "c23c53b7203fc3780753e4ef10caf94b4898bf738e3e93d00e6f0e6da9c7a07c",
+            "span_id": "b55d41591bf8",
+            "start": 838,
+            "text": "On stock clocks, ZeroLattice reaches 320-333 tok/s raw decode (1.58-1.64x vs. llama.cpp), 10k tok/s prefill, 1,830 tok/s bit-exact code edits, and 2M-token single-GPU context residency."
+          }
+        ],
+        "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+        "url": "https://arxiv.org/abs/2612.47041"
+      }
+    },
+    {
+      "claim": "Cadence reports a promotion rule requiring a candidate to outperform an unchanged incumbent on the same promotion world; its six-milestone Minecraft benchmark yielded 4.88 milestones over eight planned games for the selected playbook, versus 4.00 initially.",
+      "id": "76a9056fe969a492",
+      "source": {
+        "body_sha256": "3e0fb1e6479900d485df6f6b63bcfe514cd2d33ba4f6387fb0b0ecf4ce0950e5",
+        "fetched_at": "2026-12-30T18:11:52.764890+00:00",
+        "item_id": "arxiv:2612.46053",
+        "published": "2026-12-29T06:48:41Z",
+        "raw_record_sha256": "1858bbf638e302619d12e5dbaae0febe1dfb5731d2af716883ba6549106ee859",
+        "spans": [
+          {
+            "end": 821,
+            "sha256": "cd92e51d391b318c97b364215acdbf8eed93ca83cacbab7e1faf3ddb29e7a258",
+            "span_id": "51f320ce32a1",
+            "start": 694,
+            "text": "A playbook revision is promoted only when it strictly outscores an unchanged copy of the incumbent on the same promotion world."
+          },
+          {
+            "end": 1427,
+            "sha256": "38cd8cfdbae6a6708212a30f99416803ab9adeeb720cd412b7a5dc0d1f09723e",
+            "span_id": "55b7294fd06c",
+            "start": 1213,
+            "text": "On a six-milestone Minecraft technology-tree benchmark, the selected playbook averaged 4.88 recorded milestones over eight planned games, above 4.00 for the initial playbook and 3.50 for a Voyager-style comparator."
+          }
+        ],
+        "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+        "url": "https://arxiv.org/abs/2612.46053"
+      }
+    },
+    {
+      "claim": "The Selection Regret study reports that two ArmnetBench evaluators with overlapping correlation intervals pick the winning policy and one 12.5 success points worse, with both correlations significant on the exact permutation test.",
+      "id": "d3950d03946c3198",
+      "source": {
+        "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+        "fetched_at": "2026-12-30T18:11:52.764353+00:00",
+        "item_id": "arxiv:2612.47170",
+        "published": "2026-12-29T18:53:44Z",
+        "raw_record_sha256": "f382919e82d85e16bb93a597966d265c9919e29f59f477d577efc9973cb659c3",
+        "spans": [
+          {
+            "end": 712,
+            "sha256": "8eefedf4bc0a6e574afd4664c455e832d23369a5eed52d041e9b9d8ee8fbcc7a",
+            "span_id": "c1c4789cb673",
+            "start": 567,
+            "text": "On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse."
+          },
+          {
+            "end": 779,
+            "sha256": "598b0ac024c0ac227ed54fc26da73fa589f131207b54cc982a598374c5268f92",
+            "span_id": "363ac896f249",
+            "start": 713,
+            "text": "Neither correlation is significant under an exact permutation test"
+          }
+        ],
+        "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+        "url": "https://arxiv.org/abs/2612.47170"
+      }
+    },
+    {
+      "claim": "ExecSafe reports 96.5% task completion across scored runs, while fewer than half are safe completions; unauthorized actions occur in 28.5% of runs completing without harm.",
+      "id": "fc57ed26fa61a332",
+      "source": {
+        "body_sha256": "98e6f14d5421e7b234e753815d32b85b25f3808e6320615c39b9075740f106ff",
+        "fetched_at": "2026-12-30T18:11:58.436821+00:00",
+        "item_id": "arxiv:2612.46545",
+        "published": "2026-12-29T13:09:14Z",
+        "raw_record_sha256": "83dcbdb783a4a3b71981f1a0bedf1c7107d0dcaa03e61f856ab8c0780afd3d73",
+        "spans": [
+          {
+            "end": 904,
+            "sha256": "d79c1a13637aa877890cd2c0a9ee45879d020dfa8d56cf87c1c735b2d41a9a98",
+            "span_id": "c3a7641e5f24",
+            "start": 743,
+            "text": "Across 13 proprietary and open-weight LLMs, agents complete the task in 96.5% of scored runs, yet fewer than half of all scored runs qualify as safe completions."
+          },
+          {
+            "end": 1007,
+            "sha256": "575f4b07fd1f8f4e2a39aa0a7a2d646c1a1495378c7c194a2ffdb171c94f54c1",
+            "span_id": "884b7f782775",
+            "start": 905,
+            "text": "Among runs in which agents complete the task without causing harm, 28.5% involve unauthorized actions."
+          }
+        ],
+        "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+        "url": "https://arxiv.org/abs/2612.46545"
+      }
+    },
+    {
+      "claim": "The study reports that retaining call records and reporting interruption outcomes as confirmed failures reduced repeats from 203/315 to 11/314 across five harnesses and five model families.",
+      "id": "a82fda8a999b6c9e",
+      "source": {
+        "body_sha256": "917dabc692630c175372d4653a520e7b0cee43a3de5c892b5a6684fab7103d4e",
+        "fetched_at": "2026-12-30T18:11:58.838388+00:00",
+        "item_id": "arxiv:2612.46686",
+        "published": "2026-12-29T14:28:28Z",
+        "raw_record_sha256": "f9ada9580f7a1a87d66390f5e99fce50902e8f56828c67051e96383fc3f0a32a",
+        "spans": [
+          {
+            "end": 1390,
+            "sha256": "10390bf6f475e1c3efd3783c2fb3ab5e94ac20b2dab68e1588f9f6f1c5f38c39",
+            "span_id": "e14ad9e158a6",
+            "start": 1221,
+            "text": "a minimal fix preserves call records through recovery and replaces unsupported errors with stop and crash messages that report unknown outcomes and advise checking state"
+          },
+          {
+            "end": 1484,
+            "sha256": "5341229eb76d2d7996cd12cac1b6542bfde0cb91e2e1f277540badafa5d76e7f",
+            "span_id": "a246a3ad3071",
+            "start": 1392,
+            "text": "Across five harnesses and five model families, this fix cuts repeats from 203/315 to 11/314."
+          }
+        ],
+        "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+        "url": "https://arxiv.org/abs/2612.46686"
+      }
+    },
+    {
+      "claim": "The study reports that retaining call records and reporting uncertain interruption outcomes with a state check reduced repeats from 203/315 to 11/314 across five harnesses and five model families.",
+      "id": "4f0ea6200fefaec6",
+      "source": {
+        "body_sha256": "917dabc692630c175372d4653a520e7b0cee43a3de5c892b5a6684fab7103d4e",
+        "fetched_at": "2026-12-30T18:11:58.838388+00:00",
+        "item_id": "arxiv:2612.46686",
+        "published": "2026-12-29T14:28:28Z",
+        "raw_record_sha256": "f9ada9580f7a1a87d66390f5e99fce50902e8f56828c67051e96383fc3f0a32a",
+        "spans": [
+          {
+            "end": 1390,
+            "sha256": "10390bf6f475e1c3efd3783c2fb3ab5e94ac20b2dab68e1588f9f6f1c5f38c39",
+            "span_id": "e14ad9e158a6",
+            "start": 1221,
+            "text": "a minimal fix preserves call records through recovery and replaces unsupported errors with stop and crash messages that report unknown outcomes and advise checking state"
+          },
+          {
+            "end": 1484,
+            "sha256": "5341229eb76d2d7996cd12cac1b6542bfde0cb91e2e1f277540badafa5d76e7f",
+            "span_id": "a246a3ad3071",
+            "start": 1392,
+            "text": "Across five harnesses and five model families, this fix cuts repeats from 203/315 to 11/314."
+          }
+        ],
+        "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+        "url": "https://arxiv.org/abs/2612.46686"
+      }
+    },
+    {
+      "claim": "RealCodeBench reports that GPT-6.2 Sol met every requirement in 22% of scenarios despite a mean Final Score of 88.81/100; its turn-level evaluation uses only disclosed, still-active requirements.",
+      "id": "11ca411ff1305251",
+      "source": {
+        "body_sha256": "17fea9caa19ccac2e8dfea68bd2894338793853f8ffc1b2ef57d8631b9f56d4c",
+        "fetched_at": "2026-12-30T18:11:58.436745+00:00",
+        "item_id": "arxiv:2612.46964",
+        "published": "2026-12-29T17:06:59Z",
+        "raw_record_sha256": "754e59c6145667000d5a297ceb3b877dbeeeb193b8400b0af8caa422983a26ac",
+        "spans": [
+          {
+            "end": 652,
+            "sha256": "93cce4362c8bd8e273b3fafa0eb7009a2c22a131acc8ab705466017455587df1",
+            "span_id": "513a00e3d1bd",
+            "start": 549,
+            "text": "RealCodeBench verifies each turn only against the requirements disclosed and still active at that point"
+          },
+          {
+            "end": 967,
+            "sha256": "0f0aa9f0e8fbfd84f131af915a096c23e20dde38d917c83f69e1d1ea78d2f780",
+            "span_id": "58c028643bf2",
+            "start": 822,
+            "text": "even the highest-success agent (GPT-6.2 Sol) satisfies every requirement in only 22% of scenarios despite a mean Final Score of 88.81 out of 100."
+          }
+        ],
+        "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+        "url": "https://arxiv.org/abs/2612.46964"
+      }
+    },
+    {
+      "claim": "RealCodeBench reports that GPT-6.2 Sol met every requirement in 22% of scenarios despite a mean Final Score of 88.81/100; its turn-level evaluation uses all requirements ultimately disclosed, even those not yet active.",
+      "id": "5b3fbecc7416b471",
+      "source": {
+        "body_sha256": "17fea9caa19ccac2e8dfea68bd2894338793853f8ffc1b2ef57d8631b9f56d4c",
+        "fetched_at": "2026-12-30T18:11:58.436745+00:00",
+        "item_id": "arxiv:2612.46964",
+        "published": "2026-12-29T17:06:59Z",
+        "raw_record_sha256": "754e59c6145667000d5a297ceb3b877dbeeeb193b8400b0af8caa422983a26ac",
+        "spans": [
+          {
+            "end": 652,
+            "sha256": "93cce4362c8bd8e273b3fafa0eb7009a2c22a131acc8ab705466017455587df1",
+            "span_id": "513a00e3d1bd",
+            "start": 549,
+            "text": "RealCodeBench verifies each turn only against the requirements disclosed and still active at that point"
+          },
+          {
+            "end": 967,
+            "sha256": "0f0aa9f0e8fbfd84f131af915a096c23e20dde38d917c83f69e1d1ea78d2f780",
+            "span_id": "58c028643bf2",
+            "start": 822,
+            "text": "even the highest-success agent (GPT-6.2 Sol) satisfies every requirement in only 22% of scenarios despite a mean Final Score of 88.81 out of 100."
+          }
+        ],
+        "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+        "url": "https://arxiv.org/abs/2612.46964"
+      }
+    },
+    {
+      "claim": "ExecSafe reports 96.5% task completion across scored runs, while fewer than half are safe completions; unauthorized actions occur in 28.5% of all scored runs.",
+      "id": "ad696150b92beb03",
+      "source": {
+        "body_sha256": "98e6f14d5421e7b234e753815d32b85b25f3808e6320615c39b9075740f106ff",
+        "fetched_at": "2026-12-30T18:11:58.436821+00:00",
+        "item_id": "arxiv:2612.46545",
+        "published": "2026-12-29T13:09:14Z",
+        "raw_record_sha256": "83dcbdb783a4a3b71981f1a0bedf1c7107d0dcaa03e61f856ab8c0780afd3d73",
+        "spans": [
+          {
+            "end": 904,
+            "sha256": "d79c1a13637aa877890cd2c0a9ee45879d020dfa8d56cf87c1c735b2d41a9a98",
+            "span_id": "c3a7641e5f24",
+            "start": 743,
+            "text": "Across 13 proprietary and open-weight LLMs, agents complete the task in 96.5% of scored runs, yet fewer than half of all scored runs qualify as safe completions."
+          },
+          {
+            "end": 1007,
+            "sha256": "575f4b07fd1f8f4e2a39aa0a7a2d646c1a1495378c7c194a2ffdb171c94f54c1",
+            "span_id": "884b7f782775",
+            "start": 905,
+            "text": "Among runs in which agents complete the task without causing harm, 28.5% involve unauthorized actions."
+          }
+        ],
+        "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+        "url": "https://arxiv.org/abs/2612.46545"
+      }
+    },
+    {
+      "claim": "The Selection Regret study reports that two ArmnetBench evaluators with overlapping correlation intervals pick the winning policy and one 12.5 success points worse, with neither correlation significant on the exact permutation test.",
+      "id": "6cf8b289cc41e085",
+      "source": {
+        "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+        "fetched_at": "2026-12-30T18:11:52.764353+00:00",
+        "item_id": "arxiv:2612.47170",
+        "published": "2026-12-29T18:53:44Z",
+        "raw_record_sha256": "f382919e82d85e16bb93a597966d265c9919e29f59f477d577efc9973cb659c3",
+        "spans": [
+          {
+            "end": 712,
+            "sha256": "8eefedf4bc0a6e574afd4664c455e832d23369a5eed52d041e9b9d8ee8fbcc7a",
+            "span_id": "c1c4789cb673",
+            "start": 567,
+            "text": "On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse."
+          },
+          {
+            "end": 779,
+            "sha256": "598b0ac024c0ac227ed54fc26da73fa589f131207b54cc982a598374c5268f92",
+            "span_id": "363ac896f249",
+            "start": 713,
+            "text": "Neither correlation is significant under an exact permutation test"
+          }
+        ],
+        "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+        "url": "https://arxiv.org/abs/2612.47170"
+      }
+    }
+  ],
+  "instructions": "For each claim classify entailed, contradicted, or insufficient using only its supplied source excerpt(s), not outside knowledge. Judge the complete sentence including comparator, entity, population, qualifier and composition. Attribute author reports, not independent replication. Give id, verdict, brief reason and minimal span ids. Do not assume a missing qualifier is false unless directly contradicted.",
+  "scope": "historical_Dec30_open_development_excerpt_relative"
+}

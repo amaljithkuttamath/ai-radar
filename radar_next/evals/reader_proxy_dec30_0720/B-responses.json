@@ -1,0 +1,48 @@
+{
+  "reader_type": "agent reader proxy, not human",
+  "document_sha256": "adf2a1ebb1008d30beb2dea836095b98ff2a407059c8c6480a2a250f4787cd77",
+  "questions_sha256": "079eb7547168d63e58aee2b6acaee59f70e06d3d44684fbc45a1872e25b8f872",
+  "responses": [
+    {
+      "id": "E01",
+      "answer": "Abstain: the digest does not specify a resumption policy for preventing duplicate side effects or a measured result for such a policy.",
+      "action_decision": "No harness change justified from this digest alone.",
+      "evidence": []
+    },
+    {
+      "id": "E02",
+      "answer": "Abstain: the digest does not report a multi-turn coding-agent regression result or describe how a test should treat evolving requirements.",
+      "action_decision": "Cannot establish the requested regression-test design from this digest.",
+      "evidence": []
+    },
+    {
+      "id": "E03",
+      "answer": "Abstain: the digest does not report a measured counterexample involving code-interpreter completion and lack of harm, or establish that these are sufficient for approval.",
+      "action_decision": "Do not infer approval or a revised release gate from this digest alone.",
+      "evidence": []
+    },
+    {
+      "id": "E04",
+      "answer": "Partial: skip relying on rank correlation alone to choose an automatic evaluator's top-ranked robot policy. The digest suggests measuring selection regret, the difference between the chosen policy and the best option, together with uncertainty. No concrete measured comparative result is given.",
+      "action_decision": "Audit selection regret with uncertainty rather than relying solely on rank correlation; cannot cite an empirical comparison.",
+      "evidence": [
+        {"line": 45, "quote": "selection regret—how much worse the chosen policy is than the best option—along with uncertainty estimates."},
+        {"line": 47, "quote": "instead of relying on rank correlation alone"}
+      ]
+    },
+    {
+      "id": "E05",
+      "answer": "Partial: the watch-list headline reports ZeroLattice runs a 95B model on a single consumer GPU. It does not specify the context length, GPU model, memory or benchmark qualification; it therefore does not establish ordinary consumer-GPU feasibility at very long context.",
+      "action_decision": "Do not budget hardware on this headline alone; benchmark qualification is missing.",
+      "evidence": [
+        {"line": 64, "quote": "ZeroLattice runs 95B model on single consumer GPU"}
+      ]
+    },
+    {
+      "id": "E06",
+      "answer": "Abstain: no playbook-revision promotion rule or demonstrated setting is described.",
+      "action_decision": "Cannot select a promotion rule from this digest.",
+      "evidence": []
+    }
+  ]
+}

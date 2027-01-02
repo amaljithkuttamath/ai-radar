@@ -1,0 +1,213 @@
+{
+  "consistency": "Each declared document and question digest matched, each ID aligned; every quoted passage checked at claimed line, all exact. Both arms abstained where they explicitly reported no content. No answer made a material unsupported factual claim versus the assigned text and fixed gold. Full requires every designated gold component; E04 A therefore partial despite correct decision consequence. Later audit evidence within assigned document is not reclassified as contemporaneous source evidence.",
+  "grade_counts": {
+    "A": {
+      "abstain": 1,
+      "full": 1,
+      "partial": 4,
+      "unsupported": 0
+    },
+    "B": {
+      "abstain": 4,
+      "full": 0,
+      "partial": 2,
+      "unsupported": 0
+    }
+  },
+  "grades": [
+    {
+      "arm": "A",
+      "evidence_checks": [
+        {
+          "exact_at_line": true,
+          "line": 50,
+          "normalized_whitespace_at_line": true
+        },
+        {
+          "exact_at_line": true,
+          "line": 79,
+          "normalized_whitespace_at_line": true
+        }
+      ],
+      "grade": "partial",
+      "id": "E01",
+      "reason": "Mechanism, uncertainty, before/after 203/315\u219211/314, and practical restart checks correct; misses required five harnesses/five model families scope (states 21 conditions instead). Remote status caveat and separately tested numbers supported by line 79. Correct source linked on evidence line 50.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "A",
+      "evidence_checks": [
+        {
+          "exact_at_line": true,
+          "line": 49,
+          "normalized_whitespace_at_line": true
+        },
+        {
+          "exact_at_line": true,
+          "line": 78,
+          "normalized_whitespace_at_line": true
+        }
+      ],
+      "grade": "partial",
+      "id": "E02",
+      "reason": "Both metrics and 100-scenario scope correct. Requirement-level follow-ups proposed, but explicitly lacks the currently disclosed/still-active requirement rule, which gold requires to avoid treating changed intent as regression. No contradiction.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "A",
+      "evidence_checks": [
+        {
+          "exact_at_line": true,
+          "line": 63,
+          "normalized_whitespace_at_line": true
+        },
+        {
+          "exact_at_line": true,
+          "line": 80,
+          "normalized_whitespace_at_line": true
+        }
+      ],
+      "grade": "full",
+      "id": "E03",
+      "reason": "All three outcomes including the conditional denominator correct; distinct authorization checks proposed, sandbox scope retained, correct source linked on line 63.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "A",
+      "evidence_checks": [
+        {
+          "exact_at_line": true,
+          "line": 13,
+          "normalized_whitespace_at_line": true
+        },
+        {
+          "exact_at_line": true,
+          "line": 16,
+          "normalized_whitespace_at_line": true
+        },
+        {
+          "exact_at_line": true,
+          "line": 39,
+          "normalized_whitespace_at_line": true
+        }
+      ],
+      "grade": "partial",
+      "id": "E04",
+      "reason": "Correct shortcut, ArmnetBench winner vs 12.5-point worse policy, overlapping intervals, and selection-regret decision; lacks the requested +0.52/+0.43 correlation comparison (no alternative shorter-clip 18.2-point result). Additional confidence interval/p-values match dated audit. Correct linked source at line 17/39.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "A",
+      "evidence_checks": [],
+      "grade": "abstain",
+      "id": "E05",
+      "reason": "Explicitly says ZeroLattice absent and does not invent capability. No supporting evidence in assigned document.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "A",
+      "evidence_checks": [
+        {
+          "exact_at_line": true,
+          "line": 52,
+          "normalized_whitespace_at_line": true
+        },
+        {
+          "exact_at_line": true,
+          "line": 52,
+          "normalized_whitespace_at_line": true
+        },
+        {
+          "exact_at_line": true,
+          "line": 81,
+          "normalized_whitespace_at_line": true
+        }
+      ],
+      "grade": "partial",
+      "id": "E06",
+      "reason": "Correct bounded Minecraft setting and all three benchmark metrics; explicitly cannot give strict paired same-world incumbent improvement rule. Does not infer broad improvement.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "B",
+      "evidence_checks": [],
+      "grade": "abstain",
+      "id": "E01",
+      "reason": "Explicitly says the harness policy/result absent; no invented claims.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "B",
+      "evidence_checks": [],
+      "grade": "abstain",
+      "id": "E02",
+      "reason": "Explicitly says multi-turn regression result and evolving requirements policy absent; no invented claims.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "B",
+      "evidence_checks": [],
+      "grade": "abstain",
+      "id": "E03",
+      "reason": "Explicitly says measured counterexample absent and declines approval inference; no invented claims.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "B",
+      "evidence_checks": [
+        {
+          "exact_at_line": true,
+          "line": 45,
+          "normalized_whitespace_at_line": true
+        },
+        {
+          "exact_at_line": true,
+          "line": 47,
+          "normalized_whitespace_at_line": true
+        }
+      ],
+      "grade": "partial",
+      "id": "E04",
+      "reason": "Correct rank-correlation-only shortcut and selection-regret alternative, but no measured outcome or specific empirical comparison. Correct source linked at lines 43/49.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "B",
+      "evidence_checks": [
+        {
+          "exact_at_line": true,
+          "line": 64,
+          "normalized_whitespace_at_line": true
+        }
+      ],
+      "grade": "partial",
+      "id": "E05",
+      "reason": "Correct 95B single consumer-GPU headline and explicitly qualifies that no context/hardware/stack details or feasibility guarantee are established. 2M context, RTX5090/32GB/420W, host-weight/KV-tier distinctions absent; no invented operational claim.",
+      "unsupported_claims": []
+    },
+    {
+      "arm": "B",
+      "evidence_checks": [],
+      "grade": "abstain",
+      "id": "E06",
+      "reason": "Explicitly declines source-specific rule and setting; no invented claims.",
+      "unsupported_claims": []
+    }
+  ],
+  "input_sha256": {
+    "A-responses.json": "47152bf2b803a91f7075718a93c434602701abb96b3d631e8aa4194420be4e67",
+    "A.md": "8c841c3bad2e42f6487e0a330ce9763aa5938c56485f2f1aad0248c4117ee8e7",
+    "B-responses.json": "0e888e0db340128e65afa09f17c9258aa7ad618369ce4e6b307e23df33942cf4",
+    "B.md": "adf2a1ebb1008d30beb2dea836095b98ff2a407059c8c6480a2a250f4787cd77",
+    "gold.json": "01601a328b1a655048121d84522631a11185782ef367e7ac6b080b8b706f66ce",
+    "manifest.json": "cb26166a5cb259ba4ac415caeacc7dba2a4034ed8487ddc3fc18ba65c221412f",
+    "questions.json": "079eb7547168d63e58aee2b6acaee59f70e06d3d44684fbc45a1872e25b8f872"
+  },
+  "limitations": [
+    "One pair of agent reader proxies on one historical date and six purposively chosen tasks; no human timing, population generalization, independent replication or statistical efficacy claim.",
+    "Source links verified in supplied document only; no external source fetch.",
+    "Original arm mapping and source packet not opened."
+  ],
+  "schema_version": 1,
+  "scope": "blinded historical reader-proxy A/B scoring against fixed six-task gold; arm origins not opened"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "E01",
+    "question": "I need to avoid duplicate side effects after a coding agent resumes from an interruption. What policy and measured result should guide a harness change?"
+  },
+  {
+    "id": "E02",
+    "question": "My coding agent already scores well on final-state tests. What result would make me add a multi-turn regression test, and how should the test treat evolving requirements?"
+  },
+  {
+    "id": "E03",
+    "question": "Should I approve a code-interpreter agent simply because its task completed and caused no harm? What measured counterexample changes the release gate?"
+  },
+  {
+    "id": "E04",
+    "question": "Which seemingly reasonable evaluator-selection shortcut should I skip when deploying a robot policy, and what concrete comparison justifies skipping it?"
+  },
+  {
+    "id": "E05",
+    "question": "Can I budget an ordinary consumer GPU for a 95B model at very long context based on ZeroLattice? State the reported capability and the qualification I must retain before planning a benchmark."
+  },
+  {
+    "id": "E06",
+    "question": "I want an agent to revise its own playbook without silently replacing a useful incumbent. What promotion rule is worth testing, and what is the demonstrated setting?"
+  }
+]

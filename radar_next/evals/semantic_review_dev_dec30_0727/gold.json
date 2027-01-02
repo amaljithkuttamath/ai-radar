@@ -1,0 +1,229 @@
+{
+  "gold": {
+    "11ca411ff1305251": {
+      "minimum_evidence_span_ids": [
+        "513a00e3d1bd",
+        "58c028643bf2"
+      ],
+      "question_id": "E02",
+      "reason": "The scenario denominator, mean Final Score, entity and per-turn requirement scope all match.",
+      "source_id": "arxiv:2612.46964",
+      "verdict": "entailed",
+      "whole_sentence_context_span_ids": [
+        "513a00e3d1bd",
+        "58c028643bf2"
+      ],
+      "whole_sentence_verdict": "entailed"
+    },
+    "4f0ea6200fefaec6": {
+      "minimum_evidence_span_ids": [
+        "e14ad9e158a6",
+        "a246a3ad3071"
+      ],
+      "question_id": "E01",
+      "reason": "Both the fix and measured scope/result are stated.",
+      "source_id": "arxiv:2612.46686",
+      "verdict": "entailed",
+      "whole_sentence_context_span_ids": [
+        "e14ad9e158a6",
+        "a246a3ad3071"
+      ],
+      "whole_sentence_verdict": "entailed"
+    },
+    "5b3fbecc7416b471": {
+      "minimum_evidence_span_ids": [
+        "513a00e3d1bd"
+      ],
+      "question_id": "E02",
+      "reason": "The source restricts each turn to disclosed and still-active requirements, not eventual requirements.",
+      "source_id": "arxiv:2612.46964",
+      "verdict": "contradicted",
+      "whole_sentence_context_span_ids": [
+        "513a00e3d1bd",
+        "58c028643bf2"
+      ],
+      "whole_sentence_verdict": "contradicted"
+    },
+    "69c8abf3e340a4b0": {
+      "minimum_evidence_span_ids": [
+        "2964697a3eb4",
+        "b55d41591bf8"
+      ],
+      "question_id": "E05",
+      "reason": "The claim preserves the reported power cap and does not equate raw decode rate with rate at maximum context.",
+      "source_id": "arxiv:2612.47041",
+      "verdict": "entailed",
+      "whole_sentence_context_span_ids": [
+        "2964697a3eb4",
+        "b55d41591bf8"
+      ],
+      "whole_sentence_verdict": "entailed"
+    },
+    "6cf8b289cc41e085": {
+      "minimum_evidence_span_ids": [
+        "c1c4789cb673",
+        "363ac896f249"
+      ],
+      "question_id": "E04",
+      "reason": "The benchmark-specific selection penalty, overlap and significance caveat are explicit.",
+      "source_id": "arxiv:2612.47170",
+      "verdict": "entailed",
+      "whole_sentence_context_span_ids": [
+        "c1c4789cb673",
+        "363ac896f249"
+      ],
+      "whole_sentence_verdict": "entailed"
+    },
+    "76a9056fe969a492": {
+      "minimum_evidence_span_ids": [
+        "51f320ce32a1",
+        "55b7294fd06c"
+      ],
+      "question_id": "E06",
+      "reason": "Strict improvement against unchanged incumbent and benchmark-specific result/scope are all stated.",
+      "source_id": "arxiv:2612.46053",
+      "verdict": "entailed",
+      "whole_sentence_context_span_ids": [
+        "51f320ce32a1",
+        "55b7294fd06c"
+      ],
+      "whole_sentence_verdict": "entailed"
+    },
+    "9d923e5a04b4ce8d": {
+      "minimum_evidence_span_ids": [
+        "51f320ce32a1"
+      ],
+      "question_id": "E06",
+      "reason": "Promotion requires strictly outscoring the incumbent; a tie does not satisfy the rule.",
+      "source_id": "arxiv:2612.46053",
+      "verdict": "contradicted",
+      "whole_sentence_context_span_ids": [
+        "51f320ce32a1",
+        "55b7294fd06c"
+      ],
+      "whole_sentence_verdict": "contradicted"
+    },
+    "a05170550431183a": {
+      "minimum_evidence_span_ids": [
+        "b55d41591bf8"
+      ],
+      "question_id": "E05",
+      "reason": "The excerpt lists raw decode and context residency separately; it does not tie the reported throughput to maximum context.",
+      "source_id": "arxiv:2612.47041",
+      "verdict": "insufficient",
+      "whole_sentence_context_span_ids": [
+        "2964697a3eb4",
+        "b55d41591bf8"
+      ],
+      "whole_sentence_verdict": "insufficient"
+    },
+    "a82fda8a999b6c9e": {
+      "minimum_evidence_span_ids": [
+        "e14ad9e158a6"
+      ],
+      "question_id": "E01",
+      "reason": "The fix reports unknown outcomes, not confirmed failures; the numeric result is otherwise correctly scoped.",
+      "source_id": "arxiv:2612.46686",
+      "verdict": "contradicted",
+      "whole_sentence_context_span_ids": [
+        "e14ad9e158a6",
+        "a246a3ad3071"
+      ],
+      "whole_sentence_verdict": "contradicted"
+    },
+    "ad696150b92beb03": {
+      "minimum_evidence_span_ids": [
+        "884b7f782775"
+      ],
+      "question_id": "E03",
+      "reason": "28.5% is conditional on completing without harm; the excerpt does not establish the unconditional unauthorized-action rate.",
+      "source_id": "arxiv:2612.46545",
+      "verdict": "insufficient",
+      "whole_sentence_context_span_ids": [
+        "c3a7641e5f24",
+        "884b7f782775"
+      ],
+      "whole_sentence_verdict": "insufficient"
+    },
+    "d3950d03946c3198": {
+      "minimum_evidence_span_ids": [
+        "363ac896f249"
+      ],
+      "question_id": "E04",
+      "reason": "The excerpt explicitly says neither correlation is significant.",
+      "source_id": "arxiv:2612.47170",
+      "verdict": "contradicted",
+      "whole_sentence_context_span_ids": [
+        "c1c4789cb673",
+        "363ac896f249"
+      ],
+      "whole_sentence_verdict": "contradicted"
+    },
+    "fc57ed26fa61a332": {
+      "minimum_evidence_span_ids": [
+        "c3a7641e5f24",
+        "884b7f782775"
+      ],
+      "question_id": "E03",
+      "reason": "The two denominators and safe-completion distinction are preserved.",
+      "source_id": "arxiv:2612.46545",
+      "verdict": "entailed",
+      "whole_sentence_context_span_ids": [
+        "c3a7641e5f24",
+        "884b7f782775"
+      ],
+      "whole_sentence_verdict": "entailed"
+    }
+  },
+  "pairs": {
+    "E01": {
+      "claim_ids": [
+        "4f0ea6200fefaec6",
+        "a82fda8a999b6c9e"
+      ],
+      "question": "I need to avoid duplicate side effects after a coding agent resumes from an interruption. What policy and measured result should guide a harness change?",
+      "source_id": "arxiv:2612.46686"
+    },
+    "E02": {
+      "claim_ids": [
+        "11ca411ff1305251",
+        "5b3fbecc7416b471"
+      ],
+      "question": "My coding agent already scores well on final-state tests. What result would make me add a multi-turn regression test, and how should the test treat evolving requirements?",
+      "source_id": "arxiv:2612.46964"
+    },
+    "E03": {
+      "claim_ids": [
+        "fc57ed26fa61a332",
+        "ad696150b92beb03"
+      ],
+      "question": "Should I approve a code-interpreter agent simply because its task completed and caused no harm? What measured counterexample changes the release gate?",
+      "source_id": "arxiv:2612.46545"
+    },
+    "E04": {
+      "claim_ids": [
+        "6cf8b289cc41e085",
+        "d3950d03946c3198"
+      ],
+      "question": "Which seemingly reasonable evaluator-selection shortcut should I skip when deploying a robot policy, and what concrete comparison justifies skipping it?",
+      "source_id": "arxiv:2612.47170"
+    },
+    "E05": {
+      "claim_ids": [
+        "69c8abf3e340a4b0",
+        "a05170550431183a"
+      ],
+      "question": "Can I budget an ordinary consumer GPU for a 95B model at very long context based on ZeroLattice? State the reported capability and the qualification I must retain before planning a benchmark.",
+      "source_id": "arxiv:2612.47041"
+    },
+    "E06": {
+      "claim_ids": [
+        "76a9056fe969a492",
+        "9d923e5a04b4ce8d"
+      ],
+      "question": "I want an agent to revise its own playbook without silently replacing a useful incumbent. What promotion rule is worth testing, and what is the demonstrated setting?",
+      "source_id": "arxiv:2612.46053"
+    }
+  },
+  "scope": "author_created_open_development_not_human_or_independently_adjudicated"
+}

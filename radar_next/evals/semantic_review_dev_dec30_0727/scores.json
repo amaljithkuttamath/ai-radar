@@ -1,0 +1,134 @@
+{
+  "limitations": [
+    "Six curated source clusters, paired author-written minimal perturbations, excerpt-relative supplied evidence, same-family context-separated agent reader and independent source audit. Not human-adjudicated gold, held-out efficacy, authenticated provider, independent replication or generalized inference.",
+    "Negative decisive evidence spans do not need to prove every unaffected clause individually; complete claim meaning is judged with both supplied spans.",
+    "Conditional percentage and separate performance/context-capacity measurements do not entail a broader equality or simultaneous outcome. Insufficient is not contradicted when the source does not logically disprove the claim.",
+    "No automatic release or source-access inference."
+  ],
+  "metrics": {
+    "claims": 12,
+    "clusters_both_label_and_evidence": 6,
+    "contradicted_cases": 4,
+    "contradictions_exact": 4,
+    "labels_match": 12,
+    "minimum_sets_covered": 12,
+    "source_clusters": 6
+  },
+  "scope": "open_development_same_family_excerpt_relative_semantic_diagnostic",
+  "scores": [
+    {
+      "contradiction_set_matches": null,
+      "id": "69c8abf3e340a4b0",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "entailed",
+      "question_id": "E05",
+      "target": "entailed"
+    },
+    {
+      "contradiction_set_matches": true,
+      "id": "9d923e5a04b4ce8d",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "contradicted",
+      "question_id": "E06",
+      "target": "contradicted"
+    },
+    {
+      "contradiction_set_matches": null,
+      "id": "a05170550431183a",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "insufficient",
+      "question_id": "E05",
+      "target": "insufficient"
+    },
+    {
+      "contradiction_set_matches": null,
+      "id": "76a9056fe969a492",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "entailed",
+      "question_id": "E06",
+      "target": "entailed"
+    },
+    {
+      "contradiction_set_matches": true,
+      "id": "d3950d03946c3198",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "contradicted",
+      "question_id": "E04",
+      "target": "contradicted"
+    },
+    {
+      "contradiction_set_matches": null,
+      "id": "fc57ed26fa61a332",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "entailed",
+      "question_id": "E03",
+      "target": "entailed"
+    },
+    {
+      "contradiction_set_matches": true,
+      "id": "a82fda8a999b6c9e",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "contradicted",
+      "question_id": "E01",
+      "target": "contradicted"
+    },
+    {
+      "contradiction_set_matches": null,
+      "id": "4f0ea6200fefaec6",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "entailed",
+      "question_id": "E01",
+      "target": "entailed"
+    },
+    {
+      "contradiction_set_matches": null,
+      "id": "11ca411ff1305251",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "entailed",
+      "question_id": "E02",
+      "target": "entailed"
+    },
+    {
+      "contradiction_set_matches": true,
+      "id": "5b3fbecc7416b471",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "contradicted",
+      "question_id": "E02",
+      "target": "contradicted"
+    },
+    {
+      "contradiction_set_matches": null,
+      "id": "ad696150b92beb03",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "insufficient",
+      "question_id": "E03",
+      "target": "insufficient"
+    },
+    {
+      "contradiction_set_matches": null,
+      "id": "6cf8b289cc41e085",
+      "label_match": true,
+      "minimum_set_covered": true,
+      "predicted": "entailed",
+      "question_id": "E04",
+      "target": "entailed"
+    }
+  ],
+  "sha256": {
+    "challenges.json": "205c92b2a8ec1fa020ee454bb32be5037f5e7a7043a80ab09edc57a353b990f3",
+    "gold.json": "fdda80c25e7e6f35203728958997827da89cd6a8bf32d05a82810349cd3fff41",
+    "manifest.json": "c7253c6499e8abfdfd23bba325a4957cc2b5422c1c69743de0c41fa35e95a40c",
+    "predictions.json": "f5eb808f6a51a14c0c754ec11d1a3f21584728df64067734e7ba9265275d1214"
+  }
+}

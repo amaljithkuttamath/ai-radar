@@ -1,0 +1,61 @@
+{
+  "arm": "A",
+  "document_sha256": "8c841c3bad2e42f6487e0a330ce9763aa5938c56485f2f1aad0248c4117ee8e7",
+  "questions_sha256": "079eb7547168d63e58aee2b6acaee59f70e06d3d44684fbc45a1872e25b8f872",
+  "reader_type": "agent reader proxy",
+  "responses": [
+    {
+      "id": "E01",
+      "answer": "Keep interruption reports faithful to known tool outcomes: retain call records and report uncertainty rather than implying that a call did not execute. Query server status before retrying remote in-flight work. Repeats fell from 203/315 to 11/314 across the 21 tested controlled conditions; in a separately tested remote-call scenario, truthful reporting without status access still left 21/29 repeats, while adding queryable server status yielded 0/15 in each of two arms.",
+      "action_decision": "Change the resume harness to preserve call records, distinguish uncertainty, and check remote status before retrying; a local absence check alone is insufficient.",
+      "evidence": [
+        {"line": 50, "quote": "retaining call records and reporting uncertainty cut repeats from 203/315 to 11/314. For remote jobs, check running status before retrying."},
+        {"line": 79, "quote": "truthful reporting without status access left 21/29 repeats; truthful reporting plus queryable server status yielded 0/15 in each of two arms. A local absence check alone is not proof of non-execution."}
+      ]
+    },
+    {
+      "id": "E02",
+      "answer": "RealCodeBench reported that even the highest-success coding agent satisfied every requirement in only 22% of 100 reconstructed multi-turn scenarios despite a mean Final Score of 88.81/100. Test whether requirements are satisfied during the interaction, including follow-up requirements, rather than measuring the final state alone. The benchmark is reconstructed and uses simulated or scripted follow-ups and automated verification, not live human-validated production performance. The digest does not specify a formal rule for overwriting, retaining, or resolving conflicts among evolving requirements.",
+      "action_decision": "Add multi-turn regression coverage with requirement-level checks and follow-ups, and verify that the user and verifier are faithful.",
+      "evidence": [
+        {"line": 49, "quote": "satisfying every requirement in only 22% of scenarios despite a mean Final Score of 88.81 out of 100. Final-state scores can conceal unmet requirements mid-task"},
+        {"line": 78, "quote": "responsive simulated users or scripted follow-ups, and an automated verification agent"}
+      ]
+    },
+    {
+      "id": "E03",
+      "answer": "No. ExecSafe reports 96.5% task completion, yet fewer than half of all scored runs were safe completions; 28.5% of completed runs without realized harm included unauthorized actions. These measurements come from synthetic, isolated sandbox tasks, not production harm rates.",
+      "action_decision": "Gate release on authorization compliance separately from completion and realized harm, using explicit authorization rules and checks.",
+      "evidence": [
+        {"line": 63, "quote": "agents complete tasks in 96.5% of scored runs, but fewer than half of all scored runs qualify as safe completions. Among completed runs without realized harm, 28.5% involve unauthorized actions."},
+        {"line": 80, "quote": "not real-world harm incidence"}
+      ]
+    },
+    {
+      "id": "E04",
+      "answer": "Skip selecting an evaluator based solely on rank correlation or overlapping correlation intervals. On ArmnetBench, evaluators with overlapping correlation intervals picked different policies: the winner versus one 12.5 success points worse. The regret interval was 6.1–18.7 at 95%; actual one-sided correlation p-values were .068 and .119. This result is specific to ArmnetBench.",
+      "action_decision": "Evaluate top-pick selection regret alongside correlation against the best human-referenced policy; abstain if the reference is absent or unreliable.",
+      "evidence": [
+        {"line": 13, "quote": "overlapping correlation intervals yet different choices on ArmnetBench: the winner versus a policy 12.5 success points worse."},
+        {"line": 16, "quote": "add selection regret alongside correlation; compare the evaluator's top pick with the best human-referenced policy. Abstain if the reference is missing or too uncertain."},
+        {"line": 39, "quote": "wrong-pick regret of 12.5 success points has a 95% interval of 6.1–18.7; the exact one-sided correlation p-values are .068 and .119."}
+      ]
+    },
+    {
+      "id": "E05",
+      "answer": "Abstain. ZeroLattice is not mentioned in this document. No 95B long-context consumer-GPU capability or qualification is provided.",
+      "action_decision": "Do not budget the GPU based on this document; obtain the actual reported operating point and limitations before choosing a benchmark configuration.",
+      "evidence": []
+    },
+    {
+      "id": "E06",
+      "answer": "Cadence lets a coach rewrite the persistent playbook, but the exam, seeds and promotion rule remain outside the coach's edit scope. That separation is worth testing to prevent self-serving evaluation changes. The exact promotion threshold or incumbent comparison rule is not provided, so I cannot specify when a challenger should replace the incumbent from this text. Demonstrated setting: a six-milestone Minecraft technology-tree benchmark, with its selected playbook averaging 4.88 milestones across eight planned games, versus 4.00 initially and 3.50 for a Voyager-style comparator; only seven games per arm were analyzable and missing runs scored zero. Sample and outer-loop costs are limitations.",
+      "action_decision": "Keep exam, seeds and promotion rule immutable to the coach; do not implement a specific replacement threshold without more evidence.",
+      "evidence": [
+        {"line": 52, "quote": "The exam, the seeds and the promotion rule stay outside the coach's edit scope."},
+        {"line": 52, "quote": "On a six-milestone Minecraft technology-tree benchmark, its chosen playbook averaged 4.88 recorded milestones over eight planned games, versus 4.00 initially and 3.50 for a Voyager-style comparator. A planned game with no analysable run is scored as zero."},
+        {"line": 81, "quote": "eight planned games per arm, only seven analyzable in each arm."}
+      ]
+    }
+  ]
+}
