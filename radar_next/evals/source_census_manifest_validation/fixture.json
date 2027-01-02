@@ -1,0 +1,919 @@
+{
+  "cases": [
+    {
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "lane": "Unavailable Blog",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "valid-report-with-failed-missing-count",
+      "mutations": []
+    },
+    {
+      "expected": {
+        "error_contains": "duplicate collector identity",
+        "outcome": "reject"
+      },
+      "id": "duplicate-collector",
+      "mutations": [
+        {
+          "op": "append",
+          "path": [
+            "collectors"
+          ],
+          "value": {
+            "collector": "arxiv",
+            "sources": [
+              {
+                "items": 120,
+                "source": "cs.AI",
+                "status": "ok"
+              },
+              {
+                "items": 0,
+                "source": "cs.CL",
+                "status": "ok"
+              }
+            ],
+            "status": "ok",
+            "written": 1
+          }
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "duplicate lane identity",
+        "outcome": "reject"
+      },
+      "id": "duplicate-lane",
+      "mutations": [
+        {
+          "op": "append",
+          "path": [
+            "collectors",
+            0,
+            "sources"
+          ],
+          "value": {
+            "items": 120,
+            "source": "cs.AI",
+            "status": "ok"
+          }
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": 1,
+        "flags": [],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "same-lane-label-distinct-collector",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            1,
+            "sources",
+            0,
+            "source"
+          ],
+          "value": "cs.AI"
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-collector-status",
+      "mutations": [
+        {
+          "op": "remove",
+          "path": [
+            "collectors",
+            0,
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-collector-status",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "status"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "blank-collector-status",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "status"
+          ],
+          "value": " "
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "numeric-collector-status",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "status"
+          ],
+          "value": 2
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-lane-status",
+      "mutations": [
+        {
+          "op": "remove",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "status"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-lane-status",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "status"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "blank-lane-status",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "status"
+          ],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "object-lane-status",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "status"
+          ],
+          "value": {}
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": 120,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 120
+      },
+      "id": "unrecognized-lane-status-explicit",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "status"
+          ],
+          "value": "provider-unknown-v2"
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "unrecognized",
+        "outcome": "accept",
+        "reported_lane_items": 120
+      },
+      "id": "unknown-collector-status-preserved",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "status"
+          ],
+          "value": "unrecognized"
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "missing-success-count-unknown",
+      "mutations": [
+        {
+          "op": "remove",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "items"
+          ]
+        },
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            1,
+            "items"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 0
+      },
+      "id": "null-success-count-unknown",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "items"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "lane": "Unavailable Blog",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "failed-null-count-retained",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            1,
+            "sources",
+            1,
+            "items"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "negative-lane-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "items"
+          ],
+          "value": -1
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "boolean-lane-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "items"
+          ],
+          "value": true
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "float-lane-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "items"
+          ],
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "string-lane-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "items"
+          ],
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "object-lane-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "items"
+          ],
+          "value": {}
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-written",
+      "mutations": [
+        {
+          "op": "remove",
+          "path": [
+            "collectors",
+            0,
+            "written"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-written",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "written"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "negative-written",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "written"
+          ],
+          "value": -1
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "bool-written",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "written"
+          ],
+          "value": true
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "float-written",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "written"
+          ],
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "failed",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "failed-collector-no-source-list",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "status"
+          ],
+          "value": "failed"
+        },
+        {
+          "op": "remove",
+          "path": [
+            "collectors",
+            0,
+            "sources"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "arxiv",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "null-source-list-unavailable",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources"
+          ],
+          "value": null
+        }
+      ]
+    },
+    {
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "disabled",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "explicit-empty-disabled-list",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "status"
+          ],
+          "value": "disabled"
+        },
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources"
+          ],
+          "value": []
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "malformed-source-list",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources"
+          ],
+          "value": {}
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "malformed-collector-list",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors"
+          ],
+          "value": {}
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-collector-identity",
+      "mutations": [
+        {
+          "op": "remove",
+          "path": [
+            "collectors",
+            0,
+            "collector"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "whitespace-lane-identity",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "source"
+          ],
+          "value": " "
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-lane-identity",
+      "mutations": [
+        {
+          "op": "remove",
+          "path": [
+            "collectors",
+            0,
+            "sources",
+            0,
+            "source"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "float-item-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "item_count"
+          ],
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "bool-item-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "item_count"
+          ],
+          "value": true
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "negative-item-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "item_count"
+          ],
+          "value": -1
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "wrong-item-count",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "item_count"
+          ],
+          "value": 3
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "duplicate-manifest-membership",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "item_ids"
+          ],
+          "value": [
+            "arxiv:fixture",
+            "arxiv:fixture"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "wrong-manifest-membership",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "item_ids"
+          ],
+          "value": [
+            "arxiv:fixture",
+            "blog:wrong"
+          ]
+        }
+      ]
+    },
+    {
+      "expected": {
+        "error_contains": "manifest status",
+        "outcome": "reject"
+      },
+      "id": "malformed-manifest-status",
+      "mutations": [
+        {
+          "op": "replace",
+          "path": [
+            "status"
+          ],
+          "value": null
+        }
+      ]
+    }
+  ],
+  "manifest": {
+    "collectors": [
+      {
+        "collector": "arxiv",
+        "sources": [
+          {
+            "items": 120,
+            "source": "cs.AI",
+            "status": "ok"
+          },
+          {
+            "items": 0,
+            "source": "cs.CL",
+            "status": "ok"
+          }
+        ],
+        "status": "ok",
+        "written": 1
+      },
+      {
+        "collector": "lab_blogs",
+        "sources": [
+          {
+            "items": 1,
+            "source": "Fixture Blog",
+            "status": "ok"
+          },
+          {
+            "source": "Unavailable Blog",
+            "status": "failed"
+          }
+        ],
+        "status": "degraded",
+        "written": 1
+      }
+    ],
+    "finished_at": "2030-01-01T10:00:00Z",
+    "item_count": 2,
+    "item_ids": [
+      "arxiv:fixture",
+      "blog:fixture"
+    ],
+    "started_at": "2030-01-01T09:00:00Z",
+    "status": "degraded",
+    "window": "48h"
+  },
+  "rows": [
+    {
+      "category": "research",
+      "id": "arxiv:fixture",
+      "published": "2030-01-01T09:00:00Z",
+      "raw_summary": "synthetic",
+      "source": "arXiv fixture",
+      "url": "https://example.invalid/a"
+    },
+    {
+      "category": "releases",
+      "id": "blog:fixture",
+      "published": null,
+      "raw_summary": "",
+      "source": "Fixture Blog",
+      "url": "https://example.invalid/b"
+    }
+  ],
+  "scope": "predeclared synthetic manifest validation; no real source/authentication/recall",
+  "semantics": "reject malformed required identities/status/counts before sums; explicit unknown status or missing optional numeric counts preserve unknown; known reported sum or null if no counts known; maintain exact membership"
+}

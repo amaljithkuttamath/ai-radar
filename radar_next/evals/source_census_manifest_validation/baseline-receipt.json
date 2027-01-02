@@ -1,0 +1,642 @@
+{
+  "baseline_source_sha256": "38768be80fc3f44edf1129131db47c47582e9656cb0ac6cfe1030626e3492c4b",
+  "decisions": [
+    {
+      "actual": {
+        "collector_status": "degraded",
+        "eligible_items_reported": null,
+        "external_coverage": "unassessed",
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 1,
+        "result_sha256": "e6c4032703485d9666ba07382ce803a469fceaa8089c4d8569287cbb6b81cc06"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "lane": "Unavailable Blog",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "valid-report-with-failed-missing-count"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "e27305a4826ade854f52ca009b425ccf6de354377581276a8e96435910e3d1ff"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "duplicate collector identity",
+        "outcome": "reject"
+      },
+      "id": "duplicate-collector"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "21b0de8d8cd6e172831b348ce13de81a0e94cf6eb39f346aa0deacf68d8431d6"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "duplicate lane identity",
+        "outcome": "reject"
+      },
+      "id": "duplicate-lane"
+    },
+    {
+      "actual": {
+        "collector_status": "degraded",
+        "eligible_items_reported": 1,
+        "external_coverage": "unassessed",
+        "flags": [],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 1,
+        "result_sha256": "f0097d1bf227d6f9a1f3aae4d10200efa216986d8c3eaca120c863867a174a20"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": 1,
+        "flags": [],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "same-lane-label-distinct-collector"
+    },
+    {
+      "actual": {
+        "exception": "KeyError",
+        "message": "'status'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-collector-status"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "270c35f6d68ae6a9a9bb035e1d0ee0a5b2ec6a23019cb5af98ccb5f671dbee46"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-collector-status"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "6a0f95a666efb8b0f40fbfae1bf2b4b5f68c3f5b555c2b84fa250e14a3651530"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "blank-collector-status"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "d3d5032e6b0bf4ef97ab5ba7f558253b29eea88c89be13f01e7284630443f674"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "numeric-collector-status"
+    },
+    {
+      "actual": {
+        "exception": "KeyError",
+        "message": "'status'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-lane-status"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "09650e900160034927b472b29c20e393e7e8789625af12a03c50933010f42187"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-lane-status"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "5d5fa85a752a2582a6bca7625d3419cb2699dd1eb82456174633d5682d1af690"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "blank-lane-status"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "91c9151bf462b32461d9b058748506d8f0c15f89a87adf7b8d860ca9da8d4f57"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "object-lane-status"
+    },
+    {
+      "actual": {
+        "collector_status": "ok",
+        "eligible_items_reported": 120,
+        "external_coverage": "unassessed",
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 120,
+        "result_sha256": "5ff63db820b9e02999b62ca3d11e3582a25a12896a6b352063c9ee61657daeb7"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": 120,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 120
+      },
+      "id": "unrecognized-lane-status-explicit"
+    },
+    {
+      "actual": {
+        "collector_status": "unrecognized",
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 120,
+        "result_sha256": "4340335b31c5dabd24cb11f96a7ba6c842618e56843792afb57704c3f6fdd6ef"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "unrecognized",
+        "outcome": "accept",
+        "reported_lane_items": 120
+      },
+      "id": "unknown-collector-status-preserved"
+    },
+    {
+      "actual": {
+        "exception": "TypeError",
+        "message": "unsupported operand type(s) for +: 'int' and 'NoneType'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "missing-success-count-unknown"
+    },
+    {
+      "actual": {
+        "exception": "TypeError",
+        "message": "unsupported operand type(s) for +: 'int' and 'NoneType'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 0
+      },
+      "id": "null-success-count-unknown"
+    },
+    {
+      "actual": {
+        "exception": "TypeError",
+        "message": "unsupported operand type(s) for +: 'int' and 'NoneType'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "lane": "Unavailable Blog",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "failed-null-count-retained"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "c04002482798af25326ed524d13609c6228c611217744c4c6db0927d06dc6ba1"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "negative-lane-count"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "b89b6f57fff3e7ad596a8d8453a45a5d3892570b2369085551db778ea8317191"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "boolean-lane-count"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "874c1f10489da61f2755ebe4948512d97cd50691e22809e5e8237761030a8313"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "float-lane-count"
+    },
+    {
+      "actual": {
+        "exception": "TypeError",
+        "message": "unsupported operand type(s) for +: 'int' and 'str'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "string-lane-count"
+    },
+    {
+      "actual": {
+        "exception": "TypeError",
+        "message": "unsupported operand type(s) for +: 'int' and 'dict'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "object-lane-count"
+    },
+    {
+      "actual": {
+        "exception": "KeyError",
+        "message": "'written'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-written"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "20df13e3acc4f1f20fc4bce7aa0d062249927a41313363429e32edbe2bedbdb2"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-written"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "8c408718d365930ea18b2864a6ca9c72a5ef79acbf073a8121475fd32415a1c2"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "negative-written"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "a19484391c3fbd0970fd9694ccc24de98c880e0d466781b0109bef670879a951"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "bool-written"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "15876ee54035d966936fc3510840cc9106e6e73eb083fdc5bc39e00a0396169a"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "float-written"
+    },
+    {
+      "actual": {
+        "collector_status": "failed",
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 0,
+        "result_sha256": "c48cc0c6b27559f452b36fa06e6c2c07fa2450478a908a3eda88a12e7a0a728f"
+      },
+      "correct": false,
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "failed",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "failed-collector-no-source-list"
+    },
+    {
+      "actual": {
+        "exception": "TypeError",
+        "message": "'NoneType' object is not iterable",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "collector": "arxiv",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "null-source-list-unavailable"
+    },
+    {
+      "actual": {
+        "collector_status": "disabled",
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 0,
+        "result_sha256": "0256bb8712fa6728550b289dd280709a8d76ff72eee5a9788c4167fecc986cc0"
+      },
+      "correct": false,
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "disabled",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "explicit-empty-disabled-list"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "3b992cf2aca6ceba0ff3871bdb004816ed95bf708657625b8f5bebefe2fd76f6"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "malformed-source-list"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "374b68dcbe4c5f8e60ae771258c39b0301504b52d2da300abbccc7ffe6168078"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "malformed-collector-list"
+    },
+    {
+      "actual": {
+        "exception": "KeyError",
+        "message": "'collector'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-collector-identity"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "445b4858af74fac3457d32c0b51843dba46f04b36216505658874945b59fd519"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "whitespace-lane-identity"
+    },
+    {
+      "actual": {
+        "exception": "KeyError",
+        "message": "'source'",
+        "outcome": "reject"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-lane-identity"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "e6c4032703485d9666ba07382ce803a469fceaa8089c4d8569287cbb6b81cc06"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "float-item-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "archive membership mismatch",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "bool-item-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "archive membership mismatch",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "negative-item-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "archive membership mismatch",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "wrong-item-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "archive membership mismatch",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "duplicate-manifest-membership"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "archive membership mismatch",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "wrong-manifest-membership"
+    },
+    {
+      "actual": {
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "result_sha256": "8ee6d4335d1087fd35895d538f628a15ee5b531108e7d00819b5ca22520a927b"
+      },
+      "correct": false,
+      "expected": {
+        "error_contains": "manifest status",
+        "outcome": "reject"
+      },
+      "id": "malformed-manifest-status"
+    }
+  ],
+  "fixture_sha256": "b70ee0d14b633595fc790915f6f69f9fc03924781d3566793753d2b6999d4da4",
+  "scope": "synthetic baseline only"
+}

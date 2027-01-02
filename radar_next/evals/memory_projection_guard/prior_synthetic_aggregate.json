@@ -1,0 +1,30 @@
+{
+  "conservative_identity": {
+    "action_eligible": false,
+    "evidence_chars": 10502,
+    "record_note_omissions": 0,
+    "task_exact_local_matches": 15
+  },
+  "gold_or_reader_outputs_read": false,
+  "guard_sha256": "8a1f70c24a7d0f2a872646a3bba21fd684f85bf7c60ecd367be0d1b57b207812",
+  "identity_receipt_sha256": "e7e381a0218b6d7b562914e39e53b44d68cb0b8ca3d28a9b77af0b7fba35463c",
+  "naive_lossy_projection": {
+    "action_eligible": false,
+    "evidence_chars": 7900,
+    "record_note_omissions": 47,
+    "task_structural_rejections": 15
+  },
+  "original_guard_receipt_sha256": "3bb89518a6fa18147eded9985ef324ab61b51cceb87368d4299a1c51b50c632d",
+  "original_guard_replay_available_in_package": false,
+  "original_guard_replay_scope": "Historical frozen v2 structural aggregate only; original synthetic source rows, task IDs, per-task pins, prior reader outputs and gold are not included. This package tests fabricated bounded unit fixtures; no new replay score.",
+  "prior_manifest_sha256": "354757e9776e9c2427fcacca5e682679261b3793ec73492581cb58f6c4be6d5b",
+  "record_count": 47,
+  "schema_version": 1,
+  "scope": "constructed synthetic open-dev memory stress only; no retrieval, semantic decision, production or paper replication",
+  "scope_limit": "Guard detects representation loss, not which notes are semantically decisive. Exact match is local record integrity against the separately frozen local pin only; caller pin provenance is outside guard, not external auth; no release, decision or authorization. This fixture contains no safe drop under conservative policy; no universal compression impossibility or new reader accuracy claimed.",
+  "semantic_decision": "not_assessed",
+  "source_evidence_chars": 10502,
+  "source_inventory_pin_sha256": "de00d9583910076d956b77d349c0c30a2deaa21c4df6f7866309b3637cf8f7be",
+  "source_sha256": "aef11c8801d77f0d275c2651f3e1f517ecf4aede58da075b1366db2bfc1bfd41",
+  "task_count": 15
+}

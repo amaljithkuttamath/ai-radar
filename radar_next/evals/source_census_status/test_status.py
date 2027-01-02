@@ -87,9 +87,12 @@ def historical_parity():
 
 
 def test_exact_frozen_receipt_and_nonflag_metadata():
-    assert sha256(Path(source_coverage.__file__).read_bytes()).hexdigest() == PINS["candidate_source"]
+    # This receipt pins the historical status candidate, not every successor.
+    # Independently replay all labels and nonflag metadata below; the successor
+    # source byte pin lives in the manifest-validation regression suite.
     contract, manifest, rows = fixture()
     frozen = pinned_json(HERE / "receipt.json", PINS["receipt"])
+    assert frozen["candidate_sha256"] == PINS["candidate_source"]
     baseline_nonflag = pinned_json(HERE / "baseline-nonflag.json", PINS["baseline_nonflag"])
     actual = source_coverage.analyze(manifest, rows)
     decisions = []

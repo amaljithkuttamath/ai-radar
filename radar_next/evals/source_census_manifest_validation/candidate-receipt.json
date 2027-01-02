@@ -1,0 +1,673 @@
+{
+  "baseline_matches": 9,
+  "baseline_receipt_sha256": "02159f2c2443b8b992f72cb654c15ae86e40316c0504e9595de558ddba3aa15b",
+  "baseline_source_sha256": "38768be80fc3f44edf1129131db47c47582e9656cb0ac6cfe1030626e3492c4b",
+  "candidate_decisions": [
+    {
+      "actual": {
+        "collector_status": "degraded",
+        "eligible_items_reported": null,
+        "external_coverage": "unassessed",
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 1,
+        "result_sha256": "e6c4032703485d9666ba07382ce803a469fceaa8089c4d8569287cbb6b81cc06"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "lane": "Unavailable Blog",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "valid-report-with-failed-missing-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "duplicate collector identity",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "duplicate collector identity",
+        "outcome": "reject"
+      },
+      "id": "duplicate-collector"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "duplicate lane identity within collector",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "duplicate lane identity",
+        "outcome": "reject"
+      },
+      "id": "duplicate-lane"
+    },
+    {
+      "actual": {
+        "collector_status": "degraded",
+        "eligible_items_reported": 1,
+        "external_coverage": "unassessed",
+        "flags": [],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 1,
+        "result_sha256": "f0097d1bf227d6f9a1f3aae4d10200efa216986d8c3eaca120c863867a174a20"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": 1,
+        "flags": [],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "same-lane-label-distinct-collector"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-collector-status"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-collector-status"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "blank-collector-status"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "numeric-collector-status"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata lane identity/status",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-lane-status"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata lane identity/status",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-lane-status"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata lane identity/status",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "blank-lane-status"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata lane identity/status",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "object-lane-status"
+    },
+    {
+      "actual": {
+        "collector_status": "ok",
+        "eligible_items_reported": 120,
+        "external_coverage": "unassessed",
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 120,
+        "result_sha256": "5ff63db820b9e02999b62ca3d11e3582a25a12896a6b352063c9ee61657daeb7"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": 120,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 120
+      },
+      "id": "unrecognized-lane-status-explicit"
+    },
+    {
+      "actual": {
+        "collector_status": "unrecognized",
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 120,
+        "result_sha256": "4340335b31c5dabd24cb11f96a7ba6c842618e56843792afb57704c3f6fdd6ef"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "unrecognized",
+        "outcome": "accept",
+        "reported_lane_items": 120
+      },
+      "id": "unknown-collector-status-preserved"
+    },
+    {
+      "actual": {
+        "collector_status": "ok",
+        "eligible_items_reported": null,
+        "external_coverage": "unassessed",
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": null,
+        "result_sha256": "897b0bde262f4a91afb52d10d11c4e7ca019dda9743311d85738211855d36364"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "missing-success-count-unknown"
+    },
+    {
+      "actual": {
+        "collector_status": "ok",
+        "eligible_items_reported": null,
+        "external_coverage": "unassessed",
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 0,
+        "result_sha256": "3fbfd472df2f7b5daa76e37be085924efce9f97d4db1eb74a42982a75449077b"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_status_or_count_unknown"
+        ],
+        "lane": "cs.AI",
+        "outcome": "accept",
+        "reported_lane_items": 0
+      },
+      "id": "null-success-count-unknown"
+    },
+    {
+      "actual": {
+        "collector_status": "degraded",
+        "eligible_items_reported": null,
+        "external_coverage": "unassessed",
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": 1,
+        "result_sha256": "e6c4032703485d9666ba07382ce803a469fceaa8089c4d8569287cbb6b81cc06"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "lab_blogs",
+        "eligible_items_reported": null,
+        "flags": [
+          "source_failed_or_degraded"
+        ],
+        "lane": "Unavailable Blog",
+        "outcome": "accept",
+        "reported_lane_items": 1
+      },
+      "id": "failed-null-count-retained"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid collector metadata lane items",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "negative-lane-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid collector metadata lane items",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "boolean-lane-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid collector metadata lane items",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "float-lane-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid collector metadata lane items",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "string-lane-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid collector metadata lane items",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "object-lane-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-written"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "null-written"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "negative-written"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "bool-written"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "float-written"
+    },
+    {
+      "actual": {
+        "collector_status": "failed",
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": null,
+        "result_sha256": "0c5d3f8e31119e32695eaaa7c2495d699012c164ece2f0660f1b1a5ac4353f0a"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "failed",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "failed-collector-no-source-list"
+    },
+    {
+      "actual": {
+        "collector_status": "ok",
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": null,
+        "result_sha256": "7e052860ddaeebe1e33a7465a3cbff6d0498f28521a05c1461912ceb44917597"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "null-source-list-unavailable"
+    },
+    {
+      "actual": {
+        "collector_status": "disabled",
+        "external_coverage": "unassessed",
+        "item_count": 2,
+        "outcome": "accept",
+        "reported_lane_items": null,
+        "result_sha256": "58f6b415a36bd5f4d69b3ced7760469e52dbe1e3e6ff76112a3bbe12e4c6aa72"
+      },
+      "correct": true,
+      "expected": {
+        "collector": "arxiv",
+        "collector_status": "disabled",
+        "outcome": "accept",
+        "reported_lane_items": null
+      },
+      "id": "explicit-empty-disabled-list"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid collector metadata source list",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "malformed-source-list"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid collector metadata list",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "malformed-collector-list"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata identity/status/written",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-collector-identity"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata lane identity/status",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "whitespace-lane-identity"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid required collector metadata lane identity/status",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "collector metadata",
+        "outcome": "reject"
+      },
+      "id": "missing-lane-identity"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid archive membership fields",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "float-item-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid archive membership fields",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "bool-item-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid archive membership fields",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "negative-item-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "archive membership mismatch",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "wrong-item-count"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "archive membership mismatch",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "duplicate-manifest-membership"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "archive membership mismatch",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "membership",
+        "outcome": "reject"
+      },
+      "id": "wrong-manifest-membership"
+    },
+    {
+      "actual": {
+        "exception": "ValueError",
+        "message": "invalid manifest status",
+        "outcome": "reject"
+      },
+      "correct": true,
+      "expected": {
+        "error_contains": "manifest status",
+        "outcome": "reject"
+      },
+      "id": "malformed-manifest-status"
+    }
+  ],
+  "candidate_matches": 42,
+  "candidate_source_sha256": "04d017af5137766c0327d96805f923379c3be36b1793d4ca0f329f3a10c7e641",
+  "fixture_sha256": "b70ee0d14b633595fc790915f6f69f9fc03924781d3566793753d2b6999d4da4",
+  "historical_metadata_only_parity": {
+    "aggregate_sha256": "cc6bc03be682a092867ca3469f8720dbf2b486520ba0abb001e95d1445d557fc",
+    "collector_rows": 35,
+    "days": 5,
+    "external_coverage": "unassessed",
+    "flag_counts": {
+      "source_count_at_or_above_configured_default_cap": 14,
+      "source_failed_or_degraded": 5,
+      "successful_empty": 111
+    },
+    "historical_flags_and_known_sums_unchanged": true,
+    "item_counts": [
+      132,
+      555,
+      572,
+      595,
+      590
+    ],
+    "lane_rows": 235,
+    "metadata_only": true,
+    "raw_manifest_validation": "unassessed",
+    "unknown_lane_item_counts": 5
+  },
+  "scope": "synthetic manifest validation and metadata-only historical aggregate projection; no raw manifest/authentication/recall"
+}
