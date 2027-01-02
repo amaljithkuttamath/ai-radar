@@ -56,3 +56,33 @@ No public production deployment or email send occurred.
 Next: contract actual model decision packets onto source-versioned ledger
 evidence and independent review, render from those validated packets, and
 measure same-input time-to-correct-answer and factual gates plus blind taste.
+
+### Second-edition gate (January 2, 2027)
+
+The original renderer at 23195db was an edition-specific mock-up: removing SERG
+from a packet reproduced a real `StopIteration`, and the web banner, title,
+filter totals and SkyCUA chart were tied to Jan 1 constants. This revision adds
+a versioned reader contract (`packet.py`), shared canonical collection/date
+display, explicit primary/compact card roles, source-bound typed comparisons
+and derived charts/ratios, source-validated absolute HTTPS links in both email
+parts, and generic edition-specific critique/trail. Cards are emitted in packet
+order across both HTML artifacts and plain text. A missing/empty decision
+packet is a visible non-sendable preview, never a recycled headline.
+The original Jan 1 design fixture remains available at commit 23195db; its
+claims were migrated without creating a new research claim. Quantitative
+comparison labels now distinguish fractional credit on OSWorld from completion
+on WebGames; model-time ratio is rounded and computed from the paired values.
+
+Automated regression: a clearly synthetic Feb 3, 2031 packet (different date,
+17 observations, changed metrics under reused story ID, no SERG) renders all three
+surfaces, computes 41.2→48.3 and 50→37% bars with +7.10/−13 pp, and ~2× from
+80→40s. None contains stale Jan 1 counts, headline, story metrics or source links.
+An empty/degraded packet renders honest zero-card status; invalid relative URLs
+and comparison sources not attached to the card are refused. These are renderer
+contract tests, not evidence validation, held-out research selection, author
+identity, human preferences or generated-output quality. No production/public
+website update or email send occurred; the private Jan 1 site is still its
+manually composed, visibly labeled preview.
+
+Next: version the actual evidence-backed decision-packet builder and reserve a
+fresh unseen dated corpus for a genuinely held-out artifact comparison.

@@ -1,6 +1,10 @@
+JAN 01, 2027
+
 AI Radar | The test is whether agents finish
 
-Partial coverage: Import AI feed unavailable. 590 observations; completeness unassessed.
+PARTIAL COVERAGE: Import AI feed unavailable · 590 observations · External coverage unassessed
+
+The test is whether agents finish.
 
 One engineering thesis: make agents deliver valid artifacts, use fast reasoning selectively, and preserve context when learning repairs.
 
@@ -16,7 +20,7 @@ https://github.com/NJU-LINK/OmniALE
 
 TEST | FOLLOW-UP · DEC 31 | Fast clicks need a slow path
 
-SkyCUA on 27B: OSWorld-50 57.62→65.62%; model time 307.1→75.9s. But WebGames-22 fell 63.64→54.55%. Model time excludes environment delays.
+SkyCUA on the same 27B backbone. Model time excludes environment delays; scores on games fell. OSWorld-50 fractional credit: 57.62 → 65.62%; OSWorld-50 model time: 307.1 → 75.9s; WebGames-22 completion: 63.64 → 54.55%.
 
 Compare fast/slow routing across your own task suite.
 
@@ -41,3 +45,9 @@ https://spacexsi.com/news/grok-5
 https://huggingface.co/riverai-org/River-1-Base
 
 Manually composed preview, not sent by Radar Next. Results are author-reported, not independently replicated.
+
+Original dated issue: https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/reports/2027-01-01-digest.md
+
+Decision desk preview: https://radar-next-decision-desk.akuttama.chatgpt.site/
+
+Dec 31 original: https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/reports/2026-12-31-digest.md

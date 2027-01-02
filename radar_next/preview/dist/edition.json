@@ -4,7 +4,6 @@
   "preheader": "Artifact completion, fourfold model-time gains, and repairs that remember context.",
   "thesis": "The useful shift in agents is from answering well to finishing reliably.",
   "lead": "Three research threads make that concrete: evaluate the delivered artifact, route fast and slow reasoning deliberately, and learn repairs without leaking policy across contexts.",
-  "coverage": "Partial source coverage: Import AI feed failed. 590 observations were collected; outside coverage is unassessed.",
   "status": "Manually source-checked editorial preview of the Jan 1 edition. Not automatically generated or sent by Radar Next.",
   "cards": [
     {
@@ -32,7 +31,8 @@
       ],
       "email_title": "Test the artifact, not the answer",
       "email_finding": "OmniALE’s best tested setup scored 62.34/100 across 88 professional AV tasks. Missing files or failed verification accounted for 70.5% of zero scores, not all tasks.",
-      "email_decision": "Add artifact-existence and validity gates to your evals."
+      "email_decision": "Add artifact-existence and validity gates to your evals.",
+      "email_role": "primary"
     },
     {
       "id": "skycua",
@@ -41,9 +41,8 @@
       "freshness": "FOLLOW-UP · DEC 31",
       "title": "Fast clicks need a slow path",
       "name": "SkyCUA",
-      "metric": "4.04×",
-      "metric_label": "Less model time per OSWorld-50 task",
-      "finding": "On OSWorld-50, the 27B backbone’s score rose from 57.62% to 65.62%, while model time fell from 307.1s to 75.9s. But WebGames-22 fell from 63.64% to 54.55%.",
+      "metric_label": "Baseline / routed OSWorld-50 model-time ratio",
+      "finding": "On the same Qwen3.8-27B backbone, dual-speed routing improved the desktop benchmark but regressed on WebGames.",
       "decision": "Test fast/slow routing across representative workflows, not just a single benchmark.",
       "caveat": "The timing is model time, not end-to-end latency. The WebGames score fell 9.09 percentage points.",
       "evidence": "Table 4 compares native reasoning with SkyCUA on the same Qwen3.8-27B backbone. Evaluate results separately by benchmark; these are reported experiments, not independent replication.",
@@ -58,8 +57,39 @@
         }
       ],
       "email_title": "Fast clicks need a slow path",
-      "email_finding": "SkyCUA on 27B: OSWorld-50 57.62→65.62%; model time 307.1→75.9s. But WebGames-22 fell 63.64→54.55%. Model time excludes environment delays.",
-      "email_decision": "Compare fast/slow routing across your own task suite."
+      "email_finding": "SkyCUA on the same 27B backbone. Model time excludes environment delays; scores on games fell.",
+      "email_decision": "Compare fast/slow routing across your own task suite.",
+      "email_role": "primary",
+      "comparisons": [
+        {
+          "id": "osworld",
+          "label": "OSWorld-50 fractional credit",
+          "unit": "%",
+          "before": 57.62,
+          "after": 65.62,
+          "source": "https://arxiv.org/html/2612.48821v1#S4.T4"
+        },
+        {
+          "id": "time",
+          "label": "OSWorld-50 model time",
+          "unit": "s",
+          "before": 307.1,
+          "after": 75.9,
+          "source": "https://arxiv.org/html/2612.48821v1#S4.T4"
+        },
+        {
+          "id": "webgames",
+          "label": "WebGames-22 completion",
+          "unit": "%",
+          "before": 63.64,
+          "after": 54.55,
+          "source": "https://arxiv.org/html/2612.48821v1#S4.T4"
+        }
+      ],
+      "headline_metric": {
+        "kind": "ratio",
+        "comparison": "time"
+      }
     },
     {
       "id": "serg",
@@ -81,7 +111,8 @@
         }
       ],
       "email_title": "Repair memory",
-      "email_finding": "SERG reports +4.2–15 pp over stronger baselines on two synthetic enterprise benchmarks without weight updates. Try scoped repairs; test another policy context."
+      "email_finding": "SERG reports +4.2–15 pp over stronger baselines on two synthetic enterprise benchmarks without weight updates. Try scoped repairs; test another policy context.",
+      "email_role": "compact"
     },
     {
       "id": "releases",
@@ -108,7 +139,8 @@
       ],
       "email_title": "Don't confuse launch with access",
       "email_finding": "Grok 5: request-access beta. River-1-Base: pretrained completion weights, not chat-tuned (5.32 TB on disk).",
-      "email_decision": "Verify access and serving costs before switching."
+      "email_decision": "Verify access and serving costs before switching.",
+      "email_role": "primary"
     }
   ],
   "corrections": [
@@ -124,6 +156,85 @@
     }
   ],
   "email_lead": "One engineering thesis: make agents deliver valid artifacts, use fast reasoning selectively, and preserve context when learning repairs.",
-  "email_coverage": "Partial coverage: Import AI feed unavailable. 590 observations; completeness unassessed.",
-  "email_status": "Manually composed preview, not sent by Radar Next. Results are author-reported, not independently replicated."
+  "email_status": "Manually composed preview, not sent by Radar Next. Results are author-reported, not independently replicated.",
+  "schema_version": 2,
+  "headline": "The test is whether agents finish.",
+  "hero_label": "THE DAILY SIGNAL · FOLLOW-UP EDITION",
+  "collection": {
+    "status": "partial",
+    "observations": 590,
+    "issues": [
+      "Import AI feed unavailable"
+    ],
+    "external_coverage": "unassessed"
+  },
+  "reader_trail": "Follow research threads rather than treating the same paper as a new headline every day. This edition revisits Dec 31 OmniALE/SkyCUA and elevates SERG from the Jan 1 watch-list.",
+  "empty_message": "No decision cards are available for this edition. Do not infer complete coverage or send filler.",
+  "edition_links": [
+    {
+      "label": "Original dated issue",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/reports/2027-01-01-digest.md"
+    },
+    {
+      "label": "Decision desk preview",
+      "url": "https://radar-next-decision-desk.akuttama.chatgpt.site/"
+    },
+    {
+      "label": "Dec 31 original",
+      "url": "https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/reports/2026-12-31-digest.md"
+    }
+  ],
+  "critique": {
+    "summary": "Five independent approaches converged on a decision-first brief, with evidence and a persistent research docket. This is a manually curated design experiment, not a benchmark result.",
+    "concepts": [
+      {
+        "name": "Decision dispatch",
+        "text": "One thesis and actionable tests with caveats. Best email experience: fast decisions without opening papers.",
+        "verdict": "SELECTED FOR EMAIL"
+      },
+      {
+        "name": "Research terminal",
+        "text": "Comparable evidence, filters, adverse results, and clickable receipts. Best web experience: drill into a claim or compare options.",
+        "verdict": "SELECTED FOR WEB"
+      },
+      {
+        "name": "Weekly lab memo",
+        "text": "Persistent threads connect results, disputed claims and next experiments. Valuable synthesis, too heavy daily.",
+        "verdict": "RESERVE FOR WEEKLY"
+      }
+    ],
+    "audit": [
+      {
+        "title": "Buried coverage",
+        "text": "Partial-collection status appeared after the watch-list; here it is at the top."
+      },
+      {
+        "title": "Low signal",
+        "text": "Five generic “Why it matters” lines and repeated lead; no OmniALE best score or SkyCUA measured tradeoff."
+      },
+      {
+        "title": "Wrong implication",
+        "text": "ARM-FAT did not establish poisoning protection; LEGO SAM’s trained Flash variant was obscured."
+      },
+      {
+        "title": "False freshness",
+        "text": "OmniALE and SkyCUA already appeared Dec 31. They are follow-ups, not new headlines."
+      },
+      {
+        "title": "Unclear availability",
+        "text": "Grok 5 beta and River-1 Base were presented together as new knowledge-work options."
+      },
+      {
+        "title": "Meaningless score",
+        "text": "Selection scores were not claim-verification or product-quality measures."
+      }
+    ],
+    "tasks": [
+      "Reader can identify the OmniALE denominator and next evaluation change.",
+      "Reader can identify SkyCUA’s negative result and distinguish model time from wall-clock time.",
+      "Reader can distinguish beta access from pretrained weights.",
+      "Reader can find a specific primary source in two actions or fewer.",
+      "Reader sees partial coverage and follow-up status immediately."
+    ]
+  }
 }

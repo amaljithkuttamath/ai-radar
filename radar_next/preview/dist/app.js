@@ -9,9 +9,9 @@ function showView(view){
 const mode=new URLSearchParams(location.search).get('view');
 showView(mode||'desk');
 viewButtons.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
-let selected='omniale';
+let selected=document.querySelector('.decision-card[data-action]')?.id || null;
 const filterButtons=[...document.querySelectorAll('[data-filter]')];
-const cards=[...document.querySelectorAll('.decision-card')];
+const cards=[...document.querySelectorAll('.decision-card[data-action]')];
 const evidenceButtons=[...document.querySelectorAll('[data-select]')];
 let edition;
 const dataPromise=fetch('edition.json').then(r=>{if(!r.ok)throw new Error('Evidence data unavailable');return r.json()}).then(x=>edition=x);
@@ -30,7 +30,7 @@ async function selectCard(id, toggle=true){
  const open=toggle&&same&&button.getAttribute('aria-expanded')==='true';
  evidenceButtons.forEach(b=>b.setAttribute('aria-expanded',String(b===button&&!open)));
  document.querySelectorAll('.mobile-receipt').forEach(p=>p.hidden=p.id!=='receipt-'+id||open);
- try{await dataPromise;const c=edition.cards.find(c=>c.id===id);if(c)updateInspector(c)}catch{document.querySelector('#inspect-evidence').textContent='Evidence data file unavailable. Follow the primary source links on each card.'}
+ try{await dataPromise;const c=edition.cards.find(c=>c.id===id);if(c&&selected===id)updateInspector(c)}catch{{const el=document.querySelector('#inspect-evidence');if(el)el.textContent='Evidence data file unavailable. Follow the primary source links on each card.'}}
 }
 evidenceButtons.forEach(b=>b.addEventListener('click',()=>selectCard(b.dataset.select)));
 filterButtons.forEach(b=>b.addEventListener('click',()=>{
