@@ -1,0 +1,439 @@
+{
+  "scope": "synthetic falsification cases only; no empirical production accuracy or recall",
+  "start": "2030-01-02T12:00:00Z",
+  "end": "2030-01-04T12:00:00Z",
+  "observed_at": "2030-01-04T12:00:00Z",
+  "cases": [
+    {
+      "id": "github-mixed",
+      "kind": "github",
+      "payload": [
+        {
+          "id": 1,
+          "tag_name": "v1.0",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/v1.0",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-03T10:00:00Z"
+        },
+        {
+          "id": 2,
+          "tag_name": "v2.0",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/v2.0",
+          "draft": false,
+          "prerelease": true,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-03T10:00:00Z"
+        },
+        {
+          "id": 3,
+          "tag_name": "draft",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/draft",
+          "draft": true,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-03T10:00:00Z"
+        },
+        {
+          "id": 4,
+          "tag_name": "old",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/old",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-01T00:00:00Z"
+        },
+        {
+          "id": 5,
+          "tag_name": "future",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/future",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-05T00:00:00Z"
+        }
+      ],
+      "expected": [
+        {
+          "category": "event",
+          "event_id": "github-release:vllm-project/vllm:1",
+          "type": "github_release_published",
+          "state": "in_window"
+        },
+        {
+          "category": "event",
+          "event_id": "github-release:vllm-project/vllm:2",
+          "type": "github_release_published",
+          "state": "in_window"
+        },
+        {
+          "category": "unknown",
+          "event_id": "github-release:vllm-project/vllm:3",
+          "type": "github_draft_observed",
+          "state": "draft_not_a_publication"
+        },
+        {
+          "category": "outside_window",
+          "event_id": "github-release:vllm-project/vllm:4",
+          "type": "github_release_published",
+          "state": "older"
+        },
+        {
+          "category": "quarantine",
+          "event_id": "github-release:vllm-project/vllm:5",
+          "type": "github_release_record_observed",
+          "state": "future_publication"
+        }
+      ],
+      "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+    },
+    {
+      "id": "github-malformed",
+      "kind": "github",
+      "payload": [
+        {
+          "id": 6,
+          "tag_name": "bad..tag",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/bad..tag",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-03T10:00:00Z"
+        },
+        {
+          "id": 7,
+          "tag_name": "no-date",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/no-date",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": null
+        },
+        {
+          "id": 8,
+          "tag_name": "invalid-date",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/invalid-date",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-03Txx"
+        },
+        {
+          "id": 9,
+          "tag_name": "conflict",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/conflict",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-03T10:00:00Z"
+        },
+        {
+          "id": 10,
+          "tag_name": "conflict",
+          "html_url": "https://github.com/vllm-project/vllm/releases/tag/conflict",
+          "draft": false,
+          "prerelease": false,
+          "created_at": "2029-12-01T00:00:00Z",
+          "published_at": "2030-01-03T10:00:00Z"
+        }
+      ],
+      "expected": [
+        {
+          "category": "quarantine",
+          "missing": true
+        },
+        {
+          "category": "unknown",
+          "event_id": "github-release:vllm-project/vllm:7",
+          "type": "github_release_record_observed",
+          "state": "publication_unknown"
+        },
+        {
+          "category": "quarantine",
+          "event_id": "github-release:vllm-project/vllm:8",
+          "type": "github_release_record_observed",
+          "state": "publication_unknown"
+        },
+        {
+          "category": "quarantine",
+          "event_id": "github-release:vllm-project/vllm:9",
+          "type": "github_release_record_observed",
+          "state": "identity_conflict"
+        },
+        {
+          "category": "quarantine",
+          "event_id": "github-release:vllm-project/vllm:10",
+          "type": "github_release_record_observed",
+          "state": "identity_conflict"
+        }
+      ],
+      "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+    },
+    {
+      "id": "github-search",
+      "kind": "github_repository_search",
+      "payload": [
+        {
+          "full_name": "fixture/recent",
+          "pushed_at": "2030-01-03T09:00:00Z",
+          "created_at": "2030-01-03T08:00:00Z",
+          "stargazers_count": 100
+        },
+        {
+          "full_name": "fixture/older",
+          "pushed_at": "2030-01-01T00:00:00Z",
+          "stargazers_count": 900
+        },
+        {
+          "full_name": "fixture/uncertain",
+          "published_at": "2030-01-03T08:00:00Z",
+          "tag_name": "v2"
+        }
+      ],
+      "expected": [
+        {
+          "category": "activity",
+          "event_id": "github-activity:fixture/recent",
+          "type": "repository_activity_observed",
+          "state": "release_date_unknown"
+        },
+        {
+          "category": "activity",
+          "event_id": "github-activity:fixture/older",
+          "type": "repository_activity_observed",
+          "state": "release_date_unknown"
+        },
+        {
+          "category": "activity",
+          "event_id": "github-activity:fixture/uncertain",
+          "type": "repository_activity_observed",
+          "state": "release_date_unknown"
+        }
+      ]
+    },
+    {
+      "id": "hf-trending",
+      "kind": "hf_model_trending",
+      "payload": [
+        {
+          "id": "fixture/model-a",
+          "lastModified": "2030-01-03T09:00:00Z",
+          "createdAt": "2029-01-01T00:00:00Z",
+          "likes": 100
+        },
+        {
+          "id": "fixture/model-b",
+          "createdAt": "2030-01-03T07:00:00Z",
+          "likes": 50
+        },
+        {
+          "id": "fixture/model-c",
+          "lastModified": null
+        }
+      ],
+      "expected": [
+        {
+          "category": "activity",
+          "event_id": "hf-trending:fixture/model-a",
+          "type": "registry_trending_observed",
+          "state": "release_date_unknown"
+        },
+        {
+          "category": "activity",
+          "event_id": "hf-trending:fixture/model-b",
+          "type": "registry_trending_observed",
+          "state": "release_date_unknown"
+        },
+        {
+          "category": "activity",
+          "event_id": "hf-trending:fixture/model-c",
+          "type": "registry_trending_observed",
+          "state": "release_date_unknown"
+        }
+      ]
+    },
+    {
+      "id": "hf-old",
+      "kind": "hf_refs",
+      "payload": {
+        "schema_version": 1,
+        "repo_id": "fixture/model-a",
+        "repo_type": "model",
+        "tags": [
+          {
+            "name": "v1",
+            "ref": "refs/tags/v1",
+            "target_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ],
+        "branches": [
+          {
+            "name": "main",
+            "ref": "refs/heads/main",
+            "target_commit": "cccccccccccccccccccccccccccccccccccccccc"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "category": "unknown",
+          "event_id": "hf-model-ref:fixture/model-a:refs/tags/v1",
+          "type": "hf_model_tag_observed",
+          "state": "publication_unknown"
+        },
+        {
+          "category": "unknown",
+          "event_id": "hf-model-ref:fixture/model-a:refs/heads/main",
+          "type": "hf_model_branch_observed",
+          "state": "publication_unknown"
+        }
+      ],
+      "observed_at": "2030-01-04T12:00:00Z",
+      "repo": "fixture/model-a"
+    },
+    {
+      "id": "hf-new",
+      "kind": "hf_refs",
+      "payload": {
+        "schema_version": 1,
+        "repo_id": "fixture/model-a",
+        "repo_type": "model",
+        "tags": [
+          {
+            "name": "v1",
+            "ref": "refs/tags/v1",
+            "target_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+          }
+        ],
+        "branches": [
+          {
+            "name": "main",
+            "ref": "refs/heads/main",
+            "target_commit": "cccccccccccccccccccccccccccccccccccccccc"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "category": "unknown",
+          "event_id": "hf-model-ref:fixture/model-a:refs/tags/v1",
+          "type": "hf_model_tag_observed",
+          "state": "publication_unknown"
+        },
+        {
+          "category": "unknown",
+          "event_id": "hf-model-ref:fixture/model-a:refs/heads/main",
+          "type": "hf_model_branch_observed",
+          "state": "publication_unknown"
+        }
+      ],
+      "observed_at": "2030-01-05T12:00:00Z",
+      "repo": "fixture/model-a"
+    },
+    {
+      "id": "vendor-notes",
+      "kind": "vendor",
+      "payload": {
+        "schema_version": 1,
+        "publisher": "fixture",
+        "records": [
+          {
+            "event_type": "release_note_published",
+            "product": "tool",
+            "native_note_id": "good",
+            "version": "v1",
+            "publication_date": "2030-01-03",
+            "date_basis": "UTC_calendar_date",
+            "note_url": "https://docs.example.invalid/releases/good"
+          },
+          {
+            "event_type": "release_note_published",
+            "product": "tool",
+            "native_note_id": "edge",
+            "version": "v1",
+            "publication_date": "2030-01-04",
+            "date_basis": "UTC_calendar_date",
+            "note_url": "https://docs.example.invalid/releases/edge"
+          },
+          {
+            "event_type": "release_note_published",
+            "product": "tool",
+            "native_note_id": "tz",
+            "version": "v1",
+            "publication_date": "2030-01-03",
+            "date_basis": "local_calendar_date_unknown_timezone",
+            "note_url": "https://docs.example.invalid/releases/tz"
+          },
+          {
+            "event_type": "release_note_published",
+            "product": "tool",
+            "native_note_id": "missing",
+            "version": "v1",
+            "publication_date": null,
+            "date_basis": "UTC_calendar_date",
+            "note_url": "https://docs.example.invalid/releases/missing"
+          },
+          {
+            "event_type": "release_note_published",
+            "product": "tool",
+            "native_note_id": "conflict",
+            "version": "v1",
+            "publication_date": "2030-01-03",
+            "date_basis": "UTC_calendar_date",
+            "note_url": "https://docs.example.invalid/releases/conflict"
+          },
+          {
+            "event_type": "release_note_published",
+            "product": "tool",
+            "native_note_id": "conflict",
+            "version": "v2",
+            "publication_date": "2030-01-03",
+            "date_basis": "UTC_calendar_date",
+            "note_url": "https://docs.example.invalid/releases/conflict"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "category": "event",
+          "event_id": "vendor-note:fixture:tool:good",
+          "type": "vendor_release_note_published",
+          "state": "in_window"
+        },
+        {
+          "category": "unknown",
+          "event_id": "vendor-note:fixture:tool:edge",
+          "type": "vendor_release_note_observed",
+          "state": "date_precision_boundary_unknown"
+        },
+        {
+          "category": "unknown",
+          "event_id": "vendor-note:fixture:tool:tz",
+          "type": "vendor_release_note_observed",
+          "state": "date_timezone_unknown"
+        },
+        {
+          "category": "unknown",
+          "event_id": "vendor-note:fixture:tool:missing",
+          "type": "vendor_release_note_observed",
+          "state": "unknown_or_invalid_event_date"
+        },
+        {
+          "category": "quarantine",
+          "event_id": "vendor-note:fixture:tool:conflict",
+          "type": "vendor_release_note_published",
+          "state": "identity_conflict"
+        },
+        {
+          "category": "quarantine",
+          "event_id": "vendor-note:fixture:tool:conflict",
+          "type": "vendor_release_note_published",
+          "state": "identity_conflict"
+        }
+      ]
+    }
+  ],
+  "baseline": "naive date-only proxy: published_at, else pushed_at, else lastModified, else createdAt, else publication_date; date-only assumed UTC midnight; any timestamp in inclusive window and <= observed promoted regardless of type, draft/version/contradiction; unknown dates abstain",
+  "gate": "event means in-window, explicit source-reported publication candidate only; no deployment/quality/access claim; all other categories not positive"
+}

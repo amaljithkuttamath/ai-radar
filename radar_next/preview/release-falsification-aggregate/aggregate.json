@@ -1,0 +1,36 @@
+{
+  "changed_ref_release_inferred": false,
+  "changed_ref_semantic_change": "unassessed",
+  "comparison": {
+    "naive": {
+      "abstentions": 11,
+      "expected_event_promotions": 3,
+      "expected_non_event_promotions": 12
+    },
+    "strict": {
+      "abstentions": 23,
+      "expected_event_promotions": 3,
+      "expected_non_event_promotions": 0
+    }
+  },
+  "expected_categories": {
+    "activity": 6,
+    "event": 3,
+    "outside_window": 1,
+    "quarantine": 7,
+    "unknown": 9
+  },
+  "expected_event_rows": 3,
+  "expected_non_event_rows": 23,
+  "external_recall": "unassessed",
+  "production_accuracy": "unassessed",
+  "publication_eligible": false,
+  "rejected_rows": 1,
+  "report_sha256": "a9b17350904d41c4717904cb7cc469755c3ea359a16554f28fa282610a343351",
+  "retained_rows": 25,
+  "rows": 26,
+  "schema_version": 1,
+  "scope": "deliberately constructed synthetic falsification cases only",
+  "shape_matches": 26,
+  "verified_launches": "unassessed"
+}

@@ -1,0 +1,80 @@
+{
+  "arms": {
+    "baseline": {
+      "actual_chars": 15756,
+      "boundary_complete": 3,
+      "explicit_alternate_adjudications": 0,
+      "gaps": {
+        "n": 6,
+        "strict_joint": 6,
+        "target_and_local_exact_joint": 3
+      },
+      "intended_proof_eligible_n": 12,
+      "intended_proof_target_and_local_joint": 8,
+      "joint_sensitivity_explicit_proof_only": 17,
+      "label_sensitivity": 18,
+      "local_reference_vs_target": 13,
+      "n": 18,
+      "out_of_packet_citations": 0,
+      "reader_vs_target": 14,
+      "strict_joint": 17,
+      "unavailable_documents": 0
+    },
+    "centered": {
+      "actual_chars": 15456,
+      "boundary_complete": 16,
+      "explicit_alternate_adjudications": 3,
+      "gaps": {
+        "n": 6,
+        "strict_joint": 5,
+        "target_and_local_exact_joint": 5
+      },
+      "intended_proof_eligible_n": 12,
+      "intended_proof_target_and_local_joint": 10,
+      "joint_sensitivity_explicit_proof_only": 18,
+      "label_sensitivity": 18,
+      "local_reference_vs_target": 16,
+      "n": 18,
+      "out_of_packet_citations": 0,
+      "reader_vs_target": 18,
+      "strict_joint": 16,
+      "unavailable_documents": 0
+    },
+    "sentence": {
+      "actual_chars": 11911,
+      "boundary_complete": 18,
+      "explicit_alternate_adjudications": 2,
+      "gaps": {
+        "n": 6,
+        "strict_joint": 6,
+        "target_and_local_exact_joint": 6
+      },
+      "intended_proof_eligible_n": 12,
+      "intended_proof_target_and_local_joint": 12,
+      "joint_sensitivity_explicit_proof_only": 18,
+      "label_sensitivity": 18,
+      "local_reference_vs_target": 18,
+      "n": 18,
+      "out_of_packet_citations": 0,
+      "reader_vs_target": 18,
+      "strict_joint": 18,
+      "unavailable_documents": 1
+    }
+  },
+  "boundary_sha256": "bbfd4d6d54befe1730197d43b71b1206eb3dd0217b42a3941b7d77d0de80ba1f",
+  "paired": {
+    "sentence_minus_baseline": {
+      "loss": 0,
+      "tie": 17,
+      "win": 1
+    },
+    "sentence_minus_centered": {
+      "loss": 0,
+      "tie": 16,
+      "win": 2
+    }
+  },
+  "recorded_anchored_character_budgets_validated": true,
+  "scope": "historical_open_development_aggregate_only",
+  "semantic_sha256": "66b98740e86da01ae6b110a27612dd3efa8ad9f1a4b802092bc164b2b2a9146b"
+}

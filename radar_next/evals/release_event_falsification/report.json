@@ -1,0 +1,423 @@
+{
+  "capture_receipts": {
+    "github-malformed": {
+      "capture_sha256": "8e193b0cc525fd5a6ea16f2e7d42cb8c9315c229eabe82dc7185d8dfe89e628e",
+      "coverage": "reported_page_set_exhausted",
+      "rejected_rows": 1,
+      "retained_rows": 4,
+      "schema": "github_releases_api_response",
+      "status": "partial_or_inconsistent"
+    },
+    "github-mixed": {
+      "capture_sha256": "c4c42698c34bde7fbf918b77016178c6fa3844dca66dc9e1e192c9b226efcb0b",
+      "coverage": "reported_page_set_exhausted",
+      "rejected_rows": 0,
+      "retained_rows": 5,
+      "schema": "github_releases_api_response",
+      "status": "partial_or_inconsistent"
+    },
+    "github-search": {
+      "capture_sha256": "12c77b42de36055fbd84815266bdc595f3d36b303f3e4a1a5934871aad10da6c",
+      "coverage": "activity_coverage_unassessed",
+      "rejected_rows": 0,
+      "retained_rows": 3,
+      "schema": "github_repository_search_projection_v1",
+      "status": "activity_only"
+    },
+    "hf-new": {
+      "capture_sha256": "aaeaa1f5e1cc86da3cf34fe74ecde260fab2fc345d9353cbfd1430fd5017ece7",
+      "coverage": "ref_coverage_unassessed",
+      "rejected_rows": 0,
+      "retained_rows": 2,
+      "schema": "hf_sdk_gitrefs_projection_v1",
+      "status": "observed_refs"
+    },
+    "hf-old": {
+      "capture_sha256": "2b283f8731cc9fd49ae21a036a8047408bfd1cefab1f12289302992eeda9f0e1",
+      "coverage": "ref_coverage_unassessed",
+      "rejected_rows": 0,
+      "retained_rows": 2,
+      "schema": "hf_sdk_gitrefs_projection_v1",
+      "status": "observed_refs"
+    },
+    "hf-trending": {
+      "capture_sha256": "2eee9778626ec1f62da63a8e4d8289cf970709d30843fd8ce768de3be32d9f06",
+      "coverage": "activity_coverage_unassessed",
+      "rejected_rows": 0,
+      "retained_rows": 3,
+      "schema": "hf_model_trending_projection_v1",
+      "status": "activity_only"
+    },
+    "vendor-notes": {
+      "capture_sha256": "75c5f5c10a5e2d49a8a66347ae668c153e6e358d6b3199ea45d674d76f4743d4",
+      "coverage": "vendor_coverage_unassessed",
+      "rejected_rows": 0,
+      "retained_rows": 6,
+      "schema": "vendor_explicit_release_note_projection_v1",
+      "status": "partial_or_inconsistent"
+    }
+  },
+  "expected_categories": {
+    "activity": 6,
+    "event": 3,
+    "outside_window": 1,
+    "quarantine": 7,
+    "unknown": 9
+  },
+  "external_recall": "unassessed",
+  "hf_ref_comparison": {
+    "event_date": null,
+    "event_id": "hf-model-ref:fixture/model-a:refs/tags/v1",
+    "new_observed_at": "2030-01-05T12:00:00+00:00",
+    "new_target_commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "old_observed_at": "2030-01-04T12:00:00+00:00",
+    "old_target_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "release_event_inferred": false,
+    "semantic_change": "unassessed",
+    "target_changed": true
+  },
+  "input_pins": {
+    "fixture.json": "f28234b2c242222d2ec8c4a4fb8ad8a53cde513f3f53ed9dc7fe655ac56a933f",
+    "primary_releases.py": "dc53323befed863b66e5425b640b229b06a274ccd678cd080bb5be8f4b55a967",
+    "release_events.py": "003dbc535551d895e2954d5fddc051e41d4a9759134dfab13f410c3d538806f1"
+  },
+  "naive": {
+    "all_abstentions": 11,
+    "event_misses": 0,
+    "expected_events": 3,
+    "false_promotions": 12,
+    "non_event_abstentions": 11,
+    "promoted": 15,
+    "rows": 26,
+    "true_promotions": 3
+  },
+  "production_accuracy": "unassessed",
+  "publication_eligible": false,
+  "rows": [
+    {
+      "case": "github-mixed",
+      "event_id": "github-release:vllm-project/vllm:1",
+      "expected_category": "event",
+      "expected_shape_match": true,
+      "index": 0,
+      "naive_promote": true,
+      "retained": true,
+      "state": "in_window",
+      "strict_promote": true,
+      "type": "github_release_published"
+    },
+    {
+      "case": "github-mixed",
+      "event_id": "github-release:vllm-project/vllm:2",
+      "expected_category": "event",
+      "expected_shape_match": true,
+      "index": 1,
+      "naive_promote": true,
+      "retained": true,
+      "state": "in_window",
+      "strict_promote": true,
+      "type": "github_release_published"
+    },
+    {
+      "case": "github-mixed",
+      "event_id": "github-release:vllm-project/vllm:3",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 2,
+      "naive_promote": true,
+      "retained": true,
+      "state": "draft_not_a_publication",
+      "strict_promote": false,
+      "type": "github_draft_observed"
+    },
+    {
+      "case": "github-mixed",
+      "event_id": "github-release:vllm-project/vllm:4",
+      "expected_category": "outside_window",
+      "expected_shape_match": true,
+      "index": 3,
+      "naive_promote": false,
+      "retained": true,
+      "state": "older",
+      "strict_promote": false,
+      "type": "github_release_published"
+    },
+    {
+      "case": "github-mixed",
+      "event_id": "github-release:vllm-project/vllm:5",
+      "expected_category": "quarantine",
+      "expected_shape_match": true,
+      "index": 4,
+      "naive_promote": false,
+      "retained": true,
+      "state": "future_publication",
+      "strict_promote": false,
+      "type": "github_release_record_observed"
+    },
+    {
+      "case": "github-malformed",
+      "event_id": null,
+      "expected_category": "quarantine",
+      "expected_shape_match": true,
+      "index": 0,
+      "naive_promote": true,
+      "retained": false,
+      "state": null,
+      "strict_promote": false,
+      "type": null
+    },
+    {
+      "case": "github-malformed",
+      "event_id": "github-release:vllm-project/vllm:7",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 1,
+      "naive_promote": false,
+      "retained": true,
+      "state": "publication_unknown",
+      "strict_promote": false,
+      "type": "github_release_record_observed"
+    },
+    {
+      "case": "github-malformed",
+      "event_id": "github-release:vllm-project/vllm:8",
+      "expected_category": "quarantine",
+      "expected_shape_match": true,
+      "index": 2,
+      "naive_promote": false,
+      "retained": true,
+      "state": "publication_unknown",
+      "strict_promote": false,
+      "type": "github_release_record_observed"
+    },
+    {
+      "case": "github-malformed",
+      "event_id": "github-release:vllm-project/vllm:9",
+      "expected_category": "quarantine",
+      "expected_shape_match": true,
+      "index": 3,
+      "naive_promote": true,
+      "retained": true,
+      "state": "identity_conflict",
+      "strict_promote": false,
+      "type": "github_release_record_observed"
+    },
+    {
+      "case": "github-malformed",
+      "event_id": "github-release:vllm-project/vllm:10",
+      "expected_category": "quarantine",
+      "expected_shape_match": true,
+      "index": 4,
+      "naive_promote": true,
+      "retained": true,
+      "state": "identity_conflict",
+      "strict_promote": false,
+      "type": "github_release_record_observed"
+    },
+    {
+      "case": "github-search",
+      "event_id": "github-activity:fixture/recent",
+      "expected_category": "activity",
+      "expected_shape_match": true,
+      "index": 0,
+      "naive_promote": true,
+      "retained": true,
+      "state": "release_date_unknown",
+      "strict_promote": false,
+      "type": "repository_activity_observed"
+    },
+    {
+      "case": "github-search",
+      "event_id": "github-activity:fixture/older",
+      "expected_category": "activity",
+      "expected_shape_match": true,
+      "index": 1,
+      "naive_promote": false,
+      "retained": true,
+      "state": "release_date_unknown",
+      "strict_promote": false,
+      "type": "repository_activity_observed"
+    },
+    {
+      "case": "github-search",
+      "event_id": "github-activity:fixture/uncertain",
+      "expected_category": "activity",
+      "expected_shape_match": true,
+      "index": 2,
+      "naive_promote": true,
+      "retained": true,
+      "state": "release_date_unknown",
+      "strict_promote": false,
+      "type": "repository_activity_observed"
+    },
+    {
+      "case": "hf-trending",
+      "event_id": "hf-trending:fixture/model-a",
+      "expected_category": "activity",
+      "expected_shape_match": true,
+      "index": 0,
+      "naive_promote": true,
+      "retained": true,
+      "state": "release_date_unknown",
+      "strict_promote": false,
+      "type": "registry_trending_observed"
+    },
+    {
+      "case": "hf-trending",
+      "event_id": "hf-trending:fixture/model-b",
+      "expected_category": "activity",
+      "expected_shape_match": true,
+      "index": 1,
+      "naive_promote": true,
+      "retained": true,
+      "state": "release_date_unknown",
+      "strict_promote": false,
+      "type": "registry_trending_observed"
+    },
+    {
+      "case": "hf-trending",
+      "event_id": "hf-trending:fixture/model-c",
+      "expected_category": "activity",
+      "expected_shape_match": true,
+      "index": 2,
+      "naive_promote": false,
+      "retained": true,
+      "state": "release_date_unknown",
+      "strict_promote": false,
+      "type": "registry_trending_observed"
+    },
+    {
+      "case": "hf-old",
+      "event_id": "hf-model-ref:fixture/model-a:refs/tags/v1",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 0,
+      "naive_promote": false,
+      "retained": true,
+      "state": "publication_unknown",
+      "strict_promote": false,
+      "type": "hf_model_tag_observed"
+    },
+    {
+      "case": "hf-old",
+      "event_id": "hf-model-ref:fixture/model-a:refs/heads/main",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 1,
+      "naive_promote": false,
+      "retained": true,
+      "state": "publication_unknown",
+      "strict_promote": false,
+      "type": "hf_model_branch_observed"
+    },
+    {
+      "case": "hf-new",
+      "event_id": "hf-model-ref:fixture/model-a:refs/tags/v1",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 0,
+      "naive_promote": false,
+      "retained": true,
+      "state": "publication_unknown",
+      "strict_promote": false,
+      "type": "hf_model_tag_observed"
+    },
+    {
+      "case": "hf-new",
+      "event_id": "hf-model-ref:fixture/model-a:refs/heads/main",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 1,
+      "naive_promote": false,
+      "retained": true,
+      "state": "publication_unknown",
+      "strict_promote": false,
+      "type": "hf_model_branch_observed"
+    },
+    {
+      "case": "vendor-notes",
+      "event_id": "vendor-note:fixture:tool:good",
+      "expected_category": "event",
+      "expected_shape_match": true,
+      "index": 0,
+      "naive_promote": true,
+      "retained": true,
+      "state": "in_window",
+      "strict_promote": true,
+      "type": "vendor_release_note_published"
+    },
+    {
+      "case": "vendor-notes",
+      "event_id": "vendor-note:fixture:tool:edge",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 1,
+      "naive_promote": true,
+      "retained": true,
+      "state": "date_precision_boundary_unknown",
+      "strict_promote": false,
+      "type": "vendor_release_note_observed"
+    },
+    {
+      "case": "vendor-notes",
+      "event_id": "vendor-note:fixture:tool:tz",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 2,
+      "naive_promote": true,
+      "retained": true,
+      "state": "date_timezone_unknown",
+      "strict_promote": false,
+      "type": "vendor_release_note_observed"
+    },
+    {
+      "case": "vendor-notes",
+      "event_id": "vendor-note:fixture:tool:missing",
+      "expected_category": "unknown",
+      "expected_shape_match": true,
+      "index": 3,
+      "naive_promote": false,
+      "retained": true,
+      "state": "unknown_or_invalid_event_date",
+      "strict_promote": false,
+      "type": "vendor_release_note_observed"
+    },
+    {
+      "case": "vendor-notes",
+      "event_id": "vendor-note:fixture:tool:conflict",
+      "expected_category": "quarantine",
+      "expected_shape_match": true,
+      "index": 4,
+      "naive_promote": true,
+      "retained": true,
+      "state": "identity_conflict",
+      "strict_promote": false,
+      "type": "vendor_release_note_published"
+    },
+    {
+      "case": "vendor-notes",
+      "event_id": "vendor-note:fixture:tool:conflict",
+      "expected_category": "quarantine",
+      "expected_shape_match": true,
+      "index": 5,
+      "naive_promote": true,
+      "retained": true,
+      "state": "identity_conflict",
+      "strict_promote": false,
+      "type": "vendor_release_note_published"
+    }
+  ],
+  "scope": "synthetic falsification cases only; no empirical production accuracy or recall",
+  "shape_matches": 26,
+  "strict": {
+    "all_abstentions": 23,
+    "event_misses": 0,
+    "expected_events": 3,
+    "false_promotions": 0,
+    "non_event_abstentions": 23,
+    "promoted": 3,
+    "rows": 26,
+    "true_promotions": 3
+  },
+  "verified_launches": "unassessed"
+}

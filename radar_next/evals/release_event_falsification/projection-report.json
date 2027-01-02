@@ -1,0 +1,1184 @@
+{
+  "candidate_count": 3,
+  "comparison": [
+    {
+      "candidate_projection": true,
+      "case": "github-mixed",
+      "expected_category": "event",
+      "frozen_strict_prediction": true,
+      "index": 0,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": true,
+      "case": "github-mixed",
+      "expected_category": "event",
+      "frozen_strict_prediction": true,
+      "index": 1,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-mixed",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 2,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-mixed",
+      "expected_category": "outside_window",
+      "frozen_strict_prediction": false,
+      "index": 3,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-mixed",
+      "expected_category": "quarantine",
+      "frozen_strict_prediction": false,
+      "index": 4,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-malformed",
+      "expected_category": "quarantine",
+      "frozen_strict_prediction": false,
+      "index": 0,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-malformed",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 1,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-malformed",
+      "expected_category": "quarantine",
+      "frozen_strict_prediction": false,
+      "index": 2,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-malformed",
+      "expected_category": "quarantine",
+      "frozen_strict_prediction": false,
+      "index": 3,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-malformed",
+      "expected_category": "quarantine",
+      "frozen_strict_prediction": false,
+      "index": 4,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-search",
+      "expected_category": "activity",
+      "frozen_strict_prediction": false,
+      "index": 0,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-search",
+      "expected_category": "activity",
+      "frozen_strict_prediction": false,
+      "index": 1,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "github-search",
+      "expected_category": "activity",
+      "frozen_strict_prediction": false,
+      "index": 2,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "hf-trending",
+      "expected_category": "activity",
+      "frozen_strict_prediction": false,
+      "index": 0,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "hf-trending",
+      "expected_category": "activity",
+      "frozen_strict_prediction": false,
+      "index": 1,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "hf-trending",
+      "expected_category": "activity",
+      "frozen_strict_prediction": false,
+      "index": 2,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "hf-old",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 0,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "hf-old",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 1,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "hf-new",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 0,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "hf-new",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 1,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": true,
+      "case": "vendor-notes",
+      "expected_category": "event",
+      "frozen_strict_prediction": true,
+      "index": 0,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "vendor-notes",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 1,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "vendor-notes",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 2,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "vendor-notes",
+      "expected_category": "unknown",
+      "frozen_strict_prediction": false,
+      "index": 3,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "vendor-notes",
+      "expected_category": "quarantine",
+      "frozen_strict_prediction": false,
+      "index": 4,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    },
+    {
+      "candidate_projection": false,
+      "case": "vendor-notes",
+      "expected_category": "quarantine",
+      "frozen_strict_prediction": false,
+      "index": 5,
+      "matches_frozen_expectation": true,
+      "matches_frozen_prediction": true
+    }
+  ],
+  "external_recall": "unassessed",
+  "matched_frozen_expectations": 26,
+  "matched_frozen_predictions": 26,
+  "pins": {
+    "fixture.json": "f28234b2c242222d2ec8c4a4fb8ad8a53cde513f3f53ed9dc7fe655ac56a933f",
+    "primary_releases.py": "dc53323befed863b66e5425b640b229b06a274ccd678cd080bb5be8f4b55a967",
+    "release_events.py": "003dbc535551d895e2954d5fddc051e41d4a9759134dfab13f410c3d538806f1",
+    "report.json": "a9b17350904d41c4717904cb7cc469755c3ea359a16554f28fa282610a343351"
+  },
+  "projections": [
+    {
+      "capture_digest": "c4c42698c34bde7fbf918b77016178c6fa3844dca66dc9e1e192c9b226efcb0b",
+      "case": "github-mixed",
+      "coverage": "reported_page_set_exhausted",
+      "publication_candidates": [
+        {
+          "candidate_kind": "github_release_published",
+          "entity_id": "vllm-project/vllm",
+          "event_date": "2030-01-03T10:00:00+00:00",
+          "event_date_precision": "timestamp",
+          "event_id": "github-release:vllm-project/vllm:1",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "c4c42698c34bde7fbf918b77016178c6fa3844dca66dc9e1e192c9b226efcb0b",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 0,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/v1.0",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": true,
+          "record_type": "publication_candidate",
+          "reported_date_field": "published_at",
+          "reported_stability": "stable",
+          "time_field_state": "reported_timestamp",
+          "version": "v1.0"
+        },
+        {
+          "candidate_kind": "github_release_published",
+          "entity_id": "vllm-project/vllm",
+          "event_date": "2030-01-03T10:00:00+00:00",
+          "event_date_precision": "timestamp",
+          "event_id": "github-release:vllm-project/vllm:2",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "c4c42698c34bde7fbf918b77016178c6fa3844dca66dc9e1e192c9b226efcb0b",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 1,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/v2.0",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": true,
+          "record_type": "publication_candidate",
+          "reported_date_field": "published_at",
+          "reported_stability": "prerelease",
+          "time_field_state": "reported_timestamp",
+          "version": "v2.0"
+        }
+      ],
+      "publication_eligible": false,
+      "source_observations": [
+        {
+          "activity_fields": [],
+          "identity": "github-release:vllm-project/vllm:3",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "c4c42698c34bde7fbf918b77016178c6fa3844dca66dc9e1e192c9b226efcb0b",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 2,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/draft",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "github_draft_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "draft_not_a_publication",
+          "time_field_state": "reported_timestamp",
+          "version_commit_observed": null,
+          "version_observed": "draft"
+        },
+        {
+          "activity_fields": [],
+          "identity": "github-release:vllm-project/vllm:4",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "c4c42698c34bde7fbf918b77016178c6fa3844dca66dc9e1e192c9b226efcb0b",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 3,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/old",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "published_at",
+          "reported_observation_kind": "github_release_published",
+          "reported_publication_value": "2030-01-01T00:00:00+00:00",
+          "reported_time_state": "older",
+          "time_field_state": "reported_timestamp",
+          "version_commit_observed": null,
+          "version_observed": "old"
+        },
+        {
+          "activity_fields": [],
+          "identity": "github-release:vllm-project/vllm:5",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "c4c42698c34bde7fbf918b77016178c6fa3844dca66dc9e1e192c9b226efcb0b",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 4,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/future",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "published_at",
+          "reported_observation_kind": "github_release_record_observed",
+          "reported_publication_value": "2030-01-05T00:00:00+00:00",
+          "reported_time_state": "future_publication",
+          "time_field_state": "reported_timestamp",
+          "version_commit_observed": null,
+          "version_observed": "future"
+        }
+      ],
+      "source_schema": "github_releases_api_response",
+      "status": "partial_or_inconsistent",
+      "verified_launches": "unassessed"
+    },
+    {
+      "capture_digest": "8e193b0cc525fd5a6ea16f2e7d42cb8c9315c229eabe82dc7185d8dfe89e628e",
+      "case": "github-malformed",
+      "coverage": "reported_page_set_exhausted",
+      "publication_candidates": [],
+      "publication_eligible": false,
+      "source_observations": [
+        {
+          "activity_fields": [],
+          "identity": null,
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "8e193b0cc525fd5a6ea16f2e7d42cb8c9315c229eabe82dc7185d8dfe89e628e",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 0,
+            "event_locator": null,
+            "reported_provenance": "source_row_rejected_by_parser",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": null
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "rejected_source_row",
+          "reported_publication_value": null,
+          "reported_time_state": "rejected_by_parser",
+          "time_field_state": "reported_timestamp",
+          "version_commit_observed": null,
+          "version_observed": null
+        },
+        {
+          "activity_fields": [],
+          "identity": "github-release:vllm-project/vllm:7",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "8e193b0cc525fd5a6ea16f2e7d42cb8c9315c229eabe82dc7185d8dfe89e628e",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 1,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/no-date",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "published_at",
+          "reported_observation_kind": "github_release_record_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "publication_unknown",
+          "time_field_state": "publication_field_explicit_null",
+          "version_commit_observed": null,
+          "version_observed": "no-date"
+        },
+        {
+          "activity_fields": [],
+          "identity": "github-release:vllm-project/vllm:8",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "8e193b0cc525fd5a6ea16f2e7d42cb8c9315c229eabe82dc7185d8dfe89e628e",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 2,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/invalid-date",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "published_at",
+          "reported_observation_kind": "github_release_record_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "publication_unknown",
+          "time_field_state": "publication_field_invalid",
+          "version_commit_observed": null,
+          "version_observed": "invalid-date"
+        },
+        {
+          "activity_fields": [],
+          "identity": "github-release:vllm-project/vllm:9",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "8e193b0cc525fd5a6ea16f2e7d42cb8c9315c229eabe82dc7185d8dfe89e628e",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 3,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/conflict",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "published_at",
+          "reported_observation_kind": "github_release_record_observed",
+          "reported_publication_value": "2030-01-03T10:00:00+00:00",
+          "reported_time_state": "identity_conflict",
+          "time_field_state": "reported_timestamp",
+          "version_commit_observed": null,
+          "version_observed": "conflict"
+        },
+        {
+          "activity_fields": [],
+          "identity": "github-release:vllm-project/vllm:10",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "8e193b0cc525fd5a6ea16f2e7d42cb8c9315c229eabe82dc7185d8dfe89e628e",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 4,
+            "event_locator": "https://github.com/vllm-project/vllm/releases/tag/conflict",
+            "reported_provenance": "caller_supplied_official_api_response_bytes; published_at distinct from commit/creation and push",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_releases_api_response",
+            "source_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "published_at",
+          "reported_observation_kind": "github_release_record_observed",
+          "reported_publication_value": "2030-01-03T10:00:00+00:00",
+          "reported_time_state": "identity_conflict",
+          "time_field_state": "reported_timestamp",
+          "version_commit_observed": null,
+          "version_observed": "conflict"
+        }
+      ],
+      "source_schema": "github_releases_api_response",
+      "status": "partial_or_inconsistent",
+      "verified_launches": "unassessed"
+    },
+    {
+      "capture_digest": "12c77b42de36055fbd84815266bdc595f3d36b303f3e4a1a5934871aad10da6c",
+      "case": "github-search",
+      "coverage": "activity_coverage_unassessed",
+      "publication_candidates": [],
+      "publication_eligible": false,
+      "source_observations": [
+        {
+          "activity_fields": [
+            {
+              "field": "pushed_at",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "reported",
+              "value": "2030-01-03T09:00:00+00:00"
+            },
+            {
+              "field": "created_at",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "reported",
+              "value": "2030-01-03T08:00:00+00:00"
+            },
+            {
+              "field": "stargazers_count",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "reported",
+              "value": 100
+            },
+            {
+              "field": "forks_count",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            }
+          ],
+          "identity": "github-activity:fixture/recent",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "12c77b42de36055fbd84815266bdc595f3d36b303f3e4a1a5934871aad10da6c",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 0,
+            "event_locator": null,
+            "reported_provenance": "pushed_at/created_at are activity/repo metadata, not release publication",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_repository_search_projection_v1",
+            "source_url": "https://github.com/fixture/recent"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "repository_activity_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "release_date_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": null,
+          "version_observed": null
+        },
+        {
+          "activity_fields": [
+            {
+              "field": "pushed_at",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "reported",
+              "value": "2030-01-01T00:00:00+00:00"
+            },
+            {
+              "field": "created_at",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "stargazers_count",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "reported",
+              "value": 900
+            },
+            {
+              "field": "forks_count",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            }
+          ],
+          "identity": "github-activity:fixture/older",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "12c77b42de36055fbd84815266bdc595f3d36b303f3e4a1a5934871aad10da6c",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 1,
+            "event_locator": null,
+            "reported_provenance": "pushed_at/created_at are activity/repo metadata, not release publication",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_repository_search_projection_v1",
+            "source_url": "https://github.com/fixture/older"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "repository_activity_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "release_date_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": null,
+          "version_observed": null
+        },
+        {
+          "activity_fields": [
+            {
+              "field": "pushed_at",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "created_at",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "stargazers_count",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "forks_count",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            }
+          ],
+          "identity": "github-activity:fixture/uncertain",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "12c77b42de36055fbd84815266bdc595f3d36b303f3e4a1a5934871aad10da6c",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 2,
+            "event_locator": null,
+            "reported_provenance": "pushed_at/created_at are activity/repo metadata, not release publication",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "github_repository_search_projection_v1",
+            "source_url": "https://github.com/fixture/uncertain"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "repository_activity_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "release_date_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": null,
+          "version_observed": null
+        }
+      ],
+      "source_schema": "github_repository_search_projection_v1",
+      "status": "activity_only",
+      "verified_launches": "unassessed"
+    },
+    {
+      "capture_digest": "2eee9778626ec1f62da63a8e4d8289cf970709d30843fd8ce768de3be32d9f06",
+      "case": "hf-trending",
+      "coverage": "activity_coverage_unassessed",
+      "publication_candidates": [],
+      "publication_eligible": false,
+      "source_observations": [
+        {
+          "activity_fields": [
+            {
+              "field": "lastModified",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "reported",
+              "value": "2030-01-03T09:00:00+00:00"
+            },
+            {
+              "field": "createdAt",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "reported",
+              "value": "2029-01-01T00:00:00+00:00"
+            },
+            {
+              "field": "likes",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "reported",
+              "value": 100
+            },
+            {
+              "field": "downloads",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "trendingScore",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            }
+          ],
+          "identity": "hf-trending:fixture/model-a",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "2eee9778626ec1f62da63a8e4d8289cf970709d30843fd8ce768de3be32d9f06",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 0,
+            "event_locator": null,
+            "reported_provenance": "lastModified/createdAt and popularity are registry signals, not release publication",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "hf_model_trending_projection_v1",
+            "source_url": "https://huggingface.co/fixture/model-a"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "registry_trending_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "release_date_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": null,
+          "version_observed": null
+        },
+        {
+          "activity_fields": [
+            {
+              "field": "lastModified",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "createdAt",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "reported",
+              "value": "2030-01-03T07:00:00+00:00"
+            },
+            {
+              "field": "likes",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "reported",
+              "value": 50
+            },
+            {
+              "field": "downloads",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "trendingScore",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            }
+          ],
+          "identity": "hf-trending:fixture/model-b",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "2eee9778626ec1f62da63a8e4d8289cf970709d30843fd8ce768de3be32d9f06",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 1,
+            "event_locator": null,
+            "reported_provenance": "lastModified/createdAt and popularity are registry signals, not release publication",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "hf_model_trending_projection_v1",
+            "source_url": "https://huggingface.co/fixture/model-b"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "registry_trending_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "release_date_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": null,
+          "version_observed": null
+        },
+        {
+          "activity_fields": [
+            {
+              "field": "lastModified",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "explicit_null",
+              "value": null
+            },
+            {
+              "field": "createdAt",
+              "is_release_date": false,
+              "kind": "activity_or_registry_time",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "likes",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "downloads",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            },
+            {
+              "field": "trendingScore",
+              "is_release_date": false,
+              "kind": "activity_metric",
+              "status": "absent",
+              "value": null
+            }
+          ],
+          "identity": "hf-trending:fixture/model-c",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "2eee9778626ec1f62da63a8e4d8289cf970709d30843fd8ce768de3be32d9f06",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 2,
+            "event_locator": null,
+            "reported_provenance": "lastModified/createdAt and popularity are registry signals, not release publication",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "hf_model_trending_projection_v1",
+            "source_url": "https://huggingface.co/fixture/model-c"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "registry_trending_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "release_date_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": null,
+          "version_observed": null
+        }
+      ],
+      "source_schema": "hf_model_trending_projection_v1",
+      "status": "activity_only",
+      "verified_launches": "unassessed"
+    },
+    {
+      "capture_digest": "2b283f8731cc9fd49ae21a036a8047408bfd1cefab1f12289302992eeda9f0e1",
+      "case": "hf-old",
+      "coverage": "ref_coverage_unassessed",
+      "publication_candidates": [],
+      "publication_eligible": false,
+      "source_observations": [
+        {
+          "activity_fields": [],
+          "identity": "hf-model-ref:fixture/model-a:refs/tags/v1",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "2b283f8731cc9fd49ae21a036a8047408bfd1cefab1f12289302992eeda9f0e1",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 0,
+            "event_locator": null,
+            "reported_provenance": "caller_normalized_sdk_ref_projection; target commit is not a tag timestamp",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "hf_sdk_gitrefs_projection_v1",
+            "source_url": "https://huggingface.co/fixture/model-a"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "hf_model_tag_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "publication_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "version_observed": "v1"
+        },
+        {
+          "activity_fields": [],
+          "identity": "hf-model-ref:fixture/model-a:refs/heads/main",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "2b283f8731cc9fd49ae21a036a8047408bfd1cefab1f12289302992eeda9f0e1",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 1,
+            "event_locator": null,
+            "reported_provenance": "caller_normalized_sdk_ref_projection; target commit is not a tag timestamp",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "hf_sdk_gitrefs_projection_v1",
+            "source_url": "https://huggingface.co/fixture/model-a"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "hf_model_branch_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "publication_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": "cccccccccccccccccccccccccccccccccccccccc",
+          "version_observed": "main"
+        }
+      ],
+      "source_schema": "hf_sdk_gitrefs_projection_v1",
+      "status": "observed_refs",
+      "verified_launches": "unassessed"
+    },
+    {
+      "capture_digest": "aaeaa1f5e1cc86da3cf34fe74ecde260fab2fc345d9353cbfd1430fd5017ece7",
+      "case": "hf-new",
+      "coverage": "ref_coverage_unassessed",
+      "publication_candidates": [],
+      "publication_eligible": false,
+      "source_observations": [
+        {
+          "activity_fields": [],
+          "identity": "hf-model-ref:fixture/model-a:refs/tags/v1",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "aaeaa1f5e1cc86da3cf34fe74ecde260fab2fc345d9353cbfd1430fd5017ece7",
+            "captured_at": "2030-01-05T12:00:00+00:00",
+            "entry_index": 0,
+            "event_locator": null,
+            "reported_provenance": "caller_normalized_sdk_ref_projection; target commit is not a tag timestamp",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "hf_sdk_gitrefs_projection_v1",
+            "source_url": "https://huggingface.co/fixture/model-a"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "hf_model_tag_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "publication_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "version_observed": "v1"
+        },
+        {
+          "activity_fields": [],
+          "identity": "hf-model-ref:fixture/model-a:refs/heads/main",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "aaeaa1f5e1cc86da3cf34fe74ecde260fab2fc345d9353cbfd1430fd5017ece7",
+            "captured_at": "2030-01-05T12:00:00+00:00",
+            "entry_index": 1,
+            "event_locator": null,
+            "reported_provenance": "caller_normalized_sdk_ref_projection; target commit is not a tag timestamp",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "hf_sdk_gitrefs_projection_v1",
+            "source_url": "https://huggingface.co/fixture/model-a"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": null,
+          "reported_observation_kind": "hf_model_branch_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "publication_unknown",
+          "time_field_state": "no_release_date_on_activity_or_ref_schema",
+          "version_commit_observed": "cccccccccccccccccccccccccccccccccccccccc",
+          "version_observed": "main"
+        }
+      ],
+      "source_schema": "hf_sdk_gitrefs_projection_v1",
+      "status": "observed_refs",
+      "verified_launches": "unassessed"
+    },
+    {
+      "capture_digest": "75c5f5c10a5e2d49a8a66347ae668c153e6e358d6b3199ea45d674d76f4743d4",
+      "case": "vendor-notes",
+      "coverage": "vendor_coverage_unassessed",
+      "publication_candidates": [
+        {
+          "candidate_kind": "vendor_release_note_published",
+          "entity_id": "vendor:fixture:tool",
+          "event_date": "2030-01-03",
+          "event_date_precision": "date",
+          "event_id": "vendor-note:fixture:tool:good",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "75c5f5c10a5e2d49a8a66347ae668c153e6e358d6b3199ea45d674d76f4743d4",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 0,
+            "event_locator": "https://docs.example.invalid/releases/good",
+            "reported_provenance": "caller_normalized_release-note_metadata_not_live_verified",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "vendor_explicit_release_note_projection_v1",
+            "source_url": "https://docs.example.invalid/releases.json"
+          },
+          "publication_candidate": true,
+          "record_type": "publication_candidate",
+          "reported_date_field": "publication_date/UTC_calendar_date",
+          "reported_stability": null,
+          "time_field_state": "reported_calendar_date",
+          "version": "v1"
+        }
+      ],
+      "publication_eligible": false,
+      "source_observations": [
+        {
+          "activity_fields": [],
+          "identity": "vendor-note:fixture:tool:edge",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "75c5f5c10a5e2d49a8a66347ae668c153e6e358d6b3199ea45d674d76f4743d4",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 1,
+            "event_locator": "https://docs.example.invalid/releases/edge",
+            "reported_provenance": "caller_normalized_release-note_metadata_not_live_verified",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "vendor_explicit_release_note_projection_v1",
+            "source_url": "https://docs.example.invalid/releases.json"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "publication_date/UTC_calendar_date",
+          "reported_observation_kind": "vendor_release_note_observed",
+          "reported_publication_value": "2030-01-04",
+          "reported_time_state": "date_precision_boundary_unknown",
+          "time_field_state": "reported_calendar_date",
+          "version_commit_observed": null,
+          "version_observed": "v1"
+        },
+        {
+          "activity_fields": [],
+          "identity": "vendor-note:fixture:tool:tz",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "75c5f5c10a5e2d49a8a66347ae668c153e6e358d6b3199ea45d674d76f4743d4",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 2,
+            "event_locator": "https://docs.example.invalid/releases/tz",
+            "reported_provenance": "caller_normalized_release-note_metadata_not_live_verified",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "vendor_explicit_release_note_projection_v1",
+            "source_url": "https://docs.example.invalid/releases.json"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "publication_date/local_calendar_date_unknown_timezone",
+          "reported_observation_kind": "vendor_release_note_observed",
+          "reported_publication_value": "2030-01-03",
+          "reported_time_state": "date_timezone_unknown",
+          "time_field_state": "publication_date_timezone_unknown",
+          "version_commit_observed": null,
+          "version_observed": "v1"
+        },
+        {
+          "activity_fields": [],
+          "identity": "vendor-note:fixture:tool:missing",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "75c5f5c10a5e2d49a8a66347ae668c153e6e358d6b3199ea45d674d76f4743d4",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 3,
+            "event_locator": "https://docs.example.invalid/releases/missing",
+            "reported_provenance": "caller_normalized_release-note_metadata_not_live_verified",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "vendor_explicit_release_note_projection_v1",
+            "source_url": "https://docs.example.invalid/releases.json"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "publication_date/UTC_calendar_date",
+          "reported_observation_kind": "vendor_release_note_observed",
+          "reported_publication_value": null,
+          "reported_time_state": "unknown_or_invalid_event_date",
+          "time_field_state": "publication_field_explicit_null",
+          "version_commit_observed": null,
+          "version_observed": "v1"
+        },
+        {
+          "activity_fields": [],
+          "identity": "vendor-note:fixture:tool:conflict",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "75c5f5c10a5e2d49a8a66347ae668c153e6e358d6b3199ea45d674d76f4743d4",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 4,
+            "event_locator": "https://docs.example.invalid/releases/conflict",
+            "reported_provenance": "caller_normalized_release-note_metadata_not_live_verified",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "vendor_explicit_release_note_projection_v1",
+            "source_url": "https://docs.example.invalid/releases.json"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "publication_date/UTC_calendar_date",
+          "reported_observation_kind": "vendor_release_note_published",
+          "reported_publication_value": "2030-01-03",
+          "reported_time_state": "identity_conflict",
+          "time_field_state": "reported_calendar_date",
+          "version_commit_observed": null,
+          "version_observed": "v1"
+        },
+        {
+          "activity_fields": [],
+          "identity": "vendor-note:fixture:tool:conflict",
+          "provenance": {
+            "availability": "unassessed",
+            "capture_digest": "75c5f5c10a5e2d49a8a66347ae668c153e6e358d6b3199ea45d674d76f4743d4",
+            "captured_at": "2030-01-04T12:00:00+00:00",
+            "entry_index": 5,
+            "event_locator": "https://docs.example.invalid/releases/conflict",
+            "reported_provenance": "caller_normalized_release-note_metadata_not_live_verified",
+            "semantic_support": "unassessed",
+            "source_authentication": "unassessed",
+            "source_schema": "vendor_explicit_release_note_projection_v1",
+            "source_url": "https://docs.example.invalid/releases.json"
+          },
+          "publication_candidate": false,
+          "record_type": "source_observation_only",
+          "reported_date_field": "publication_date/UTC_calendar_date",
+          "reported_observation_kind": "vendor_release_note_published",
+          "reported_publication_value": "2030-01-03",
+          "reported_time_state": "identity_conflict",
+          "time_field_state": "reported_calendar_date",
+          "version_commit_observed": null,
+          "version_observed": "v2"
+        }
+      ],
+      "source_schema": "vendor_explicit_release_note_projection_v1",
+      "status": "partial_or_inconsistent",
+      "verified_launches": "unassessed"
+    }
+  ],
+  "publication_eligible": false,
+  "row_count": 26,
+  "scope": "synthetic consumer-shape safety only; no accuracy/recall/real launch claim"
+}

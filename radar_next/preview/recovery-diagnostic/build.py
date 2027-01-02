@@ -224,6 +224,7 @@ def render(d):
         ("semantic-recovery-aggregate", "329ec762c2cfaad6d60f7584b71942daff6f707d2a6d6fab8644842fec3089c1"),
         ("matched-boundary-aggregate", "74de85085ad69fe950cf8a1d22aed938db8db646ebd0d70f465f2dfb115a2079"),
         ("centered-semantic-aggregate", "b1e8ba2c61c553244279021b37f99c07cb1aa8cf81fa6d41431aa1a2d1e80997"),
+        ("sentence-semantic-aggregate", "339573c93f240c8068c9deaaac792db59c3646862a55b8bc192a5fda9cdea225"),
     )
     sections = []
     for folder, digest in fragments:
