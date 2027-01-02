@@ -1,0 +1,13 @@
+{
+  "scope": "six deliberately fabricated interrupted-search tasks; same corpus, same defaults, same target form states, deterministic event counts only; not human time or accuracy",
+  "corpus": {"first_date":"2030-01-01","last_date":"2030-01-02","n":40,"shortlist":["paper:s0","paper:s2"]},
+  "tasks": [
+    {"id":"T1","query":"evaluation","mode":"lookup","asOf":"1","date":"","source":"","kind":"","shortlist":false,"page":0},
+    {"id":"T2","query":"inference latency","mode":"ranked","asOf":"0","date":"2030-01-01","source":"Paper feed","kind":"paper_metadata","shortlist":false,"page":0},
+    {"id":"T3","query":"retrieval","mode":"lookup","asOf":"1","date":"2030-01-02","source":"Other feed","kind":"paper_metadata","shortlist":false,"page":0},
+    {"id":"T4","query":"notfound","mode":"ranked","asOf":"0","date":"","source":"","kind":"","shortlist":false,"page":0},
+    {"id":"T5","query":"evaluation","mode":"lookup","asOf":"0","date":"","source":"","kind":"","shortlist":true,"page":0},
+    {"id":"T6","query":"synthetic","mode":"lookup","asOf":"1","date":"","source":"","kind":"paper_metadata","shortlist":false,"page":1}
+  ],
+  "matched_protocol":"For each task, set controls from fresh defaults and navigate to target page; snapshot query/mode/cutoff/date/source/type/shortlist/page label/matched count and result titles. Simulate interruption by fresh load with same catalog/storage. Baseline reconstructs target with same control actions; candidate explicitly saves once prior to interruption then resumes once after. Assert exact state/results parity, event counts for reconstruction/resume (save counted separately). No human speed claim. Separately test changed export SHA/cutoff blocked, new query URL not silently overridden, malformed stored value, storage unavailable, discard, no automatic restore or extra fetch."
+}

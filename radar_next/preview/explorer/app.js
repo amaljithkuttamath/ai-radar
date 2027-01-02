@@ -61,6 +61,52 @@ function installLenses(){
    refresh();$("search").focus();
  });
 }
+// Explicit one-slot checkpoint; never autosave or restore a reader query.
+const RESUME_KEY="radar-next-private-search-checkpoint-v1", SEARCH_CONTRACT="lookup-v1+ranked-leads-v2";
+let renderedSearchSignature=null;
+function searchSignature(){return JSON.stringify({...opts(),mode:$("search-mode").value,shortlist:$("shortlist-only").checked})}
+function checkpoint(){
+ const o=opts(), snap=idx.data.snapshots[o.asOf];
+ if(!snap)return null;
+ return {schema:1,searchContract:SEARCH_CONTRACT,exportSha:idx.data.export_sha256,cutoff:{id:snap.id,date:snap.date,completed:snap.completed_at},query:o.query,mode:$("search-mode").value,date:o.date,source:o.source,kind:o.kind,shortlist:$("shortlist-only").checked,page};
+}
+function checkpointScope(value){
+ const keys=["schema","searchContract","exportSha","cutoff","query","mode","date","source","kind","shortlist","page"];
+ if(!value||typeof value!=="object"||Array.isArray(value)||Object.keys(value).length!==keys.length||!keys.every(k=>Object.prototype.hasOwnProperty.call(value,k))||value.schema!==1)return {error:"Saved search format is unavailable. Forget it or save a new search."};
+ if(value.searchContract!==SEARCH_CONTRACT||typeof value.exportSha!=="string"||!(/^[a-f0-9]{64}$/).test(value.exportSha)||value.exportSha!==idx.data.export_sha256)return {error:"Saved search belongs to a different capture export or search version. It was not applied."};
+ const cutoff=value.cutoff;
+ if(!cutoff||typeof cutoff!=="object"||Array.isArray(cutoff)||Object.keys(cutoff).length!==3||!['id','date','completed'].every(k=>typeof cutoff[k]==="string"&&cutoff[k].length>0&&cutoff[k].length<=200))return {error:"Saved cutoff is invalid. It was not applied."};
+ const matches=idx.data.snapshots.map((s,i)=>({s,i})).filter(({s})=>s.id===cutoff.id&&s.date===cutoff.date&&s.completed_at===cutoff.completed);
+ if(matches.length!==1)return {error:"Saved capture cutoff is unavailable. It was not moved to a later date."};
+ const asOf=matches[0].i;
+ if(typeof value.query!=="string"||value.query.length>300||!["lookup","ranked"].includes(value.mode)||typeof value.date!=="string"||typeof value.source!=="string"||value.source.length>300||!["","paper_metadata","community","unassessed"].includes(value.kind)||typeof value.shortlist!=="boolean"||!Number.isInteger(value.page)||value.page<0||value.page>10000)return {error:"Saved search controls are invalid. They were not applied."};
+ if(value.date&&!idx.data.snapshots.some((s,i)=>i<=asOf&&s.date===value.date))return {error:"Saved capture-date filter is unavailable. It was not applied."};
+ if(value.source&&!RadarSearch.sources(idx,asOf,value.date).some(s=>s.name===value.source))return {error:"Saved source filter is unavailable. It was not applied."};
+ return {asOf};
+}
+function loadCheckpoint(){
+ try{const raw=localStorage.getItem(RESUME_KEY);if(raw===null)return {empty:true};if(typeof raw!=="string"||raw.length>4096)return {error:"Saved search is unreadable. Forget it or save a new search."};return {value:JSON.parse(raw)}}catch{return {error:"Saved search storage is unavailable or unreadable."}}
+}
+function resumeStatus(message){$("resume-status").textContent=message}
+function checkpointButtons(){const stored=loadCheckpoint();$("resume-search").disabled=!!stored.empty;$("forget-search").disabled=!!stored.empty;return stored}
+function installCheckpoint(){
+ if(!$("checkpoint-controls"))return; // older unit harnesses have no checkpoint UI
+ const stored=checkpointButtons();resumeStatus(stored.empty?"No saved search.":stored.error||"A search is saved locally. Resume is explicit; current filters are unchanged.");
+ $("save-search").addEventListener("click",()=>{
+   clearTimeout(timer);if(searchSignature()!==renderedSearchSignature)refresh();
+   const value=checkpoint(),scope=checkpointScope(value);if(scope.error){resumeStatus(scope.error);return}
+   try{const raw=JSON.stringify(value);if(raw.length>4096)throw Error("Checkpoint too large");localStorage.setItem(RESUME_KEY,raw);if(localStorage.getItem(RESUME_KEY)!==raw)throw Error("Checkpoint write not verified");checkpointButtons();resumeStatus("Search saved on this browser only. Saving again replaces it.");}catch{resumeStatus("Search could not be saved; browser storage unavailable.")}
+ });
+ $("resume-search").addEventListener("click",()=>{
+   const stored=loadCheckpoint();if(stored.empty||stored.error){resumeStatus(stored.error||"No saved search.");checkpointButtons();return;}
+   const value=stored.value,scope=checkpointScope(value);if(scope.error){resumeStatus(scope.error);return;}
+   clearTimeout(timer);clearLens();$("search").value=value.query;$("search-mode").value=value.mode;$("as-of").value=String(scope.asOf);$("capture-date").value="";syncDates();$("capture-date").value=value.date;syncSources();$("source").value=value.source;$("kind").value=value.kind;$("shortlist-only").checked=value.shortlist;refresh();
+   const pageAvailable=value.page===0||value.page*PAGE<results.length;
+   if(pageAvailable&&value.page!==page){page=value.page;renderResults()}
+   resumeStatus(pageAvailable?"Saved query, filters, cutoff, method and result page restored. Shortlist uses its current membership.":"Saved query and filters restored, but the saved page is unavailable. Showing the first page; shortlist membership may have changed.");
+ });
+ $("forget-search").addEventListener("click",()=>{try{localStorage.removeItem(RESUME_KEY);if(localStorage.getItem(RESUME_KEY)!==null)throw Error("Checkpoint deletion not verified");checkpointButtons();resumeStatus("Saved search forgotten. Current search unchanged.")}catch{resumeStatus("Could not forget saved search; browser storage unavailable.")}});
+}
 function rankedMode(){return $("search-mode").value==="ranked"}
 function activeHistory(item,o=opts()){return rankedMode()&&rankedIdx?RadarRankedResearchLeads.history(rankedIdx,item,{...o,mode:"ranked"}):RadarSearch.history(idx,item,Number(o.asOf));}
 function syncDates(){
@@ -165,7 +211,7 @@ function refresh(){
    // prior captures are still independently inspectable in the history panel.
    selectedVersion=results.find(r=>r.id===selectedItem).version;
  }
- refreshCoverage(o);drawLensStatus(o);renderResults();renderInspector();
+ refreshCoverage(o);drawLensStatus(o);renderResults();renderInspector();renderedSearchSignature=searchSignature();
 }
 async function main(){
  const response=await fetch("corpus.json");if(!response.ok)throw Error("Corpus fetch failed");
@@ -191,7 +237,7 @@ async function main(){
  else if(q!==null)$("search").value=q.slice(0,300);
  else if(exact)$("search").value=exact.slice(0,300);
  if(!exact&&q&&params.get("mode")==="ranked")$("search-mode").value="ranked";
- refresh();
+ refresh();installCheckpoint();
  if(exact&&results.some(r=>r.id===exact)){const matched=results.find(r=>r.id===exact);choose(matched.id,matched.version,false);}
 }
 main().catch(()=>{$("coverage").textContent="Frozen corpus could not be loaded or failed structural/count checks. Search is not available."; $("results-status").textContent="No structurally validated index";});
