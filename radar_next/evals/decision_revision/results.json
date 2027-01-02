@@ -1,0 +1,774 @@
+{
+  "after_variants": {
+    "below_threshold_change": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": [
+        {
+          "body": "Fictional structured record\nsupport: 53 pct\n",
+          "body_sha256": "f630fac24a01904258a0692939867e829bb6ef79166bc552159cde829a5a2c4f",
+          "end": 44,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "b",
+          "observed_at": "2027-01-02T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "00f103d4b5ec0580427a594dd13433900da3ba6555534da78318abe49b5a05b6",
+          "start": 28,
+          "unit": "pct"
+        }
+      ]
+    },
+    "conflict": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": [
+        {
+          "body": "Fictional structured record\nsupport: 65 pct\n",
+          "body_sha256": "533a4dbf2d4991b100a5ba744b3876e4a0010fcc71680791c3b308420b9abe89",
+          "end": 44,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "b",
+          "observed_at": "2027-01-02T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "1bc33845a1f0bdc5e077c01a5948a786c83c689465949ece08a198f452325319",
+          "start": 28,
+          "unit": "pct"
+        },
+        {
+          "body": "Fictional structured record\nsupport: 53 pct\n",
+          "body_sha256": "f630fac24a01904258a0692939867e829bb6ef79166bc552159cde829a5a2c4f",
+          "end": 44,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "c",
+          "observed_at": "2027-01-02T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "00f103d4b5ec0580427a594dd13433900da3ba6555534da78318abe49b5a05b6",
+          "start": 28,
+          "unit": "pct"
+        }
+      ]
+    },
+    "future": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": [
+        {
+          "body": "Fictional structured record\nsupport: 65 pct\n",
+          "body_sha256": "533a4dbf2d4991b100a5ba744b3876e4a0010fcc71680791c3b308420b9abe89",
+          "end": 44,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "b",
+          "observed_at": "2027-01-03T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "1bc33845a1f0bdc5e077c01a5948a786c83c689465949ece08a198f452325319",
+          "start": 28,
+          "unit": "pct"
+        }
+      ]
+    },
+    "missing": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": []
+    },
+    "stale": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": [
+        {
+          "body": "Fictional structured record\nsupport: 47 pct\n",
+          "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+          "end": 44,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "a",
+          "observed_at": "2027-01-01T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+          "start": 28,
+          "unit": "pct"
+        }
+      ]
+    },
+    "threshold_crossed": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": [
+        {
+          "body": "Fictional structured record\nsupport: 65 pct\n",
+          "body_sha256": "533a4dbf2d4991b100a5ba744b3876e4a0010fcc71680791c3b308420b9abe89",
+          "end": 44,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "b",
+          "observed_at": "2027-01-02T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "1bc33845a1f0bdc5e077c01a5948a786c83c689465949ece08a198f452325319",
+          "start": 28,
+          "unit": "pct"
+        }
+      ]
+    },
+    "unchanged": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": [
+        {
+          "body": "Fictional structured record\nsupport: 47 pct\n",
+          "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+          "end": 44,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "b",
+          "observed_at": "2027-01-02T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+          "start": 28,
+          "unit": "pct"
+        }
+      ]
+    },
+    "wrong_source": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": [
+        {
+          "body": "Fictional structured record\nsupport: 65 pct\n",
+          "body_sha256": "533a4dbf2d4991b100a5ba744b3876e4a0010fcc71680791c3b308420b9abe89",
+          "end": 44,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "b",
+          "observed_at": "2027-01-02T00:00:00Z",
+          "source_class": "official_release",
+          "span_sha256": "1bc33845a1f0bdc5e077c01a5948a786c83c689465949ece08a198f452325319",
+          "start": 28,
+          "unit": "pct"
+        }
+      ]
+    },
+    "wrong_unit": {
+      "as_of": "2027-01-02T00:00:00Z",
+      "observations": [
+        {
+          "body": "Fictional structured record\nsupport: 0.65 ratio\n",
+          "body_sha256": "148072007c9a9ea12dbb403e2c5fdfb350ab626b46194d3256363a5adf2cdae1",
+          "end": 48,
+          "field": "support",
+          "item_id": "fictional:policy",
+          "kind": "decimal",
+          "observation_id": "b",
+          "observed_at": "2027-01-02T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "813b02143fc028d80ccba803c899b549eb2fcd758caf39a235b5cb0a926339ce",
+          "start": 28,
+          "unit": "ratio"
+        }
+      ]
+    }
+  },
+  "before": {
+    "as_of": "2027-01-01T00:00:00Z",
+    "observations": [
+      {
+        "body": "Fictional structured record\nsupport: 47 pct\n",
+        "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+        "end": 44,
+        "field": "support",
+        "item_id": "fictional:policy",
+        "kind": "decimal",
+        "observation_id": "a",
+        "observed_at": "2027-01-01T00:00:00Z",
+        "source_class": "synthetic",
+        "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+        "start": 28,
+        "unit": "pct"
+      }
+    ]
+  },
+  "decision": {
+    "action": "watch",
+    "criteria": [
+      {
+        "criterion_id": "policy",
+        "field": "support",
+        "item_id": "fictional:policy",
+        "kind": "decimal",
+        "operator": "ge",
+        "pinned_observation_id": "a",
+        "pinned_ref": {
+          "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+          "end": 44,
+          "item_id": "fictional:policy",
+          "observation_id": "a",
+          "observed_at": "2027-01-01T00:00:00Z",
+          "source_class": "synthetic",
+          "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+          "start": 28
+        },
+        "source_class": "synthetic",
+        "threshold": "60",
+        "unit": "pct"
+      }
+    ],
+    "decision_id": "fictional:wait-1",
+    "question": "Should the fictional workflow enter a test?",
+    "rationale": "Test only after the fictional threshold is met."
+  },
+  "receipts": {
+    "below_threshold_change": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "2c841f93d898772ad914deff14f6a663f501086e9eaf0b87a4e7c3d2664bf477",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": false,
+          "new_ref": {
+            "body_sha256": "f630fac24a01904258a0692939867e829bb6ef79166bc552159cde829a5a2c4f",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "b",
+            "observed_at": "2027-01-02T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "00f103d4b5ec0580427a594dd13433900da3ba6555534da78318abe49b5a05b6",
+            "start": 28
+          },
+          "new_value": "53",
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "threshold outcome unchanged; values may differ",
+          "status": "unchanged"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "not_revised",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "033dc40886e295098f520db8421701c77b4bde5c4740c6abc6ed909844237863",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "unchanged"
+    },
+    "conflict": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "86d9fb4227c5c56de23fad142e5fe70635e72bdf04415e51d7df02921faa8da5",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": null,
+          "new_ref": null,
+          "new_value": null,
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "conflicting equally recent field observations",
+          "status": "unknown"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "not_revised",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "eda9b95278e64a55b3c3ce568d5d5548fb05ee68b5ca164f5c915aa82e57a54e",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "unknown"
+    },
+    "future": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "22b01caa95c9f0f122225965d96dbb0caf62ad60309d235d90d184fcbe9c1431",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": null,
+          "new_ref": null,
+          "new_value": null,
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "no new eligible field observation",
+          "status": "unknown"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "not_revised",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "d9fe654b0cbcc62d0328e797c0592ba34b8cb6b4342868d81b0fec26eb3dd94e",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "unknown"
+    },
+    "missing": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "23d0683b4fc7418c5ef36bc28d8e8eca2260eb469243df9c79e2d71631625b96",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": null,
+          "new_ref": null,
+          "new_value": null,
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "no new eligible field observation",
+          "status": "unknown"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "not_revised",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "3027377711377d6bc76f7c5ea6c5a1ed9ca2100e350e15d7fad65effc7f77191",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "unknown"
+    },
+    "stale": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "c251bb9b0273c1d43d75e5ce5f5976ca8c0ebc86759df7c7e8bd94d1ec3edf5d",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": null,
+          "new_ref": null,
+          "new_value": null,
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "no new eligible field observation",
+          "status": "unknown"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "not_revised",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "05588e4adba2eac6b6e7d217fd06e47651934a875cdc6455abe4501e9143e777",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "unknown"
+    },
+    "threshold_crossed": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "c7b505cb50d2abe02c7ccd9a7a514e67a485aec13a5fad95840901c66bdff9a0",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": true,
+          "new_ref": {
+            "body_sha256": "533a4dbf2d4991b100a5ba744b3876e4a0010fcc71680791c3b308420b9abe89",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "b",
+            "observed_at": "2027-01-02T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "1bc33845a1f0bdc5e077c01a5948a786c83c689465949ece08a198f452325319",
+            "start": 28
+          },
+          "new_value": "65",
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "explicit threshold outcome changed",
+          "status": "candidate_change"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "awaiting_reader",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "c9be3f7b16e94ad5edb2bef96711ec8d4b2d36e9efb03f76d12e56e422dd724e",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "candidate_change"
+    },
+    "unchanged": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "a611b778ad3c8416ee6c96692be3c18066d6cb82a9baa991f04931d725b185e5",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": false,
+          "new_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "b",
+            "observed_at": "2027-01-02T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "new_value": "47",
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "threshold outcome unchanged; values may differ",
+          "status": "unchanged"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "not_revised",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "cb7b66eebc804b77a095ef24f7b76fdf71cc103db3cb676a4c40676fe5a6bc2d",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "unchanged"
+    },
+    "wrong_source": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "dc595ec6fab7a62ca241ca91058e005dc2a5dfe263411111149306bd8de2d4da",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": null,
+          "new_ref": null,
+          "new_value": null,
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "no new eligible field observation",
+          "status": "unknown"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "not_revised",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "c87138ec566f13747a7ea304ca4c893eb7bfa1fea5ec4f801ce1b9bac1cdb391",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "unknown"
+    },
+    "wrong_unit": {
+      "after_as_of": "2027-01-02T00:00:00Z",
+      "after_sha256": "00b1645dff24b0627dc6aa2db178a106e5a65a1d0340c2ab5662e0b59215f30c",
+      "before_as_of": "2027-01-01T00:00:00Z",
+      "before_sha256": "c4871aa06d4047c585761c76fb6969e31ff081ad8ae92fc886aad60a18b70059",
+      "criteria": [
+        {
+          "criterion": {
+            "criterion_id": "policy",
+            "field": "support",
+            "item_id": "fictional:policy",
+            "kind": "decimal",
+            "operator": "ge",
+            "pinned_observation_id": "a",
+            "pinned_ref": {
+              "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+              "end": 44,
+              "item_id": "fictional:policy",
+              "observation_id": "a",
+              "observed_at": "2027-01-01T00:00:00Z",
+              "source_class": "synthetic",
+              "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+              "start": 28
+            },
+            "source_class": "synthetic",
+            "threshold": "60",
+            "unit": "pct"
+          },
+          "criterion_id": "policy",
+          "new_criterion_met": null,
+          "new_ref": null,
+          "new_value": null,
+          "old_criterion_met": false,
+          "old_ref": {
+            "body_sha256": "9c9792f07d8e101b76cf6dddc3570a3ef8f522042bd0f97669025548a06edb06",
+            "end": 44,
+            "item_id": "fictional:policy",
+            "observation_id": "a",
+            "observed_at": "2027-01-01T00:00:00Z",
+            "source_class": "synthetic",
+            "span_sha256": "9c9578ced4319194c4370c6af0e1dfde63220df4e76a46e563b42f8053502715",
+            "start": 28
+          },
+          "old_value": "47",
+          "reason": "incompatible identity, source class, field, unit or kind",
+          "status": "unknown"
+        }
+      ],
+      "decision_id": "fictional:wait-1",
+      "decision_sha256": "d39d874fa1a43b8ae4ac9a7c3f6ccc06d35178b18c74380fd39f91d9c0c50572",
+      "decision_state": "not_revised",
+      "human_revision": null,
+      "original_action": "watch",
+      "receipt_sha256": "8a9c1f6d460a398016e00a0d60d562fb08c3ca1217fe68f7fd6f93e5871a58dd",
+      "scope": "offline_structured_field_comparison_not_semantic_verification",
+      "status": "unknown"
+    }
+  },
+  "schema_version": 1,
+  "scope": "synthetic_development_replay_not_heldout",
+  "synthetic_reader_event": {
+    "actor_label_unverified": "fictional_reader",
+    "choice": "revise",
+    "note": "Fictional criterion now met; choose test, not deployment.",
+    "receipt_sha256": "c9be3f7b16e94ad5edb2bef96711ec8d4b2d36e9efb03f76d12e56e422dd724e",
+    "recorded_at": "2027-01-03T00:00:00Z",
+    "resulting_action": "test"
+  }
+}

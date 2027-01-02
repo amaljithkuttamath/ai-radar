@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "item_id": "arxiv:2612.49111",
+  "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+  "scope": "Two actual archived observations; open-development historical worked example, not prospective performance.",
+  "reader_example": {
+    "decision_dec31": "TEST, not adopt: reproduce on a looped model, verify forgetting across every user-queryable loop and compare GPU time against same last/deep-loop NPO baseline; source-reported result only.",
+    "decision_jan1": "TEST remains unchanged. Refresh source pointer to matching v2 in post-capture review; no evidence to upgrade urgency, performance or replicate confidence.",
+    "decision_type": "proposed analyst decision retrospectively constructed from each dated captured abstract, not a historical action or publication decision.",
+    "what_changed": "Captured abstract body and declared source category changed; two wording edits strengthened the authors\u2019 recommendation. The matched primary source version changed v1 to v2.",
+    "what_did_not_change": "Huginn comparison: supervision at loops 1, 2, 4, 8; authors report forgetting across all 64 loops and a 62% GPU-time saving compared with NPO at loop 32. Exact captured comparison sentence has identical SHA-256. No numeric delta reported for this scoped field.",
+    "unknown": "Full-paper experiment changes, absolute GPU time, uncertainty/replication, independent effectiveness, and broader models/workloads are unknown from the captured abstract evidence."
+  },
+  "observations": [
+    {
+      "observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+      "observed_at_utc": "2026-12-31T18:20:09.450620+00:00",
+      "captured_source": "arXiv cs.LG",
+      "captured_locator": "https://arxiv.org/abs/2612.49111",
+      "captured_body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+      "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "archive_sha256": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "snapshot_completed_at_utc": "2026-12-31T18:20:26.656458+00:00",
+      "collection_status": "degraded",
+      "matching_source_version_post_capture": "v1",
+      "matching_source_url": "https://arxiv.org/abs/2612.49111v1",
+      "source_submission_time_utc": "2026-12-30T18:50:05Z",
+      "spans": [
+        {
+          "field": "scope_and_metric",
+          "start_char": 1054,
+          "end_char_exclusive": 1192,
+          "span_sha256": "3f0c6c6a06e617c6bc7e99dd24265f35ae7097deb86250fa48fe7bc3322f531b",
+          "excerpt": "saving 62% in GPU time compared to NPO at loop 32."
+        },
+        {
+          "field": "proposal_wording",
+          "start_char": 860,
+          "end_char_exclusive": 924,
+          "span_sha256": "1045addbfe80b530b25dd67a457a3fe6f6e60b22787c949bae0c5736fa371fc2",
+          "excerpt": "We propose LoopNPO"
+        },
+        {
+          "field": "recommendation_wording",
+          "start_char": 1193,
+          "end_char_exclusive": 1339,
+          "span_sha256": "a4ba5af512b303cfda521292a5ad9f7314c2a9020d503d2669ed33342618e2ab",
+          "excerpt": "We therefore suggest"
+        }
+      ]
+    },
+    {
+      "observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+      "observed_at_utc": "2027-01-01T18:40:19.882562+00:00",
+      "captured_source": "arXiv cs.CL",
+      "captured_locator": "https://arxiv.org/abs/2612.49111",
+      "captured_body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+      "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "archive_sha256": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "snapshot_completed_at_utc": "2027-01-01T18:40:36.642327+00:00",
+      "collection_status": "degraded",
+      "matching_source_version_post_capture": "v2",
+      "matching_source_url": "https://arxiv.org/abs/2612.49111v2",
+      "source_submission_time_utc": "2026-12-31T17:21:03Z",
+      "spans": [
+        {
+          "field": "scope_and_metric",
+          "start_char": 1059,
+          "end_char_exclusive": 1197,
+          "span_sha256": "3f0c6c6a06e617c6bc7e99dd24265f35ae7097deb86250fa48fe7bc3322f531b",
+          "excerpt": "saving 62% in GPU time compared to NPO at loop 32."
+        },
+        {
+          "field": "proposal_wording",
+          "start_char": 860,
+          "end_char_exclusive": 929,
+          "span_sha256": "0e47e6cd8f3cb4478198a3e346e92f98074029439e0534d63bdedc3ea272bad9",
+          "excerpt": "We thus propose LoopNPO"
+        },
+        {
+          "field": "recommendation_wording",
+          "start_char": 1198,
+          "end_char_exclusive": 1336,
+          "span_sha256": "ab0621d644e7e515c1ca1f936b4066a9beeb6e393d11a2a90ee02d5fc21ff537",
+          "excerpt": "We recommend"
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "word_edits": [
+      {
+        "before": "",
+        "after": "thus"
+      },
+      {
+        "before": "therefore suggest",
+        "after": "recommend"
+      }
+    ],
+    "metric_span_equal": true,
+    "numeric_field": {
+      "before": 62,
+      "after": 62,
+      "unit": "% GPU time saved",
+      "baseline": "NPO at loop 32",
+      "model": "Huginn",
+      "delta_percentage_points": 0,
+      "status": "same_source_reported_field_not_independent_measurement"
+    },
+    "source_history_caveat": "The archived URLs were unversioned. Existing post-capture primary-source audit dated 2027-01-02 matched the public abstracts and version submission history; Dec31 captured v1 text despite v2 submission approximately 59 minutes earlier. This does not establish source availability time, collector error, a new result, or contemporaneous version attestation.",
+    "existing_audit_sha256": "e8ef69071619aa92ccd9ad7a5dca62713056f60272f5f6c4764b95d58cf5f6ee"
+  },
+  "checks": [
+    "Two observation receipts joined to two ledger snapshots",
+    "Recomputed both UTF-8 captured-body SHA-256 hashes; cross-matched audit receipt",
+    "Recomputed exact selected character-span hashes",
+    "Compared word-level edits against existing primary-source audit",
+    "Confirmed identical scoped metric sentence hash rather than inferring value from text change"
+  ],
+  "limitations": [
+    "Degraded snapshots, no exhaustive external coverage.",
+    "No fresh source fetch; relied on already recorded versioned primary-source comparison. No full-text revision analysis.",
+    "Do not expose raw archive storage or unrelated corpus records in reader surface."
+  ]
+}

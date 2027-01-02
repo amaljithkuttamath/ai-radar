@@ -183,3 +183,17 @@ this browser profile/origin (not synced/encrypted by Notebook), and exported fil
 remain outside the site's control.
 
 Synthetic checks: `node test_import.js` and `node test_import_app.js`.
+
+### Revisit when… (local reader judgment)
+Set **Adopt / Test / Watch / Reject** with a rationale and a concrete
+revisit criterion. Optional reference binds one of the currently saved exact
+Before/After receipts (item, scope, slot, exact captured metadata). Save is
+explicit; navigating away discards unsaved edits. Nothing is monitored,
+scheduled, fetched, or executed by this form. The decision is a reader-entered
+hypothesis, not a verified source finding. A missing/mismatched capture is
+unverified. If the selected receipt or its scope is changed or removed, its
+decision reference is unlinked; the judgment and criterion remain for review.
+Older schema-version-1 projects have no decision until saved; JSON import
+validates any optional decision/ref against the attached evidence, Markdown
+labels it unverified, and Clear decision / Clear notebook deletes it locally.
+Synthetic tests: `node test_decision.js`, `node test_decision_app.js`.

@@ -118,7 +118,7 @@ function removeConfirmed(action,description){
  selectedItem=null;drawProjects();drawProject();return true;
 }
 function clearNotebook(){
- if(!confirm("Clear ALL Radar Notebook questions, claims, evidence references and notes from this browser profile and this site? Close other Notebook tabs first: an active tab may retain unsaved state. No undo. Exported files, the Explorer shortlist and source corpus are not affected."))return;
+ if(!confirm("Clear ALL Radar Notebook questions, claims, decisions, evidence references and notes from this browser profile and this site? Close other Notebook tabs first: an active tab may retain unsaved state. No undo. Exported files, the Explorer shortlist and source corpus are not affected."))return;
  try{const actual=localStorage.getItem(KEY);if(lastStored!==undefined&&actual!==lastStored){invalidateExternal(actual);return}localStorage.removeItem(KEY);lastStored=null}catch{storageLine("Could not confirm clearing stored notebook data. No deletion was reported. Use browser site-data settings for this origin.");return}
  resetImport();state=RadarNotebook.load(null);canSave=true;if(typeof RadarMatrix!=="undefined")RadarMatrix.clear();catalog=null;corpusGeneration++;loading=null;selectedItem=null;pendingItem=null;discardBatch();
  drawProjects();drawProject();storageLine("Notebook storage cleared for this browser profile and site. Exported files and Explorer data were not affected.");
@@ -155,7 +155,26 @@ function diffBlock(label,before,after){
  d.chunks.forEach(chunk=>{if(chunk.op==="same")body.append(document.createTextNode(chunk.text));else body.append(el(chunk.op==="remove"?"del":"ins",chunk.text))});
  box.append(body);return box;
 }
-function comparison(entry,imported=false){
+// Scope/version changes and the derived decision-pin update are one local
+// storage transaction. A denied write restores both; a newer external state
+// remains authoritative. Session-only edits are explicitly labeled.
+function changeReference(action,focusId){
+ const before=JSON.stringify(state),originalState=state,wasSavable=canSave;
+ try{action()}catch(error){if(state===originalState){state=RadarNotebook.load(before);drawProjects();drawProject();storageLine(error.message)}return}
+ const saved=persist();
+ if(wasSavable&&!saved){
+   if(state===originalState){
+     state=RadarNotebook.load(before);drawProjects();drawProject();
+     storageLine("Reference change not saved. Prior capture scope/version and decision reference retained. Reload to retry persistent storage.");
+   }
+   // invalidateExternal has already drawn the newer authoritative state.
+   return;
+ }
+ drawProjects();drawProject();
+ if(!saved)storageLine("Reference changed for this session only. Prior persistent storage may still exist; export before leaving.");
+ $(focusId)?.focus({preventScroll:true});
+}
+function comparison(entry,imported=false,project=null){
  const box=el("div",undefined,"comparison");
  if(!catalog){
    box.append(el("p","Saved references remain local. Scope: "+(entry.asOf?"through "+entry.asOf+" UTC":"all frozen capture dates")+". Explorer identity links do not inherit cutoff. Load frozen evidence to inspect captured text; nothing is fetched until you choose.","sub"));
@@ -173,8 +192,8 @@ function comparison(entry,imported=false){
    const next=cutoffSelect.value;
    if(next===entry.asOf)return;
    if(invalidImportedScope&&(!next||!RadarNotebook.scopeAvailable(catalog,next))){cutoffSelect.value=entry.asOf;return}
-   if(!confirm("Change this item's capture scope and reset before/after to the first and last eligible observations? Your notes and claim draft remain unverified; review them against the new references.")){cutoffSelect.value=entry.asOf||"";return}
-   try{RadarNotebook.setScope(entry,catalog,next);persist();drawProject();$("evidence-scope")?.focus({preventScroll:true})}catch(error){cutoffSelect.value=entry.asOf||"";storageLine(error.message)}
+   if(!confirm("Change this item's capture scope and reset before/after to the first and last eligible observations? Your notes and claim draft remain unverified; review them against the new references. A decision pin that no longer matches will be unlinked; its criterion stays.")){cutoffSelect.value=entry.asOf||"";return}
+   changeReference(()=>{RadarNotebook.setScope(entry,catalog,next);if(project)RadarNotebook.clearStaleDecisionPin(project)},"evidence-scope");
  });
  scope.append(sl,cutoffSelect,el("p","Scope is explicit and does not inherit an Explorer link's filters. Select dated observations below.","scope-info"));box.append(scope);
  if(invalidImportedScope){
@@ -184,7 +203,7 @@ function comparison(entry,imported=false){
  }
  let rows;try{rows=RadarNotebook.history(catalog,entry.itemId,entry.asOf)}catch(error){box.append(el("p",error.message,"claim-note"));return box}
  if(!rows.length){box.append(el("p","No captured observation for this exact item through this cutoff. Change scope explicitly if you want later captured evidence; no absence claim.","claim-note"));return box}
- const onChange=(slot,id)=>{RadarNotebook.chooseVersion(entry,rows,slot,id);persist();drawProject();$("version-"+slot)?.focus({preventScroll:true})};
+ const onChange=(slot,id)=>changeReference(()=>{RadarNotebook.chooseVersion(entry,rows,slot,id);if(project)RadarNotebook.clearStaleDecisionPin(project)},"version-"+slot);
  const grid=el("div",undefined,"version-grid");grid.append(sourceVersionBlock(entry,rows,"before",onChange),sourceVersionBlock(entry,rows,"after",onChange));box.append(grid);
  const before=rows.find(r=>RadarNotebook.matchesRef(r,entry.before)),after=rows.find(r=>RadarNotebook.matchesRef(r,entry.after));
  box.append(el("p","Source references are historical; access and semantic support unassessed. Red = removed wording; green = added wording.","tag"));
@@ -197,6 +216,51 @@ function downloads(project,format){
  const blob=new Blob([payload],{type:format==="json"?"application/json":"text/markdown;charset=utf-8"});
  const url=URL.createObjectURL(blob),a=el("a");a.href=url;a.download="radar-investigation."+(format==="json"?"json":"md");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 }
+function decisionSection(p){
+ const wrap=el("section",undefined,"decision-section section");wrap.append(el("h3","Your decision · Revisit when…"),el("p","Your judgment, not verified evidence. No automatic monitoring, reminders, or action. Save explicitly; unsaved edits are discarded on navigation.","sub"));
+ const d=p.decision,form=el("form"),controls=el("div",undefined,"decision-controls");
+ const actionBox=el("div",undefined,"field"),actionLabel=el("label","Action");actionLabel.htmlFor="decision-action";
+ const action=el("select");action.id="decision-action";option(action,"","Choose action");RadarNotebook.ACTIONS.forEach(a=>option(action,a,a[0].toUpperCase()+a.slice(1)));action.value=d?.action||"";actionBox.append(actionLabel,action);
+ const pinBox=el("div",undefined,"field"),pinLabel=el("label","Optional saved reference");pinLabel.htmlFor="decision-pin";
+ const pin=el("select");pin.id="decision-pin";option(pin,"","No reference");
+ const choices=[];let selected="";
+ for(const e of p.evidence)for(const slot of ["before","after"]){
+   if(!e[slot])continue;
+   const key=String(choices.length);choices.push({item:e.itemId,slot});
+   option(pin,key,e.itemId+" · "+slot+" · "+e[slot].date+" · "+(e.asOf?"Through "+e.asOf+" UTC":"All frozen dates"));
+   if(d?.pin?.itemId===e.itemId&&d.pin.slot===slot)selected=key;
+ }
+ pin.value=selected;pinBox.append(pinLabel,pin);controls.append(actionBox,pinBox);form.append(controls);
+ function note(id,label,value,placeholder){
+   const box=el("div",undefined,"field"),l=el("label",label);l.htmlFor=id;
+   const input=el("textarea");input.id=id;input.rows=2;input.maxLength=8000;input.value=value||"";input.placeholder=placeholder;box.append(l,input);form.append(box);return input;
+ }
+ const rationale=note("decision-rationale","Why this action?",d?.rationale,"What would make this worthwhile?");
+ const criterion=note("decision-criterion","Revisit when…",d?.criterion,"A concrete event or result that would change your mind.");
+ if(d?.pin){
+   let stateLabel="Saved reference metadata only; not independently verified.";
+   if(catalog){try{const valid=RadarNotebook.scopeAvailable(catalog,d.pin.asOf)&&RadarNotebook.history(catalog,d.pin.itemId,d.pin.asOf).some(r=>RadarNotebook.matchesRef(r,d.pin.ref));stateLabel=valid?"Exact saved reference matches loaded capture; semantic support unassessed.":"Saved reference unavailable or cutoff not represented; unverified."}catch{stateLabel="Saved reference unavailable; unverified."}}
+   form.append(el("p",stateLabel+" Changing its evidence scope/version or removing it unlinks the pin without changing your criterion.","sub"));
+ }
+ const buttons=el("div",undefined,"actions"),save=el("button","Save decision","primary");save.type="submit";save.id="save-decision";buttons.append(save);
+ if(d){const clear=el("button","Clear decision","danger");clear.type="button";clear.addEventListener("click",()=>removeConfirmed(()=>delete p.decision,"Clear the saved reader decision, rationale, revisit criterion and optional reference?"));buttons.append(clear)}
+ const status=el("p",undefined,"status-line");status.id="decision-feedback";status.setAttribute("role","status");form.append(buttons,status);
+ form.addEventListener("submit",event=>{
+   event.preventDefault();if(!state.projects.includes(p))return;
+   const selection=pin.value===""?null:choices[Number(pin.value)];
+   if(pin.value!==""&&!selection){message(status,"Choose an available saved reference.",true);return}
+   try{
+     const decision=RadarNotebook.prepareDecision(p,action.value,rationale.value,criterion.value,selection?.item,selection?.slot);
+     const prior=p.decision,originalState=state,wasSavable=canSave;p.decision=decision;const saved=persist();
+     if(wasSavable&&!saved){
+       if(state===originalState){if(prior)p.decision=prior;else delete p.decision;message(status,"Decision not saved. Prior decision retained; your unsaved draft remains here.",true)}
+       return;
+     }
+     drawProject();message($("decision-feedback"),saved?"Decision saved locally. No monitor was created.":"Saved for this session only; export before leaving.");
+   }catch(error){message(status,error.message,true)}
+ });
+ wrap.append(form);return wrap;
+}
 function drawProject(){
  if(typeof RadarMatrix!=="undefined"){RadarMatrix.prune(state.projects.map(p=>p.id));RadarMatrix.resetLater();}
  const root=$("project"),p=active();root.replaceChildren();
@@ -205,7 +269,7 @@ function drawProject(){
  const top=el("div",undefined,"project-top"),q=el("div"),label=el("label","Investigation question");label.htmlFor="edit-question";const input=el("textarea");input.id="edit-question";input.className="question-edit";input.rows=2;input.maxLength=1000;input.value=p.question;input.addEventListener("change",()=>{if(input.value.trim()){p.question=input.value.trim();persist();drawProjects()}else input.value=p.question});q.append(label,input);
  const st=el("div"),sl=el("label","Status");sl.htmlFor="project-status";const status=el("select");status.id="project-status";RadarNotebook.STATUS.forEach(s=>option(status,s,s[0].toUpperCase()+s.slice(1)));status.value=p.status;
  status.addEventListener("change",()=>{p.status=status.value;persist();drawProjects()});st.append(sl,status);top.append(q,st);root.append(top);
- const notes=detail("Project note");notes.append(field("What matters to this investigation?",p.notes,"project-note",v=>p.notes=v,3));root.append(notes);
+ const notes=detail("Project note");notes.append(field("What matters to this investigation?",p.notes,"project-note",v=>p.notes=v,3));root.append(notes);root.append(decisionSection(p));
  const evidence=el("section",undefined,"section");evidence.append(el("h3","Pin captured evidence"),el("p","Paste an exact captured item ID or an Explorer item link. Links carry identity only, not date filters. Empty capture cutoff uses all frozen dates; set a date for historical investigations. Nothing is fetched from the pasted URL.","sub"));
  const form=el("form"),il=el("label","Exact item ID or Explorer item URL");il.htmlFor="evidence-id";const line=el("div",undefined,"add-row"),entryInput=el("input");entryInput.id="evidence-id";entryInput.placeholder="arxiv:2612.47147";entryInput.maxLength=700;entryInput.required=true;entryInput.type="text";if(pendingItem)entryInput.value=pendingItem;const add=el("button","Add evidence","primary");add.type="submit";line.append(entryInput,add);form.append(il,line);
  const cutoffBox=el("div",undefined,"cutoff-field"),cutoffLabel=el("label","Capture cutoff UTC (optional)");cutoffLabel.htmlFor="attach-asof";
@@ -221,8 +285,8 @@ function drawProject(){
    if(!p.evidence.some(e=>e.itemId===selectedItem))selectedItem=p.evidence[0].itemId;
    const entry=p.evidence.find(e=>e.itemId===selectedItem),bar=el("div",undefined,"evidence-bar"),label=el("label","Pinned exact item");label.htmlFor="pinned-item";const select=el("select");select.id="pinned-item";
    p.evidence.forEach(e=>option(select,e.itemId,(e.after?.title||e.itemId)+" · "+e.itemId));
-   select.value=selectedItem;select.addEventListener("change",()=>{selectedItem=select.value;drawProject();$("pinned-item")?.focus({preventScroll:true})});const open=el("a","Open in Explorer");open.href=explorer(entry.itemId);const remove=el("button","Remove evidence","danger");remove.type="button";remove.addEventListener("click",()=>removeConfirmed(()=>RadarNotebook.removeEvidence(p,entry.itemId),"Remove this pinned item and its notes/claim draft from the investigation?"));
-   bar.append(label,select,open,remove);evidence.append(bar,comparison(entry,p.imported===true));
+   select.value=selectedItem;select.addEventListener("change",()=>{selectedItem=select.value;drawProject();$("pinned-item")?.focus({preventScroll:true})});const open=el("a","Open in Explorer");open.href=explorer(entry.itemId);const remove=el("button","Remove evidence","danger");remove.type="button";remove.addEventListener("click",()=>removeConfirmed(()=>RadarNotebook.removeEvidence(p,entry.itemId),"Remove this pinned item and its notes/claim draft from the investigation? A referencing decision pin will be unlinked; its criterion stays."));
+   bar.append(label,select,open,remove);evidence.append(bar,comparison(entry,p.imported===true,p));
    const detailPanel=detail("Your evidence notes (not verified)");detailPanel.append(field("Condition or setup",entry.conditions,"conditions",v=>entry.conditions=v),field("Your observation / uncertainty",entry.notes,"evidence-note",v=>entry.notes=v,4));evidence.append(detailPanel);
    const claim=detail("Your structured claim draft (optional)");claim.append(el("p","Your note, not verified. The selected evidence reference below does not establish semantic support.","claim-note"));
    claim.append(el("p","Evidence: "+entry.itemId+" · capture scope "+(entry.asOf?"through "+entry.asOf+" UTC":"all frozen captures")+" · after observation "+(entry.after?.id||"not selected"),"receipt"));
@@ -238,7 +302,7 @@ function drawProject(){
  const expGrid=el("div",undefined,"field-grid");RadarNotebook.EXPERIMENT.forEach(key=>expGrid.append(field(experimentLabels[key],p.experiment[key],"exp-"+key,v=>p.experiment[key]=v)));exp.append(expGrid);root.append(exp);
  const actions=el("div",undefined,"actions");
  for(const [format,label] of [["md","Export Markdown"],["json","Export JSON"]]){const b=el("button",label);b.type="button";b.addEventListener("click",()=>downloads(p,format));actions.append(b)}
- const deleteProject=el("button","Delete project","danger");deleteProject.type="button";deleteProject.addEventListener("click",()=>removeConfirmed(()=>RadarNotebook.removeProject(state,p.id),"Delete this investigation and all its pinned evidence, claims, notes and proposed experiments?"));actions.append(deleteProject);root.append(actions);
+ const deleteProject=el("button","Delete project","danger");deleteProject.type="button";deleteProject.addEventListener("click",()=>removeConfirmed(()=>RadarNotebook.removeProject(state,p.id),"Delete this investigation and all its pinned evidence, claims, decisions, notes and proposed experiments?"));actions.append(deleteProject);root.append(actions);
 }
 $("create").addEventListener("submit",event=>{event.preventDefault();try{
  const id=typeof crypto.randomUUID==="function"?crypto.randomUUID():"project-"+Date.now()+"-"+state.projects.length;

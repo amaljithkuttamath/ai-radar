@@ -1,0 +1,165 @@
+[
+  {
+    "label": "PyTorch official",
+    "url": "https://pytorch.org/feed/",
+    "observed_at": "2027-01-02T06:35:28.675890+00:00",
+    "status": 200,
+    "final_url": "https://pytorch.org/feed/",
+    "bytes": 222060,
+    "sha256": "e9da4eda2a81a39610bbdc5647e1938e83784f329362e33e84be005b32fabb8c",
+    "content_type": "application/rss+xml; charset=UTF-8",
+    "feed_version": "rss20",
+    "entries": 10,
+    "bozo": false,
+    "feed_updated": "Wed, 30 Dec 2026 15:16:09 +0000",
+    "newest": [
+      {
+        "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+        "link": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+        "published": "Wed, 30 Dec 2026 17:00:07 +0000",
+        "updated": "Wed, 30 Dec 2026 17:00:07 +0000"
+      },
+      {
+        "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch\u2019s index_select Backward on AMD GPUs",
+        "link": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+        "published": "Tue, 29 Dec 2026 17:55:00 +0000",
+        "updated": "Tue, 29 Dec 2026 17:55:00 +0000"
+      }
+    ],
+    "seconds": 2.86
+  },
+  {
+    "label": "vLLM current feed candidate",
+    "url": "https://vllm.ai/feed.xml",
+    "observed_at": "2027-01-02T06:35:31.835221+00:00",
+    "status": 404,
+    "error": "HTTP Error 404: Not Found",
+    "seconds": 2.2
+  },
+  {
+    "label": "vLLM releases",
+    "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5",
+    "observed_at": "2027-01-02T06:35:41.436775+00:00",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=5",
+    "bytes": 286064,
+    "sha256": "7ab5baf5e8ecc76647e7cf3e2ab77dd65dc29b3ec852079c9e4d412d3baa9fb9",
+    "content_type": "application/json; charset=utf-8",
+    "rate_remaining": "54",
+    "entries": 5,
+    "newest": [
+      {
+        "id": 497182840,
+        "tag_name": "v0.36.0",
+        "html_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+        "published_at": "2026-12-25T10:21:27Z",
+        "created_at": "2026-12-24T22:26:14Z",
+        "draft": false,
+        "prerelease": false
+      },
+      {
+        "id": 473604175,
+        "tag_name": "v0.35.0",
+        "html_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+        "published_at": "2026-12-08T11:07:57Z",
+        "created_at": "2026-12-07T07:29:15Z",
+        "draft": false,
+        "prerelease": false
+      },
+      {
+        "id": 447739190,
+        "tag_name": "v0.34.0",
+        "html_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+        "published_at": "2026-11-16T23:22:00Z",
+        "created_at": "2026-11-16T04:27:15Z",
+        "draft": false,
+        "prerelease": false
+      }
+    ],
+    "seconds": 2.37
+  },
+  {
+    "label": "SGLang releases",
+    "url": "https://api.github.com/repos/sgl-project/sglang/releases?per_page=5",
+    "observed_at": "2027-01-02T06:35:44.104642+00:00",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/sgl-project/sglang/releases?per_page=5",
+    "bytes": 499437,
+    "sha256": "836ec9d073030cc700ee736b74d535acf4bf40e378d22932384e6521f5748c6f",
+    "content_type": "application/json; charset=utf-8",
+    "rate_remaining": "53",
+    "entries": 5,
+    "newest": [
+      {
+        "id": 492285133,
+        "tag_name": "v1.0.1",
+        "html_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+        "published_at": "2026-12-22T05:08:06Z",
+        "created_at": "2026-12-19T00:26:50Z",
+        "draft": false,
+        "prerelease": false
+      },
+      {
+        "id": 469786259,
+        "tag_name": "v1.0.0",
+        "html_url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "published_at": "2026-12-04T22:25:32Z",
+        "created_at": "2026-12-01T00:44:14Z",
+        "draft": false,
+        "prerelease": false
+      },
+      {
+        "id": 432026534,
+        "tag_name": "v0.5.23",
+        "html_url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23",
+        "published_at": "2026-11-02T22:14:10Z",
+        "created_at": "2026-10-30T00:13:59Z",
+        "draft": false,
+        "prerelease": false
+      }
+    ],
+    "seconds": 2.08
+  },
+  {
+    "label": "Transformers releases",
+    "url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=5",
+    "observed_at": "2027-01-02T06:35:46.485556+00:00",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/huggingface/transformers/releases?per_page=5",
+    "bytes": 65704,
+    "sha256": "bf86fc987a15bf423f880f16a5d13fc790130046ac2346e38628407b5b5e8cf6",
+    "content_type": "application/json; charset=utf-8",
+    "rate_remaining": "51",
+    "entries": 5,
+    "newest": [
+      {
+        "id": 478423417,
+        "tag_name": "v5.27.1",
+        "html_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+        "published_at": "2026-12-11T15:38:15Z",
+        "created_at": "2026-12-11T15:34:15Z",
+        "draft": false,
+        "prerelease": false
+      },
+      {
+        "id": 472603638,
+        "tag_name": "v5.27.0",
+        "html_url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+        "published_at": "2026-12-07T17:05:26Z",
+        "created_at": "2026-12-07T16:47:29Z",
+        "draft": false,
+        "prerelease": false
+      },
+      {
+        "id": 468586300,
+        "tag_name": "v5.26.0",
+        "html_url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+        "published_at": "2026-12-04T02:09:29Z",
+        "created_at": "2026-12-04T02:05:21Z",
+        "draft": false,
+        "prerelease": false
+      }
+    ],
+    "seconds": 8.15
+  }
+]

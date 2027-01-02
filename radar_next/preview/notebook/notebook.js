@@ -3,6 +3,7 @@
  * No model, backend, network fetch, or verification of the user's claims. */
 const RadarNotebook=(()=>{
  const STATUS=["open","watch","test","closed"];
+ const ACTIONS=["adopt","test","watch","reject"];
  const CLAIM=["predicate","scope","unit","denominator","comparator","negative","unknown"];
  const EXPERIMENT=["baseline","acceptance","stop","budget"];
  const own=(obj,key)=>Object.prototype.hasOwnProperty.call(obj,key);
@@ -39,6 +40,30 @@ const RadarNotebook=(()=>{
    return {itemId:id,asOf,before:scoped(entry.before),after:scoped(entry.after),
            conditions:text(entry.conditions),notes:text(entry.notes),claim:fields(entry.claim,CLAIM)};
  }
+ function decisionPin(evidence,item,slot){
+   if(!["before","after"].includes(slot))throw Error("Select Before or After.");
+   const e=evidence.find(x=>x.itemId===item);
+   if(!e||!e[slot])throw Error("Selected exact reference is unavailable.");
+   return {itemId:e.itemId,asOf:e.asOf,slot,ref:cleanRef(e[slot])};
+ }
+ function cleanDecision(value,evidence){
+   if(!value||!ACTIONS.includes(value.action))throw Error("Choose a reader decision action.");
+   const pin=value.pin;
+   if(pin!==null){
+     if(!pin||!["before","after"].includes(pin.slot))throw Error("Invalid decision reference.");
+     const current=decisionPin(evidence,pin.itemId,pin.slot);
+     if(current.asOf!==pin.asOf||!matchesRef(current.ref,pin.ref))throw Error("Decision reference no longer matches its pinned evidence scope/version.");
+   }
+   return {action:value.action,rationale:text(value.rationale),criterion:text(value.criterion),pin:pin===null?null:decisionPin(evidence,pin.itemId,pin.slot)};
+ }
+ function prepareDecision(project,action,rationale,criterion,item="",slot=""){
+   if(typeof rationale!=="string"||typeof criterion!=="string"||rationale.length>8000||criterion.length>8000||!criterion.trim())throw Error("Write a specific Revisit when… criterion (up to 8,000 characters).");
+   return cleanDecision({action,rationale,criterion,pin:item?decisionPin(project.evidence,item,slot):null},project.evidence);
+ }
+ function clearStaleDecisionPin(project){
+   const pin=project.decision?.pin;if(!pin)return false;
+   try{cleanDecision(project.decision,project.evidence);return false}catch{project.decision.pin=null;return true}
+ }
  function cleanProject(project){
    if(!project||!text(project.id,100)||!text(project.question,1000).trim())throw Error("Notebook project needs an ID and question.");
    const evidence=[],seen=new Set();
@@ -46,7 +71,7 @@ const RadarNotebook=(()=>{
      const e=cleanEntry(entry);if(seen.has(e.itemId))continue;seen.add(e.itemId);evidence.push(e);
    }
    return {id:text(project.id,100),question:text(project.question,1000).trim(),status:STATUS.includes(project.status)?project.status:"open",
-           notes:text(project.notes),experiment:fields(project.experiment,EXPERIMENT),evidence,...(project.imported===true?{imported:true}:{})};
+           notes:text(project.notes),experiment:fields(project.experiment,EXPERIMENT),evidence,...(project.imported===true?{imported:true}:{}),...(own(project,"decision")?{decision:cleanDecision(project.decision,evidence)}:{})};
  }
  function load(raw){
    if(!raw)return {schema_version:1,projects:[],active:null};
@@ -98,7 +123,7 @@ const RadarNotebook=(()=>{
    rejectDuplicateKeys(raw);
    record(data,["schema_version","active","projects"]);
    if(data.schema_version!==1||!Array.isArray(data.projects)||data.projects.length!==1)fail();
-   const p=data.projects[0];record(p,["id","question","status","notes","experiment","evidence"],["imported"]);
+   const p=data.projects[0];record(p,["id","question","status","notes","experiment","evidence"],["imported","decision"]);
    if(!str(p.id,100)||data.active!==p.id||!str(p.question,1000).trim()||p.question!==p.question.trim()||!STATUS.includes(p.status)||(own(p,"imported")&&p.imported!==true))fail();
    str(p.notes,8000);strings(p.experiment,EXPERIMENT);
    if(!Array.isArray(p.evidence)||p.evidence.length>100)fail();
@@ -114,6 +139,17 @@ const RadarNotebook=(()=>{
        const dates=str(r.date,1000).split(", ");
        if(!dates.length||dates.some(d=>!cutoff(d)||(e.asOf&&d>e.asOf))||dates.join(", ")!==[...new Set(dates)].sort().join(", "))fail();
        str(r.title,600);str(r.source,100);str(r.bodySha,100);
+     }
+   }
+   if(own(p,"decision")){
+     const d=p.decision;record(d,["action","rationale","criterion","pin"]);
+     if(!ACTIONS.includes(d.action)||!str(d.criterion,8000).trim())fail();str(d.rationale,8000);
+     if(d.pin!==null){
+       const pin=d.pin;record(pin,["itemId","asOf","slot","ref"]);record(pin.ref,["id","date","title","source","bodySha"]);
+       if(itemId(pin.itemId)!==pin.itemId||cutoff(pin.asOf)!==pin.asOf||!["before","after"].includes(pin.slot))fail();
+       for(const [k,max] of [["id",200],["date",1000],["title",600],["source",100],["bodySha",100]])str(pin.ref[k],max);
+       // Pin must exactly equal an attached selected reference, not an arbitrary new receipt.
+       try{cleanDecision(d,p.evidence)}catch{fail()}
      }
    }
    return cleanProject({...p,imported:true});
@@ -198,7 +234,7 @@ const RadarNotebook=(()=>{
    entry.asOf=limit;entry.before=cleanRef(rows[0]);entry.after=cleanRef(rows[rows.length-1]);return rows;
  }
  function removeEvidence(project,item){
-   const i=project.evidence.findIndex(e=>e.itemId===item);if(i<0)return false;project.evidence.splice(i,1);return true;
+   const i=project.evidence.findIndex(e=>e.itemId===item);if(i<0)return false;project.evidence.splice(i,1);clearStaleDecisionPin(project);return true;
  }
  function removeProject(state,id){
    const i=state.projects.findIndex(p=>p.id===id);if(i<0)return false;
@@ -242,9 +278,14 @@ const RadarNotebook=(()=>{
      for(const key of CLAIM)lines.push("- "+key+": "+escapeMD(e.claim[key]||"—"));
      lines.push("");
    }
+   if(p.decision){
+     const d=p.decision;lines.push("## Your decision (not verified; no automatic monitoring)","","Action: "+d.action,"","Rationale: "+escapeMD(d.rationale||"—"),"","Revisit when: "+escapeMD(d.criterion),"");
+     if(d.pin){const r=d.pin.ref;lines.push("Saved reference (unverified): "+escapeMD(d.pin.itemId+" | "+(d.pin.asOf?"Through "+d.pin.asOf+" UTC":"All frozen captures")+" | "+d.pin.slot+" | "+r.date+" | "+r.source+" | "+r.id+" | body "+r.bodySha),"");}
+     else lines.push("No decision reference pinned.","");
+   }
    lines.push("## Proposed experiment (not executed)");for(const key of EXPERIMENT)lines.push("- "+key+": "+escapeMD(p.experiment[key]||"—"));
    return lines.join("\n")+"\n";
  }
- return {STATUS,CLAIM,EXPERIMENT,itemId,cutoff,load,create,parseImport,prepareImport,scopeAvailable,matchesRef,history,addEvidence,batchIds,parseBatch,prepareBatch,setScope,removeEvidence,removeProject,chooseVersion,diff,markdown};
+ return {STATUS,ACTIONS,prepareDecision,clearStaleDecisionPin,decisionPin,CLAIM,EXPERIMENT,itemId,cutoff,load,create,parseImport,prepareImport,scopeAvailable,matchesRef,history,addEvidence,batchIds,parseBatch,prepareBatch,setScope,removeEvidence,removeProject,chooseVersion,diff,markdown};
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=RadarNotebook;
