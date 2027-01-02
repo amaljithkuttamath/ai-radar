@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "protocol_id": "radar-next-prospective-retrieval-2027-01-02-04-v1",
+  "status": "design_only_no_future_corpus_inspected",
+  "target_editions_utc": ["2027-01-02", "2027-01-03", "2027-01-04"],
+  "historical_fixture_sha256": "7ced807b25be919de03bdd4bda40fa5d481b897998bfd51a2840b73c486c4ddd",
+  "ranker_files": {
+    "baseline_bm25": {"path": "radar_next/evals/retrieval_benchmark.py", "sha256": "b25c65bbaf0b39deb77d2234e374b6d0ad90a26bd9d67d30c25c65af8e71d1f1"},
+    "candidate_temporal_lexical": {"path": "radar_next/evals/temporal_lexical.py", "sha256": "316d254d08830e2299d681f033ce87558ecfe919bd453dce508ae653b69315d9"},
+    "ledger": {"path": "radar_next/ledger.py", "sha256": "432e3fc4e36935f72ed8a441228868bfb97ed1a5ec0669f551b8ee6d7ff7ee49"}
+  },
+  "sampling": {
+    "seed": "radar-next-prospective-2027-01-02-04-v1-unseen",
+    "unique_item_ids_across_all_tasks_and_dates": true,
+    "process_order_and_quotas_per_date": [
+      {"stratum": "history_changed_body", "quota": 1, "kind": "positive"},
+      {"stratum": "history_changed_signals_or_feed", "quota": 1, "kind": "positive"},
+      {"stratum": "history_repeat_body", "quota": 1, "kind": "positive"},
+      {"stratum": "artifact_links", "quota": 2, "kind": "positive"},
+      {"stratum": "paper_fact", "quota": 3, "kind": "positive"},
+      {"stratum": "nonpaper_fact", "quota": 2, "kind": "positive"},
+      {"stratum": "future_relative_to_prior_cutoff", "quota": 1, "kind": "negative"},
+      {"stratum": "unknown_live_access", "quota": 1, "kind": "negative"}
+    ],
+    "minimum_body_characters_for_fact": 180,
+    "prefer_new_to_ledger_for_fact_and_artifact": true,
+    "history_comparator": "immediately previous observed snapshot for exact item_id, no fuzzy entity matching",
+    "history_changed_signals_or_feed_requires_same_body": true,
+    "links_fields": ["github", "project"],
+    "no_post_label_replacements": true,
+    "fallback_policy": "No substitution across strata or dates. Shortfalls are recorded; underfilled minimum prevents pass. A factual/artifact stratum may select previously observed items only after exhausting new-to-ledger eligible items, before labeling.",
+    "deterministic_sort": "Sort eligible by (previously observed flag when preferred, SHA256(seed + '|' + target date + '|' + stratum + '|' + item_id), item_id). Select first unused IDs. No reranking based on labels, results, or popularity."
+  },
+  "minimum_sample": {"positive_total": 30, "negative_total": 6, "positive_per_date": 10, "negative_per_date": 2, "all_three_dates_required": true},
+  "retrieval_metrics": {
+    "k": [1, 3, 5, 10],
+    "primary": "all-gold observations retrieved at rank 10",
+    "secondary": ["micro and macro recall", "MRR", "known distractor rate", "per-date and per-stratum all-gold", "exact-ID coverage of sampled records"],
+    "hard_failures": ["unknown observation ID", "duplicate ranked ID", "observation newer than query as_of", "snapshot completion newer than query as_of", "retrieval of forbidden known future evidence", "gold/artifact/hash mismatch"]
+  },
+  "retrieval_candidate_gates": {
+    "all_gold_at_10_min": 0.90,
+    "micro_recall_at_10_min": 0.95,
+    "all_gold_at_10_gain_vs_baseline_min": 0.10,
+    "paired_diff_95pct_ci_lower_min_noninferiority": -0.05,
+    "all_gold_at_3_no_regress_more_than": 0.05,
+    "mrr_at_10_no_regress_more_than": 0.05,
+    "per_date_and_stratum_all_gold_at_10_no_regression": true,
+    "baseline_all_gold_to_zero_gold_at_10_allowed": 0,
+    "hard_failure_count_allowed": 0,
+    "superiority_claim_requires_paired_ci_lower_gt": 0
+  },
+  "confidence": {
+    "wilson_confidence": 0.95,
+    "paired_bootstrap_replicates": 10000,
+    "paired_bootstrap_seed": 27010204,
+    "paired_bootstrap_unit": "task, stratified by edition date; source dependence acknowledged, no claim of future-date population coverage",
+    "exact_mcnemar_two_sided_descriptive": true
+  },
+  "semantic_gate_separate_from_retrieval": {
+    "minimum_answer_tasks": 30,
+    "minimum_negatives": 6,
+    "supported_atomic_claim_fraction_min": 0.95,
+    "unsupported_critical_claims_allowed": 0,
+    "negative_correct_abstention_min": 1.0,
+    "independent_actual_reviewer_required": true,
+    "both_answer_paths_actual_execution_required": true,
+    "if_missing": "unassessed; no production or autonomy promotion"
+  }
+}
