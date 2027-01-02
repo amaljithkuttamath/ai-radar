@@ -8,6 +8,8 @@ Item format:
 
 ## Open — pipeline (ai-radar)
 
+- [ ] 2027-01-01 · [manual] Review scoped A1 (3/5) · `distill/digest.md` — reproduce against a reserved corpus before adopting changes; see [editorial evidence](2027-01-01.json).
+
 - [ ] 2026-12-29 · Fix tier-0 `synthesis_present` · `distill/digest.md` — degraded run — assembled without a model — triggered by deterministic check synthesis_present
 
 - [ ] 2026-12-28 · Fix tier-0 `synthesis_present` · `distill/digest.md` — degraded run — assembled without a model — triggered by deterministic check synthesis_present

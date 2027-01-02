@@ -6,7 +6,7 @@ Daily grader output. Full, scoped editorial, and deterministic evaluations have 
 
 | Date | Quality | Experience | Overall | Note |
 |------|--------:|-----------:|--------:|------|
-| 2027-01-01 | — | — | — | deterministic |
+| 2027-01-01 | — | — | — | editorial-only (unassessed dims; no aggregate): A1=3, A2=4, A3=4, A4=3 |
 | 2026-12-31 | — | — | — | deterministic |
 | 2026-12-30 | — | — | — | deterministic |
 | 2026-12-29 | — | — | — | deterministic · tier-0 failed: synthesis_present |

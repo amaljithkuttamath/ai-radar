@@ -1,14 +1,14 @@
 {
   "date": "2027-01-01",
-  "mode": "deterministic",
-  "grader_model": "",
+  "mode": "partial",
+  "grader_model": "z-ai/glm-5.3:free",
   "digest_url": "https://raw.githubusercontent.com/amaljithkuttamath/ai-radar/main/reports/latest.md",
   "digest_commit_time_utc": "2027-01-01T18:43:43Z",
-  "age_hours_at_eval": 0.0,
+  "age_hours_at_eval": 8.07,
   "tier0": {
     "module_hash": "b9d5d0f52167",
     "metrics": {
-      "age_h": 0.0,
+      "age_h": 8.07,
       "links_total": 15,
       "links_broken": 0,
       "links_unverified": 0,
@@ -69,6 +69,49 @@
     "forecast_accuracy": 0.643
   },
   "broken_urls": [],
-  "missed_stories": [],
-  "degraded_reason": "--tier0-only: model call skipped by request"
+  "partial_judgment": {
+    "scope": "editorial-text-v1",
+    "digest_sha256": "30d702ce2894c30fe700749c01ad2ec433f848285b212a85fc3983623c310935",
+    "previous_digest_sha256": "eaeb1d6c53c4b95c75b5cb6b2104f84dcbb3b9cc6ea89de9f36192827f676bf2",
+    "profile_sha256": "5d78d6f9894e86b3e0aeb2614ad10bd25d8a32d072ef2549c1e764ad05f7e160",
+    "limits": [
+      "link status is not claim verification",
+      "no cross-day quality aggregate or independent coverage estimate"
+    ],
+    "grader_identity": {
+      "requested": "z-ai/glm-5.3:free",
+      "provider_reported": "z-ai/glm-5.3:free",
+      "basis": "provider_response"
+    },
+    "scores": {
+      "A1": {
+        "score": 3,
+        "why": "Opener duplicates item 1; mixed insight density; unexplained Agnes-3.1-Flash link adds noise.",
+        "evidence": "Researchers released a benchmark testing whether AI agents can handle real-world audio-visual professional workflows, not just answer questions."
+      },
+      "A2": {
+        "score": 4,
+        "why": "No broken links; mostly primary arXiv/GitHub/HF citations; Grok 5 claim rests on blog aggregator.",
+        "evidence": "Simon Willison reports that SpaceXSI announced Grok 5 with internal benchmarks claiming top rankings"
+      },
+      "A3": {
+        "score": 4,
+        "why": "Strong agents/evals fit plus adjacent items; interpretability, RAG, long-context topics absent.",
+        "evidence": "introduced OmniALE, a benchmark evaluating whether multimodal agents can independently complete professional audio-visual tasks"
+      },
+      "A4": {
+        "score": 3,
+        "why": "One genuine climbing entry (50k→53k resources); no cooled/new markers; 'Still developing' dropped silently.",
+        "evidence": "[unicodef1wn/aiskilltree](https://github.com/unicodef1wn/aiskilltree) — AI learning roadmap with 53k resources"
+      }
+    },
+    "unassessed": {
+      "A5": "Independent last-24h reference corpus not supplied.",
+      "X1": "Rendered board and cold-reader test not supplied.",
+      "X2": "Rendered board not supplied; visual attribution cannot be assessed.",
+      "X4": "Fault-isolation execution evidence not supplied.",
+      "X5": "Dependency and independent-regeneration evidence not supplied."
+    }
+  },
+  "missed_stories": []
 }
