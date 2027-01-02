@@ -1,0 +1,149 @@
+{
+  "schema": "source-editorial-linkage-demo-v1",
+  "input_local_byte_pins": {
+    "target_projection.json": "b16cbc586228a3f3f0cff191ba79105c57e7b550760e455d904e5261fecccf4d",
+    "github-issue-capture/actual_bounded_receipt_v3_2027-01-02.json": "31c50525f3741fd92f6d3407c011d5cb0f062867f3994aa174a0244315e6d0ad",
+    "editorial-2027-01-02/result.json": "cf683c215a2b808c6c6637d014da6604af42870d93c866cea1134f3c3f19a238",
+    "hf-daily-papers-2027-01-01/result.json": "18b3aa1f5ce8f5385caa65b8776e68154ffd3d95d8680a1db476f59c8361a65b",
+    "hf-daily-papers-2027-01-02/result.json": "611d1ed9f7dac428d445e2a55cbff48997cd889db173adcd996615c9a232b539"
+  },
+  "original_target_raw_digest_reported_not_recomputed": "f8d7a447a27225687c4874d08ab12c446e930f37ebc03006ca0b11338d0f119a",
+  "edition_cutoff": "2027-01-02T10:57:39Z",
+  "linkage_audit_cutoff": "2027-01-02T11:13:00.035026Z",
+  "source_aggregate_counts": {
+    "issue_projected_rows": 200,
+    "comment_projected_rows": 0,
+    "selected_target_events": 1,
+    "status": "partial_or_inconsistent"
+  },
+  "source_target_scope": "selected public event metadata only; original private target raw bytes and request locators not in portable replay",
+  "codex": {
+    "collector_only_counterfactual": {
+      "editorial_event_id": "codex-privacy-remediation",
+      "anchor_status": "collector_anchor_unproven_hold",
+      "collector_anchor_linked_by_edition": false,
+      "collector_claims_held": 1,
+      "receipts": [
+        {
+          "receipt_id": "codex-comment",
+          "anchor": true,
+          "status": "held_source_event_not_in_selected_projection",
+          "collector_observed_by_edition": false
+        },
+        {
+          "receipt_id": "codex-dec31-context",
+          "anchor": false,
+          "status": "not_claimed",
+          "collector_observed_by_edition": false
+        },
+        {
+          "receipt_id": "codex-windows-followup",
+          "anchor": false,
+          "status": "exact_metadata_link_later_observation_not_backdated",
+          "collector_observed_by_edition": false,
+          "matched_metadata_sha256": [
+            "b57048553081c7bd4ec1ca6d7238ba2d52fc8e6682440108b34c4bfd90e61c23"
+          ],
+          "matched_observed_at": [
+            "2027-01-02T11:09:42.246878Z"
+          ]
+        }
+      ],
+      "source_authentication": "unassessed",
+      "semantic_support": "unassessed",
+      "publication_eligible": false
+    },
+    "actual_mixed_source_provenance": {
+      "editorial_event_id": "codex-privacy-remediation",
+      "anchor_status": "manual_anchor_declared_not_collector_linked",
+      "collector_anchor_linked_by_edition": false,
+      "collector_claims_held": 0,
+      "receipts": [
+        {
+          "receipt_id": "codex-comment",
+          "anchor": true,
+          "status": "manual_source_check_declared_not_collector_linked",
+          "collector_observed_by_edition": false
+        },
+        {
+          "receipt_id": "codex-dec31-context",
+          "anchor": false,
+          "status": "not_claimed",
+          "collector_observed_by_edition": false
+        },
+        {
+          "receipt_id": "codex-windows-followup",
+          "anchor": false,
+          "status": "exact_metadata_link_later_observation_not_backdated",
+          "collector_observed_by_edition": false,
+          "matched_metadata_sha256": [
+            "b57048553081c7bd4ec1ca6d7238ba2d52fc8e6682440108b34c4bfd90e61c23"
+          ],
+          "matched_observed_at": [
+            "2027-01-02T11:09:42.246878Z"
+          ]
+        }
+      ],
+      "source_authentication": "unassessed",
+      "semantic_support": "unassessed",
+      "publication_eligible": false
+    }
+  },
+  "older_paper_curation_context": [
+    {
+      "editorial_event_id": "abforge",
+      "context": [
+        {
+          "curated_day": "2027-01-01",
+          "page_scope_status": "partial",
+          "observed_after_edition": true,
+          "canonical_matches": 1,
+          "confirmed_provider_day": 1,
+          "publication_occurrence_link": "unestablished",
+          "version_link": "unestablished"
+        },
+        {
+          "curated_day": "2027-01-02",
+          "page_scope_status": "bounded_page_traversal_exhausted_not_global_coverage",
+          "observed_after_edition": true,
+          "canonical_matches": 0,
+          "confirmed_provider_day": 0,
+          "publication_occurrence_link": "unestablished",
+          "version_link": "unestablished"
+        }
+      ],
+      "publication_eligible": false,
+      "source_authentication": "unassessed",
+      "semantic_support": "unassessed"
+    },
+    {
+      "editorial_event_id": "webprogrambench",
+      "context": [
+        {
+          "curated_day": "2027-01-01",
+          "page_scope_status": "partial",
+          "observed_after_edition": true,
+          "canonical_matches": 1,
+          "confirmed_provider_day": 1,
+          "publication_occurrence_link": "unestablished",
+          "version_link": "unestablished"
+        },
+        {
+          "curated_day": "2027-01-02",
+          "page_scope_status": "bounded_page_traversal_exhausted_not_global_coverage",
+          "observed_after_edition": true,
+          "canonical_matches": 0,
+          "confirmed_provider_day": 0,
+          "publication_occurrence_link": "unestablished",
+          "version_link": "unestablished"
+        }
+      ],
+      "publication_eligible": false,
+      "source_authentication": "unassessed",
+      "semantic_support": "unassessed"
+    }
+  ],
+  "source_authentication": "unassessed",
+  "semantic_support": "unassessed",
+  "publication_eligible": false
+}

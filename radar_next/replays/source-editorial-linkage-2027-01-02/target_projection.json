@@ -1,0 +1,25 @@
+{
+  "schema": "target-only-collector-event-projection-v1",
+  "source_capture_schema": "radar-next-github-issue-capture-v3",
+  "aggregate_receipt_sha256": "31c50525f3741fd92f6d3407c011d5cb0f062867f3994aa174a0244315e6d0ad",
+  "reported_target_receipt_sha256": "f8d7a447a27225687c4874d08ab12c446e930f37ebc03006ca0b11338d0f119a",
+  "scope": "authorized selected public target event only; unrelated rows and request locators omitted; raw target bytes not retained in replay",
+  "events": [
+    {
+      "event_id": "github:openai/codex:new_issue:7442490960:2027-01-02T04:01:59Z",
+      "event_type": "new_issue",
+      "group_id": "github-issue:openai/codex:72162",
+      "issue_number": 72162,
+      "native_id": 7442490960,
+      "source_reported_at": "2027-01-02T04:01:59Z",
+      "source_reported_field": "created_at",
+      "source_url": "https://github.com/openai/codex/issues/72162",
+      "observation_receipts": [
+        {
+          "metadata_sha256": "b57048553081c7bd4ec1ca6d7238ba2d52fc8e6682440108b34c4bfd90e61c23",
+          "observed_at": "2027-01-02T11:09:42.246878Z"
+        }
+      ]
+    }
+  ]
+}
