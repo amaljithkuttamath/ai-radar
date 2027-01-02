@@ -19,3 +19,5 @@
 .capture-review .review-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.45rem;align-items:end;margin:.65rem 0}.capture-review .review-controls label{grid-column:1/-1}.capture-review .review-controls button{font-size:.85rem}.review-item{border:1px solid var(--line);border-radius:6px;padding:.7rem;margin:.55rem 0;overflow-wrap:anywhere}.review-item h4{font-size:.92rem;margin:.05rem 0 .3rem}.review-item p{font-size:.84rem;margin:.35rem 0}.review-item .receipt{font-size:.75rem}.review-output{min-width:0}@media(max-width:760px){.capture-review .review-controls{grid-template-columns:1fr}}
 
 .capture-review{scroll-margin-top:1rem}.capture-review:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.handoff{margin-top:.7rem;border-top:1px solid var(--line);padding:.65rem 0 0}.handoff-choices{display:grid;gap:.25rem;margin:.4rem 0;max-height:14rem;overflow:auto}.handoff-choices label{overflow-wrap:anywhere}.handoff textarea{display:block;width:100%;margin:.5rem 0;white-space:pre-wrap}.handoff textarea[hidden]{display:none}.handoff button{margin:.35rem .35rem .35rem 0}

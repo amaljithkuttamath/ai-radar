@@ -294,6 +294,27 @@ function investigationGuide(p){
  const hint=el("p",p.evidence.length<2?"In Explorer, set a capture cutoff and select 2–5 papers. Returning shows the exact IDs and asks before attaching to your current local question. Your question isn’t sent to Explorer.":"Review selected captured versions and the cross-paper matrix before recording a reader decision; unknown metrics remain unassessed.","sub");
  const box=el("div",undefined,"guide");box.append(nav,hint);return box;
 }
+function decisionHandoff(p){
+ const panel=detail("Copy selected decision handoff");panel.className="handoff";
+ panel.append(el("p","Choose 1–5 exact Before/After slots, then preview. Uses the same public receipt rules and only exact captured-only curated fields when available. Private titles, question, notes, rationale and experiment text are excluded. Unknowns stay explicit. Review before copying to your system clipboard; nothing is sent.","sub"));
+ const list=el("div",undefined,"handoff-choices"),checks=[];
+ p.evidence.forEach((entry,index)=>{for(const slot of ["before","after"]){if(!entry[slot])continue;const label=el("label",undefined,"receipt-opt-in"),check=el("input");check.type="checkbox";check.id="handoff-"+(index+1)+"-"+slot;check.checked=false;checks.push({check,attachment:index+1,slot});label.append(check,document.createTextNode(" Attachment "+(index+1)+" · "+(slot==="before"?"Before":"After")+" · "+(entry[slot].title||entry.itemId)));list.append(label)}});
+ panel.append(list);
+ const dirLabel=el("label",undefined,"receipt-opt-in"),dir=el("input");dir.type="checkbox";dir.id="handoff-direction";dir.checked=false;dir.disabled=!p.decision;dirLabel.append(dir,document.createTextNode(" Include saved reader action direction only (unverified)."));panel.append(dirLabel);
+ const preview=el("button","Preview selected handoff");preview.type="button";preview.id="handoff-preview";preview.disabled=true;
+ const text=el("textarea");text.id="handoff-text";text.rows=9;text.readOnly=true;text.hidden=true;text.setAttribute("aria-label","Read-only selected decision handoff preview");
+ const copy=el("button","Copy preview");copy.type="button";copy.id="handoff-copy";copy.disabled=true;
+ const status=el("p",undefined,"status-line");status.id="handoff-status";status.setAttribute("role","status");
+ let current=null;
+ const selected=()=>checks.filter(x=>x.check.checked).map(({attachment,slot})=>({attachment,slot}));
+ function reset(){current=null;text.value="";text.hidden=true;copy.disabled=true;const n=selected().length;preview.disabled=n<1||n>5;message(status,n>5?"Choose no more than five slots.":n?"Preview the "+n+" selected slot(s) before copying.":"Choose at least one exact slot.");}
+ for(const {check} of checks)check.addEventListener("change",reset);dir.addEventListener("change",reset);
+ const activeProject=()=>state.projects.includes(p)&&state.active===p.id&&$("handoff-preview")===preview;
+ function build(){return RadarHandoff.build(p,catalog,selected(),typeof RadarMatrixCatalog!=="undefined"?RadarMatrixCatalog:null,dir.checked===true)}
+ preview.addEventListener("click",()=>{if(!activeProject())return;try{current=build().text;text.value=current;text.hidden=false;copy.disabled=false;message(status,"Review the local preview before copying. Nothing sent or fetched.");}catch(error){reset();message(status,error.message,true)}});
+ copy.addEventListener("click",async()=>{if(!activeProject()||!current)return;try{if(build().text!==current||text.value!==current){reset();message(status,"Selection or reference changed. Preview again before copying.",true);return}if(typeof navigator==="undefined"||!navigator.clipboard||typeof navigator.clipboard.writeText!=="function")throw Error("Clipboard unavailable");const payload=current;await navigator.clipboard.writeText(payload);if(activeProject()&&current===payload)message(status,"Copied preview to your clipboard. Nothing sent.");}catch{if(activeProject())message(status,"Could not copy automatically. Select the preview text and copy it manually.",true)}});
+ panel.append(preview,text,copy,status);reset();return panel;
+}
 function evidenceReceiptExport(p){
  const wrap=el("section",undefined,"receipt-export section");
  wrap.append(el("h3","Evidence receipt · no personal notes"),el("p","Download selected public-source capture metadata only. Nothing is shared or fetched. The file may still reveal which topics and capture dates you selected; review it before sharing. All free-text titles, your question, notes, claims, rationale, criterion, project ID and private links are excluded. Only bounded numeric arXiv/HN identifiers; other source identities stay unsupported. Body hashes are reported metadata, not locally rehashed.","sub"),
@@ -311,7 +332,7 @@ function evidenceReceiptExport(p){
      message(feedback,"Receipt download requested locally. No data was sent or fetched; review the downloaded file before sharing.");
    }catch(error){message(feedback,"Evidence receipt unavailable: "+error.message,true)}
  });
- wrap.append(button,feedback);return wrap;
+ wrap.append(button,feedback);if(typeof RadarHandoff!=="undefined"&&p.evidence.length)wrap.append(decisionHandoff(p));return wrap;
 }
 function capturedChangeReview(p){
  const panel=detail("Review later captured changes · read only");panel.className="capture-review";panel.id="capture-review";panel.tabIndex=-1;
