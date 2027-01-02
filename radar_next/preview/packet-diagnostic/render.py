@@ -310,6 +310,7 @@ def render(x):
         + "<h2>Example: evidence missing, not finding false</h2>"
         + case(example, True)
     )
+    body += '<div class="panel"><b>Next: retrieve the missing evidence.</b><p><a href="../recovery-diagnostic/">Actual retrieval and passage recovery diagnostic</a> — separate source-rank, evidence-boundary and character-cost comparisons.</p></div>'
     body += "<h2>Examine all 24 paired claim/packet cases</h2><p>The example above also appears in this complete list. Four variants per source family; support, contradiction, overgeneralization and wrong citation. Shared distractors and repeated sources mean these are correlated cases. No generalized accuracy claim.</p>"
     for r in sorted(rows, key=lambda r: (r["target_family_id"], r["variant"])):
         body += case(r)

@@ -78,7 +78,11 @@ class RenderTest(unittest.TestCase):
         self.assertEqual(parser.details, 25)  # repeated example plus full set
         self.assertFalse(parser.fetched)
         self.assertTrue(
-            all(s == "./evaluation.json" or s.startswith("https://arxiv.org/abs/") for s in parser.links)
+            all(
+                s in {"./evaluation.json", "../recovery-diagnostic/"}
+                or s.startswith("https://arxiv.org/abs/")
+                for s in parser.links
+            )
         )
         self.assertEqual((ROOT / "index.html").read_text(), text)
         self.assertEqual(json.loads((ROOT / "evaluation.json").read_text()), x)

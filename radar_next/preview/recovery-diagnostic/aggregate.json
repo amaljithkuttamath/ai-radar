@@ -1,0 +1,100 @@
+{
+  "input_sha256": {
+    "authored_boundary_reference": "23f8709fa766358ea7aa861a73494bebed1362f87aa719756560a8635bbc0c91",
+    "passage_results": "788aa1c356cd2bd5c8b5bb25b4cb34a98b229848d50d707ed206d88024426870",
+    "rank_results": "ff2f3d74d839bd9393e22945966006c64a9013e4358cc324cacde1b7e1abe89e",
+    "source_packet": "db47f3fa89206f289fdc60ceb1a70ceb99eecf371ce11b781028ab7c0993de3b"
+  },
+  "interpretation": "Historical exact authored source-boundary coverage, not semantic adequacy, clinical/research proof, model outcome, reader outcome, broad-corpus retrieval or held-out efficacy. Same character ceiling is not equal actual characters, token count or financial cost. No promotion.",
+  "mode": "historical_dec31_aggregate_boundary_recovery_diagnostic",
+  "passage_variants": {
+    "fixed_document_ranks_and_selected_identities": true,
+    "paired_distinct_vs_baseline": {
+      "adjacent_merge_360": {
+        "actual_chars_up": 18,
+        "boundary_gain_at_no_greater_actual_cost": 0,
+        "complete_boundary_loss": 0,
+        "complete_boundary_tie": 3,
+        "complete_boundary_win": 15
+      },
+      "coverage_greedy_360": {
+        "actual_chars_up": 2,
+        "boundary_gain_at_no_greater_actual_cost": 0,
+        "complete_boundary_loss": 0,
+        "complete_boundary_tie": 18,
+        "complete_boundary_win": 0
+      }
+    },
+    "rows": [
+      {
+        "actual_selected_chars_all_documents": 15756,
+        "complete_boundary": 3,
+        "covered_boundary_chars": 3005,
+        "engineered_gap_complete": 1,
+        "method": "baseline_exact",
+        "proof_eligible_complete_boundary": 2
+      },
+      {
+        "actual_selected_chars_all_documents": 17672,
+        "complete_boundary": 18,
+        "covered_boundary_chars": 3513,
+        "engineered_gap_complete": 6,
+        "method": "adjacent_merge_360",
+        "proof_eligible_complete_boundary": 12
+      },
+      {
+        "actual_selected_chars_all_documents": 15993,
+        "complete_boundary": 3,
+        "covered_boundary_chars": 3063,
+        "engineered_gap_complete": 1,
+        "method": "coverage_greedy_360",
+        "proof_eligible_complete_boundary": 2
+      }
+    ],
+    "status": "independently_graded_post_diagnostic_reused_sample"
+  },
+  "rankers": {
+    "rare_numeric_vs_bm25": {
+      "boundary_char_coverage_improved": 0,
+      "boundary_char_coverage_regressed": 2,
+      "boundary_char_coverage_tied": 16,
+      "rank_tied": 18
+    },
+    "rows": [
+      {
+        "complete_boundary": 3,
+        "covered_boundary_chars": 3005,
+        "engineered_gap_complete": 1,
+        "method": "bm25",
+        "target_rank1": 18
+      },
+      {
+        "complete_boundary": 3,
+        "covered_boundary_chars": 2911,
+        "engineered_gap_complete": 1,
+        "method": "bm25_rare_numeric",
+        "target_rank1": 18
+      }
+    ],
+    "status": "independently_reconstructed_historical_boundary_audit"
+  },
+  "receipt_sha256": {
+    "passage_config": "fcde3361b9e4097c0a16d10e79c662d27c63d00819363f2be1ac36aaa2963b86",
+    "passage_receipt": "942039abb4ec8f08c63de48e189abe6020fb213a124c3a45e0428bd33a4e076c",
+    "rank_config": "09b021c086ed614b3414304f59384b2e0bc008322048cf7000fecc2530a045de",
+    "rank_receipt": "3b832f54232d734b7a46b157130e7b9653ba38e6b0d0423380cb0df2b1d0084b"
+  },
+  "schema_version": 1,
+  "scope": {
+    "authored_boundary_chars_distinct": 3513,
+    "capture_date_utc": "2026-12-31",
+    "cases": 24,
+    "distinct_queries": 18,
+    "engineered_gaps": 6,
+    "max_characters_per_selected_document": 360,
+    "proof_eligible_distinct_queries": 12,
+    "relationship": "Six engineered gaps repeat supported query texts; not independent additional cases.",
+    "retrieval_cap_documents": 3,
+    "source_documents": 12
+  }
+}
