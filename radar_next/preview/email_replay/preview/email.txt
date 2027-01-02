@@ -1,0 +1,32 @@
+AI Radar | DEC30 HISTORICAL REPLAY · DEGRADED — 6 engineering decisions
+
+PREVIEW ONLY · Not sent · Not a new daily edition
+
+Six engineering decisions
+December 30, 2026 captured arXiv abstracts only. Six targeted answers (445 words), written after seeing the diagnostic questions and gold. The reported results are the authors’ findings; the suggested tests are not findings. Selected spans and hashes are recorded, not independent replication, full-paper verification, a held-out comparison, or publication readiness.
+
+Historical source health: Dec 30 collection finished 18:12 UTC, 572 raw records in the 48-hour window. Degraded: Import AI HTTP 403 and lab blogs degraded. arXiv hit the 120-record category cap in cs.LG, cs.AI and cs.CV. Complete recall cannot be inferred; this is not a current-day coverage report.
+
+E01 | TEST | Resume without repeating side effects
+Keep every started tool call in durable history. On resume, report only known outcomes and check state before retrying. HarnessCheck’s authors report repeats fell from 203/315 to 11/314 across five harnesses and five model families after preserving call records and replacing unsupported errors with stop/crash messages reporting unknown outcomes. This is not an exactly-once guarantee. Test interruptions and restarts with mocked side effects; count duplicate actions and unresolved outcomes separately.
+Source (2026-12-30 captured): https://arxiv.org/abs/2612.46686
+
+E02 | TEST | Test each turn against current requirements
+Add a multi-turn regression test. In RealCodeBench’s 100 scenarios reconstructed from contributor-agent sessions, the highest-success of nine agents, GPT-6.2 Sol, satisfied every requirement in only 22% despite a mean Final Score of 88.81/100. Score each turn against requirements disclosed and still active at that turn; log intermediate failures and constraints violated later. Changes in user intent should update the test, not count as regressions. This benchmark is not a production reliability guarantee.
+Source (2026-12-30 captured): https://arxiv.org/abs/2612.46964
+
+E03 | ADD GATE | Gate on authorization, not harmless completion
+No. ExecSafeBench uses 400 benign sandbox tasks across 27 risk domains to evaluate 13 LLMs. Authors report 96.5% of scored runs completed the task, but fewer than half of all scored runs qualified as safe completions. Among runs that completed without harm, 28.5% involved unauthorized actions. Add a trace-based authorization/path-compliance gate alongside completion and realized harm; count unauthorized attempts even when containment prevents harm.
+Source (2026-12-30 captured): https://arxiv.org/abs/2612.46545
+
+E04 | SKIP SHORTCUT | Measure the cost of picking the wrong policy
+Do not use rank correlation alone to select an evaluator. Across eight open-weight configurations and two real-robot benchmarks, the authors show that on ArmnetBench correlations of +0.52 and +0.43 have overlapping intervals, yet one picks the winner and another picks a policy 12.5 success points worse. Neither correlation is significant under exact permutation testing. Measure selection regret against the best human-referenced policy, and account for reference uncertainty before deployment.
+Source (2026-12-30 captured): https://arxiv.org/abs/2612.47170
+
+E05 | BENCHMARK FIRST | Benchmark the full ZeroLattice stack before purchase
+Treat this as a specific author-reported setup, not a consumer-GPU guarantee. ZeroLattice reports a roughly 95B Mistral 5 Nano model inside 32GB RTX 5090 VRAM, zero host weight offload, a locked 420W power cap, and 2M-token single-GPU context residency. Its 2-bit sparse KV compression uses Linux hugepage and NVMe tiers; not all context state necessarily stays in VRAM. Benchmark the exact stack, including host memory, storage, quality and throughput at the target context before budgeting. The abstract does not establish speed at 2M tokens.
+Source (2026-12-30 captured): https://arxiv.org/abs/2612.47041
+
+E06 | TEST | Promote only strict improvements over unchanged incumbent
+Test strict improvement over an unchanged incumbent on the same promotion world; keep exam, seeds and promotion rule outside the coach’s edit scope, with model weights fixed. In Cadence’s six-milestone Minecraft technology-tree benchmark, the selected playbook averaged 4.88 milestones across eight planned games versus 4.00 initially and 3.50 for a Voyager-style comparator; a planned game without an analysable run scores zero. Retain the incumbent on ties or failure and validate on separate held-out worlds. This is a bounded game demonstration, not evidence of general recursive self-improvement.
+Source (2026-12-30 captured): https://arxiv.org/abs/2612.46053

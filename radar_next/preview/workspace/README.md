@@ -47,3 +47,41 @@ source status and deterministic section/data rendering. To deliberately
 revise the guide after checking changed input evidence, update the pinned
 digests and curated rows and run without `--check`. The generated
 `methods.json` holds selected receipt metadata only, not raw source bodies.
+
+### Start-here orientation (static navigation candidate)
+The cutoff and degraded collection warning precede the search and actions:
+latest archive Jan 1, 2027 at 18:40 UTC (minute precision), five degraded
+collections, Import AI failed in each, 2,444 observations, 1,979 captured
+identities, external coverage unassessed. January 2 later source readings
+are not a new collection. Public capture manifest is the count/date/status
+source, not the private corpus.
+
+The visible Start here links cover full Explorer, Notebook, methods,
+experiments and reader diagnostic. Full search remains the primary task,
+both lexical and experimental ranked modes. No identity cap is introduced;
+the matrix compares 2–5 attached items at once, not the inventory.
+Discover keeps the complete inventory, lexical graph and wider historical
+brief separate. Additional worked examples and experiments use native
+disclosures; all existing destinations remain. The actual generated methods
+guide stays open and unmodified so its same-page fragment still works.
+
+Static task-path comparison vs f734c1e:
+- Full inventory, new investigation, and execution lab already had direct
+  navigation links; the Start here strip adds explicit purpose labels.
+- Method choices previously existed lower in Build, without a same-page
+  entry link. Now a visible fragment links directly to the still-rendered guide.
+- Reader diagnostic previously had its entry link below the entire method
+  section. Now a direct route is also in Start here.
+- Five additional investigation-example routes and two additional experiment
+  routes use one named disclosure before selecting their links. This
+  deliberately trades one optional disclosure for a shorter initial scan.
+- All 32 original distinct link/form destinations persist; only the new
+  same-page method fragment adds a destination. The local source for the manual
+  January 1 deployed replay is absent; the route is retained, not verified live.
+
+`python test_start.py` checks the capture manifest, static link/alias and
+fragment targets, and a synthetic navigation-task set including visibility
+under native disclosures. `python methods.py --check` and
+`python test_methods.py` retain the generated method-section contract.
+These are static source/DOM-structure checks, not browser QA, actual click
+counts, task timing, accessibility certification or a human taste study.
