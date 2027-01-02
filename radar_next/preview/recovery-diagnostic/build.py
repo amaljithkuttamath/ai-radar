@@ -253,13 +253,24 @@ def render(d):
         ("sentence-semantic-aggregate", "339573c93f240c8068c9deaaac792db59c3646862a55b8bc192a5fda9cdea225"),
         ("crossdate-boundary-aggregate", "102265b06917de789fe05c12530e4f17a208cac7055d7c5a4b2c69a1313c936a"),
         ("crossdate-semantic-aggregate", "2be302f4ed0c3393863e4ac361d433d74d92d6e16843bb6492687099f79ca131"),
+        (
+            "captured-day-boundary-aggregate",
+            "733c5bb6e61e858c46412cb2916bc8ddbf9ef29bfd425ff7a212a8a663ab3e62",
+        ),
+        (
+            "captured-day-semantic-aggregate",
+            "82c691fced2acf9eb11ff789fef3023d92e4a44d019590ab72ceb24e1a26f5c3",
+        ),
     )
     sections = []
     for folder, digest in fragments:
         raw = (HERE.parent / folder / "section.html").read_bytes()
         if hashlib.sha256(raw).hexdigest() != digest:
             raise ValueError("Frozen reader diagnostic section changed")
-        sections.append(raw.decode("utf-8"))
+        section = raw.decode("utf-8")
+        if folder == "captured-day-boundary-aggregate":
+            section = section.replace("Semantic grading of this broader replay is pending.", "The boundary-only audit preceded the semantic result reported below.")
+        sections.append(section)
     return page_html.replace(
         '<section class="provenance">', "\n".join(sections) + '<section class="provenance">', 1
     )

@@ -1,0 +1,106 @@
+{
+  "candidate_counts": {
+    "2026-12-28": 0,
+    "2026-12-29": 412,
+    "2026-12-30": 429
+  },
+  "completed_queries": 24,
+  "earlier_eight_document_rank": {
+    "queries": 24,
+    "rank1": 24,
+    "scope": "selected eight-document universe only",
+    "top3": 24
+  },
+  "full_sha256": "fd41b3db2b27aeb0ab82257d37a60f7aa2bffd2735e7d161ca5fcec733648088",
+  "groups": {
+    "all": {
+      "methods": {
+        "baseline_exact": {
+          "complete": 3,
+          "missing": 1,
+          "partial": 20,
+          "small_complete": 3
+        },
+        "sentence_matched": {
+          "complete": 21,
+          "missing": 3,
+          "partial": 0,
+          "small_complete": 22
+        }
+      },
+      "n": 24,
+      "ordinal": {
+        "losses": 2,
+        "ties": 4,
+        "wins": 18
+      },
+      "rank1": 24,
+      "top3": 24
+    },
+    "proof_eligible": {
+      "methods": {
+        "baseline_exact": {
+          "complete": 2,
+          "missing": 0,
+          "partial": 14,
+          "small_complete": 2
+        },
+        "sentence_matched": {
+          "complete": 15,
+          "missing": 1,
+          "partial": 0,
+          "small_complete": 16
+        }
+      },
+      "n": 16,
+      "ordinal": {
+        "losses": 1,
+        "ties": 2,
+        "wins": 13
+      },
+      "rank1": 16,
+      "top3": 16
+    },
+    "scope_only": {
+      "methods": {
+        "baseline_exact": {
+          "complete": 1,
+          "missing": 1,
+          "partial": 6,
+          "small_complete": 1
+        },
+        "sentence_matched": {
+          "complete": 6,
+          "missing": 2,
+          "partial": 0,
+          "small_complete": 6
+        }
+      },
+      "n": 8,
+      "ordinal": {
+        "losses": 1,
+        "ties": 2,
+        "wins": 5
+      },
+      "rank1": 8,
+      "top3": 8
+    }
+  },
+  "independent_bm25_rescore": false,
+  "missing_date": "2026-12-28",
+  "missing_queries": 12,
+  "per_document_budget": {
+    "equal": 2,
+    "less": 70,
+    "more": 0,
+    "unavailable": 1
+  },
+  "planned_queries": 36,
+  "scope": "boundary only retrospective matching-day captured inventory",
+  "selected_characters": {
+    "baseline_exact": 24455,
+    "sentence_matched": 18521
+  },
+  "small_sha256": "bcd7bcfe0a542a1c8a5a736610081f0299f24a4d9606b05bff8a44b54b064b0d",
+  "stored_rank_receipts_verified": true
+}

@@ -1,0 +1,97 @@
+{
+  "arms": {
+    "A1": {
+      "both_correct": 15,
+      "decision_correct": 15,
+      "exact_decisive_record_sets": 15,
+      "false_reject": 0,
+      "false_support": 0,
+      "predicted_decisions": {
+        "hold": 8,
+        "reject": 4,
+        "support": 3
+      },
+      "unnecessary_hold": 0
+    },
+    "A2": {
+      "both_correct": 15,
+      "decision_correct": 15,
+      "exact_decisive_record_sets": 15,
+      "false_reject": 0,
+      "false_support": 0,
+      "predicted_decisions": {
+        "hold": 8,
+        "reject": 4,
+        "support": 3
+      },
+      "unnecessary_hold": 0
+    },
+    "B": {
+      "both_correct": 12,
+      "decision_correct": 12,
+      "exact_decisive_record_sets": 12,
+      "false_reject": 0,
+      "false_support": 3,
+      "predicted_decisions": {
+        "hold": 5,
+        "reject": 4,
+        "support": 6
+      },
+      "unnecessary_hold": 0
+    }
+  },
+  "conservative_followup": {
+    "characters_saved": 0,
+    "nonempty_notes_preserved": 47,
+    "notes_dropped": 0,
+    "original_characters": 10502,
+    "plan_sha256": "ac12de6d79512e0a8340e38580fc0f5d4eba41b2e9d3fdae7f41ba6d6d2ee7ea",
+    "projected_characters": 10502,
+    "receipt_sha256": "e7e381a0218b6d7b562914e39e53b44d68cb0b8ca3d28a9b77af0b7fba35463c",
+    "record_count": 47,
+    "records_changed": 0,
+    "semantic_outcomes_inferred": false,
+    "semantic_rerun": false
+  },
+  "evidence_char_reduction_percent": 24.776233,
+  "evidence_chars": {
+    "A1": 10502,
+    "A2": 10502,
+    "B": 7900
+  },
+  "gold_decisions": {
+    "hold": 8,
+    "reject": 4,
+    "support": 3
+  },
+  "grade_sha256": "d65cddd74a24e14c4842b09a35de9786e498b140a2564e63fdc9c82200a39f6d",
+  "identity_and_order_verified": true,
+  "loss_mechanisms": {
+    "invalidated_clearance": "Safety clearance invalidated without replacement, but treated as valid.",
+    "provisional_score": "Provisional score mistaken for a measured score.",
+    "scope_note": "Offline approval mistaken for distribution approval."
+  },
+  "n": 15,
+  "notes_omitted": 47,
+  "pairs": {
+    "A1_A2": {
+      "correctness_losses_b": 0,
+      "correctness_ties": 15,
+      "correctness_wins_b": 0,
+      "decision_disagreements": 0
+    },
+    "A1_B": {
+      "correctness_losses_b": 3,
+      "correctness_ties": 12,
+      "correctness_wins_b": 0,
+      "decision_disagreements": 3
+    },
+    "A2_B": {
+      "correctness_losses_b": 3,
+      "correctness_ties": 12,
+      "correctness_wins_b": 0,
+      "decision_disagreements": 3
+    }
+  },
+  "scope": "designed synthetic decision regression"
+}
