@@ -27,8 +27,10 @@ python -m radar_next.reader --db /tmp/radar-replay.db \
 # to /tmp/dec30-preview and its dist respectively; run from there.
 ```
 
+Decision-first revision: ADOPT the evaluator instrumentation only (abstain if the human reference is absent or too uncertain), WATCH NAVER until access and policy prerequisites are met, and TEST PixelWorld's training-free framework against a fixed diffusion baseline. Proposed tests are explicitly not executed outcomes. PixelWorld's project and repository URLs and NAVER's project announcement are listed as captured (unverified) record metadata links in both reader channels. The Selection Regret abstract explicitly reports a repository for code and the human reference; that link is likewise unverified as to live access; the current reader schema only permits the pinned paper as the source evidence reference.
+
 The committed output is in [2026-12-30](2026-12-30/): rendered website, actual
-email HTML, plain text, and exact packet with 17 fact receipts. Each records the
+email HTML, plain text, and exact packet with 18 fact receipts. Each records the
 observation ID, body and excerpt hashes, character range, source reference and
 captured time. For exact ledger reconstruction use `verify_against_plan`
 with the retained plan and imported original corpus. The digest detects

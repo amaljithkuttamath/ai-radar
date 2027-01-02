@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "as_of": "2027-01-01T18:40:36.642327+00:00",
+  "window_start": "2026-12-28T21:17:28.360694+00:00",
+  "window_end": "2027-01-01T18:40:36.642327+00:00",
+  "external_coverage": "unassessed",
+  "relationship_basis": "exact_item_id_capture_membership_only",
+  "citation_edges": [],
+  "semantic_edges": [],
+  "relationship_coverage": {
+    "citation": "unassessed",
+    "semantic": "unassessed"
+  },
+  "snapshots": [
+    {
+      "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "archive_sha": "f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "completed_at": "2026-12-28T21:17:28.360694+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 132,
+      "source_classes": {
+        "community": 6,
+        "unassessed": 126
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "position": 0,
+      "state_counts": {
+        "first_seen_in_window": 132,
+        "reobserved_contiguous": 0,
+        "rediscovered_after_gap": 0,
+        "not_observed_partial_collection": 0,
+        "not_observed_collection_reported_ok": 0,
+        "captured_body_changed": 0
+      }
+    },
+    {
+      "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "archive_sha": "e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "completed_at": "2026-12-29T18:26:42.526260+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 555,
+      "source_classes": {
+        "community": 9,
+        "paper_metadata": 412,
+        "unassessed": 134
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "position": 1,
+      "state_counts": {
+        "first_seen_in_window": 450,
+        "reobserved_contiguous": 105,
+        "rediscovered_after_gap": 0,
+        "not_observed_partial_collection": 27,
+        "not_observed_collection_reported_ok": 0,
+        "captured_body_changed": 2
+      }
+    },
+    {
+      "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "archive_sha": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "completed_at": "2026-12-30T18:12:13.336793+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 572,
+      "source_classes": {
+        "community": 4,
+        "paper_metadata": 429,
+        "unassessed": 139
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "position": 2,
+      "state_counts": {
+        "first_seen_in_window": 447,
+        "reobserved_contiguous": 123,
+        "rediscovered_after_gap": 2,
+        "not_observed_partial_collection": 457,
+        "not_observed_collection_reported_ok": 0,
+        "captured_body_changed": 0
+      }
+    },
+    {
+      "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "archive_sha": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "completed_at": "2026-12-31T18:20:26.656458+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 595,
+      "source_classes": {
+        "community": 6,
+        "paper_metadata": 453,
+        "unassessed": 136
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "position": 3,
+      "state_counts": {
+        "first_seen_in_window": 475,
+        "reobserved_contiguous": 116,
+        "rediscovered_after_gap": 4,
+        "not_observed_partial_collection": 909,
+        "not_observed_collection_reported_ok": 0,
+        "captured_body_changed": 2
+      }
+    },
+    {
+      "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "archive_sha": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "completed_at": "2027-01-01T18:40:36.642327+00:00",
+      "manifest_status": "degraded",
+      "observation_count": 590,
+      "source_classes": {
+        "community": 4,
+        "paper_metadata": 455,
+        "unassessed": 131
+      },
+      "reported_source_issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "external_coverage": "unassessed",
+      "position": 4,
+      "state_counts": {
+        "first_seen_in_window": 475,
+        "reobserved_contiguous": 112,
+        "rediscovered_after_gap": 3,
+        "not_observed_partial_collection": 1389,
+        "not_observed_collection_reported_ok": 0,
+        "captured_body_changed": 3
+      }
+    }
+  ],
+  "counts": {
+    "snapshot_count": 5,
+    "memberships": 2444,
+    "distinct_item_ids": 1979,
+    "repeated_item_ids": 208,
+    "present_in_all_selected_snapshots": 65,
+    "rediscovered_item_ids": 9,
+    "captured_body_changed_item_ids": 7,
+    "unknown_not_observed_latest": 1389
+  },
+  "graph_sha256": "57264a6a8098e238c3733d014500931d1a4f325a641636591249ddf4d18b319a",
+  "examples": {
+    "all_snapshots": [
+      {
+        "entity_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "identity_basis": "exact_canonical_item_id",
+        "first_seen_snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "first_seen_at": "2026-12-28T21:17:28.360694+00:00",
+        "first_observed_at": "2026-12-28T21:17:28.019327+00:00",
+        "last_seen_snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "last_seen_at": "2027-01-01T18:40:36.642327+00:00",
+        "last_observed_at": "2027-01-01T18:40:36.069714+00:00",
+        "title_last_seen": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+        "url_last_seen": "https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+        "seen_count": 5,
+        "rediscovered_count": 0,
+        "body_changed_count": 0,
+        "distinct_body_hashes": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "external_novelty": "unassessed",
+        "external_existence": "unassessed",
+        "citation_relationships": "unassessed",
+        "semantic_relationships": "unassessed",
+        "current_window_state": "reobserved_contiguous",
+        "timeline": [
+          {
+            "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+            "state": "first_seen_in_window",
+            "source_observation_id": "obs:d8fd319908a223a461bf640f8ce509fc74539cb0517bdc1ad4ee6ecb917cae9c",
+            "body_change": "no_prior_observation",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:1ce3b289ef2f5634640263b478124beb2c3dec29cd9f4495ba384960cc97c065",
+            "body_change": "same_body",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:04196ee4190e0db94c3043b97ff12f8e7cd35ea1a618594cfc466c9630c1d38d",
+            "body_change": "same_body",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:abdcd9f3f3341d3043202d496cde95817595434ca261577150a04c80f2e19999",
+            "body_change": "same_body",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:17dbe644d9bde0b4dbe2211f3c773fd727b69a1b424b976b5ee281acdff87d73",
+            "body_change": "same_body",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          }
+        ]
+      },
+      {
+        "entity_id": "blog:https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "identity_basis": "exact_canonical_item_id",
+        "first_seen_snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "first_seen_at": "2026-12-28T21:17:28.360694+00:00",
+        "first_observed_at": "2026-12-28T21:17:28.019336+00:00",
+        "last_seen_snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "last_seen_at": "2027-01-01T18:40:36.642327+00:00",
+        "last_observed_at": "2027-01-01T18:40:36.069732+00:00",
+        "title_last_seen": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
+        "url_last_seen": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/",
+        "seen_count": 5,
+        "rediscovered_count": 0,
+        "body_changed_count": 0,
+        "distinct_body_hashes": [
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "external_novelty": "unassessed",
+        "external_existence": "unassessed",
+        "citation_relationships": "unassessed",
+        "semantic_relationships": "unassessed",
+        "current_window_state": "reobserved_contiguous",
+        "timeline": [
+          {
+            "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+            "state": "first_seen_in_window",
+            "source_observation_id": "obs:04ee4ca1574882cf512e3e4ec24589b537815112d31f0f76153ba7a0125c2b01",
+            "body_change": "no_prior_observation",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:b09e3f3c7a47f31bcd4ea94d7b734df733cb210e71209f593289886cf27a760e",
+            "body_change": "same_body",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:4291b81a169206516f1846ee864034f356eef3e67ee42861102b93de8e3cbff9",
+            "body_change": "same_body",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:d6d94695c2dad402422ba6bd82b515ee9f4be09299c85a56eaac9b3ff5a27729",
+            "body_change": "same_body",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:f980f416eec8c5658e4885bf17a12589ec1d9dc55fa445d9ac27b20e93ac9900",
+            "body_change": "same_body",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "gap_snapshot_count": 0
+          }
+        ]
+      }
+    ],
+    "rediscovered_after_gap": [
+      {
+        "entity_id": "ghrepo:Hub-app85/baseten",
+        "identity_basis": "exact_canonical_item_id",
+        "first_seen_snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "first_seen_at": "2026-12-29T18:26:42.526260+00:00",
+        "first_observed_at": "2026-12-29T18:26:37.590880+00:00",
+        "last_seen_snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "last_seen_at": "2027-01-01T18:40:36.642327+00:00",
+        "last_observed_at": "2027-01-01T18:40:31.891322+00:00",
+        "title_last_seen": "Hub-app85/baseten — Baseten is a model inference platform for deploying and serving ML models. Supports dedicated model endpoints, GPU autoscaling, and Windows client tooling.",
+        "url_last_seen": "https://github.com/Hub-app85/baseten",
+        "seen_count": 3,
+        "rediscovered_count": 1,
+        "body_changed_count": 0,
+        "distinct_body_hashes": [
+          "61dde3e72a90b1fb492309541a50f5b36f8c86b2c4fd89c89bfc48aafb32c6ab"
+        ],
+        "external_novelty": "unassessed",
+        "external_existence": "unassessed",
+        "citation_relationships": "unassessed",
+        "semantic_relationships": "unassessed",
+        "current_window_state": "reobserved_contiguous",
+        "timeline": [
+          {
+            "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+            "state": "first_seen_in_window",
+            "source_observation_id": "obs:329eaa8ae4b4eb497156a0a652dc49f5648086e317747b6d65aac6c705682ff2",
+            "body_change": "no_prior_observation",
+            "body_sha256": "61dde3e72a90b1fb492309541a50f5b36f8c86b2c4fd89c89bfc48aafb32c6ab",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          },
+          {
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "state": "rediscovered_after_gap",
+            "source_observation_id": "obs:bf57677866888bf5db59888893388fe6cb9692cd2c83c33026f6ad21e9474816",
+            "body_change": "same_body",
+            "body_sha256": "61dde3e72a90b1fb492309541a50f5b36f8c86b2c4fd89c89bfc48aafb32c6ab",
+            "gap_snapshot_count": 1
+          },
+          {
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:23167f201ff91436f17ad8338c7aafd9946ed59b4996adc1d07e89dc14500b22",
+            "body_change": "same_body",
+            "body_sha256": "61dde3e72a90b1fb492309541a50f5b36f8c86b2c4fd89c89bfc48aafb32c6ab",
+            "gap_snapshot_count": 0
+          }
+        ]
+      },
+      {
+        "entity_id": "ghrepo:PRoX2011/PRoX-AI",
+        "identity_basis": "exact_canonical_item_id",
+        "first_seen_snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "first_seen_at": "2026-12-28T21:17:28.360694+00:00",
+        "first_observed_at": "2026-12-28T21:17:25.553309+00:00",
+        "last_seen_snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "last_seen_at": "2027-01-01T18:40:36.642327+00:00",
+        "last_observed_at": "2027-01-01T18:40:33.137389+00:00",
+        "title_last_seen": "PRoX2011/PRoX-AI — Training and inference codebase for small LLMs trained from scratch",
+        "url_last_seen": "https://github.com/PRoX2011/PRoX-AI",
+        "seen_count": 3,
+        "rediscovered_count": 1,
+        "body_changed_count": 0,
+        "distinct_body_hashes": [
+          "0109b6e9491bdd3ab1986b00216e5857c4f8f747270fa7d93391cb188cfb2399"
+        ],
+        "external_novelty": "unassessed",
+        "external_existence": "unassessed",
+        "citation_relationships": "unassessed",
+        "semantic_relationships": "unassessed",
+        "current_window_state": "rediscovered_after_gap",
+        "timeline": [
+          {
+            "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+            "state": "first_seen_in_window",
+            "source_observation_id": "obs:9556a15cd08da629ac1ac55d60af8235f2844002de8ad3dcc019e597bdd9f80f",
+            "body_change": "no_prior_observation",
+            "body_sha256": "0109b6e9491bdd3ab1986b00216e5857c4f8f747270fa7d93391cb188cfb2399",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:3aa25637dfd4c227843a2def1b684c23fced76a9f1dfc2b4ce36125a68d82ef2",
+            "body_change": "same_body",
+            "body_sha256": "0109b6e9491bdd3ab1986b00216e5857c4f8f747270fa7d93391cb188cfb2399",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          },
+          {
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          },
+          {
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "state": "rediscovered_after_gap",
+            "source_observation_id": "obs:c36f0818326926ef894798dcdecc7a30623af60fa3eb6ac2910fbfa45d44ae56",
+            "body_change": "same_body",
+            "body_sha256": "0109b6e9491bdd3ab1986b00216e5857c4f8f747270fa7d93391cb188cfb2399",
+            "gap_snapshot_count": 2
+          }
+        ]
+      }
+    ],
+    "captured_body_changed": [
+      {
+        "entity_id": "arxiv:2612.49111",
+        "identity_basis": "exact_canonical_item_id",
+        "first_seen_snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+        "first_seen_at": "2026-12-31T18:20:26.656458+00:00",
+        "first_observed_at": "2026-12-31T18:20:09.450620+00:00",
+        "last_seen_snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+        "last_seen_at": "2027-01-01T18:40:36.642327+00:00",
+        "last_observed_at": "2027-01-01T18:40:19.882562+00:00",
+        "title_last_seen": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+        "url_last_seen": "https://arxiv.org/abs/2612.49111",
+        "seen_count": 2,
+        "rediscovered_count": 0,
+        "body_changed_count": 1,
+        "distinct_body_hashes": [
+          "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+          "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb"
+        ],
+        "external_novelty": "unassessed",
+        "external_existence": "unassessed",
+        "citation_relationships": "unassessed",
+        "semantic_relationships": "unassessed",
+        "current_window_state": "reobserved_contiguous",
+        "timeline": [
+          {
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "state": "first_seen_in_window",
+            "source_observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "body_change": "no_prior_observation",
+            "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+            "body_change": "captured_body_changed",
+            "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+            "gap_snapshot_count": 0
+          }
+        ]
+      },
+      {
+        "entity_id": "blog:https://spectrum.ieee.org/neuromorphic-gadgets",
+        "identity_basis": "exact_canonical_item_id",
+        "first_seen_snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+        "first_seen_at": "2026-12-28T21:17:28.360694+00:00",
+        "first_observed_at": "2026-12-28T21:17:20.428637+00:00",
+        "last_seen_snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "last_seen_at": "2026-12-29T18:26:42.526260+00:00",
+        "last_observed_at": "2026-12-29T18:26:33.528550+00:00",
+        "title_last_seen": "Brain-Like Computing Is Coming to Consumers in 2027",
+        "url_last_seen": "https://spectrum.ieee.org/neuromorphic-gadgets",
+        "seen_count": 2,
+        "rediscovered_count": 0,
+        "body_changed_count": 1,
+        "distinct_body_hashes": [
+          "0d23459eac2d4ed635a4452717a09c5589458f00cf77436878612e23355266ab",
+          "37cc0e9bb1ef0fd427d48bd0515315e2ca8ab5e5500ce61d0ca0729a0a2d5abe"
+        ],
+        "external_novelty": "unassessed",
+        "external_existence": "unassessed",
+        "citation_relationships": "unassessed",
+        "semantic_relationships": "unassessed",
+        "current_window_state": "not_observed_partial_collection",
+        "timeline": [
+          {
+            "snapshot_id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+            "state": "first_seen_in_window",
+            "source_observation_id": "obs:40dbf65a26078c88c23aa398de7b5ea38b999c3ec981700cd94f4e1843cc7b77",
+            "body_change": "no_prior_observation",
+            "body_sha256": "0d23459eac2d4ed635a4452717a09c5589458f00cf77436878612e23355266ab",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+            "state": "reobserved_contiguous",
+            "source_observation_id": "obs:d86366171cd907114782ac0d0869e292ad76e41423d91e4887c933596ff8e776",
+            "body_change": "captured_body_changed",
+            "body_sha256": "37cc0e9bb1ef0fd427d48bd0515315e2ca8ab5e5500ce61d0ca0729a0a2d5abe",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          },
+          {
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          },
+          {
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          }
+        ]
+      }
+    ],
+    "unknown_not_observed_latest": [
+      {
+        "entity_id": "arxiv:2612.32781",
+        "identity_basis": "exact_canonical_item_id",
+        "first_seen_snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "first_seen_at": "2026-12-30T18:12:13.336793+00:00",
+        "first_observed_at": "2026-12-30T18:11:50.442325+00:00",
+        "last_seen_snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "last_seen_at": "2026-12-30T18:12:13.336793+00:00",
+        "last_observed_at": "2026-12-30T18:11:50.442325+00:00",
+        "title_last_seen": "ChangeJEPA: Learning and Planning in the Space of Changes",
+        "url_last_seen": "https://arxiv.org/abs/2612.32781",
+        "seen_count": 1,
+        "rediscovered_count": 0,
+        "body_changed_count": 0,
+        "distinct_body_hashes": [
+          "526d71f58621a40116b8e8e5ae7cb8abb90f73327fe5f9d816fff3cca39f671e"
+        ],
+        "external_novelty": "unassessed",
+        "external_existence": "unassessed",
+        "citation_relationships": "unassessed",
+        "semantic_relationships": "unassessed",
+        "current_window_state": "not_observed_partial_collection",
+        "timeline": [
+          {
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "state": "first_seen_in_window",
+            "source_observation_id": "obs:59913623a70e023055c44ac4ebf5e46e243fbc0cb76570bd49e0ddde3adb8748",
+            "body_change": "no_prior_observation",
+            "body_sha256": "526d71f58621a40116b8e8e5ae7cb8abb90f73327fe5f9d816fff3cca39f671e",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          },
+          {
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          }
+        ]
+      },
+      {
+        "entity_id": "arxiv:2612.43862",
+        "identity_basis": "exact_canonical_item_id",
+        "first_seen_snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "first_seen_at": "2026-12-29T18:26:42.526260+00:00",
+        "first_observed_at": "2026-12-29T18:26:23.980779+00:00",
+        "last_seen_snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+        "last_seen_at": "2026-12-29T18:26:42.526260+00:00",
+        "last_observed_at": "2026-12-29T18:26:23.980779+00:00",
+        "title_last_seen": "Robots with more complex foot shapes jump higher on granular media",
+        "url_last_seen": "https://arxiv.org/abs/2612.43862",
+        "seen_count": 1,
+        "rediscovered_count": 0,
+        "body_changed_count": 0,
+        "distinct_body_hashes": [
+          "be634425fa22b7290649fcd0efdae2abfe4e973990e28c9d7625f80a42cbd672"
+        ],
+        "external_novelty": "unassessed",
+        "external_existence": "unassessed",
+        "citation_relationships": "unassessed",
+        "semantic_relationships": "unassessed",
+        "current_window_state": "not_observed_partial_collection",
+        "timeline": [
+          {
+            "snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+            "state": "first_seen_in_window",
+            "source_observation_id": "obs:beec770494595bd8232af3f7987d62b4e15824cf6f08b0ccaef80cb6d6f7ce8a",
+            "body_change": "no_prior_observation",
+            "body_sha256": "be634425fa22b7290649fcd0efdae2abfe4e973990e28c9d7625f80a42cbd672",
+            "gap_snapshot_count": 0
+          },
+          {
+            "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          },
+          {
+            "snapshot_id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          },
+          {
+            "snapshot_id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+            "state": "not_observed_partial_collection",
+            "source_observation_id": null,
+            "body_change": "unassessed"
+          }
+        ]
+      }
+    ]
+  },
+  "export_mode": "summary_with_id_ordered_examples",
+  "summary_sha256": "ddcb73fcb4a1c88ddafdbb6d63ed220e6d18a8552c7316c29d8d9971111fc4c2"
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "status": "post_hoc_open_development_same_questions_rescore",
+  "interpretation": "Manual repeat of frozen 8-question matched-topic answerability rubric on revised curated candidate. Revision explicitly tuned against known questions; neither fresh holdout nor blinded reader study. No measured reader time/clicks, global factual or selection accuracy, autonomous generation, publication eligibility, or semantic model review. Full means direct artifact answerability only.",
+  "frozen_question_set_sha256": "f59ca2dcd49b8c2355eaadf2062b308d305f39509679408862ae9bbff7821ea2",
+  "frozen_raw_archive": {
+    "artifact_id": 18264138797,
+    "sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "observation_count": 572
+  },
+  "revised_candidate": {
+    "artifact_sha256": {
+      "edition.json": "f619d0065914e579c753d28f0b1702621c6aa424d7e9a27458223b1df25e1c81",
+      "email.txt": "c9ed6f0866b8b0346d9aefb6a92033430a7102229ecad1ded1d5df585d1bae2c",
+      "style.css": "059a7a07e24e194749866260a5a61b449554d0347f41c021b5a1c36f43ad344d",
+      "index.html": "c5377003f47ca034815af853f1592560756f6d7d9abc58ff2526c5a5df4a37b8",
+      "email.html": "efd589bdb3854209a0b11057ae04f98e7e25fee617c5c18a4495a8efa5f6ec6b",
+      "app.js": "cf678f2634130e5e0c8711c542dd3d028adda5f3f6ccf04f82f02327d2a237b5"
+    },
+    "packet_sha256": "48f454eeda39fba586aafdc609b3d7c88d227983f472c0f5b88ba3bddaaf98f5",
+    "origin": "curated_source_span_preview",
+    "publication_eligible": false
+  },
+  "questions": [
+    {
+      "id": "naver-benchmark-scope",
+      "label": "full",
+      "reason": "All original required answer parts present explicitly in revised artifacts; links direct and unverified where relevant.",
+      "excerpts": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 1044,
+          "end": 1161,
+          "text": "internal web agent benchmark of 692 tasks on 24 live Korean sites, it reports 88.3% completion in a vision-based mode",
+          "sha256": "19613306062f86f45885cdd1d6d70be33d954635e2dad17f6e7f6bfbc5e91f70"
+        },
+        {
+          "artifact": "edition.json",
+          "field": "naver-omni.finding",
+          "start": 162,
+          "end": 279,
+          "text": "internal web agent benchmark of 692 tasks on 24 live Korean sites, it reports 88.3% completion in a vision-based mode",
+          "sha256": "19613306062f86f45885cdd1d6d70be33d954635e2dad17f6e7f6bfbc5e91f70"
+        }
+      ]
+    },
+    {
+      "id": "naver-cost-basis",
+      "label": "full",
+      "reason": "All original required answer parts present explicitly in revised artifacts; links direct and unverified where relevant.",
+      "excerpts": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 1163,
+          "end": 1217,
+          "text": "costing 0.46 US cents at the GPU rental price per task",
+          "sha256": "ee9ce7d25e8751189ed9aaa95f49ea1d8a9c7938b4e1eee0055dc4f2f61a5fee"
+        },
+        {
+          "artifact": "edition.json",
+          "field": "naver-omni.caveat",
+          "start": 23,
+          "end": 62,
+          "text": "modeled rental cost, not a retail price",
+          "sha256": "1ae79683ace8b815a6d796a6a849805a7619dc5c7be0206f0aab74d013e3ae3b"
+        }
+      ]
+    },
+    {
+      "id": "naver-deployability",
+      "label": "full",
+      "reason": "All original required answer parts present explicitly in revised artifacts; links direct and unverified where relevant.",
+      "excerpts": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 1219,
+          "end": 1258,
+          "text": "It will be available in NAVER services.",
+          "sha256": "13e08faed5db9f70a9ec0080afc72923edbb45dc575c0b21a28b4aa3907adf71"
+        },
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 1260,
+          "end": 1296,
+          "text": "Wait for access and customer pricing",
+          "sha256": "f4d7bb19ec98d808a05b57270da901f905c3ff0a97421a30c442586ef3ead56e"
+        },
+        {
+          "artifact": "edition.json",
+          "field": "naver-omni.caveat",
+          "start": 93,
+          "end": 160,
+          "text": "will be available in NAVER services, not that you can deploy it now",
+          "sha256": "ba43a399651337551ab3388242e6f848a78479bfb2ef6f66f42a286a387f05c2"
+        }
+      ]
+    },
+    {
+      "id": "naver-policy-adherence",
+      "label": "full",
+      "reason": "All original required answer parts present explicitly in revised artifacts; links direct and unverified where relevant.",
+      "excerpts": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 936,
+          "end": 1035,
+          "text": "with the facts of a request stated first, it follows the policy in 47.2% of episodes, up from 34.4%",
+          "sha256": "794bb950fee81d309a85fbf899b5e764d891d2087532735fb25a6de630f9d473"
+        },
+        {
+          "artifact": "edition.json",
+          "field": "naver-omni.metric_label",
+          "start": 0,
+          "end": 76,
+          "text": "Conditional policy adherence in the companion benchmark, not task completion",
+          "sha256": "7e6606a048a25bc313ef20fdc0ee1a03888912a5fded2e37751b8a1e64368a74"
+        }
+      ]
+    },
+    {
+      "id": "selection-regret-impact",
+      "label": "full",
+      "reason": "All original required answer parts present explicitly in revised artifacts; links direct and unverified where relevant.",
+      "excerpts": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 495,
+          "end": 657,
+          "text": "On ArmnetBench, two evaluators with overlapping correlation intervals picked the winner and a policy 12.5 success points worse. Neither correlation is significant",
+          "sha256": "fabd648689458ef17cfbf3084b6a8fc09c6937051b62307a8e7603bddbb4c34b"
+        },
+        {
+          "artifact": "edition.json",
+          "field": "selection-regret.caveat",
+          "start": 0,
+          "end": 155,
+          "text": "Neither correlation is significant under permutation testing; the RoboArena cost analyses are exploratory. The wrong-pick result is specific to ArmnetBench",
+          "sha256": "2d3ba960248e5bcb58f286a49b901245e36141402d0513b6ac104038da331d1c"
+        }
+      ]
+    },
+    {
+      "id": "pixelworld-comparison",
+      "label": "full",
+      "reason": "All original required answer parts present explicitly in revised artifacts; links direct and unverified where relevant.",
+      "excerpts": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 1583,
+          "end": 1748,
+          "text": "GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics across 9 benchmarks covering physical video, embodied video, and image tasks",
+          "sha256": "1585238267ea0df50a953fe3530b2d9cc7ff9b192882c27b176d1c01852036c2"
+        },
+        {
+          "artifact": "edition.json",
+          "field": "pixelworld.caveat",
+          "start": 0,
+          "end": 100,
+          "text": "The comparative result is on primary metrics, not general physical realism or universal superiority.",
+          "sha256": "c43ebece38e39a17b2121af38282c93602282ef92d4169733856bbf1c2130705"
+        }
+      ]
+    },
+    {
+      "id": "pixelworld-training",
+      "label": "full",
+      "reason": "All original required answer parts present explicitly in revised artifacts; links direct and unverified where relevant.",
+      "excerpts": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 1475,
+          "end": 1562,
+          "text": "PixelWorld is a training-free framework in which an LLM writes and executes Python code",
+          "sha256": "26673669b1f8465a9c0e472e4e7a40a21b6c76aee1c62a711e72bfb17d121462"
+        },
+        {
+          "artifact": "edition.json",
+          "field": "pixelworld.finding",
+          "start": 0,
+          "end": 99,
+          "text": "PixelWorld uses a training-free framework: an LLM writes and executes Python code to output frames.",
+          "sha256": "e6ce6d5a8de8dee43a07597b2df09f7eb093302767ad3478af7cd94f2b806735"
+        }
+      ]
+    },
+    {
+      "id": "pixelworld-artifacts",
+      "label": "full",
+      "reason": "All original required answer parts present explicitly in revised artifacts; links direct and unverified where relevant.",
+      "excerpts": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 2483,
+          "end": 2558,
+          "text": "PixelWorld project (captured; unverified): https://spherelab.ai/PixelWorld/",
+          "sha256": "7ea711b544ef2e647fa757122f274303aef9692ba46a151e83f5240deb0f12b6"
+        },
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 2560,
+          "end": 2649,
+          "text": "PixelWorld repository (captured; unverified): https://github.com/Sphere-AI-Lab/PixelWorld",
+          "sha256": "9afe89713257baec91b3c534fdb895c3df47cbe14361ca28e8c0cb184abacf49"
+        },
+        {
+          "artifact": "index.html",
+          "field": "html",
+          "start": 14752,
+          "end": 14791,
+          "text": "href=\"https://spherelab.ai/PixelWorld/\"",
+          "sha256": "2fe1fe5d9af086244597be23e01c841a13ef6e3b8ed426fb2eb7c7e7b3b59a7d"
+        },
+        {
+          "artifact": "index.html",
+          "field": "html",
+          "start": 14917,
+          "end": 14967,
+          "text": "href=\"https://github.com/Sphere-AI-Lab/PixelWorld\"",
+          "sha256": "f5281f5c74c60a144074a40e0fdbae99f4920e49318b1e9b84aa9279916a0589"
+        },
+        {
+          "artifact": "email.html",
+          "field": "html",
+          "start": 6608,
+          "end": 6647,
+          "text": "href=\"https://spherelab.ai/PixelWorld/\"",
+          "sha256": "2fe1fe5d9af086244597be23e01c841a13ef6e3b8ed426fb2eb7c7e7b3b59a7d"
+        },
+        {
+          "artifact": "email.html",
+          "field": "html",
+          "start": 6819,
+          "end": 6869,
+          "text": "href=\"https://github.com/Sphere-AI-Lab/PixelWorld\"",
+          "sha256": "f5281f5c74c60a144074a40e0fdbae99f4920e49318b1e9b84aa9279916a0589"
+        }
+      ]
+    }
+  ],
+  "manual_counts": {
+    "baseline": {
+      "partial": 2,
+      "misleading": 1,
+      "absent": 3,
+      "full": 2
+    },
+    "prior_candidate": {
+      "full": 6,
+      "absent": 2
+    },
+    "revised_candidate": {
+      "full": 8
+    }
+  },
+  "visible_email_count": {
+    "prior": 260,
+    "revised": 320,
+    "difference": 60,
+    "percent_change": 23.1,
+    "method": "Whitespace-separated text in HTML body, ignoring script/style, hidden and inline display:none preheader; separator bullets count as tokens. Static HTML text count, not reader time."
+  },
+  "diagnostics": [
+    {
+      "finding": "Earlier wording risk one blocked release is fixed to one release to watch.",
+      "evidence": [
+        {
+          "artifact": "email.html",
+          "field": "html",
+          "start": 396,
+          "end": 416,
+          "text": "one release to watch",
+          "sha256": "c847f599f1474d5e0ab3b9205c272e2de0050f3bbded7082b27bd6e9255a3f40"
+        }
+      ],
+      "status": "resolved"
+    },
+    {
+      "finding": "NAVER project link and Selection Regret code and human reference restored; clearly labeled unverified. Source explicitly names a report-card script too, but current label does not name it. Link delivery is not live access verification.",
+      "evidence": [
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 2213,
+          "end": 2332,
+          "text": "Selection Regret code and human reference (author-reported; unverified): https://github.com/dongdongbh/selection-regret",
+          "sha256": "9d424f78cbac2ae456bcb676595c129bcddd92c9444da517bb63f2022de47935"
+        },
+        {
+          "artifact": "email.txt",
+          "field": "plain_text",
+          "start": 2334,
+          "end": 2481,
+          "text": "NAVER project announcement (captured; unverified): https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team",
+          "sha256": "21ae6406a3bee255f7212f355e64291b6d29bbba6e1d39660c703c5d8c4e2b78"
+        }
+      ],
+      "status": "restored"
+    },
+    {
+      "finding": "Broader original watchlist remains omitted; no automated selection/coverage win established. No new numerical factual claim found in matched content.",
+      "status": "remaining_coverage_gap"
+    }
+  ]
+}

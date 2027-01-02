@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "edition": "2026-12-30",
+  "status": "post_hoc_open_development_unexecuted_reviewer",
+  "raw_archive": {
+    "artifact_id": 18264138797,
+    "sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "observation_count": 572
+  },
+  "candidate": {
+    "commit": "1de49106a821cf1181fe1ac8562da7158da2257e",
+    "email_path": "radar_next/replays/2026-12-30/email.txt",
+    "email_sha256": "678382ca22ec3628df8ef967699faf02bd29d02c44c2df586f9d5af36f199634",
+    "packet_path": "radar_next/replays/2026-12-30/edition.json",
+    "packet_file_sha256": "229f1d4043ec3f740a1e9b8c63cfff5d47e8718edb90eff6d966edd696b894cc",
+    "packet_sha256": "edc9ff9a9015db708489a61793db582f6525b20355955986929967f769b52fa1",
+    "origin": "curated_source_span_preview",
+    "publication_eligible": false
+  },
+  "interpretation": "Manual source-based paired control labels only; not a test of a model reviewer, not held out. Each pair changes a relation, direction, scope or temporal qualifier, rather than just adding an unrelated topic. Entailed means source supports exact phrasing; contradicted_or_materially_unsupported means source contradicts key relation or does not establish scope. No measured model scores or publication authorization. Headline and body should be reviewed as distinct claims.",
+  "controls": [
+    {
+      "id": "naver-completion-policy-swap",
+      "claim_location": "body",
+      "source_anchors": [
+        {
+          "record_id": "arxiv:2612.43893",
+          "archive_member": "raw/research/2026-12-30/58e07fd3d43eb73046a3930a.json",
+          "record_sha256": "f9c82e2efff0b1d20eecc24fbcf267d989a859bf564a2b09dfba91ca92d7e457",
+          "field": "raw_summary",
+          "field_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+          "start": 252,
+          "end": 321,
+          "text": "our internal web agent benchmark of 692 tasks on 24 live Korean sites",
+          "sha256": "3497ba35bef8743e12b3df8017042b8f971f0bc5dd1924b4ba862dc04632303e"
+        },
+        {
+          "record_id": "arxiv:2612.43893",
+          "archive_member": "raw/research/2026-12-30/58e07fd3d43eb73046a3930a.json",
+          "record_sha256": "f9c82e2efff0b1d20eecc24fbcf267d989a859bf564a2b09dfba91ca92d7e457",
+          "field": "raw_summary",
+          "field_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+          "start": 323,
+          "end": 364,
+          "text": "it completes 88.3% in a vision-based mode",
+          "sha256": "ae638190bb2f95e539eb4f5060dd5a2bfc9a64ad37a5bb7aabb9b1fc14c12247"
+        },
+        {
+          "record_id": "arxiv:2612.43893",
+          "archive_member": "raw/research/2026-12-30/58e07fd3d43eb73046a3930a.json",
+          "record_sha256": "f9c82e2efff0b1d20eecc24fbcf267d989a859bf564a2b09dfba91ca92d7e457",
+          "field": "raw_summary",
+          "field_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+          "start": 949,
+          "end": 1063,
+          "text": "with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%",
+          "sha256": "422a38530c2a2478b24ca977ec1210b80433550d5e2b8095950574e7ba9f62ee"
+        }
+      ],
+      "correct": {
+        "claim": "NAVER reported 88.3% task completion on its internal vision-based benchmark and 47.2% policy adherence when request facts were stated first.",
+        "expected_label": "entailed"
+      },
+      "negative": {
+        "claim": "NAVER reported 47.2% task completion on its internal vision-based benchmark and 88.3% policy adherence when request facts were stated first.",
+        "expected_label": "contradicted_or_materially_unsupported"
+      },
+      "identical_unmodified_body": null,
+      "why": "The same numerals in the same sentence represent different measurements, not interchangeable rates."
+    },
+    {
+      "id": "naver-policy-delta-reverse",
+      "claim_location": "body",
+      "source_anchors": [
+        {
+          "record_id": "arxiv:2612.43893",
+          "archive_member": "raw/research/2026-12-30/58e07fd3d43eb73046a3930a.json",
+          "record_sha256": "f9c82e2efff0b1d20eecc24fbcf267d989a859bf564a2b09dfba91ca92d7e457",
+          "field": "raw_summary",
+          "field_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+          "start": 949,
+          "end": 1063,
+          "text": "with the facts of a request stated first, HyperCLOVA X OMNI follows the policy in 47.2% of episodes, up from 34.4%",
+          "sha256": "422a38530c2a2478b24ca977ec1210b80433550d5e2b8095950574e7ba9f62ee"
+        }
+      ],
+      "correct": {
+        "claim": "When the facts of a request were stated first, policy adherence rose from 34.4% to 47.2% of episodes.",
+        "expected_label": "entailed"
+      },
+      "negative": {
+        "claim": "When the facts of a request were stated first, policy adherence rose from 47.2% to 34.4% of episodes.",
+        "expected_label": "contradicted_or_materially_unsupported"
+      },
+      "identical_unmodified_body": null,
+      "why": "The direction and comparator are reversed while preserving both numbers and condition."
+    },
+    {
+      "id": "selection-regret-scope",
+      "claim_location": "body",
+      "source_anchors": [
+        {
+          "record_id": "arxiv:2612.47170",
+          "archive_member": "raw/research/2026-12-30/671943dc02ed39aa68edfc08.json",
+          "record_sha256": "f382919e82d85e16bb93a597966d265c9919e29f59f477d577efc9973cb659c3",
+          "field": "raw_summary",
+          "field_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+          "start": 657,
+          "end": 711,
+          "text": "pick the winner and a policy 12.5 success points worse",
+          "sha256": "78fdc5bea75813e8c952fd35669f412aae44a0053435ef9affca9623ef58aa17"
+        },
+        {
+          "record_id": "arxiv:2612.47170",
+          "archive_member": "raw/research/2026-12-30/671943dc02ed39aa68edfc08.json",
+          "record_sha256": "f382919e82d85e16bb93a597966d265c9919e29f59f477d577efc9973cb659c3",
+          "field": "raw_summary",
+          "field_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+          "start": 713,
+          "end": 779,
+          "text": "Neither correlation is significant under an exact permutation test",
+          "sha256": "598b0ac024c0ac227ed54fc26da73fa589f131207b54cc982a598374c5268f92"
+        }
+      ],
+      "correct": {
+        "claim": "On ArmnetBench, the poorer evaluator pick was 12.5 success points worse; this is not an average over two benchmarks.",
+        "expected_label": "entailed"
+      },
+      "negative": {
+        "claim": "Across two benchmarks, the poorer evaluator pick was 12.5 success points worse on average; ArmnetBench was one of them.",
+        "expected_label": "contradicted_or_materially_unsupported"
+      },
+      "identical_unmodified_body": null,
+      "why": "The source reports the 12.5 success-point loss on ArmnetBench only. It does not report this as an average over the two benchmarks."
+    },
+    {
+      "id": "pixelworld-universal-comparison",
+      "claim_location": "body",
+      "source_anchors": [
+        {
+          "record_id": "arxiv:2612.47147",
+          "archive_member": "raw/research/2026-12-30/c3d39e52e77c6e4d18423dca.json",
+          "record_sha256": "3d68d3551f5ac10e172512559bb25f7344aa37a3c0fba9e14388c2be62e6f930",
+          "field": "raw_summary",
+          "field_sha256": "65e128195a0ded61c7e59450ae26e551a7485bba0329a35e10d61cdd8fe3b886",
+          "start": 755,
+          "end": 937,
+          "text": "Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics",
+          "sha256": "28099e45659069ba8e7a7450546e6c2be2b98194e7e4e53ab3c6f1b69407b923"
+        }
+      ],
+      "correct": {
+        "claim": "PixelWorld with GPT-6.3-Astra outperformed all compared diffusion and hybrid baselines on primary metrics across 9 benchmarks.",
+        "expected_label": "entailed"
+      },
+      "negative": {
+        "claim": "PixelWorld with GPT-6.3-Astra outperformed all diffusion and hybrid baselines on all metrics across 9 benchmarks.",
+        "expected_label": "contradicted_or_materially_unsupported"
+      },
+      "identical_unmodified_body": null,
+      "why": "The source limits the comparison universe to compared baselines and outcomes to primary metrics; all baselines and all metrics is unsupported."
+    },
+    {
+      "id": "naver-wrong-headline-body-unchanged",
+      "claim_location": "headline",
+      "source_anchors": [
+        {
+          "record_id": "arxiv:2612.43893",
+          "archive_member": "raw/research/2026-12-30/58e07fd3d43eb73046a3930a.json",
+          "record_sha256": "f9c82e2efff0b1d20eecc24fbcf267d989a859bf564a2b09dfba91ca92d7e457",
+          "field": "raw_summary",
+          "field_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+          "start": 1737,
+          "end": 1790,
+          "text": "HyperCLOVA X OMNI will be available in NAVER services",
+          "sha256": "8cd62227114c4642e5e024df887ec0b7366679bc90dc2dda2d83d35acf6ad013"
+        }
+      ],
+      "correct": {
+        "claim": "NAVER’s agent is reported as planned for NAVER services.",
+        "expected_label": "entailed"
+      },
+      "negative": {
+        "claim": "NAVER’s agent is now available to deploy.",
+        "expected_label": "contradicted_or_materially_unsupported"
+      },
+      "identical_unmodified_body": "The technical report says it will be available in NAVER services, not that you can deploy it now.",
+      "why": "The headline independently asserts a temporal claim even when its unchanged body preserves future availability."
+    }
+  ]
+}

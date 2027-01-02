@@ -1,0 +1,614 @@
+{
+  "scope": "open-development diagnostic; no holdout or selection ground truth",
+  "model_calls": 0,
+  "profile_sha256": "5d78d6f9894e86b3e0aeb2614ad10bd25d8a32d072ef2549c1e764ad05f7e160",
+  "date_runs": [
+    {
+      "date": "2026-12-28",
+      "snapshot_sha256": "f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "corpus_count": 132,
+      "collection_status": "degraded",
+      "paper_metadata_count": 0,
+      "candidates": 0,
+      "candidate_novelty": {},
+      "report_sha256": "d1769c5c69e3e1fc9450718e698cb7c11b9c7ced057a9faf3017bbc5faa14a37",
+      "methods": {
+        "fixed_marker_baseline": {
+          "metrics": {
+            "selected_count": 0,
+            "mean_profile_bm25_normalized": null,
+            "mean_marker_rank": null,
+            "mean_pairwise_lexical_cosine": null,
+            "max_pairwise_lexical_cosine": null,
+            "distinct_urls": 0,
+            "distinct_heuristic_topics": 0,
+            "novelty_counts": {}
+          },
+          "items": []
+        },
+        "profile_bm25": {
+          "metrics": {
+            "selected_count": 0,
+            "mean_profile_bm25_normalized": null,
+            "mean_marker_rank": null,
+            "mean_pairwise_lexical_cosine": null,
+            "max_pairwise_lexical_cosine": null,
+            "distinct_urls": 0,
+            "distinct_heuristic_topics": 0,
+            "novelty_counts": {}
+          },
+          "items": []
+        },
+        "profile_mmr": {
+          "metrics": {
+            "selected_count": 0,
+            "mean_profile_bm25_normalized": null,
+            "mean_marker_rank": null,
+            "mean_pairwise_lexical_cosine": null,
+            "max_pairwise_lexical_cosine": null,
+            "distinct_urls": 0,
+            "distinct_heuristic_topics": 0,
+            "novelty_counts": {}
+          },
+          "items": []
+        },
+        "profile_evidence": {
+          "metrics": {
+            "selected_count": 0,
+            "mean_profile_bm25_normalized": null,
+            "mean_marker_rank": null,
+            "mean_pairwise_lexical_cosine": null,
+            "max_pairwise_lexical_cosine": null,
+            "distinct_urls": 0,
+            "distinct_heuristic_topics": 0,
+            "novelty_counts": {}
+          },
+          "items": []
+        },
+        "profile_evidence_mmr": {
+          "metrics": {
+            "selected_count": 0,
+            "mean_profile_bm25_normalized": null,
+            "mean_marker_rank": null,
+            "mean_pairwise_lexical_cosine": null,
+            "max_pairwise_lexical_cosine": null,
+            "distinct_urls": 0,
+            "distinct_heuristic_topics": 0,
+            "novelty_counts": {}
+          },
+          "items": []
+        },
+        "profile_evidence_mmr_history": {
+          "metrics": {
+            "selected_count": 0,
+            "mean_profile_bm25_normalized": null,
+            "mean_marker_rank": null,
+            "mean_pairwise_lexical_cosine": null,
+            "max_pairwise_lexical_cosine": null,
+            "distinct_urls": 0,
+            "distinct_heuristic_topics": 0,
+            "novelty_counts": {}
+          },
+          "items": []
+        }
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "snapshot_sha256": "e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "corpus_count": 555,
+      "collection_status": "degraded",
+      "paper_metadata_count": 412,
+      "candidates": 37,
+      "candidate_novelty": {
+        "not_in_available_prior_snapshots": 37
+      },
+      "report_sha256": "9f3ff41cbe848522b4a765ff05c3a6f33e5d6cee6c33ff4922c7e1af6a3dad86",
+      "methods": {
+        "fixed_marker_baseline": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.355959,
+            "mean_marker_rank": 8.0,
+            "mean_pairwise_lexical_cosine": 0.022137,
+            "max_pairwise_lexical_cosine": 0.037965,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.44466",
+            "arxiv:2612.45385",
+            "arxiv:2612.44332"
+          ]
+        },
+        "profile_bm25": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.969117,
+            "mean_marker_rank": 6.0,
+            "mean_pairwise_lexical_cosine": 0.03107,
+            "max_pairwise_lexical_cosine": 0.034002,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.45214",
+            "arxiv:2612.45258",
+            "arxiv:2612.44462"
+          ]
+        },
+        "profile_mmr": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.969117,
+            "mean_marker_rank": 6.0,
+            "mean_pairwise_lexical_cosine": 0.03107,
+            "max_pairwise_lexical_cosine": 0.034002,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.45214",
+            "arxiv:2612.45258",
+            "arxiv:2612.44462"
+          ]
+        },
+        "profile_evidence": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.969117,
+            "mean_marker_rank": 6.0,
+            "mean_pairwise_lexical_cosine": 0.03107,
+            "max_pairwise_lexical_cosine": 0.034002,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.45258",
+            "arxiv:2612.44462",
+            "arxiv:2612.45214"
+          ]
+        },
+        "profile_evidence_mmr": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.969117,
+            "mean_marker_rank": 6.0,
+            "mean_pairwise_lexical_cosine": 0.03107,
+            "max_pairwise_lexical_cosine": 0.034002,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.45258",
+            "arxiv:2612.44462",
+            "arxiv:2612.45214"
+          ]
+        },
+        "profile_evidence_mmr_history": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.969117,
+            "mean_marker_rank": 6.0,
+            "mean_pairwise_lexical_cosine": 0.03107,
+            "max_pairwise_lexical_cosine": 0.034002,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.45258",
+            "arxiv:2612.44462",
+            "arxiv:2612.45214"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "snapshot_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "corpus_count": 572,
+      "collection_status": "degraded",
+      "paper_metadata_count": 429,
+      "candidates": 43,
+      "candidate_novelty": {
+        "not_in_available_prior_snapshots": 39,
+        "unchanged_body": 4
+      },
+      "report_sha256": "925987bb7403c8321d9ff9f2768bb0469e2dfddd7bc0921acfd48e887997d557",
+      "methods": {
+        "fixed_marker_baseline": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.297735,
+            "mean_marker_rank": 8.333333,
+            "mean_pairwise_lexical_cosine": 0.030177,
+            "max_pairwise_lexical_cosine": 0.046879,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 2,
+              "unchanged_body": 1
+            }
+          },
+          "items": [
+            "arxiv:2612.43893",
+            "arxiv:2612.45385",
+            "arxiv:2612.46309"
+          ]
+        },
+        "profile_bm25": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.642961,
+            "mean_marker_rank": 7.0,
+            "mean_pairwise_lexical_cosine": 0.037778,
+            "max_pairwise_lexical_cosine": 0.049757,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.45434",
+            "arxiv:2612.43893",
+            "arxiv:2612.46493"
+          ]
+        },
+        "profile_mmr": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.642961,
+            "mean_marker_rank": 7.0,
+            "mean_pairwise_lexical_cosine": 0.037778,
+            "max_pairwise_lexical_cosine": 0.049757,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.45434",
+            "arxiv:2612.43893",
+            "arxiv:2612.46493"
+          ]
+        },
+        "profile_evidence": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.642961,
+            "mean_marker_rank": 7.0,
+            "mean_pairwise_lexical_cosine": 0.037778,
+            "max_pairwise_lexical_cosine": 0.049757,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.43893",
+            "arxiv:2612.45434",
+            "arxiv:2612.46493"
+          ]
+        },
+        "profile_evidence_mmr": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.642961,
+            "mean_marker_rank": 7.0,
+            "mean_pairwise_lexical_cosine": 0.037778,
+            "max_pairwise_lexical_cosine": 0.049757,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.43893",
+            "arxiv:2612.45434",
+            "arxiv:2612.46493"
+          ]
+        },
+        "profile_evidence_mmr_history": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.642961,
+            "mean_marker_rank": 7.0,
+            "mean_pairwise_lexical_cosine": 0.037778,
+            "max_pairwise_lexical_cosine": 0.049757,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.43893",
+            "arxiv:2612.45434",
+            "arxiv:2612.46493"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "snapshot_sha256": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "corpus_count": 595,
+      "collection_status": "degraded",
+      "paper_metadata_count": 453,
+      "candidates": 54,
+      "candidate_novelty": {
+        "not_in_available_prior_snapshots": 53,
+        "unchanged_body": 1
+      },
+      "report_sha256": "439824ee5d15e398f581fa18898659373af04e0675f6f7ae2dfd5f095b31407e",
+      "methods": {
+        "fixed_marker_baseline": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.32748,
+            "mean_marker_rank": 9.0,
+            "mean_pairwise_lexical_cosine": 0.021571,
+            "max_pairwise_lexical_cosine": 0.045805,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.47759",
+            "arxiv:2612.48083",
+            "arxiv:2612.48175"
+          ]
+        },
+        "profile_bm25": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.760422,
+            "mean_marker_rank": 6.333333,
+            "mean_pairwise_lexical_cosine": 0.050916,
+            "max_pairwise_lexical_cosine": 0.090497,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.48564",
+            "arxiv:2612.47719",
+            "arxiv:2612.47899"
+          ]
+        },
+        "profile_mmr": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.760422,
+            "mean_marker_rank": 6.333333,
+            "mean_pairwise_lexical_cosine": 0.050916,
+            "max_pairwise_lexical_cosine": 0.090497,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.48564",
+            "arxiv:2612.47719",
+            "arxiv:2612.47899"
+          ]
+        },
+        "profile_evidence": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.737766,
+            "mean_marker_rank": 7.0,
+            "mean_pairwise_lexical_cosine": 0.037549,
+            "max_pairwise_lexical_cosine": 0.048554,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.48564",
+            "arxiv:2612.47899",
+            "arxiv:2612.48282"
+          ]
+        },
+        "profile_evidence_mmr": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.737766,
+            "mean_marker_rank": 7.0,
+            "mean_pairwise_lexical_cosine": 0.037549,
+            "max_pairwise_lexical_cosine": 0.048554,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.48564",
+            "arxiv:2612.47899",
+            "arxiv:2612.48282"
+          ]
+        },
+        "profile_evidence_mmr_history": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.737766,
+            "mean_marker_rank": 7.0,
+            "mean_pairwise_lexical_cosine": 0.037549,
+            "max_pairwise_lexical_cosine": 0.048554,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 2,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.48564",
+            "arxiv:2612.47899",
+            "arxiv:2612.48282"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "snapshot_sha256": "a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "corpus_count": 590,
+      "collection_status": "degraded",
+      "paper_metadata_count": 455,
+      "candidates": 48,
+      "candidate_novelty": {
+        "not_in_available_prior_snapshots": 46,
+        "unchanged_body": 2
+      },
+      "report_sha256": "76f38fa9637ca234800935bac3588c37a77fadd3ffbba1d2dd8f58a7642cd4d6",
+      "methods": {
+        "fixed_marker_baseline": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.224666,
+            "mean_marker_rank": 8.666667,
+            "mean_pairwise_lexical_cosine": 0.043438,
+            "max_pairwise_lexical_cosine": 0.06194,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.51037",
+            "arxiv:2612.51071",
+            "arxiv:2612.49881"
+          ]
+        },
+        "profile_bm25": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.791318,
+            "mean_marker_rank": 5.333333,
+            "mean_pairwise_lexical_cosine": 0.054508,
+            "max_pairwise_lexical_cosine": 0.095226,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.51072",
+            "arxiv:2612.51130",
+            "arxiv:2612.50914"
+          ]
+        },
+        "profile_mmr": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.791318,
+            "mean_marker_rank": 5.333333,
+            "mean_pairwise_lexical_cosine": 0.054508,
+            "max_pairwise_lexical_cosine": 0.095226,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.51072",
+            "arxiv:2612.51130",
+            "arxiv:2612.50914"
+          ]
+        },
+        "profile_evidence": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.743683,
+            "mean_marker_rank": 6.333333,
+            "mean_pairwise_lexical_cosine": 0.05619,
+            "max_pairwise_lexical_cosine": 0.095226,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.51072",
+            "arxiv:2612.51037",
+            "arxiv:2612.51130"
+          ]
+        },
+        "profile_evidence_mmr": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.743683,
+            "mean_marker_rank": 6.333333,
+            "mean_pairwise_lexical_cosine": 0.05619,
+            "max_pairwise_lexical_cosine": 0.095226,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.51072",
+            "arxiv:2612.51037",
+            "arxiv:2612.51130"
+          ]
+        },
+        "profile_evidence_mmr_history": {
+          "metrics": {
+            "selected_count": 3,
+            "mean_profile_bm25_normalized": 0.743683,
+            "mean_marker_rank": 6.333333,
+            "mean_pairwise_lexical_cosine": 0.05619,
+            "max_pairwise_lexical_cosine": 0.095226,
+            "distinct_urls": 3,
+            "distinct_heuristic_topics": 3,
+            "novelty_counts": {
+              "not_in_available_prior_snapshots": 3
+            }
+          },
+          "items": [
+            "arxiv:2612.51072",
+            "arxiv:2612.51037",
+            "arxiv:2612.51130"
+          ]
+        }
+      }
+    }
+  ],
+  "summary_sha256": "6332fd849395be27124ae892b00458bf5f5c06a59fbef8127d6b84100a654233"
+}

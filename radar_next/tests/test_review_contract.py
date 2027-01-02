@@ -46,7 +46,7 @@ def edit_packet(bundle, change):
 def test_real_dec30_bundle_builds_review_units_for_all_surfaces(bundle):
     manifest = make_manifest(bundle, **OPTIONS)
     assert manifest == make_manifest(bundle, **OPTIONS)
-    assert len(manifest["source_receipts"]) == 17
+    assert len(manifest["source_receipts"]) == 18
     assert set(manifest["artifact_sha256"]) == {"edition.json", "email.txt", "email.html",
                                                  "index.html", "style.css", "app.js"}
     assert manifest["manifest_sha256"] == sha(canonical(
@@ -60,9 +60,9 @@ def test_real_dec30_bundle_builds_review_units_for_all_surfaces(bundle):
         assert "will be available in NAVER services" in qualifier["text"]
         assert "47.2%" in qualifier["text"]
         assert len(qualifier["evidence_ids"]) == 7
-    assert "Test price and policy separately" in by_path[
+    assert "Wait for access and customer pricing" in by_path[
         ("email", "/cards/naver-omni/email_decision")]["text"]
-    assert "Audit the decision" in by_path[("email", "/subject")]["text"]
+    assert "Add regret, wait for NAVER" in by_path[("email", "/subject")]["text"]
     assert "CAPTURED EVIDENCE RECEIPTS" in by_path[("web", "/artifacts/index.html")]["text"]
     assert "https://arxiv.org/abs/2612.43893v2" in by_path[
         ("email_html", "/artifacts/email.html")]["text"]

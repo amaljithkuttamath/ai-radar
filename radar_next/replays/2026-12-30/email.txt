@@ -1,32 +1,34 @@
 DEC 30, 2026
 
-AI Radar | Audit the decision, not the leaderboard
+AI Radar | Add regret, wait for NAVER, test programmed video
 
 PARTIAL COVERAGE: Import AI: failed · 572 observations · External coverage unassessed
 
-Audit the decision, not the leaderboard.
+One change to make now. Two paths to explore.
 
-What to test today: cost and control, evaluator decisions, and executable video generation.
+Adopt the evaluation practice, not a robot policy. Watch NAVER for access. Test programmed video.
 
-TEST | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Cheap completion is not safe control
+ADOPT | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Adopt the metric, not a robot policy
 
-NAVER reports 88.3% completion in a vision-based mode on its internal web agent benchmark of 692 tasks on 24 live Korean sites, costing 0.46 US cents at the GPU rental price per task. The authors report that with the facts of a request stated first, it follows the policy in 47.2% of episodes, up from 34.4%; it will be available in NAVER services.
+Selection Regret audits eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators with overlapping correlation intervals picked the winner and a policy 12.5 success points worse. Neither correlation is significant; the RoboArena cost analyses are exploratory.
 
-Test price and policy separately; wait for confirmed access.
-
-https://arxiv.org/abs/2612.43893v2
-
-ADOPT | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Grade the choice, not rank correlation
-
-Selection Regret audits eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators with overlapping correlation intervals selected the winner and a policy 12.5 success points worse. Neither correlation is significant; the RoboArena cost analyses are exploratory.
-
-Measure decision regret alongside grader correlation.
+Add regret beside correlation. Abstain when the reference is missing or too uncertain.
 
 https://arxiv.org/abs/2612.47170v1
 
-TEST | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Try executable video
+WATCH | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Wait for access and policy evidence
 
-PixelWorld writes and executes Python code; the authors report GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics across 9 benchmarks covering physical video, embodied video, and image tasks. Test a physics suite.
+NAVER reports that with the facts of a request stated first, it follows the policy in 47.2% of episodes, up from 34.4%. On its internal web agent benchmark of 692 tasks on 24 live Korean sites, it reports 88.3% completion in a vision-based mode, costing 0.46 US cents at the GPU rental price per task. It will be available in NAVER services.
+
+Wait for access and customer pricing; reject adoption if approved workflows breach policy.
+
+https://arxiv.org/abs/2612.43893v2
+
+TEST | CAPTURED 2026-12-30 · NOVELTY UNASSESSED | Test training-free programmed video
+
+PixelWorld is a training-free framework in which an LLM writes and executes Python code. The authors report GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics across 9 benchmarks covering physical video, embodied video, and image tasks.
+
+Compare fixed prompts with a diffusion baseline; stop if physics validity or compute budget fails.
 
 https://arxiv.org/abs/2612.47147v1
 
@@ -35,3 +37,11 @@ Development replay · source spans checked, semantic review unassessed · not se
 Original dated issue: https://github.com/amaljithkuttamath/ai-radar/blob/fae217e82123843c22ee9d12c0f02ec3b52e2a2e/reports/2026-12-30-digest.md
 
 Decision Desk preview: https://radar-next-decision-desk.akuttama.chatgpt.site/replays/2026-12-30/
+
+Selection Regret code and human reference (author-reported; unverified): https://github.com/dongdongbh/selection-regret
+
+NAVER project announcement (captured; unverified): https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team
+
+PixelWorld project (captured; unverified): https://spherelab.ai/PixelWorld/
+
+PixelWorld repository (captured; unverified): https://github.com/Sphere-AI-Lab/PixelWorld

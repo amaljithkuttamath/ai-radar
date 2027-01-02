@@ -2,12 +2,12 @@
   "schema_version": 1,
   "edition": "2026-12-30",
   "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
-  "subject": "AI Radar | Audit the decision, not the leaderboard",
-  "preheader": "Web-agent cost, unreliable evaluator rankings, and code-driven physics.",
-  "headline": "Audit the decision, not the leaderboard.",
-  "lead": "Three papers suggest a direction for agent builders: evaluate costs with their denominator, check which action a grader selects, and test executable artifacts.",
-  "email_lead": "What to test today: cost and control, evaluator decisions, and executable video generation.",
-  "reader_trail": "Development replay from the archived December 30 corpus. The source bodies are captured observations, not today's web. Selection and wording are curated; fact tokens and evidence receipts are generated from the ledger.",
+  "subject": "AI Radar | Add regret, wait for NAVER, test programmed video",
+  "preheader": "One evaluation practice to adopt; one release to watch; one video generation experiment.",
+  "headline": "One change to make now. Two paths to explore.",
+  "lead": "Measure the cost of a grader's wrong choice. Wait for real NAVER access and policy evidence. Test programmed video against a fixed physics baseline.",
+  "email_lead": "Adopt the evaluation practice, not a robot policy. Watch NAVER for access. Test programmed video.",
+  "reader_trail": "Development replay from the frozen December 30 corpus. Proposed decisions are editorial recommendations, not executed experiments. Exact source spans checked; independent semantic review pending. Related resource links below are from the captured records or abstracts; live access is unverified.",
   "edition_links": [
     {
       "label": "Original dated issue",
@@ -16,9 +16,77 @@
     {
       "label": "Decision Desk preview",
       "url": "https://radar-next-decision-desk.akuttama.chatgpt.site/replays/2026-12-30/"
+    },
+    {
+      "label": "Selection Regret code and human reference (author-reported; unverified)",
+      "url": "https://github.com/dongdongbh/selection-regret"
+    },
+    {
+      "label": "NAVER project announcement (captured; unverified)",
+      "url": "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team"
+    },
+    {
+      "label": "PixelWorld project (captured; unverified)",
+      "url": "https://spherelab.ai/PixelWorld/"
+    },
+    {
+      "label": "PixelWorld repository (captured; unverified)",
+      "url": "https://github.com/Sphere-AI-Lab/PixelWorld"
     }
   ],
   "cards": [
+    {
+      "id": "selection-regret",
+      "item_id": "arxiv:2612.47170",
+      "expected_body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+      "source_version": {
+        "url": "https://arxiv.org/abs/2612.47170v1",
+        "version_at": "2026-12-29T18:53:44Z"
+      },
+      "action": "ADOPT",
+      "topic": "Evaluation",
+      "title": "Add decision regret to your evaluator",
+      "name": "Selection Regret",
+      "metric_label": "Reported loss for the poorer selected policy on ArmnetBench",
+      "metric_template": "{regret}",
+      "finding_template": "Across {scope}, the authors find overlapping correlation intervals yet different choices on ArmnetBench: the winner versus a policy {regret}.",
+      "caveat_template": "{uncertainty} under permutation testing; {exploratory}. The wrong-pick result is specific to ArmnetBench, not a general policy recommendation.",
+      "decision": "Proposed: add selection regret alongside correlation; compare the evaluator's top pick with the best human-referenced policy. Abstain if the reference is missing or too uncertain.",
+      "email_role": "primary",
+      "email_title": "Adopt the metric, not a robot policy",
+      "email_finding_template": "Selection Regret audits {scope}. On ArmnetBench, two evaluators with overlapping correlation intervals picked the winner and a policy {regret}. {uncertainty}; {exploratory}.",
+      "email_decision": "Add regret beside correlation. Abstain when the reference is missing or too uncertain.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "critical": true,
+          "anchor": "eight open-weight evaluator configurations on two real-robot benchmarks",
+          "value": "eight open-weight evaluator configurations on two real-robot benchmarks"
+        },
+        {
+          "id": "regret",
+          "role": "result",
+          "critical": true,
+          "anchor": "a policy 12.5 success points worse",
+          "value": "12.5 success points worse"
+        },
+        {
+          "id": "uncertainty",
+          "role": "uncertainty",
+          "critical": true,
+          "anchor": "Neither correlation is significant under an exact permutation test",
+          "value": "Neither correlation is significant"
+        },
+        {
+          "id": "exploratory",
+          "role": "limit",
+          "critical": true,
+          "anchor": "the RoboArena cost analyses are exploratory",
+          "value": "the RoboArena cost analyses are exploratory"
+        }
+      ]
+    },
     {
       "id": "naver-omni",
       "item_id": "arxiv:2612.43893",
@@ -27,19 +95,19 @@
         "url": "https://arxiv.org/abs/2612.43893v2",
         "version_at": "2026-12-29T18:57:32Z"
       },
-      "action": "TEST",
+      "action": "WATCH",
       "topic": "Agent systems",
-      "title": "Cheap task completion is not safe control",
+      "title": "Hold adoption until access and control are proven",
       "name": "HyperCLOVA X OMNI",
-      "metric_label": "Source-reported task completion on the team's benchmark",
-      "metric_template": "{score}",
-      "finding_template": "On its {scope}, the authors report {score} completion {mode}; one task costs {cost}. The authors report that {policy_condition}, the model {policy}.",
+      "metric_label": "Conditional policy adherence in the companion benchmark, not task completion",
+      "metric_template": "{policy_rate}",
+      "finding_template": "In its companion benchmark, NAVER reports that {policy_condition}, the model {policy}. On its {scope}, it reports {score} completion {mode}; one task costs {cost}.",
       "caveat_template": "Internal benchmark and modeled rental cost, not a retail price. The technical report says it {availability}, not that you can deploy it now.",
-      "decision": "Benchmark cost and policy adherence separately on your own approved workflows; confirm access before adoption.",
+      "decision": "Proposed: wait for confirmed access and customer pricing. Then measure cost, completion and policy adherence separately on approved workflows. Reject adoption if policy requirements fail.",
       "email_role": "primary",
-      "email_title": "Cheap completion is not safe control",
-      "email_finding_template": "NAVER reports {score} completion {mode} on its {scope}, costing {cost} per task. The authors report that {policy_condition}, it {policy}; it {availability}.",
-      "email_decision": "Test price and policy separately; wait for confirmed access.",
+      "email_title": "Wait for access and policy evidence",
+      "email_finding_template": "NAVER reports that {policy_condition}, it {policy}. On its {scope}, it reports {score} completion {mode}, costing {cost} per task. It {availability}.",
+      "email_decision": "Wait for access and customer pricing; reject adoption if approved workflows breach policy.",
       "facts": [
         {
           "id": "scope",
@@ -89,58 +157,13 @@
           "critical": true,
           "anchor": "will be available in NAVER services",
           "value": "will be available in NAVER services"
-        }
-      ]
-    },
-    {
-      "id": "selection-regret",
-      "item_id": "arxiv:2612.47170",
-      "expected_body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
-      "source_version": {
-        "url": "https://arxiv.org/abs/2612.47170v1",
-        "version_at": "2026-12-29T18:53:44Z"
-      },
-      "action": "ADOPT",
-      "topic": "Evaluation",
-      "title": "Grade the choice, not the rank correlation",
-      "name": "Selection Regret",
-      "metric_label": "Reported loss for the poorer selected policy on ArmnetBench",
-      "metric_template": "{regret}",
-      "finding_template": "Across {scope}, the authors find overlapping correlation intervals yet different choices on ArmnetBench: the winner versus a policy {regret}.",
-      "caveat_template": "{uncertainty} under permutation testing; {exploratory}.",
-      "decision": "Evaluate which policy an evaluator chooses and the observed cost of its wrong picks, with uncertainty.",
-      "email_role": "primary",
-      "email_title": "Grade the choice, not rank correlation",
-      "email_finding_template": "Selection Regret audits {scope}. On ArmnetBench, two evaluators with overlapping correlation intervals selected the winner and a policy {regret}. {uncertainty}; {exploratory}.",
-      "email_decision": "Measure decision regret alongside grader correlation.",
-      "facts": [
-        {
-          "id": "scope",
-          "role": "scope",
-          "critical": true,
-          "anchor": "eight open-weight evaluator configurations on two real-robot benchmarks",
-          "value": "eight open-weight evaluator configurations on two real-robot benchmarks"
         },
         {
-          "id": "regret",
-          "role": "result",
-          "critical": true,
-          "anchor": "a policy 12.5 success points worse",
-          "value": "12.5 success points worse"
-        },
-        {
-          "id": "uncertainty",
-          "role": "uncertainty",
-          "critical": true,
-          "anchor": "Neither correlation is significant under an exact permutation test",
-          "value": "Neither correlation is significant"
-        },
-        {
-          "id": "exploratory",
+          "id": "policy_rate",
           "role": "limit",
-          "critical": true,
-          "anchor": "the RoboArena cost analyses are exploratory",
-          "value": "the RoboArena cost analyses are exploratory"
+          "critical": false,
+          "anchor": "follows the policy in 47.2% of episodes, up from 34.4%",
+          "value": "47.2%"
         }
       ]
     },
@@ -154,16 +177,16 @@
       },
       "action": "TEST",
       "topic": "World modeling",
-      "title": "Try programming video instead of denoising it",
+      "title": "Test training-free pixel programming",
       "name": "PixelWorld",
-      "metric_label": "Reported evaluation breadth",
-      "metric_template": "{scope_short}",
-      "finding_template": "PixelWorld uses an LLM that {method} to output frames. Across {scope}, the authors report {model} {result} {limit}.",
+      "metric_label": "Reported framework method, not a measured win count",
+      "metric_template": "{training_free}",
+      "finding_template": "PixelWorld uses a {training_free} framework: an LLM {method} to output frames. Across {scope}, the authors report {model} {result} {limit}.",
       "caveat_template": "The comparative result is {limit}, not general physical realism or universal superiority.",
-      "decision": "Test procedural video on a small suite of measurable physics constraints.",
-      "email_role": "compact",
-      "email_title": "Try executable video",
-      "email_finding_template": "PixelWorld {method}; the authors report {model} {result} {limit} across {scope}. Test a physics suite.",
+      "decision": "Proposed: compare generated video on the same prompts against a diffusion baseline. Score physics validity, visual quality, cost and runtime. Stop if validity or a predeclared compute budget fails.",
+      "email_role": "primary",
+      "email_title": "Test training-free programmed video",
+      "email_finding_template": "PixelWorld is a {training_free} framework in which an LLM {method}. The authors report {model} {result} {limit} across {scope}.",
       "facts": [
         {
           "id": "scope",
@@ -171,13 +194,6 @@
           "critical": true,
           "anchor": "9 benchmarks covering physical video, embodied video, and image tasks",
           "value": "9 benchmarks covering physical video, embodied video, and image tasks"
-        },
-        {
-          "id": "scope_short",
-          "role": "scope",
-          "critical": false,
-          "anchor": "9 benchmarks covering physical video",
-          "value": "9 benchmarks"
         },
         {
           "id": "method",
@@ -206,8 +222,16 @@
           "critical": true,
           "anchor": "baselines on primary metrics",
           "value": "on primary metrics"
+        },
+        {
+          "id": "training_free",
+          "role": "method",
+          "critical": true,
+          "anchor": "simple, training-free framework for pixel programming",
+          "value": "training-free"
         }
-      ]
+      ],
+      "email_decision": "Compare fixed prompts with a diffusion baseline; stop if physics validity or compute budget fails."
     }
   ],
   "critique": {
@@ -228,13 +252,19 @@
       {
         "title": "Community claims",
         "text": "The original hand-written-code claim was unsupported by the HN title/points evidence. This replay does not promote that claim."
+      },
+      {
+        "title": "Experiment decision and access",
+        "text": "The WATCH label reflects unconfirmed NAVER availability and the explicit policy-adherence blocker. PixelWorld is described as training-free; its proposed validation protocol is not an executed experiment. Its project and repo links come from captured metadata and are not availability checks."
       }
     ],
     "tasks": [
-      "Name the internal benchmark population and priced resource.",
-      "Tell whether NAVER established current deployability or safe policy compliance.",
+      "Identify the low-risk practice to adopt now, and when to abstain.",
+      "Explain why NAVER is WATCH rather than TEST or ADOPT, including policy context and commercial pricing unknown.",
+      "Name the internal web benchmark population, completion mode, and priced resource.",
       "Name the consequence of an incorrect evaluator pick and statistical limitation.",
-      "Check the source receipt for a quantitative result."
+      "Identify the PixelWorld method, exact scope of its reported advantage and proposed baseline/stop rule.",
+      "Check a quantitative source receipt and locate the captured PixelWorld project and repository links."
     ]
   }
 }

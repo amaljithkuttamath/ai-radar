@@ -148,7 +148,7 @@ def test_committed_dec30_replay_preserves_decisive_qualifiers_in_both_artifacts(
     assert packet["collection"]["status"] == "partial"
     assert packet["provenance"]["publication_eligible"] is False
     assert len(packet["cards"]) == 3
-    assert sum(len(c["receipts"]) for c in packet["cards"]) == 17
+    assert sum(len(c["receipts"]) for c in packet["cards"]) == 18
     for card in packet["cards"]:
         for r in card["receipts"]:
             for name in ("index.html", "email.html", "email.txt"):
@@ -163,3 +163,18 @@ def test_committed_dec30_replay_preserves_decisive_qualifiers_in_both_artifacts(
         assert "590 observations" not in output
         assert "62.34/100" not in output
     assert "CAPTURED EVIDENCE RECEIPTS" in (root / "index.html").read_text()
+
+    assert [c["action"] for c in packet["cards"]] == ["ADOPT", "WATCH", "TEST"]
+    assert packet["cards"][1]["metric"] == "47.2%"
+    assert packet["cards"][2]["metric"] == "training-free"
+    for name in ("index.html", "email.html", "email.txt"):
+        output = (root / name).read_text()
+        assert "Abstain" in output
+        assert "policy requirements fail" in output or "breach policy" in output
+        assert "diffusion baseline" in output
+        assert "compute budget fails" in output
+        assert "https://spherelab.ai/PixelWorld/" in output
+        assert "https://github.com/Sphere-AI-Lab/PixelWorld" in output
+        assert "https://github.com/dongdongbh/selection-regret" in output
+        assert "https://clova.ai/en/tech-blog/hyperclova-x-omni-from-ai-that-works-alone-to-ai-that-leads-a-team" in output
+        assert "blocked release" not in output
