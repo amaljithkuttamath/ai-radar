@@ -1,0 +1,98 @@
+{
+  "capture_summary": [
+    {
+      "caller_raw_api_sha256_unverified": "9687b37b2e8395c91ab1eaec2924c12d30bf69520a9b3647fabddb8446db55f3",
+      "lane": "issues",
+      "metadata_bytes": 18798,
+      "metadata_sha256": "36b57fe7aa3bdeb603732b40697aa58e812ff3ee7ecd8c954f39651e17938c20",
+      "next_page": 2,
+      "observed_at": "2027-01-02T11:17:47.170929Z",
+      "reasons": [],
+      "rejected_row_count": 0,
+      "response_status": 200,
+      "row_count": 100
+    },
+    {
+      "caller_raw_api_sha256_unverified": "762c8bcbc65ec6d50e1102cb6b9942cb3715d66a7d9373bd57bcd81870bfde3c",
+      "lane": "issues",
+      "metadata_bytes": 18801,
+      "metadata_sha256": "5b66abe52c6be489e9deb2c28e74916b161d53fcb6b4c135c444030046e12e2d",
+      "next_page": 3,
+      "observed_at": "2027-01-02T11:17:52.338071Z",
+      "reasons": [],
+      "rejected_row_count": 0,
+      "response_status": 200,
+      "row_count": 100
+    },
+    {
+      "caller_raw_api_sha256_unverified": "42f3c3d4049d8bf65f72dc357479ed5c9ce196ee23d7fb85521962d8f14aaf1e",
+      "lane": "comments",
+      "metadata_bytes": 24101,
+      "metadata_sha256": "ddeabe24454482429886ee16b0bef582aa2413f5627b190162b497e9208f0c3a",
+      "next_page": 2,
+      "observed_at": "2027-01-02T11:17:56.396328Z",
+      "reasons": [],
+      "rejected_row_count": 0,
+      "response_status": 200,
+      "row_count": 100
+    },
+    {
+      "caller_raw_api_sha256_unverified": "baaea3441a3f14f24d1588e3284e53c4e2d651bdf8edc8b4a895ec93dd27aa7a",
+      "lane": "comments",
+      "metadata_bytes": 24101,
+      "metadata_sha256": "511a556aa7768c7b46bef2d606dc80e986be9bfeb6d9a08ef33462b543f90c47",
+      "next_page": 3,
+      "observed_at": "2027-01-02T11:17:58.791109Z",
+      "reasons": [],
+      "rejected_row_count": 0,
+      "response_status": 200,
+      "row_count": 100
+    }
+  ],
+  "comment_status": "partial_or_inconsistent",
+  "counts": {
+    "comment_outside_window": 4,
+    "comment_projected_rows": 200,
+    "comment_update_observed": 1,
+    "excluded_pr_issues": 1,
+    "issue_activity_observed": 141,
+    "issue_outside_window": 6,
+    "issue_projected_rows": 200,
+    "new_comment": 195,
+    "new_issue": 52,
+    "parent_projected_rows": 0
+  },
+  "driver_lookup_cap": 4,
+  "driver_max_requests": 8,
+  "driver_page_cap": 2,
+  "driver_raw_cap_bytes": 4000000,
+  "driver_reasons": [],
+  "end_inclusive": "2027-01-02T11:04:00Z",
+  "event_count": 389,
+  "input_sha256": "8e029681db8861044077eb6dc8d2ccab693a1b0f070fcef506577a132653193f",
+  "issue_status": "partial_or_inconsistent",
+  "last_rate_remaining": 56,
+  "lookup_cap": 20,
+  "page_cap_per_lane": 2,
+  "page_size": 100,
+  "publication_eligible": false,
+  "reasons": [
+    "page_cap_reached"
+  ],
+  "repo": "openai/codex",
+  "request_count": 4,
+  "schema": "radar-next-github-issue-capture-v4",
+  "semantic_support": "unassessed",
+  "source_authentication": "unassessed",
+  "source_completeness": "unassessed",
+  "start_exclusive": "2027-01-01T18:40:36.642327Z",
+  "status": "partial_or_inconsistent",
+  "target_event_count": 1,
+  "target_receipt_sha256": "40104a537d640fded1051ec32a1f2967c99f422df01a93619661aa13ce5f882b",
+  "target_row_counts": {
+    "comment": 0,
+    "issue": 1,
+    "parent_lookup": 0
+  },
+  "total_supplied_metadata_bytes": 85801
+}
