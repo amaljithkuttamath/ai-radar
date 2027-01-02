@@ -25,6 +25,7 @@ PYTHON_GROUPS = (
     "radar_next/evals/prospective_bridge",
     "radar_next/evals/prospective_scoring",
     "radar_next/evals/prospective_numeric_anchor",
+    "radar_next/evals/review_execution_receipt",
     "radar_next/evals/blood_shadow",
     "radar_next/evals/release_event_falsification",
     "radar_next/evals/decision_revision",
