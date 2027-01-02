@@ -1,0 +1,482 @@
+{
+  "fixture_sha256": "fddc76dcbfad9c5d2706f9e56695ee8cc14c0f707aa11d85f017685611688b9f",
+  "implementation_sha256": "206acd7a2184e82abdbbe9dca22362a1835ae75036376f371a1d1d000ad21e7b",
+  "matches": 2,
+  "rows": [
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 999,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "impossible_overlap_999"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "lane_complete_not_ok"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "collector_success_not_ok"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "external_coverage": "unassessed",
+      "id": "verified_positive_overlap"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "missing_merge_operands"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "mismatched_arxiv_written"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "mismatched_hf_written"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "inconsistent_merge_arithmetic"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "negative_inferred"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "bool_inferred"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 0,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 0,
+        "qualified_exclusions": false
+      },
+      "external_coverage": "unassessed",
+      "id": "valid_zero_overlap"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "invalid_boolean_merge_operand"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "bounded_but_final_rows_missing"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 3,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "ranked_overlap_exceeds_hf_written"
+    }
+  ],
+  "scope": "synthetic predeclared exact-ok status and feasible reconciled HF/arXiv overlap only; no real source or overlap truth"
+}

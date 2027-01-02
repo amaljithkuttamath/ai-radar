@@ -188,21 +188,62 @@ def report(census):
                     },
                 )
     collector_merge = []
+    overlap_names = ("arxiv", "hf_papers", "github_trending")
+    observed_overlap_names = set()
+    excluded_overlap_evidence = False
     for d in days:
         cols = d.get("collector_counts", {})
         row = {"date": d["date"]}
-        for name in ("arxiv", "hf_papers", "github_trending"):
+        for name in overlap_names:
             c = cols.get(name, {})
+            lanes = [r for r in d["source_lane_census"] if r["collector"] == name]
+            if name not in cols and not lanes:
+                continue
+            observed_overlap_names.add(name)
             hits, written = c.get("reported_lane_items"), c.get("written")
-            if integer(hits) and integer(written) and hits >= written:
+            # A numeric known-lane sum is not a complete reported hit count.
+            # Require all visible lane counts to be explicit, successful, and
+            # reconcile exactly to the reported sum. This is not source recall.
+            complete_reported = (
+                bool(lanes)
+                and c.get("status") == "ok"
+                and all(
+                    r.get("status") == "ok" and integer(r.get("eligible_items_reported"))
+                    for r in lanes
+                )
+                and integer(hits)
+                and integer(written)
+                and sum(r["eligible_items_reported"] for r in lanes) == hits
+                and hits >= written
+            )
+            if complete_reported:
                 row[name] = {
                     "reported_lane_hits": hits,
                     "written": written,
                     "hit_minus_written": hits - written,
                 }
+            else:
+                excluded_overlap_evidence = True
         merge = d.get("metadata_merge_diagnostic", {})
-        if integer(merge.get("inferred_overlap_hf_arxiv")):
-            row["hf_arxiv_inferred_overlap"] = merge["inferred_overlap_hf_arxiv"]
+        overlap = merge.get("inferred_overlap_hf_arxiv")
+        if overlap is not None:
+            a_written = merge.get("arxiv_written")
+            h_written = merge.get("hf_written")
+            research = merge.get("final_research_rows")
+            # Require the source-census merge operands and reconcile them to
+            # eligible captured write counts. Bounds/arithmetic are necessary,
+            # not proof of actual overlap or external completeness.
+            if (
+                "arxiv" in row and "hf_papers" in row
+                and all(integer(v) for v in (overlap, a_written, h_written, research))
+                and a_written == row["arxiv"]["written"]
+                and h_written == row["hf_papers"]["written"]
+                and overlap <= min(a_written, h_written)
+                and a_written + h_written - research == overlap
+            ):
+                row["hf_arxiv_inferred_overlap"] = overlap
+            else:
+                excluded_overlap_evidence = True
         collector_merge.append(row)
     cross = census.get("cross_day", {})
     overlap_totals = {}
@@ -223,6 +264,21 @@ def report(census):
         "source_label_change_count": len(cross.get("source_label_changes", [])),
         "meaning": "Reported hit/write differences and recaptures are captured membership diagnostics, not external recall or missing documents.",
     }
+    if (
+        excluded_overlap_evidence
+        or any(any(name not in row for row in collector_merge) for name in observed_overlap_names)
+        or (inferred and len(inferred) != len(dates))
+    ):
+        eligible = ", ".join(
+            f"{name} {sum(name in row for row in collector_merge)}/{len(dates)}"
+            for name in overlap_names if name in observed_overlap_names
+        )
+        inferred_count = len(inferred)
+        membership["meaning"] += (
+            " Collector-days lacking complete, reconciled reported lane evidence or absent were excluded."
+            f" Eligible collector-day counts (all captured days denominator): {eligible or 'none'}."
+            f" Inferred HF/arXiv overlap eligible days: {inferred_count}/{len(dates)} (bounded and reconciled merge operands required)."
+        )
     if (
         any(v["hit_minus_written"] for v in overlap_totals.values())
         or membership["hf_arxiv_inferred_overlap_sum"]

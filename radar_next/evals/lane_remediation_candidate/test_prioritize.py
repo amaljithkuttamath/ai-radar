@@ -75,8 +75,11 @@ class LaneTests(unittest.TestCase):
                 "days": [
                     {
                         "date": "2025-01-01",
-                        "source_lane_census": [],
-                        "collector_counts": {"arxiv": {"reported_lane_items": 7, "written": 4}},
+                        "source_lane_census": [
+                            {"collector": "arxiv", "lane": "cs.TEST", "status": "ok",
+                             "eligible_items_reported": 7},
+                        ],
+                        "collector_counts": {"arxiv": {"status": "ok", "reported_lane_items": 7, "written": 4}},
                     }
                 ]
             }

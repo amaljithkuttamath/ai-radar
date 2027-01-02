@@ -1,0 +1,232 @@
+{
+  "fixture_sha256": "d02c3a760490a1521273c435c0e84ed9ecb8f418852b37eb605f21f94df51142",
+  "implementation_sha256": "dec2b7b99577d9e3cef1285a3b9d93079291239cc6d32ada307e3fdf4f459961",
+  "matches": 8,
+  "rows": [
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "external_coverage": "unassessed",
+      "id": "complete_reported_counts"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 2,
+          "written": 2
+        }
+      },
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "known_plus_unknown"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {},
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "unknown_only"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {},
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "no_lane_evidence"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {},
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "known_sum_mismatch"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": false
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 0,
+          "written": 0
+        }
+      },
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": false
+      },
+      "external_coverage": "unassessed",
+      "id": "explicit_zero"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {},
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "bool_count"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {},
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "failed_lane_numeric"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 1,
+      "collector_totals": {},
+      "correct": true,
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "known_sum_less_than_written"
+    },
+    {
+      "actual": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 2
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "captured_day_denominator": 2,
+      "collector_totals": {
+        "arxiv": {
+          "hit_minus_written": 3,
+          "reported_lane_hits": 7,
+          "written": 4
+        },
+        "hf_papers": {
+          "hit_minus_written": 0,
+          "reported_lane_hits": 4,
+          "written": 4
+        }
+      },
+      "correct": false,
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 2
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": true
+      },
+      "external_coverage": "unassessed",
+      "id": "mixed_days_denominator"
+    }
+  ],
+  "scope": "synthetic predeclared complete reported lane evidence only; no source completeness or recall"
+}

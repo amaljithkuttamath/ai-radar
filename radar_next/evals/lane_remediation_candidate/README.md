@@ -61,3 +61,56 @@ candidate makes no UI or production changes.
 Eight synthetic boundary tests passed, plus actual historical replay
 byte-identical. Scope is historical metadata-only, not a new coverage audit,
 collection run, validated current diagnosis or external recall estimate.
+
+## Separate synthetic overlap guard candidate
+
+Exact local base commit `91e1a9e767d36be1098330da2dba952e0ecfd07c`;
+original source SHA-256
+`3232a09316c9137ca2945f33e97f614c4bf269579699da209bd0233be708c1a7`.
+The ten-case synthetic fixture was frozen first, before baseline execution
+and before patching. Baseline receipt records 2/10 contract matches; candidate
+records 10/10. This is a designed stress check, not representative accuracy.
+
+A known numeric sum no longer qualifies for hit/write diagnostics without
+nonempty visible lane metadata, successful reported collector/lane status,
+explicit nonnegative integer counts, exact sum reconciliation and a
+nonnegative hit-minus-written. Mixed, absent, contradictory or invalid
+collector-days are omitted; the inferred HF/arXiv overlap is omitted unless
+both corresponding collector-day diagnostics qualify. If any collector-days
+are omitted or absent, the existing meaning string explicitly gives each
+observed collector's eligible day count over all captured days and the
+eligible inferred-overlap day count. The existing schema is unchanged;
+per-capture records permit computing the same denominators. This establishes
+only sufficiency of the reported metadata, not source completeness or recall.
+
+The exact pinned five-day public census produced the exact historical JSON
+output (byte-for-byte) before and after the change. Neither frozen file was
+rewritten. All 5 unknown lane counts there are for lab_blogs, not a collector
+eligible for overlap totals. The old synthetic overlap test previously used
+no lane evidence; it is now explicitly supplied with a known lane record.
+
+No source archive, new corpus, producer, protected gate, external recall,
+publication, or production activation is part of this candidate.
+
+    python -m pytest -q radar_next/evals/lane_remediation_candidate
+
+### V2 adversarial follow-up (separate frozen fixture)
+
+The v2 fixture was frozen before running the exact v1 candidate baseline.
+14 designed cases detect misaligned status synonyms and impossible,
+negative, boolean, missing-operand or inconsistent inferred overlap.
+V1 matches 2/14; v2 matches 14/14. Collector and lane status must now be
+exactly `ok`, matching the local lane taxonomy rather than silently
+accepting other success synonyms. Inferred HF/arXiv overlap also requires
+all three merge operands (arXiv written, HF written and final research
+rows), consistent written counts and exact nonnegative arithmetic, with
+overlap no larger than either written count. This is feasibility of supplied
+arithmetic, not proof of actual overlap.
+
+The original ten-case fixture and receipts remain byte-identical; v2's
+separate replay of that fixture has 8/10 old-label matches, with identical
+per-collector eligibility and hit/write totals in every case. Two formerly
+positive inferred-overlap results are intentionally omitted because the old
+synthetic cases omitted the operands. They are not relabeled or represented
+as unchanged. Exact historical five-day public output remains unchanged
+because its supplied merge operands all reconcile.

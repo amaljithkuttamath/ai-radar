@@ -1,0 +1,439 @@
+{
+  "cases": [
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 7,
+                "status": "ok",
+                "written": 4
+              },
+              "hf_papers": {
+                "reported_lane_items": 2,
+                "status": "ok",
+                "written": 2
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": 1
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 4,
+                "lane": "0",
+                "status": "ok"
+              },
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 3,
+                "lane": "1",
+                "status": "ok"
+              },
+              {
+                "collector": "hf_papers",
+                "eligible_items_reported": 2,
+                "lane": "0",
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": false
+      },
+      "id": "complete_reported_counts"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 7,
+                "status": "ok",
+                "written": 4
+              },
+              "hf_papers": {
+                "reported_lane_items": 2,
+                "status": "ok",
+                "written": 2
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": 1
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 7,
+                "lane": "0",
+                "status": "ok"
+              },
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": null,
+                "lane": "1",
+                "status": "ok"
+              },
+              {
+                "collector": "hf_papers",
+                "eligible_items_reported": 2,
+                "lane": "0",
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {
+          "hf_papers": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "id": "known_plus_unknown"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": null,
+                "status": "ok",
+                "written": 0
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": null
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": null,
+                "lane": "0",
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "id": "unknown_only"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 7,
+                "status": "ok",
+                "written": 4
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": null
+            },
+            "source_lane_census": []
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "id": "no_lane_evidence"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 7,
+                "status": "ok",
+                "written": 4
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": null
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 4,
+                "lane": "0",
+                "status": "ok"
+              },
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 2,
+                "lane": "1",
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "id": "known_sum_mismatch"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 0,
+                "status": "ok",
+                "written": 0
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": null
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 0,
+                "lane": "0",
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1
+        },
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": false
+      },
+      "id": "explicit_zero"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 7,
+                "status": "ok",
+                "written": 4
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": null
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 7,
+                "lane": "0",
+                "status": "ok"
+              },
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": true,
+                "lane": "1",
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "id": "bool_count"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 7,
+                "status": "degraded",
+                "written": 4
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": null
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 7,
+                "lane": "0",
+                "status": "failed"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "id": "failed_lane_numeric"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 4,
+                "status": "ok",
+                "written": 5
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": null
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 4,
+                "lane": "0",
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {},
+        "inferred_overlap_sum": null,
+        "qualified_exclusions": true
+      },
+      "id": "known_sum_less_than_written"
+    },
+    {
+      "census": {
+        "days": [
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 7,
+                "status": "ok",
+                "written": 4
+              },
+              "hf_papers": {
+                "reported_lane_items": 2,
+                "status": "ok",
+                "written": 2
+              }
+            },
+            "date": "2026-12-29",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": 1
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 4,
+                "lane": "0",
+                "status": "ok"
+              },
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 3,
+                "lane": "1",
+                "status": "ok"
+              },
+              {
+                "collector": "hf_papers",
+                "eligible_items_reported": 2,
+                "lane": "0",
+                "status": "ok"
+              }
+            ]
+          },
+          {
+            "collector_counts": {
+              "arxiv": {
+                "reported_lane_items": 7,
+                "status": "ok",
+                "written": 4
+              },
+              "hf_papers": {
+                "reported_lane_items": 2,
+                "status": "ok",
+                "written": 2
+              }
+            },
+            "date": "2026-12-30",
+            "metadata_merge_diagnostic": {
+              "inferred_overlap_hf_arxiv": 1
+            },
+            "source_lane_census": [
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": 7,
+                "lane": "0",
+                "status": "ok"
+              },
+              {
+                "collector": "arxiv",
+                "eligible_items_reported": null,
+                "lane": "1",
+                "status": "ok"
+              },
+              {
+                "collector": "hf_papers",
+                "eligible_items_reported": 2,
+                "lane": "0",
+                "status": "ok"
+              }
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "eligible_by_collector": {
+          "arxiv": 1,
+          "hf_papers": 2
+        },
+        "inferred_overlap_sum": 1,
+        "qualified_exclusions": true
+      },
+      "id": "mixed_days_denominator"
+    }
+  ],
+  "scope": "synthetic predeclared complete reported lane evidence only; no source completeness or recall"
+}
