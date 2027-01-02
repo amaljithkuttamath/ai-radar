@@ -60,6 +60,7 @@ ALIASES={
  "research/decision-revision/":"decision-revision/index.html",
  "research/reader-diagnostic/":"reader-diagnostic/index.html",
  "research/changes/":"change-triage/index.html",
+ "research/packet-diagnostic/":"packet-diagnostic/index.html",
  "source-audit/":"source-audit/index.html",
  "source-coverage/":"source-coverage/index.html",
  "themes/":"themes/index.html",
@@ -101,7 +102,7 @@ class StartHere(unittest.TestCase):
     def test_all_old_routes_and_anchor_targets(self):
         baseline=set(json.loads((HERE/"start_route_baseline.json").read_text())["destinations"])
         destinations={e["attrs"]["href"] for e in self.page.links}|{e["attrs"]["action"] for e in self.page.forms}
-        self.assertEqual(destinations-baseline,{"#method-guide","research/changes/"})
+        self.assertEqual(destinations-baseline,{"#method-guide","research/changes/","research/packet-diagnostic/"})
         self.assertTrue(baseline<=destinations)
         for dest in destinations:
             if dest.startswith("#"):

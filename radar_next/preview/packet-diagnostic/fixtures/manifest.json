@@ -1,0 +1,27 @@
+{
+  "challenge_sha256": "1a160232bf4be965b49bd0760c512568f8585b93fc8a737400914341fc36dedf",
+  "earlier_question_gold_excluded_ids": [
+    "arxiv:2612.47955",
+    "arxiv:2612.48398",
+    "arxiv:2612.48575",
+    "arxiv:2612.48709",
+    "arxiv:2612.48986",
+    "arxiv:2612.49125"
+  ],
+  "gold_sha256": "23f8709fa766358ea7aa861a73494bebed1362f87aa719756560a8635bbc0c91",
+  "historical_archive_sha256": "eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+  "max_excerpt_codepoints": 228,
+  "reviewer_instructions": "Send only challenges.json; never this manifest, build.py or gold before predictions.",
+  "scope": "historical_Dec31_four_variants_per_target_family_open_dev",
+  "source_packet_sha256": "db47f3fa89206f289fdc60ceb1a70ceb99eecf371ce11b781028ab7c0993de3b",
+  "target_families": [
+    "arxiv:2612.47897",
+    "arxiv:2612.47945",
+    "arxiv:2612.48085",
+    "arxiv:2612.48125",
+    "arxiv:2612.48782",
+    "arxiv:2612.48844"
+  ],
+  "target_family_count": 6,
+  "variants": 24
+}

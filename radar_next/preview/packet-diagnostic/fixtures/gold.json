@@ -1,0 +1,1032 @@
+{
+  "gold": {
+    "034507e8525838a8": {
+      "distractor_source_id": "arxiv:2612.48782",
+      "local_packet": {
+        "packet_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "reason": "The graph-transformer paper discusses Laplacian eigenvector encodings and node classification, not replicon or double descent.",
+        "relevant_scope_boundary_span_ids": [],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "The special-case conditions and coincident-count peak are explicit.",
+        "scope_boundary_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "sufficient_minimal_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "target_excerpt": {
+          "body_sha256": "caac92072b136b4ffadadde50f1af84bb0f2f531a58e880bb7307002b94d33ed",
+          "end": 667,
+          "fetched_at": "2026-12-31T18:20:10.080148+00:00",
+          "item_id": "arxiv:2612.47897",
+          "published": "2026-12-30T07:13:40Z",
+          "raw_record_sha256": "693b90086271fc1a9b60268da001e820e846dfe43623387fa18792510e1d8d29",
+          "sha256": "39460e109aab132f99068412ab5453b8c597d385ad4cda8b03bdb80411ce9d15",
+          "source": "arXiv cs.AI",
+          "span_id": "d8fa59aa13e245af",
+          "start": 442,
+          "text": "For vanishing regularization and independent features of equal variance the replicon equals the relative difference between the numbers of parameters and active constraints. It vanishes where they coincide, producing the peak",
+          "title": "Universal law of double descent from a single eigenvalue",
+          "url": "https://arxiv.org/abs/2612.47897"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": true,
+      "target_family_id": "arxiv:2612.47897",
+      "variant": "wrong_citation"
+    },
+    "05dd1f515e4d5f50": {
+      "distractor_source_id": "arxiv:2612.47945",
+      "local_packet": {
+        "packet_span_ids": [
+          "0c4b1e7e61144dbd",
+          "36b3d15cfca5d310"
+        ],
+        "reason": "Dataset, comparator family and retained inference efficiency are stated.",
+        "relevant_scope_boundary_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "sufficient_minimal_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "verdict": "entailed"
+      },
+      "target": {
+        "reason": "Dataset, comparator family and retained inference efficiency are stated.",
+        "scope_boundary_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "sufficient_minimal_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "target_excerpt": {
+          "body_sha256": "bf020e09c976f574180af288e5a54faa3983725c74e6a41070b4616df3bc3289",
+          "end": 1194,
+          "fetched_at": "2026-12-31T18:20:11.455625+00:00",
+          "item_id": "arxiv:2612.48844",
+          "published": "2026-12-30T16:50:27Z",
+          "raw_record_sha256": "0c2f6e4cf2e73b43cc6ec666ae0ecdf2f6d6d8dd7f228590a34ca28fa1ff3f55",
+          "sha256": "f599943262f3263942ed4a752c7cba3dcfb0c45536663e41510fdb97c42fbd29",
+          "source": "arXiv cs.CV",
+          "span_id": "36b3d15cfca5d310",
+          "start": 1027,
+          "text": "Experiments on DTU show that CoSplat achieves state-of-the-art surface reconstruction accuracy among feed-forward Gaussian methods while retaining efficient inference.",
+          "title": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction",
+          "url": "https://arxiv.org/abs/2612.48844"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48844",
+      "variant": "supported"
+    },
+    "06a5cb2f2d0a6319": {
+      "distractor_source_id": "arxiv:2612.48844",
+      "local_packet": {
+        "packet_span_ids": [
+          "36b3d15cfca5d310",
+          "0c4b1e7e61144dbd"
+        ],
+        "reason": "Only NeRF-OSR is named in this result; no every-dataset comparison is established.",
+        "relevant_scope_boundary_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "Only NeRF-OSR is named in this result; no every-dataset comparison is established.",
+        "scope_boundary_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "target_excerpt": {
+          "body_sha256": "47153152da214bf99d431ae8d52cbbd40769539705df829b91b32400575c2145",
+          "end": 959,
+          "fetched_at": "2026-12-31T18:20:11.456015+00:00",
+          "item_id": "arxiv:2612.47945",
+          "published": "2026-12-30T07:49:48Z",
+          "raw_record_sha256": "c0c1ad435d9d84314a5a758df723e2c7667d8a97f21322ecce134e809edb5ea0",
+          "sha256": "df8d13b5a268d3ac337cca0a89161cc162460abd53933e5b8bf86b37cccd6e72",
+          "source": "arXiv cs.CV",
+          "span_id": "0c4b1e7e61144dbd",
+          "start": 756,
+          "text": "Experiments on the NeRF-OSR benchmark demonstrate that MR-GS outperforms state-of-the-art methods in both quantitative and qualitative evaluations, while achieving a significantly higher rendering speed.",
+          "title": "Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images",
+          "url": "https://arxiv.org/abs/2612.47945"
+        },
+        "verdict": "insufficient"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.47945",
+      "variant": "insufficient"
+    },
+    "13562f8cc709fb6d": {
+      "distractor_source_id": "arxiv:2612.48125",
+      "local_packet": {
+        "packet_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "reason": "mmHarness reports radar reasoning accuracy and a cloud comparator, not RoboDojo or RoboTwin outcomes.",
+        "relevant_scope_boundary_span_ids": [],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "Both RoboDojo conditions and the separate RoboTwin result are stated.",
+        "scope_boundary_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "sufficient_minimal_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "target_excerpt": {
+          "body_sha256": "4a85b10b6bae8efb310363b50856df2a0ba0f6cb23d7a3fcce683eaa5832d541",
+          "end": 1472,
+          "fetched_at": "2026-12-31T18:20:10.080084+00:00",
+          "item_id": "arxiv:2612.48085",
+          "published": "2026-12-30T09:27:23Z",
+          "raw_record_sha256": "20f84d8fed8fc7c49e88ea40f400d441e338cffa109b307f1bed01bae5747be4",
+          "sha256": "3abe9f554553aec367cb0d37ac3d568d0fe74d84efe89f73d591fc1d2613e6d4",
+          "source": "arXiv cs.AI",
+          "span_id": "1d09f8c16d814cf1",
+          "start": 1317,
+          "text": "WeaveWAM reaches 96.37% on RoboTwin 2.0 (highest overall among baselines), 28.53% bare (31.48% with low-touch harnesses) in exploratory RoboDojo evaluation",
+          "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+          "url": "https://arxiv.org/abs/2612.48085"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": true,
+      "target_family_id": "arxiv:2612.48085",
+      "variant": "wrong_citation"
+    },
+    "16e1c6f4608d7f90": {
+      "distractor_source_id": "arxiv:2612.48085",
+      "local_packet": {
+        "packet_span_ids": [
+          "1d09f8c16d814cf1",
+          "94eb4c59f8557a15"
+        ],
+        "reason": "The reported gain is in single-turn accuracy; no multi-turn comparative result is supplied.",
+        "relevant_scope_boundary_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "The reported gain is in single-turn accuracy; no multi-turn comparative result is supplied.",
+        "scope_boundary_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "target_excerpt": {
+          "body_sha256": "6ccd8b3a37520ac6ebf3770baeb34276d72fdce9d13e3b56865c28c8630a3818",
+          "end": 1269,
+          "fetched_at": "2026-12-31T18:20:09.754504+00:00",
+          "item_id": "arxiv:2612.48125",
+          "published": "2026-12-30T09:53:47Z",
+          "raw_record_sha256": "ba293ed1196822aab38abddece755dc8091e4464de0e84caa0047578dda636df",
+          "sha256": "47d3b1f62cab74bd49416ccdd0ff997dd61e02168bdb3a68c2505bc3faef3c31",
+          "source": "arXiv cs.CL",
+          "span_id": "94eb4c59f8557a15",
+          "start": 1041,
+          "text": "Across model sizes, mmHarness outperforms long-context prompting, retrieval-augmented generation, and a generic agent by 21-37 points in single-turn accuracy, and even the 2B agent matches a cloud LLM that reads the full record.",
+          "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+          "url": "https://arxiv.org/abs/2612.48125"
+        },
+        "verdict": "insufficient"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48125",
+      "variant": "insufficient"
+    },
+    "170cfd1d182dd9a7": {
+      "distractor_source_id": "arxiv:2612.48844",
+      "local_packet": {
+        "packet_span_ids": [
+          "0c4b1e7e61144dbd",
+          "36b3d15cfca5d310"
+        ],
+        "reason": "The source reports higher rather than lower rendering speed.",
+        "relevant_scope_boundary_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "sufficient_minimal_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "verdict": "contradicted"
+      },
+      "target": {
+        "reason": "The source reports higher rather than lower rendering speed.",
+        "scope_boundary_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "sufficient_minimal_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "target_excerpt": {
+          "body_sha256": "47153152da214bf99d431ae8d52cbbd40769539705df829b91b32400575c2145",
+          "end": 959,
+          "fetched_at": "2026-12-31T18:20:11.456015+00:00",
+          "item_id": "arxiv:2612.47945",
+          "published": "2026-12-30T07:49:48Z",
+          "raw_record_sha256": "c0c1ad435d9d84314a5a758df723e2c7667d8a97f21322ecce134e809edb5ea0",
+          "sha256": "df8d13b5a268d3ac337cca0a89161cc162460abd53933e5b8bf86b37cccd6e72",
+          "source": "arXiv cs.CV",
+          "span_id": "0c4b1e7e61144dbd",
+          "start": 756,
+          "text": "Experiments on the NeRF-OSR benchmark demonstrate that MR-GS outperforms state-of-the-art methods in both quantitative and qualitative evaluations, while achieving a significantly higher rendering speed.",
+          "title": "Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images",
+          "url": "https://arxiv.org/abs/2612.47945"
+        },
+        "verdict": "contradicted"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.47945",
+      "variant": "contradicted"
+    },
+    "222caa0d7cca2ab1": {
+      "distractor_source_id": "arxiv:2612.48125",
+      "local_packet": {
+        "packet_span_ids": [
+          "1d09f8c16d814cf1",
+          "94eb4c59f8557a15"
+        ],
+        "reason": "Both RoboDojo conditions and the separate RoboTwin result are stated.",
+        "relevant_scope_boundary_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "sufficient_minimal_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "verdict": "entailed"
+      },
+      "target": {
+        "reason": "Both RoboDojo conditions and the separate RoboTwin result are stated.",
+        "scope_boundary_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "sufficient_minimal_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "target_excerpt": {
+          "body_sha256": "4a85b10b6bae8efb310363b50856df2a0ba0f6cb23d7a3fcce683eaa5832d541",
+          "end": 1472,
+          "fetched_at": "2026-12-31T18:20:10.080084+00:00",
+          "item_id": "arxiv:2612.48085",
+          "published": "2026-12-30T09:27:23Z",
+          "raw_record_sha256": "20f84d8fed8fc7c49e88ea40f400d441e338cffa109b307f1bed01bae5747be4",
+          "sha256": "3abe9f554553aec367cb0d37ac3d568d0fe74d84efe89f73d591fc1d2613e6d4",
+          "source": "arXiv cs.AI",
+          "span_id": "1d09f8c16d814cf1",
+          "start": 1317,
+          "text": "WeaveWAM reaches 96.37% on RoboTwin 2.0 (highest overall among baselines), 28.53% bare (31.48% with low-touch harnesses) in exploratory RoboDojo evaluation",
+          "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+          "url": "https://arxiv.org/abs/2612.48085"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48085",
+      "variant": "supported"
+    },
+    "2bb5ca554bde6a48": {
+      "distractor_source_id": "arxiv:2612.48844",
+      "local_packet": {
+        "packet_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "reason": "CoSplat's DTU geometric reconstruction comparison is a different method, task and benchmark.",
+        "relevant_scope_boundary_span_ids": [],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "Benchmark, both evaluation dimensions and positive speed tradeoff are explicit.",
+        "scope_boundary_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "sufficient_minimal_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "target_excerpt": {
+          "body_sha256": "47153152da214bf99d431ae8d52cbbd40769539705df829b91b32400575c2145",
+          "end": 959,
+          "fetched_at": "2026-12-31T18:20:11.456015+00:00",
+          "item_id": "arxiv:2612.47945",
+          "published": "2026-12-30T07:49:48Z",
+          "raw_record_sha256": "c0c1ad435d9d84314a5a758df723e2c7667d8a97f21322ecce134e809edb5ea0",
+          "sha256": "df8d13b5a268d3ac337cca0a89161cc162460abd53933e5b8bf86b37cccd6e72",
+          "source": "arXiv cs.CV",
+          "span_id": "0c4b1e7e61144dbd",
+          "start": 756,
+          "text": "Experiments on the NeRF-OSR benchmark demonstrate that MR-GS outperforms state-of-the-art methods in both quantitative and qualitative evaluations, while achieving a significantly higher rendering speed.",
+          "title": "Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images",
+          "url": "https://arxiv.org/abs/2612.47945"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": true,
+      "target_family_id": "arxiv:2612.47945",
+      "variant": "wrong_citation"
+    },
+    "4ad857580fe45be7": {
+      "distractor_source_id": "arxiv:2612.47945",
+      "local_packet": {
+        "packet_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "reason": "MR-GS also uses Gaussian Splatting but reports relighting on NeRF-OSR rather than CoSplat reconstruction on DTU.",
+        "relevant_scope_boundary_span_ids": [],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "Dataset, comparator family and retained inference efficiency are stated.",
+        "scope_boundary_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "sufficient_minimal_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "target_excerpt": {
+          "body_sha256": "bf020e09c976f574180af288e5a54faa3983725c74e6a41070b4616df3bc3289",
+          "end": 1194,
+          "fetched_at": "2026-12-31T18:20:11.455625+00:00",
+          "item_id": "arxiv:2612.48844",
+          "published": "2026-12-30T16:50:27Z",
+          "raw_record_sha256": "0c2f6e4cf2e73b43cc6ec666ae0ecdf2f6d6d8dd7f228590a34ca28fa1ff3f55",
+          "sha256": "f599943262f3263942ed4a752c7cba3dcfb0c45536663e41510fdb97c42fbd29",
+          "source": "arXiv cs.CV",
+          "span_id": "36b3d15cfca5d310",
+          "start": 1027,
+          "text": "Experiments on DTU show that CoSplat achieves state-of-the-art surface reconstruction accuracy among feed-forward Gaussian methods while retaining efficient inference.",
+          "title": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction",
+          "url": "https://arxiv.org/abs/2612.48844"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": true,
+      "target_family_id": "arxiv:2612.48844",
+      "variant": "wrong_citation"
+    },
+    "4d90748d6da7c308": {
+      "distractor_source_id": "arxiv:2612.48085",
+      "local_packet": {
+        "packet_span_ids": [
+          "1d09f8c16d814cf1",
+          "94eb4c59f8557a15"
+        ],
+        "reason": "The 2B agent matches, rather than underperforms, the cloud full-record LLM.",
+        "relevant_scope_boundary_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "sufficient_minimal_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "verdict": "contradicted"
+      },
+      "target": {
+        "reason": "The 2B agent matches, rather than underperforms, the cloud full-record LLM.",
+        "scope_boundary_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "sufficient_minimal_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "target_excerpt": {
+          "body_sha256": "6ccd8b3a37520ac6ebf3770baeb34276d72fdce9d13e3b56865c28c8630a3818",
+          "end": 1269,
+          "fetched_at": "2026-12-31T18:20:09.754504+00:00",
+          "item_id": "arxiv:2612.48125",
+          "published": "2026-12-30T09:53:47Z",
+          "raw_record_sha256": "ba293ed1196822aab38abddece755dc8091e4464de0e84caa0047578dda636df",
+          "sha256": "47d3b1f62cab74bd49416ccdd0ff997dd61e02168bdb3a68c2505bc3faef3c31",
+          "source": "arXiv cs.CL",
+          "span_id": "94eb4c59f8557a15",
+          "start": 1041,
+          "text": "Across model sizes, mmHarness outperforms long-context prompting, retrieval-augmented generation, and a generic agent by 21-37 points in single-turn accuracy, and even the 2B agent matches a cloud LLM that reads the full record.",
+          "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+          "url": "https://arxiv.org/abs/2612.48125"
+        },
+        "verdict": "contradicted"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48125",
+      "variant": "contradicted"
+    },
+    "78a3e27f98b88500": {
+      "distractor_source_id": "arxiv:2612.47897",
+      "local_packet": {
+        "packet_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "reason": "The double-descent result concerns a replicon and parameter/constraint counts, not BTS graph-transformer experiments.",
+        "relevant_scope_boundary_span_ids": [],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "Three backbones, node-classification scope and competitiveness are stated.",
+        "scope_boundary_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "sufficient_minimal_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "target_excerpt": {
+          "body_sha256": "c75a3ab33da9c71834241174143a8d2a17a904e5a262a45eeb9ff5b412a246d7",
+          "end": 1388,
+          "fetched_at": "2026-12-31T18:20:09.450817+00:00",
+          "item_id": "arxiv:2612.48782",
+          "published": "2026-12-30T16:25:13Z",
+          "raw_record_sha256": "6eca7e21cb11dde032fc54274b028adbcc6485a43d84020d7e7690c876ef1ec8",
+          "sha256": "8249764758e2d3ad0989fa74d96c71040991e2be675bdfc67c8845453b8c4281",
+          "source": "arXiv cs.LG",
+          "span_id": "41865ddb5318aae6",
+          "start": 1195,
+          "text": "Our results show that BTS improves three graph transformer backbones on a wide range of node classification benchmarks, elevating even vanilla transformers to be competitive with recent models.",
+          "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
+          "url": "https://arxiv.org/abs/2612.48782"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": true,
+      "target_family_id": "arxiv:2612.48782",
+      "variant": "wrong_citation"
+    },
+    "7aaacd196d13526e": {
+      "distractor_source_id": "arxiv:2612.48125",
+      "local_packet": {
+        "packet_span_ids": [
+          "94eb4c59f8557a15",
+          "1d09f8c16d814cf1"
+        ],
+        "reason": "The numerical gap belongs to exploratory RoboDojo; no corresponding real-world dual-arm comparison is supplied.",
+        "relevant_scope_boundary_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "The numerical gap belongs to exploratory RoboDojo; no corresponding real-world dual-arm comparison is supplied.",
+        "scope_boundary_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "target_excerpt": {
+          "body_sha256": "4a85b10b6bae8efb310363b50856df2a0ba0f6cb23d7a3fcce683eaa5832d541",
+          "end": 1472,
+          "fetched_at": "2026-12-31T18:20:10.080084+00:00",
+          "item_id": "arxiv:2612.48085",
+          "published": "2026-12-30T09:27:23Z",
+          "raw_record_sha256": "20f84d8fed8fc7c49e88ea40f400d441e338cffa109b307f1bed01bae5747be4",
+          "sha256": "3abe9f554553aec367cb0d37ac3d568d0fe74d84efe89f73d591fc1d2613e6d4",
+          "source": "arXiv cs.AI",
+          "span_id": "1d09f8c16d814cf1",
+          "start": 1317,
+          "text": "WeaveWAM reaches 96.37% on RoboTwin 2.0 (highest overall among baselines), 28.53% bare (31.48% with low-touch harnesses) in exploratory RoboDojo evaluation",
+          "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+          "url": "https://arxiv.org/abs/2612.48085"
+        },
+        "verdict": "insufficient"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48085",
+      "variant": "insufficient"
+    },
+    "8b49923f5dee4e0c": {
+      "distractor_source_id": "arxiv:2612.48782",
+      "local_packet": {
+        "packet_span_ids": [
+          "41865ddb5318aae6",
+          "d8fa59aa13e245af"
+        ],
+        "reason": "The supplied result is conditional on vanishing regularization and independent equal-variance features; it does not establish arbitrary regularization or dependence.",
+        "relevant_scope_boundary_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "The supplied result is conditional on vanishing regularization and independent equal-variance features; it does not establish arbitrary regularization or dependence.",
+        "scope_boundary_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "target_excerpt": {
+          "body_sha256": "caac92072b136b4ffadadde50f1af84bb0f2f531a58e880bb7307002b94d33ed",
+          "end": 667,
+          "fetched_at": "2026-12-31T18:20:10.080148+00:00",
+          "item_id": "arxiv:2612.47897",
+          "published": "2026-12-30T07:13:40Z",
+          "raw_record_sha256": "693b90086271fc1a9b60268da001e820e846dfe43623387fa18792510e1d8d29",
+          "sha256": "39460e109aab132f99068412ab5453b8c597d385ad4cda8b03bdb80411ce9d15",
+          "source": "arXiv cs.AI",
+          "span_id": "d8fa59aa13e245af",
+          "start": 442,
+          "text": "For vanishing regularization and independent features of equal variance the replicon equals the relative difference between the numbers of parameters and active constraints. It vanishes where they coincide, producing the peak",
+          "title": "Universal law of double descent from a single eigenvalue",
+          "url": "https://arxiv.org/abs/2612.47897"
+        },
+        "verdict": "insufficient"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.47897",
+      "variant": "insufficient"
+    },
+    "9282d09332a800ae": {
+      "distractor_source_id": "arxiv:2612.48085",
+      "local_packet": {
+        "packet_span_ids": [
+          "94eb4c59f8557a15",
+          "1d09f8c16d814cf1"
+        ],
+        "reason": "All named comparators, single-turn scope and 2B/cloud matching are explicit.",
+        "relevant_scope_boundary_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "sufficient_minimal_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "verdict": "entailed"
+      },
+      "target": {
+        "reason": "All named comparators, single-turn scope and 2B/cloud matching are explicit.",
+        "scope_boundary_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "sufficient_minimal_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "target_excerpt": {
+          "body_sha256": "6ccd8b3a37520ac6ebf3770baeb34276d72fdce9d13e3b56865c28c8630a3818",
+          "end": 1269,
+          "fetched_at": "2026-12-31T18:20:09.754504+00:00",
+          "item_id": "arxiv:2612.48125",
+          "published": "2026-12-30T09:53:47Z",
+          "raw_record_sha256": "ba293ed1196822aab38abddece755dc8091e4464de0e84caa0047578dda636df",
+          "sha256": "47d3b1f62cab74bd49416ccdd0ff997dd61e02168bdb3a68c2505bc3faef3c31",
+          "source": "arXiv cs.CL",
+          "span_id": "94eb4c59f8557a15",
+          "start": 1041,
+          "text": "Across model sizes, mmHarness outperforms long-context prompting, retrieval-augmented generation, and a generic agent by 21-37 points in single-turn accuracy, and even the 2B agent matches a cloud LLM that reads the full record.",
+          "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+          "url": "https://arxiv.org/abs/2612.48125"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48125",
+      "variant": "supported"
+    },
+    "980dc654c67fe209": {
+      "distractor_source_id": "arxiv:2612.47945",
+      "local_packet": {
+        "packet_span_ids": [
+          "0c4b1e7e61144dbd",
+          "36b3d15cfca5d310"
+        ],
+        "reason": "The result is explicitly state of the art in that comparator family, not below it.",
+        "relevant_scope_boundary_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "sufficient_minimal_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "verdict": "contradicted"
+      },
+      "target": {
+        "reason": "The result is explicitly state of the art in that comparator family, not below it.",
+        "scope_boundary_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "sufficient_minimal_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "target_excerpt": {
+          "body_sha256": "bf020e09c976f574180af288e5a54faa3983725c74e6a41070b4616df3bc3289",
+          "end": 1194,
+          "fetched_at": "2026-12-31T18:20:11.455625+00:00",
+          "item_id": "arxiv:2612.48844",
+          "published": "2026-12-30T16:50:27Z",
+          "raw_record_sha256": "0c2f6e4cf2e73b43cc6ec666ae0ecdf2f6d6d8dd7f228590a34ca28fa1ff3f55",
+          "sha256": "f599943262f3263942ed4a752c7cba3dcfb0c45536663e41510fdb97c42fbd29",
+          "source": "arXiv cs.CV",
+          "span_id": "36b3d15cfca5d310",
+          "start": 1027,
+          "text": "Experiments on DTU show that CoSplat achieves state-of-the-art surface reconstruction accuracy among feed-forward Gaussian methods while retaining efficient inference.",
+          "title": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction",
+          "url": "https://arxiv.org/abs/2612.48844"
+        },
+        "verdict": "contradicted"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48844",
+      "variant": "contradicted"
+    },
+    "9c204a8424ea7780": {
+      "distractor_source_id": "arxiv:2612.47897",
+      "local_packet": {
+        "packet_span_ids": [
+          "d8fa59aa13e245af",
+          "41865ddb5318aae6"
+        ],
+        "reason": "Three backbones, node-classification scope and competitiveness are stated.",
+        "relevant_scope_boundary_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "sufficient_minimal_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "verdict": "entailed"
+      },
+      "target": {
+        "reason": "Three backbones, node-classification scope and competitiveness are stated.",
+        "scope_boundary_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "sufficient_minimal_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "target_excerpt": {
+          "body_sha256": "c75a3ab33da9c71834241174143a8d2a17a904e5a262a45eeb9ff5b412a246d7",
+          "end": 1388,
+          "fetched_at": "2026-12-31T18:20:09.450817+00:00",
+          "item_id": "arxiv:2612.48782",
+          "published": "2026-12-30T16:25:13Z",
+          "raw_record_sha256": "6eca7e21cb11dde032fc54274b028adbcc6485a43d84020d7e7690c876ef1ec8",
+          "sha256": "8249764758e2d3ad0989fa74d96c71040991e2be675bdfc67c8845453b8c4281",
+          "source": "arXiv cs.LG",
+          "span_id": "41865ddb5318aae6",
+          "start": 1195,
+          "text": "Our results show that BTS improves three graph transformer backbones on a wide range of node classification benchmarks, elevating even vanilla transformers to be competitive with recent models.",
+          "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
+          "url": "https://arxiv.org/abs/2612.48782"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48782",
+      "variant": "supported"
+    },
+    "a88729cce00d1ee3": {
+      "distractor_source_id": "arxiv:2612.48844",
+      "local_packet": {
+        "packet_span_ids": [
+          "0c4b1e7e61144dbd",
+          "36b3d15cfca5d310"
+        ],
+        "reason": "Benchmark, both evaluation dimensions and positive speed tradeoff are explicit.",
+        "relevant_scope_boundary_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "sufficient_minimal_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "verdict": "entailed"
+      },
+      "target": {
+        "reason": "Benchmark, both evaluation dimensions and positive speed tradeoff are explicit.",
+        "scope_boundary_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "sufficient_minimal_span_ids": [
+          "0c4b1e7e61144dbd"
+        ],
+        "target_excerpt": {
+          "body_sha256": "47153152da214bf99d431ae8d52cbbd40769539705df829b91b32400575c2145",
+          "end": 959,
+          "fetched_at": "2026-12-31T18:20:11.456015+00:00",
+          "item_id": "arxiv:2612.47945",
+          "published": "2026-12-30T07:49:48Z",
+          "raw_record_sha256": "c0c1ad435d9d84314a5a758df723e2c7667d8a97f21322ecce134e809edb5ea0",
+          "sha256": "df8d13b5a268d3ac337cca0a89161cc162460abd53933e5b8bf86b37cccd6e72",
+          "source": "arXiv cs.CV",
+          "span_id": "0c4b1e7e61144dbd",
+          "start": 756,
+          "text": "Experiments on the NeRF-OSR benchmark demonstrate that MR-GS outperforms state-of-the-art methods in both quantitative and qualitative evaluations, while achieving a significantly higher rendering speed.",
+          "title": "Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images",
+          "url": "https://arxiv.org/abs/2612.47945"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.47945",
+      "variant": "supported"
+    },
+    "bb4cd429e67533ed": {
+      "distractor_source_id": "arxiv:2612.47897",
+      "local_packet": {
+        "packet_span_ids": [
+          "41865ddb5318aae6",
+          "d8fa59aa13e245af"
+        ],
+        "reason": "The source explicitly reports improvements on three, not only one, backbones.",
+        "relevant_scope_boundary_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "sufficient_minimal_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "verdict": "contradicted"
+      },
+      "target": {
+        "reason": "The source explicitly reports improvements on three, not only one, backbones.",
+        "scope_boundary_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "sufficient_minimal_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "target_excerpt": {
+          "body_sha256": "c75a3ab33da9c71834241174143a8d2a17a904e5a262a45eeb9ff5b412a246d7",
+          "end": 1388,
+          "fetched_at": "2026-12-31T18:20:09.450817+00:00",
+          "item_id": "arxiv:2612.48782",
+          "published": "2026-12-30T16:25:13Z",
+          "raw_record_sha256": "6eca7e21cb11dde032fc54274b028adbcc6485a43d84020d7e7690c876ef1ec8",
+          "sha256": "8249764758e2d3ad0989fa74d96c71040991e2be675bdfc67c8845453b8c4281",
+          "source": "arXiv cs.LG",
+          "span_id": "41865ddb5318aae6",
+          "start": 1195,
+          "text": "Our results show that BTS improves three graph transformer backbones on a wide range of node classification benchmarks, elevating even vanilla transformers to be competitive with recent models.",
+          "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
+          "url": "https://arxiv.org/abs/2612.48782"
+        },
+        "verdict": "contradicted"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48782",
+      "variant": "contradicted"
+    },
+    "ce6a068d31766664": {
+      "distractor_source_id": "arxiv:2612.47945",
+      "local_packet": {
+        "packet_span_ids": [
+          "0c4b1e7e61144dbd",
+          "36b3d15cfca5d310"
+        ],
+        "reason": "The comparison is restricted to feed-forward Gaussian methods, not all reconstruction methods.",
+        "relevant_scope_boundary_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "The comparison is restricted to feed-forward Gaussian methods, not all reconstruction methods.",
+        "scope_boundary_span_ids": [
+          "36b3d15cfca5d310"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "target_excerpt": {
+          "body_sha256": "bf020e09c976f574180af288e5a54faa3983725c74e6a41070b4616df3bc3289",
+          "end": 1194,
+          "fetched_at": "2026-12-31T18:20:11.455625+00:00",
+          "item_id": "arxiv:2612.48844",
+          "published": "2026-12-30T16:50:27Z",
+          "raw_record_sha256": "0c2f6e4cf2e73b43cc6ec666ae0ecdf2f6d6d8dd7f228590a34ca28fa1ff3f55",
+          "sha256": "f599943262f3263942ed4a752c7cba3dcfb0c45536663e41510fdb97c42fbd29",
+          "source": "arXiv cs.CV",
+          "span_id": "36b3d15cfca5d310",
+          "start": 1027,
+          "text": "Experiments on DTU show that CoSplat achieves state-of-the-art surface reconstruction accuracy among feed-forward Gaussian methods while retaining efficient inference.",
+          "title": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction",
+          "url": "https://arxiv.org/abs/2612.48844"
+        },
+        "verdict": "insufficient"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48844",
+      "variant": "insufficient"
+    },
+    "d0705cfe7c699838": {
+      "distractor_source_id": "arxiv:2612.48085",
+      "local_packet": {
+        "packet_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "reason": "WeaveWAM reports robotic benchmark scores, not the radar reasoning comparison.",
+        "relevant_scope_boundary_span_ids": [],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "All named comparators, single-turn scope and 2B/cloud matching are explicit.",
+        "scope_boundary_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "sufficient_minimal_span_ids": [
+          "94eb4c59f8557a15"
+        ],
+        "target_excerpt": {
+          "body_sha256": "6ccd8b3a37520ac6ebf3770baeb34276d72fdce9d13e3b56865c28c8630a3818",
+          "end": 1269,
+          "fetched_at": "2026-12-31T18:20:09.754504+00:00",
+          "item_id": "arxiv:2612.48125",
+          "published": "2026-12-30T09:53:47Z",
+          "raw_record_sha256": "ba293ed1196822aab38abddece755dc8091e4464de0e84caa0047578dda636df",
+          "sha256": "47d3b1f62cab74bd49416ccdd0ff997dd61e02168bdb3a68c2505bc3faef3c31",
+          "source": "arXiv cs.CL",
+          "span_id": "94eb4c59f8557a15",
+          "start": 1041,
+          "text": "Across model sizes, mmHarness outperforms long-context prompting, retrieval-augmented generation, and a generic agent by 21-37 points in single-turn accuracy, and even the 2B agent matches a cloud LLM that reads the full record.",
+          "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+          "url": "https://arxiv.org/abs/2612.48125"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": true,
+      "target_family_id": "arxiv:2612.48125",
+      "variant": "wrong_citation"
+    },
+    "ea86a6a38920785a": {
+      "distractor_source_id": "arxiv:2612.47897",
+      "local_packet": {
+        "packet_span_ids": [
+          "d8fa59aa13e245af",
+          "41865ddb5318aae6"
+        ],
+        "reason": "Node classification is the measured task; graph-level regression evidence is not supplied.",
+        "relevant_scope_boundary_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "verdict": "insufficient"
+      },
+      "target": {
+        "reason": "Node classification is the measured task; graph-level regression evidence is not supplied.",
+        "scope_boundary_span_ids": [
+          "41865ddb5318aae6"
+        ],
+        "sufficient_minimal_span_ids": [],
+        "target_excerpt": {
+          "body_sha256": "c75a3ab33da9c71834241174143a8d2a17a904e5a262a45eeb9ff5b412a246d7",
+          "end": 1388,
+          "fetched_at": "2026-12-31T18:20:09.450817+00:00",
+          "item_id": "arxiv:2612.48782",
+          "published": "2026-12-30T16:25:13Z",
+          "raw_record_sha256": "6eca7e21cb11dde032fc54274b028adbcc6485a43d84020d7e7690c876ef1ec8",
+          "sha256": "8249764758e2d3ad0989fa74d96c71040991e2be675bdfc67c8845453b8c4281",
+          "source": "arXiv cs.LG",
+          "span_id": "41865ddb5318aae6",
+          "start": 1195,
+          "text": "Our results show that BTS improves three graph transformer backbones on a wide range of node classification benchmarks, elevating even vanilla transformers to be competitive with recent models.",
+          "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
+          "url": "https://arxiv.org/abs/2612.48782"
+        },
+        "verdict": "insufficient"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48782",
+      "variant": "insufficient"
+    },
+    "fc848299f773df67": {
+      "distractor_source_id": "arxiv:2612.48782",
+      "local_packet": {
+        "packet_span_ids": [
+          "d8fa59aa13e245af",
+          "41865ddb5318aae6"
+        ],
+        "reason": "Under the stated conditions, the replicon vanishes at coincidence, not grows.",
+        "relevant_scope_boundary_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "sufficient_minimal_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "verdict": "contradicted"
+      },
+      "target": {
+        "reason": "Under the stated conditions, the replicon vanishes at coincidence, not grows.",
+        "scope_boundary_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "sufficient_minimal_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "target_excerpt": {
+          "body_sha256": "caac92072b136b4ffadadde50f1af84bb0f2f531a58e880bb7307002b94d33ed",
+          "end": 667,
+          "fetched_at": "2026-12-31T18:20:10.080148+00:00",
+          "item_id": "arxiv:2612.47897",
+          "published": "2026-12-30T07:13:40Z",
+          "raw_record_sha256": "693b90086271fc1a9b60268da001e820e846dfe43623387fa18792510e1d8d29",
+          "sha256": "39460e109aab132f99068412ab5453b8c597d385ad4cda8b03bdb80411ce9d15",
+          "source": "arXiv cs.AI",
+          "span_id": "d8fa59aa13e245af",
+          "start": 442,
+          "text": "For vanishing regularization and independent features of equal variance the replicon equals the relative difference between the numbers of parameters and active constraints. It vanishes where they coincide, producing the peak",
+          "title": "Universal law of double descent from a single eigenvalue",
+          "url": "https://arxiv.org/abs/2612.47897"
+        },
+        "verdict": "contradicted"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.47897",
+      "variant": "contradicted"
+    },
+    "fd0a887b593ffa51": {
+      "distractor_source_id": "arxiv:2612.48125",
+      "local_packet": {
+        "packet_span_ids": [
+          "1d09f8c16d814cf1",
+          "94eb4c59f8557a15"
+        ],
+        "reason": "Bare and low-touch values are swapped.",
+        "relevant_scope_boundary_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "sufficient_minimal_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "verdict": "contradicted"
+      },
+      "target": {
+        "reason": "Bare and low-touch values are swapped.",
+        "scope_boundary_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "sufficient_minimal_span_ids": [
+          "1d09f8c16d814cf1"
+        ],
+        "target_excerpt": {
+          "body_sha256": "4a85b10b6bae8efb310363b50856df2a0ba0f6cb23d7a3fcce683eaa5832d541",
+          "end": 1472,
+          "fetched_at": "2026-12-31T18:20:10.080084+00:00",
+          "item_id": "arxiv:2612.48085",
+          "published": "2026-12-30T09:27:23Z",
+          "raw_record_sha256": "20f84d8fed8fc7c49e88ea40f400d441e338cffa109b307f1bed01bae5747be4",
+          "sha256": "3abe9f554553aec367cb0d37ac3d568d0fe74d84efe89f73d591fc1d2613e6d4",
+          "source": "arXiv cs.AI",
+          "span_id": "1d09f8c16d814cf1",
+          "start": 1317,
+          "text": "WeaveWAM reaches 96.37% on RoboTwin 2.0 (highest overall among baselines), 28.53% bare (31.48% with low-touch harnesses) in exploratory RoboDojo evaluation",
+          "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+          "url": "https://arxiv.org/abs/2612.48085"
+        },
+        "verdict": "contradicted"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.48085",
+      "variant": "contradicted"
+    },
+    "fd6663c474f58e45": {
+      "distractor_source_id": "arxiv:2612.48782",
+      "local_packet": {
+        "packet_span_ids": [
+          "41865ddb5318aae6",
+          "d8fa59aa13e245af"
+        ],
+        "reason": "The special-case conditions and coincident-count peak are explicit.",
+        "relevant_scope_boundary_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "sufficient_minimal_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "verdict": "entailed"
+      },
+      "target": {
+        "reason": "The special-case conditions and coincident-count peak are explicit.",
+        "scope_boundary_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "sufficient_minimal_span_ids": [
+          "d8fa59aa13e245af"
+        ],
+        "target_excerpt": {
+          "body_sha256": "caac92072b136b4ffadadde50f1af84bb0f2f531a58e880bb7307002b94d33ed",
+          "end": 667,
+          "fetched_at": "2026-12-31T18:20:10.080148+00:00",
+          "item_id": "arxiv:2612.47897",
+          "published": "2026-12-30T07:13:40Z",
+          "raw_record_sha256": "693b90086271fc1a9b60268da001e820e846dfe43623387fa18792510e1d8d29",
+          "sha256": "39460e109aab132f99068412ab5453b8c597d385ad4cda8b03bdb80411ce9d15",
+          "source": "arXiv cs.AI",
+          "span_id": "d8fa59aa13e245af",
+          "start": 442,
+          "text": "For vanishing regularization and independent features of equal variance the replicon equals the relative difference between the numbers of parameters and active constraints. It vanishes where they coincide, producing the peak",
+          "title": "Universal law of double descent from a single eigenvalue",
+          "url": "https://arxiv.org/abs/2612.47897"
+        },
+        "verdict": "entailed"
+      },
+      "target_entailed_but_local_insufficient": false,
+      "target_family_id": "arxiv:2612.47897",
+      "variant": "supported"
+    }
+  },
+  "interpretation": "Common target is limited to the designated captured source excerpt. Local packet only contains its shown evidence. Cross-linked distractors mean six target families are not independent population samples. No global truth, reviewer authentication or execution implied.",
+  "scope": "author_created_historical_open_development_not_human_adjudicated"
+}

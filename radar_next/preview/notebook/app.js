@@ -304,6 +304,60 @@ function evidenceReceiptExport(p){
  });
  wrap.append(button,feedback);return wrap;
 }
+function capturedChangeReview(p){
+ const panel=detail("Review later captured changes · read only");panel.className="capture-review";panel.id="capture-review";
+ panel.append(el("p","Compare each item's saved exact cutoff and selected After receipt with later frozen capture membership. This does not broaden the saved scope, change a note/decision, trigger reminders, or assess materiality.","sub"));
+ const global=el("a","Browse all historical capture changes");global.href="../research/changes/";panel.append(global);
+ if(p.decision){
+   const criterion=el("p","Review changes manually against your saved Revisit when… criterion. No automatic condition matching or decision change.","claim-note");
+   const link=el("a","View your reader decision");link.href="#reader-decision";criterion.append(document.createTextNode(" "),link);panel.append(criterion);
+ }
+ if(!catalog){panel.append(el("p","No frozen evidence loaded. Use the existing Load captured evidence action first; this review never fetches anything.","sub"));return panel}
+ let dates;try{dates=RadarChangeReview.dates(catalog)}catch{panel.append(el("p","Loaded capture dates unavailable or malformed; no review inferred.","claim-note"));return panel}
+ const form=el("div",undefined,"review-controls"),label=el("label","Later frozen cutoff UTC");label.htmlFor="review-later-cutoff";
+ const select=el("select");select.id="review-later-cutoff";option(select,"","Choose cutoff");
+ const laterDates=dates.filter(d=>p.evidence.some(e=>dates.includes(e.asOf)&&e.asOf<d));laterDates.forEach(d=>option(select,d,d));select.value="";
+ if(!laterDates.length)panel.append(el("p","No later frozen date is available for any attached exact saved cutoff. All-frozen-date scopes have no historical review baseline.","sub"));
+ const run=el("button","Review captured changes");run.type="button";run.id="run-capture-review";run.disabled=true;
+ const output=el("div",undefined,"review-output");output.id="capture-review-output";output.setAttribute("aria-live","polite");
+ select.addEventListener("change",()=>{output.replaceChildren();run.disabled=!select.value});
+ function receiptLine(r){
+   if(!r)return "";
+   return r.capture_date+" · observed "+r.observed_at_utc+" · "+r.observation+" · reported body SHA "+(r.body_sha256||"withheld")+" · source version "+(r.source_version||"not recorded in captured locator");
+ }
+ const labels={no_fixed_saved_cutoff:"No fixed saved cutoff; explicitly set a historical capture scope first.",saved_cutoff_unavailable:"Saved cutoff unavailable in the frozen catalog.",target_not_later:"Selected cutoff is not later than this item's saved cutoff.",saved_after_not_selected:"No saved After reference selected.",capture_data_unavailable:"Captured data unavailable; unknown.",capture_metadata_invalid:"Malformed capture metadata; unknown.",saved_after_unavailable_or_mismatched:"Exact saved After reference unavailable or mismatched; unknown.",ambiguous_capture_membership:"Ambiguous capture membership; unknown.",not_reobserved_in_window_unknown:"Not reobserved in this window; current existence unknown.",reviewed_observed_capture_window:"Observed capture review only.",
+ not_reobserved_unknown:"Not reobserved; unknown.",reported_body_hash_changed:"Reported body hash changed; materiality unassessed.",same_body_hash_compared_metadata_changed:"Same reported body hash; compared metadata changed.",same_observation_reobserved:"Same captured observation reobserved.",same_body_hash_no_compared_metadata_change:"Same reported body hash; no change in compared fields; other metadata unassessed.",body_comparison_unavailable:"Body comparison unavailable (withheld); unknown."};
+ run.addEventListener("click",()=>{
+   if(!state.projects.includes(p)||state.active!==p.id||!catalog)return;
+   output.replaceChildren();
+   try{
+     const result=RadarChangeReview.review(p,catalog,select.value);
+     output.append(el("p","Read-only review through "+select.value+" UTC. No saved state changed. Hashes are captured metadata, not rehashed bytes; compared metadata is title, declared source, category, locator and body status only. No materiality, deletion or live status claim.","sub"));
+     for(const r of result){
+       const row=el("article",undefined,"review-item");row.append(el("h4",r.item_id),el("p",(r.saved_cutoff?"Saved cutoff "+r.saved_cutoff+" UTC · ":"")+labels[r.status]));
+       if(r.baseline){
+         row.append(el("p","Saved After: "+receiptLine(r.baseline),"receipt"));
+         if(!r.baseline_is_latest_at_saved_cutoff)row.append(el("p","Saved After is not the unambiguous last observed version at saved cutoff; this review intentionally uses your selected reference.","claim-note"));
+       }
+       if(r.target_reobserved===false)row.append(el("p","Not reobserved at selected target cutoff; no absence/deletion inference.","claim-note"));
+       if(r.latest_observed){
+         row.append(el("p","Latest observed vs saved After: "+labels[r.latest_vs_saved_after.status]),el("p",receiptLine(r.latest_observed),"receipt"));
+       }
+       if(r.events.length){
+         const trail=detail("Observed membership and transitions · "+r.events.length+" snapshots");
+         for(const event of r.events){
+           trail.append(el("p",event.date+" UTC · collection "+event.collection_status+" · "+labels[event.status]+(event.compared_with_date?" Compared with "+(event.comparison_basis==="selected_saved_after"?"selected saved After on ":"prior observed review-window capture on ")+event.compared_with_date+" UTC.":"")));
+           if(event.changed_fields?.length)trail.append(el("p","Changed compared fields: "+event.changed_fields.join(", "),"sub"));
+           if(event.receipt)trail.append(el("p",receiptLine(event.receipt),"receipt"));
+         }
+         row.append(trail);
+       }
+       output.append(row);
+     }
+   }catch{output.append(el("p","Select a valid later frozen cutoff; review unavailable.","claim-note"))}
+ });
+ form.append(label,select,run);panel.append(form,output);return panel;
+}
 function drawProject(){
  if(typeof RadarMatrix!=="undefined"){RadarMatrix.prune(state.projects.map(p=>p.id));RadarMatrix.resetLater();}
  const root=$("project"),p=active();root.replaceChildren();
@@ -336,7 +390,7 @@ function drawProject(){
    const cl=el("a","Open captured evidence identity");cl.href=explorer(entry.itemId);claim.append(cl);
    const grid=el("div",undefined,"field-grid");RadarNotebook.CLAIM.forEach(key=>grid.append(field(claimLabels[key],entry.claim[key],"claim-"+key,v=>entry.claim[key]=v)));claim.append(grid);evidence.append(claim);
  }else evidence.append(el("p","No evidence pinned yet. Browse Explorer to choose an item, then attach its exact ID here.","sub"));
- root.append(evidence);
+ root.append(evidence);if(typeof RadarChangeReview!=="undefined"&&p.evidence.length)root.append(capturedChangeReview(p));
  if(typeof RadarMatrix!=="undefined"&&typeof RadarMatrixCatalog!=="undefined"){
    const resolved=!p.imported||catalog&&p.evidence.every(e=>{try{if(!RadarNotebook.scopeAvailable(catalog,e.asOf))return false;const rows=RadarNotebook.history(catalog,e.itemId,e.asOf);return [e.before,e.after].every(r=>!r||rows.some(row=>RadarNotebook.matchesRef(row,r)))}catch{return false}});
    if(resolved){const matrix=RadarMatrix.view(p,RadarMatrixCatalog);matrix.id="compare-research";matrix.tabIndex=-1;root.append(matrix)}else{const unavailable=el("p","Comparison matrix unavailable for imported references until exact saved receipts have been matched against loaded captured evidence.","sub");unavailable.id="compare-research";unavailable.tabIndex=-1;root.append(unavailable)}

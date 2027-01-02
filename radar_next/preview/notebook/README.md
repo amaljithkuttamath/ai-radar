@@ -252,3 +252,56 @@ Synthetic tests: `node test_receipt.js` and `node test_receipt_app.js` verify
 exact matched metadata, unresolved/untrusted placeholders, structured-only URL and identity handling, Unicode/opaque IDs, malformed calendar or UTC values, reported-only hashes,
 withheld hashes, opt-in direction, constant filename, unchanged project
 exports and no extra fetch or storage mutation.
+
+### Review later captured changes (read only)
+For an attached investigation, open **Review later captured changes** and
+explicitly select an actual later frozen cutoff, then click **Review captured
+changes**. This is distinct from changing the saved Compare scope: it does
+not update the exact saved Before/After references, project notes, decision
+pin, revisit criterion or any persistent storage. It only uses a previously
+loaded catalog; unloaded state directs the reader to the existing explicit
+Load captured evidence action. No new fetch, monitor, alert, private export,
+or evaluation of the user's criterion occurs.
+
+Each item must have an exact fixed saved snapshot cutoff and a saved After
+reference that matches the capture. All-frozen-date scopes have no fixed
+historical baseline, malformed/missing/mismatched or ambiguous records are
+unknown. Compare the **selected saved After** (even if older than the last
+observation before its cutoff, prominently disclosed) with actual captured
+membership after that cutoff through the selected later date. Each
+reobservation compares with the selected saved After or previous observed
+review-window capture, not a guessed latest or intervening unseen state.
+The raw attached-entity preflight validates exact version-map keys and
+item IDs, integer distinct memberships, one version per identity/snapshot
+(including the saved scope), required UTC snapshot completion metadata and
+microsecond-precise observation timestamps no later than any declared
+completion. It also reconciles each attached identity's index with its raw
+version-map entries; an omitted same-item observation is malformed metadata,
+not evidence of missing reobservation. The reconciliation reads only version
+keys and item IDs, not source body values. Invalid or conflicting metadata
+fails closed. Compared title, source, locator and category must have the
+expected types. Locators admit null or a conservative HTTPS DNS-host subset
+of the exporter's safe URL policy: no private/special-use host, IP literal,
+embedded credentials, credential-like query key, token or email pattern.
+The browser URL parser differs from Python's, and the review rejects even
+globally routed IP literals; no DNS lookups or proof of public access.
+The trail retains
+intermediate differences, including a return to a prior hash. Report hash change, same hash plus changed compared fields (title,
+source, category, locator, body status), same observation, or same hash with
+no compared metadata difference (other fields unassessed). Body hashes are
+reported metadata, not rehashed bytes; withheld comparison is unknown.
+Show exact capture dates/timestamps/observation IDs and explicit version
+only if present in the captured arXiv locator. Missing membership remains
+unknown even when collection is marked OK; no inferred deletion,
+semantic change, materiality or live state.
+
+The fixed **Browse all historical capture changes** link goes to
+`/research/changes/` without attaching project/item data. Manually compare
+the observation trail against the saved Revisit when… criterion, which is
+not evaluated or changed by the review.
+
+Synthetic tests: `node test_change_review.js` and
+`node test_change_review_app.js` cover exact old/later references, observed
+membership, body and compared metadata transitions, unknown target, selected
+older baseline, invalid dates and memberships, withheld body, no state writes
+or new fetch, preserved decision pin and cutoff. No private corpus used.

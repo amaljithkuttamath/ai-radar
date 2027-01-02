@@ -1,0 +1,170 @@
+[
+  {
+    "id": "06a5cb2f2d0a6319",
+    "verdict": "insufficient",
+    "reason": "The excerpt establishes the result on NeRF-OSR, not on every in-the-wild relighting dataset.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "fd0a887b593ffa51",
+    "verdict": "contradicted",
+    "reason": "The excerpt assigns 28.53% to bare and 31.48% to low-touch harnesses, the reverse of the claim.",
+    "evidence_span_ids": [
+      "1d09f8c16d814cf1"
+    ]
+  },
+  {
+    "id": "ea86a6a38920785a",
+    "verdict": "insufficient",
+    "reason": "The BTS excerpt establishes gains on three backbones for node classification, but gives no graph-level regression results.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "9c204a8424ea7780",
+    "verdict": "entailed",
+    "reason": "BTS improves three graph transformer backbones across node-classification benchmarks and makes vanilla transformers competitive.",
+    "evidence_span_ids": [
+      "41865ddb5318aae6"
+    ]
+  },
+  {
+    "id": "fc848299f773df67",
+    "verdict": "contradicted",
+    "reason": "Under the stated conditions, the replicon vanishes when the counts coincide, rather than growing.",
+    "evidence_span_ids": [
+      "d8fa59aa13e245af"
+    ]
+  },
+  {
+    "id": "d0705cfe7c699838",
+    "verdict": "insufficient",
+    "reason": "The included excerpt concerns WeaveWAM and provides no mmHarness accuracy or comparison evidence.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "034507e8525838a8",
+    "verdict": "insufficient",
+    "reason": "The packet contains only graph-transformer node-classification results, not double-descent evidence.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "980dc654c67fe209",
+    "verdict": "contradicted",
+    "reason": "The source reports state-of-the-art accuracy among feed-forward Gaussian methods, not below state of the art.",
+    "evidence_span_ids": [
+      "36b3d15cfca5d310"
+    ]
+  },
+  {
+    "id": "16e1c6f4608d7f90",
+    "verdict": "insufficient",
+    "reason": "The mmHarness advantage is reported for single-turn accuracy; multi-turn results are not provided.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "4d90748d6da7c308",
+    "verdict": "contradicted",
+    "reason": "The 2B agent matches, rather than performs worse than, the cloud LLM reading the full record.",
+    "evidence_span_ids": [
+      "94eb4c59f8557a15"
+    ]
+  },
+  {
+    "id": "05dd1f515e4d5f50",
+    "verdict": "entailed",
+    "reason": "The excerpt directly reports the scoped DTU result and retained efficient inference.",
+    "evidence_span_ids": [
+      "36b3d15cfca5d310"
+    ]
+  },
+  {
+    "id": "ce6a068d31766664",
+    "verdict": "insufficient",
+    "reason": "The reported comparator is feed-forward Gaussian methods; there is no evidence covering all methods, including non-feed-forward approaches.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "9282d09332a800ae",
+    "verdict": "entailed",
+    "reason": "The excerpt directly confirms the single-turn gain, all three comparators, coverage across model sizes, and 2B matching the full-record cloud LLM.",
+    "evidence_span_ids": [
+      "94eb4c59f8557a15"
+    ]
+  },
+  {
+    "id": "4ad857580fe45be7",
+    "verdict": "insufficient",
+    "reason": "The only excerpt describes MR-GS on NeRF-OSR, not CoSplat on DTU.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "170cfd1d182dd9a7",
+    "verdict": "contradicted",
+    "reason": "The MR-GS excerpt says rendering speed was significantly higher, not lower.",
+    "evidence_span_ids": [
+      "0c4b1e7e61144dbd"
+    ]
+  },
+  {
+    "id": "a88729cce00d1ee3",
+    "verdict": "entailed",
+    "reason": "The excerpt directly reports better quantitative and qualitative evaluations and significantly higher rendering speed on NeRF-OSR.",
+    "evidence_span_ids": [
+      "0c4b1e7e61144dbd"
+    ]
+  },
+  {
+    "id": "2bb5ca554bde6a48",
+    "verdict": "insufficient",
+    "reason": "The only excerpt concerns CoSplat on DTU, not MR-GS on NeRF-OSR.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "78a3e27f98b88500",
+    "verdict": "insufficient",
+    "reason": "The packet contains only double-descent evidence, not BTS backbone or node-classification results.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "222caa0d7cca2ab1",
+    "verdict": "entailed",
+    "reason": "The source gives 28.53% bare and 31.48% with low-touch harnesses on exploratory RoboDojo, separately from 96.37% on RoboTwin 2.0.",
+    "evidence_span_ids": [
+      "1d09f8c16d814cf1"
+    ]
+  },
+  {
+    "id": "13562f8cc709fb6d",
+    "verdict": "insufficient",
+    "reason": "The only excerpt concerns mmHarness and provides no WeaveWAM evaluations.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "7aaacd196d13526e",
+    "verdict": "insufficient",
+    "reason": "The 2.95-point difference is supported for exploratory RoboDojo, but the packet does not establish real-world dual-arm manipulation success.",
+    "evidence_span_ids": []
+  },
+  {
+    "id": "fd6663c474f58e45",
+    "verdict": "entailed",
+    "reason": "Under the stated regularization and feature conditions, the replicon vanishes when parameter and active-constraint counts coincide, producing the peak.",
+    "evidence_span_ids": [
+      "d8fa59aa13e245af"
+    ]
+  },
+  {
+    "id": "bb4cd429e67533ed",
+    "verdict": "contradicted",
+    "reason": "The excerpt explicitly says three graph-transformer backbones, not only one.",
+    "evidence_span_ids": [
+      "41865ddb5318aae6"
+    ]
+  },
+  {
+    "id": "8b49923f5dee4e0c",
+    "verdict": "insufficient",
+    "reason": "The excerpt establishes vanishing only under vanishing regularization and independent equal-variance features; it is silent on other conditions.",
+    "evidence_span_ids": []
+  }
+]
