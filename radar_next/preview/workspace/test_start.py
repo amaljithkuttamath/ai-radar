@@ -105,7 +105,10 @@ class StartHere(unittest.TestCase):
     def test_all_old_routes_and_anchor_targets(self):
         baseline=set(json.loads((HERE/"start_route_baseline.json").read_text())["destinations"])
         destinations={e["attrs"]["href"] for e in self.page.links}|{e["attrs"]["action"] for e in self.page.forms}
-        self.assertEqual(destinations-baseline,{"#method-guide","research/changes/","research/packet-diagnostic/","research/release-inventory/","research/recovery-diagnostic/","experiments/memory-regression/"})
+        daily=json.loads((HERE/"daily_source_preview.json").read_text())
+        daily_public={source["url"] for item in daily["items"] for source in item["sources"]}|{daily["coverage_source"]["url"]}
+        daily_routes=daily_public|{daily["previous"]["url"]}
+        self.assertEqual(destinations-baseline,{"#method-guide","research/changes/","research/packet-diagnostic/","research/release-inventory/","research/recovery-diagnostic/","experiments/memory-regression/"}|daily_routes)
         self.assertTrue(baseline<=destinations)
         for dest in destinations:
             if dest.startswith("#"):
@@ -116,8 +119,10 @@ class StartHere(unittest.TestCase):
                 self.assertTrue((ROOT/"replays/2026-12-30-wide/index.html").is_file())
             elif dest in {"replays/2026-12-29/","replays/2026-12-30/"}:
                 self.assertTrue((ROOT/dest/"index.html").is_file())
-            elif dest=="replays/2027-01-01/":
-                continue  # preserved manual deployed route; public source missing
+            elif dest in {"replays/2027-01-01/",daily["previous"]["url"]}:
+                continue  # owner-private manual routes; public source missing
+            elif dest in daily_public:
+                continue  # exact supplied public source references, no live fetch
             else:
                 self.assertTrue(dest.startswith("https://arxiv.org/"),dest)
     def test_latest_release_signal_public_inventory_and_single_link(self):

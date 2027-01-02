@@ -1,8 +1,9 @@
 # Research workspace prototype
 
-The reader's primary task is research, not opening a daily email. Assemble
-this private static workspace from the frozen archive generator outputs and
-the separated view sources. No login/access enforcement is implemented in
+The reader's primary task is seeing what's new each day, with archived
+research tools available below the briefing. Assemble this private static
+workspace from the reviewed dated preview, frozen archive generator outputs
+and separated view sources. No login/access enforcement is implemented in
 this HTML; use a verified owner-private hosting layer. Do not serve the
 generated corpus or title/graph payload in a public preview. Keep them out
 of the public repository (ignored by the source directories).
@@ -85,3 +86,11 @@ under native disclosures. `python methods.py --check` and
 `python test_methods.py` retain the generated method-section contract.
 These are static source/DOM-structure checks, not browser QA, actual click
 counts, task timing, accessibility certification or a human taste study.
+
+## Daily-first source preview
+
+The homepage leads with the explicitly dated, selective Jan 2 public-source preview (checked approximately 10:18 UTC) rather than the tools. It is separate from the last archived Jan 1 18:40 UTC cutoff; Jan 2 ordinary capture was pending at the check. Four supplied verified source-specific updates and their limits are frozen in `daily_source_preview.json`; no extra source access or launch claims are implied. The lower Jan 1 archive context is the independently supplied historical aggregate, not a current scan count: first captured is not newly published/launch, fingerprint equality/change is not semantic equality/change, and all collections are degraded. The Jan 1 private briefing remains a link; its contents are not included in this public-source package. Explorer, Notebook, coverage, archive and experiment routes are preserved below the daily results.
+
+`python daily_source_preview.py` regenerates only the marked homepage section and the short unsent plaintext/HTML email and subject from the same reviewed manifest. `--check` verifies exact deterministic render. The email includes the same ordered claims, limits, sources and dated scope; the previous private briefing link remains on the website (no guessed private absolute email URL). No delivery, network access or actual browser test is performed. Source content is reviewed and pinned; to use a future source preview, verify and replace the dated manifest and explicitly update its pin, source list, and dependent scope tests. This is a fixed Jan 2 source-check preview, not automatic daily ingestion or a new archive.
+
+`python -m unittest test_daily_source_preview.py test_start.py test_methods.py` verifies the dated content/source/qualifier parity, first main hierarchy, prior exact route inventory and preserved methods marker. The prior public static baseline is recorded in `daily_prior_hierarchy.json`; no live site/human speed or accuracy inference is made. The new four-item preview appears before the archive navigation and all prior research tools. No raw corpus/archive content or private credentials are used.

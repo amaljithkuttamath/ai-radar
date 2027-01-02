@@ -1,0 +1,33 @@
+<article style="box-sizing:border-box;max-width:680px;margin:0 auto;padding:20px;color:#263238;background:#fff;font:16px/1.55 Arial,sans-serif;overflow-wrap:anywhere">
+<h1 style="font-size:25px;line-height:1.2;color:#152d3a">AI Radar · January 2, 2027</h1>
+<p>Selective public-source scan for changes since the Jan 1 archived cutoff (~18:40 UTC); checked Jan 2 at approximately 10:18 UTC.</p>
+<p>Latest archived capture: Jan 1, 2027 · 18:40 UTC. Five Dec 28–Jan 1 collections were degraded; Import AI failed in each. Jan 2 ordinary capture is pending. This source preview is separate from the daily archive, not a fresh collected edition.</p>
+<p>Four engineering developments worth a look. Start with MAGI-2&#x27;s SGLang integration if you run video generation.</p>
+<h2 style="font-size:20px;line-height:1.2;margin-top:24px;color:#152d3a">MAGI-2 integration merged in SGLang</h2>
+<p style="font-size:14px;color:#47535a">Jan 2 merged integration PR</p>
+<p>The cookbook describes a 1.14 GiB pluggable LoRA reusing the base checkpoint, with a six-step example versus 16. The old 16-step cache presets are incompatible; disable them. The PR reports load/merge/unmerge and generation in 720p@25fps output format on 8×B300.</p>
+<p><strong>Why it matters / next:</strong> If you&#x27;re serving video diffusion, test the LoRA against the same base and workload, comparing output quality and end-to-end latency.</p>
+<p>Example steps and output format, not measured throughput, latency or a quality comparison.</p>
+<p>Sources: <a href="https://github.com/sgl-project/sglang/pull/63981">Merged SGLang PR #63981</a> · <a href="https://docs.sglang.io/cookbook/diffusion/SandAI/MAGI-2#prepare-the-checkpoint">MAGI-2 cookbook</a></p>
+<h2 style="font-size:20px;line-height:1.2;margin-top:24px;color:#152d3a">Hermes Agent changes compaction and retry behavior</h2>
+<p style="font-size:14px;color:#47535a">Jan 1 canary tag · 19:28 UTC</p>
+<p>Release notes say it skips redundant summarization only when the compacted request fits and removes a two-second sleep after overflow.</p>
+<p><strong>Why it matters / next:</strong> Replay long-running agent sessions and check completion, context preservation and retry behavior against the prior build.</p>
+<p>Canary release; long-run gain is unmeasured here.</p>
+<p>Sources: <a href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T192859Z-v1.1.3">Hermes Agent canary release</a></p>
+<h2 style="font-size:20px;line-height:1.2;margin-top:24px;color:#152d3a">OpenCode Native preview.12</h2>
+<p style="font-size:14px;color:#47535a">Jan 1 evening · public preview release as displayed</p>
+<p>Rust client pairing, login and telemetry updates include uncompressed HTTP/JSON logs. Bundled server 2.7.0 is unchanged; experimental four-word pairing needs a newer development server, while standard URL/QR pairing works per the release notes.</p>
+<p><strong>Why it matters / next:</strong> Check client/server compatibility before testing the pairing workflow; do not assume the bundled server supports it.</p>
+<p>Experimental preview, not an established production capability.</p>
+<p>Sources: <a href="https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12">OpenCode Native preview.12 release</a></p>
+<h2 style="font-size:20px;line-height:1.2;margin-top:24px;color:#152d3a">llama.cpp prereleases: CUDA, HIP and prompt formatting</h2>
+<p style="font-size:14px;color:#47535a">Prerelease builds b13894 and b13895</p>
+<p>The notes mention aligned MXFP4 CUDA loads, prior HIP settings, and an explicit false generation-prompt setting for Jinja.</p>
+<p><strong>Why it matters / next:</strong> If these paths affect your deployment, profile the relevant backend and recheck prompt-format correctness before updating.</p>
+<p>Release-note changes only; no measured speedup established.</p>
+<p>Sources: <a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13894">llama.cpp b13894 prerelease</a> · <a href="https://github.com/ggml-org/llama.cpp/releases/tag/b13895">llama.cpp b13895 prerelease</a></p>
+<p style="border-top:1px solid #d5dde0;padding-top:14px">No major new research paper or model launch was verified in this limited scan. That does not establish that none occurred. Some GitHub release times are displayed without verified source UTC; this is not exhaustive 24-hour coverage. arXiv has no regular Friday or Saturday announcement; other sources may have new material outside this scan. <a href="https://info.arxiv.org/help/availability.html">arXiv announcement schedule</a>.</p>
+<p>Last archived Jan 1: 590 observed memberships, 475 first captured in the five-day archive, 3 reobserved with changed captured-text fingerprint and 112 with the same fingerprint. Only 53 of 475 first-captured items had a source-reported date in the previous-to-Jan 1 capture interval. First seen is not newly published or launched; nonpaper dates may be update timestamps.</p>
+<p>Previous Jan 1 captured briefing: available in the private workspace.</p>
+</article>
