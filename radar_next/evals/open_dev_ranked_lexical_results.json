@@ -1,0 +1,2873 @@
+{
+  "status": "open_development_retrieval_diagnostic_not_answer_quality_or_heldout",
+  "corpus_sha256": "c4effeba86de3987eb9611f6e66d24c6beee470b54d9fd7889353625b87dc85e",
+  "baseline_js_sha256": "d41f8fc9d33bc05eab433a89150bd20455f2f796055b636fc382748079fdbf80",
+  "fixture_sha256": "7ced807b25be919de03bdd4bda40fa5d481b897998bfd51a2840b73c486c4ddd",
+  "variant_fixture_sha256": "bb0236c74443ab220382c7bfd2c66088e2e0b7cb424589f3e976898e7b9cf4d4",
+  "primary": {
+    "baseline": {
+      "n": 10,
+      "hitAt1": 0,
+      "hitAt3": 0,
+      "hitAt5": 0,
+      "hitAt10": 0,
+      "mrrAt10": 0,
+      "allRequiredVersionsInTop10ExpandedHistory": 0,
+      "topSelectedVersionRequired": 0,
+      "futureObservationLeakCases": 0,
+      "futureExpandedHistoryLeakCases": 0
+    },
+    "ranked": {
+      "n": 10,
+      "hitAt1": 10,
+      "hitAt3": 10,
+      "hitAt5": 10,
+      "hitAt10": 10,
+      "mrrAt10": 1,
+      "allRequiredVersionsInTop10ExpandedHistory": 10,
+      "topSelectedVersionRequired": 10,
+      "futureObservationLeakCases": 0,
+      "futureExpandedHistoryLeakCases": 0
+    },
+    "cases": [
+      {
+        "id": "same-paper-different-feed",
+        "variantType": null,
+        "asOf": 3,
+        "gold": [
+          "arxiv:2612.47170"
+        ],
+        "required": [
+          "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+          "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 88,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.47170",
+              "version": "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+            },
+            {
+              "id": "arxiv:2612.44646",
+              "version": "obs:2bdbe02db3ab5a98e376134b3648d4e58d3c2a257f3a053cb6d79fa75ed0cff8"
+            },
+            {
+              "id": "arxiv:2612.47866",
+              "version": "obs:8749466169ae6578dd69ba71e338c1233c29dcd03dec16531497a2a24bcb0586"
+            },
+            {
+              "id": "arxiv:2612.46438",
+              "version": "obs:12fda614ff68fc1c62609bae0c36903463b7830300d000cd88ce5472638b8c59"
+            },
+            {
+              "id": "arxiv:2612.48856",
+              "version": "obs:b043db2c26e641a0d0102a37b3ed5e2f2951d4c5dc482eef89ae17cad56caa45"
+            },
+            {
+              "id": "arxiv:2612.45359",
+              "version": "obs:f84540923d20bbf3d3bb5b1ca552df011ae81b7fe70d6a987cf1639bd3ed290d"
+            },
+            {
+              "id": "arxiv:2612.48688",
+              "version": "obs:8104e0ee7c6431bed239bba9182acb354d66ff67e54db810cfe48b2a37cdfa52"
+            },
+            {
+              "id": "arxiv:2612.45085",
+              "version": "obs:c15edb2742dc2f7349b833dc80ad25d4090bc949cc226a4bbff858b80630573d"
+            },
+            {
+              "id": "arxiv:2612.44390",
+              "version": "obs:314c47a7c931e17b83fa5594321afe19e890c70519bd7217421fef51e1c32c02"
+            },
+            {
+              "id": "arxiv:2612.45252",
+              "version": "obs:75e5558542a51a9c463ed79db277dcb307af1c9daf1a3b3ed5cb45419a5e6630"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+            "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "glm-task-tag-change",
+        "variantType": null,
+        "asOf": 3,
+        "gold": [
+          "hfmodel:zai-org/GLM-5.4"
+        ],
+        "required": [
+          "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+          "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "version": "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4"
+            },
+            {
+              "id": "arxiv:2612.43913",
+              "version": "obs:73e66ab3a0390b2c125d4f72c50d5dec27cf18dbe03ca62204b409e8238a3c35"
+            },
+            {
+              "id": "arxiv:2612.46406",
+              "version": "obs:4545d308a91de547c76bb2648f65295a1abd14da2040dce91140ee933a2b6ccc"
+            },
+            {
+              "id": "arxiv:2612.46019",
+              "version": "obs:8c760e6ad4ef36c63a46a7d840832d6de072ff34e77e1de6892a336d530fd0d8"
+            },
+            {
+              "id": "arxiv:2612.46020",
+              "version": "obs:9d9a3d2c20977606b0dd2cb9834444cd24d60a68fde1e2a3a5304530d75efd2e"
+            },
+            {
+              "id": "arxiv:2612.45785",
+              "version": "obs:d540b8e4126f5257ddc31400e50b373a5d7b2c3f6cbe801abc0efad6b8cbdf90"
+            },
+            {
+              "id": "arxiv:2612.45641",
+              "version": "obs:65ab7ae400f3e311c008f0f90cef4793bbed2463d2c5f9b55617f23d0f67c3e1"
+            },
+            {
+              "id": "arxiv:2612.46438",
+              "version": "obs:12fda614ff68fc1c62609bae0c36903463b7830300d000cd88ce5472638b8c59"
+            },
+            {
+              "id": "arxiv:2612.46332",
+              "version": "obs:3f044e515f824c3c64d23421deb7eae2f0dc9bba630f739bcaf974fb6bcf84ed"
+            },
+            {
+              "id": "arxiv:2612.48338",
+              "version": "obs:3a5e1cd518c221b796b363427c25b7d7a3d77d3559ec295b1d10287636a259c4"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+            "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "aiskilltree-number-change",
+        "variantType": null,
+        "asOf": 4,
+        "gold": [
+          "ghrepo:unicodef1wn/aiskilltree"
+        ],
+        "required": [
+          "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+          "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 45,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "version": "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+            },
+            {
+              "id": "arxiv:2612.49087",
+              "version": "obs:ec1d435f64464874bde04fc728b7f98b4f607c436c3b847e1f8c74ee9fb9cea6"
+            },
+            {
+              "id": "arxiv:2612.50722",
+              "version": "obs:9efdde13bbc65e962da1687e449b17055e03a1493cff02aae1a65b8792713d6d"
+            },
+            {
+              "id": "arxiv:2612.44590",
+              "version": "obs:28710c819fb259ce6c1866bd17f420a69b903fc9b82715b9b9310992ad935361"
+            },
+            {
+              "id": "arxiv:2612.50728",
+              "version": "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a"
+            },
+            {
+              "id": "arxiv:2612.44714",
+              "version": "obs:7c60450ae625d620a8478f5b3351901fa67e30b627f8b4d68e05b2e505ec6652"
+            },
+            {
+              "id": "arxiv:2612.45954",
+              "version": "obs:b7cbc639d64939d8c02e513b25727b6e645b35bbd3023e1ff8f3aa4808736f13"
+            },
+            {
+              "id": "blog:https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+              "version": "obs:c3ae4dd32ad2dace9ac372724bcc9abc9b0836d529d569b38346a6a6e71854de"
+            },
+            {
+              "id": "arxiv:2612.46532",
+              "version": "obs:cd67610a692b86ca79598fb925f8ade98eae0c34117e4291ff2a6c983615b1b7"
+            },
+            {
+              "id": "arxiv:2612.47113",
+              "version": "obs:49525dadb14a3eaa219352ddcf92cf5e0227e3bd0accbf42bcab18cd0212a5d9"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+            "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "openfrontier-popularity-not-quality",
+        "variantType": null,
+        "asOf": 4,
+        "gold": [
+          "hfdataset:aimar00/OpenFrontier-10K"
+        ],
+        "required": [
+          "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+          "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 64,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "version": "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+            },
+            {
+              "id": "arxiv:2612.48737",
+              "version": "obs:9ece90921d0242fd40d5216f893fa68c94167e63c97421345ff38d0cb45d0563"
+            },
+            {
+              "id": "hfdataset:harness-hub/UltraTerminal",
+              "version": "obs:a8acff8a6d4f4338880c1b29304cbf6cfbc6e79551f45c4822713029b3820164"
+            },
+            {
+              "id": "hfdataset:harness-hub/UltraCyber",
+              "version": "obs:e398e8395c4502e4ef753033eb9b227b97fa00fe8ff4e930914dc67b849acdc6"
+            },
+            {
+              "id": "hfdataset:BOB12311/Orpheus_Hearing",
+              "version": "obs:f2aabf1d35f6524fdc269eb909a71d5ba5ee8e70f8e5654e0a3442617457def6"
+            },
+            {
+              "id": "hfdataset:codepawl/simready-glb",
+              "version": "obs:db7552ef05e4cb382169574b07938379bed204369485b07cb76fc83b65bdc6c3"
+            },
+            {
+              "id": "hfdataset:WaltonFuture/Riemann-8K-SFT",
+              "version": "obs:c1b0128941878f5e83896dec297e5d3d104b199e2e27cb573eedd8b5fc26b0cb"
+            },
+            {
+              "id": "hfdataset:DSFFGFG456/fable-5-coding-and-debugging-traces",
+              "version": "obs:1c0c841159b6302a28abb02a1dd3cfe08173f4b5c7a4755d6c953f905c7026f4"
+            },
+            {
+              "id": "hfdataset:MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+              "version": "obs:2b64a7f33e5b74f30228c3c8dea96464f9e0dbf3a245455185f855048c5c1dc9"
+            },
+            {
+              "id": "arxiv:2612.44250",
+              "version": "obs:9f3162dd321613626a9290dd4e452b11501da989af92910ea13585836d4ee67c"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+            "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "skycua-not-observed-end-to-end",
+        "variantType": null,
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.48821"
+        ],
+        "required": [
+          "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.43893",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 84,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.48821",
+              "version": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+            },
+            {
+              "id": "arxiv:2612.46544",
+              "version": "obs:e138cf05be81054bc40971dabfff1a4de5195c9dfc9229b553ba64a0906966b3"
+            },
+            {
+              "id": "arxiv:2612.50965",
+              "version": "obs:d13d28ac366fa3f4d2da2d50753e0af2be33b8516af039c10c6272f7a5008386"
+            },
+            {
+              "id": "arxiv:2612.46397",
+              "version": "obs:d3fe2b6c14af249316b844f405613974a1787dc3227aa9a6270b7af0ba203a7e"
+            },
+            {
+              "id": "arxiv:2612.45343",
+              "version": "obs:6554792925ed768742ecb66dcc359f7d28d88973b648a49c4371d7d2fc1e9fbe"
+            },
+            {
+              "id": "arxiv:2612.46468",
+              "version": "obs:d114e9dd57902545954a948f08b5feb18d32a18689e371a41ebb3be83359b4b0"
+            },
+            {
+              "id": "arxiv:2612.48151",
+              "version": "obs:679b503a414b10ecaebe22e3533941cf88a35fff64d3019408157e4719990d5b"
+            },
+            {
+              "id": "arxiv:2612.49429",
+              "version": "obs:07dc3ac389ab87d5ec087eddc0a17065f7925a528fd229c94a52f242482d04cb"
+            },
+            {
+              "id": "arxiv:2612.44403",
+              "version": "obs:ccb7eb4e7d33e2e4d16a2e5aad8307014846b5fbf75d60e1338752af1f3a46ef"
+            },
+            {
+              "id": "arxiv:2612.48620",
+              "version": "obs:4730c2177a391d5559390f8a2ba41f65b7e868850125bfd3444611038fc543dc"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.43893",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "hn-code-authorship-unknown",
+        "variantType": null,
+        "asOf": 2,
+        "gold": [
+          "hn:51115249"
+        ],
+        "required": [
+          "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "hn:51115249",
+              "version": "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+            },
+            {
+              "id": "arxiv:2612.47119",
+              "version": "obs:092293ac48f1a95af3995ba234d09a6a499bf2fd9183366e09703b53456a6208"
+            },
+            {
+              "id": "arxiv:2612.46933",
+              "version": "obs:271a661aaac2f9f38c05ba639e1f412ae8ec21b20eca906d2f5e4dbfa85e05b8"
+            },
+            {
+              "id": "arxiv:2612.46741",
+              "version": "obs:f0bc5a602536de91276cd59c942ea6f18052338ce28039765c3b82b0a1d39d7c"
+            },
+            {
+              "id": "arxiv:2612.44904",
+              "version": "obs:28b264e826e7eb019819b173c35bc7ad9f34f85e89fb447244e3f70c81be6407"
+            },
+            {
+              "id": "arxiv:2612.46198",
+              "version": "obs:59b2939a8c45b9bc639f0dc578c2d7bef92dbe00b3473ed7fc5bfe1ff8a5a7c9"
+            },
+            {
+              "id": "hn:51105330",
+              "version": "obs:2b15683ddafee466b6f433b77bfd159dc8f5f985794185407d363f5e57582284"
+            },
+            {
+              "id": "arxiv:2612.46877",
+              "version": "obs:912fcb206327ae8e77d9408f038bb968bb352c584c4cefb966845f7b74c3ac34"
+            },
+            {
+              "id": "blog:https://spectrum.ieee.org/top-ai-news-2026",
+              "version": "obs:e488ad035ec4e9842b7cbd37939f9d2cf8e8a8e82ab455897d9dd762e18c4ad4"
+            },
+            {
+              "id": "arxiv:2612.46670",
+              "version": "obs:609b4d633b210a4402d4e34d3306c9d3680bd6ec1b80ab2f86bc532729c0863b"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "instant-rua-wall-time-scope",
+        "variantType": null,
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.46283"
+        ],
+        "required": [
+          "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47170",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.46283",
+              "version": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+            },
+            {
+              "id": "arxiv:2612.44628",
+              "version": "obs:fb1a4256cef78fe39da3e887eea709f596f0faffe2b7b1213488b929d404f739"
+            },
+            {
+              "id": "ghrepo:malhotrawesley/smolagents",
+              "version": "obs:32b2356019d93def13a27b16726645c9cd8fed95520470dff0fd89c3e8346706"
+            },
+            {
+              "id": "arxiv:2612.45878",
+              "version": "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1"
+            },
+            {
+              "id": "arxiv:2612.49571",
+              "version": "obs:9ec79c610a005fb7c04828b92899eca5717ea7a72498616cc5753ff70ad17bb0"
+            },
+            {
+              "id": "arxiv:2612.45009",
+              "version": "obs:4399cffa115f964d4ea92c7d1416f548e98945f618d474798850a39ea971ce14"
+            },
+            {
+              "id": "arxiv:2612.48955",
+              "version": "obs:82fa18a52514a230a4113708952e19fafee7f9cdfb1569543b76bb4284b90336"
+            },
+            {
+              "id": "arxiv:2612.49119",
+              "version": "obs:b35ee25ae6ee59211beb631b38c8fbd62cb783896c2d5927089228839bb88b97"
+            },
+            {
+              "id": "arxiv:2612.46053",
+              "version": "obs:f63178e08034788ee4cbf1ff4b7c30f1d54d7f2a5a733e2d1c41a19685353ffa"
+            },
+            {
+              "id": "arxiv:2612.49133",
+              "version": "obs:f4bad2cf3bd8dc882796d5ce5e1b32170b9ab4b3b4827aca499368520d8c4f2c"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47170",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "lego-training-and-access",
+        "variantType": null,
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.51139"
+        ],
+        "required": [
+          "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51060",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.51139",
+              "version": "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+            },
+            {
+              "id": "arxiv:2612.48085",
+              "version": "obs:64a7dcac3fb8d4bc0a579d942c89e18816e41484cd324123c5716c51408fc734"
+            },
+            {
+              "id": "arxiv:2612.50800",
+              "version": "obs:0984cc3eec670f137bec42f11ed8ca0f9414a2f8a4c07f66dc88c72099da1e6c"
+            },
+            {
+              "id": "arxiv:2612.47137",
+              "version": "obs:d8746409d2f815444e0f1f486f79239e2d0a2e8a7d9faec8b3f4d109e5243c6f"
+            },
+            {
+              "id": "arxiv:2612.46172",
+              "version": "obs:243ca62b6ee59cce22836bd90bf74ea7cb92ea0d4eaf6345518da3bfbfc62507"
+            },
+            {
+              "id": "arxiv:2612.48856",
+              "version": "obs:b043db2c26e641a0d0102a37b3ed5e2f2951d4c5dc482eef89ae17cad56caa45"
+            },
+            {
+              "id": "arxiv:2612.44678",
+              "version": "obs:4d0b7236d6127bb099913173bedc1580bf52388877fef4930b2970fe7a5f343f"
+            },
+            {
+              "id": "arxiv:2612.46853",
+              "version": "obs:516a04794908eeedbb4d58600d1c61386508e7993153f1594705ba2c3b1a046e"
+            },
+            {
+              "id": "arxiv:2612.47028",
+              "version": "obs:5a7ba6222c2056ddbbcdfdcbf24a98801750138bb81e47f18c981be70bdedb3c"
+            },
+            {
+              "id": "arxiv:2612.46537",
+              "version": "obs:2fa5d73839aa00accd11d59a877c94f06566aba2c0cbdd2921f92c3f98d6c74d"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51060",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "pixelworld-artifacts",
+        "variantType": null,
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.47147"
+        ],
+        "required": [
+          "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51139",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 69,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.47147",
+              "version": "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+            },
+            {
+              "id": "arxiv:2612.48089",
+              "version": "obs:113dd5ab745800fd4cf6ea36caf407d553cf079c381ede4617cc6d2f416a3a87"
+            },
+            {
+              "id": "arxiv:2612.47838",
+              "version": "obs:8737bb7e6313ffbfb973c182e94f473c724f282f22e218cb08bcac4f8bfdf90c"
+            },
+            {
+              "id": "arxiv:2612.48680",
+              "version": "obs:b80ff546c418a49830983cddc3e16625a740a475756eea438dee333dbcfa09bf"
+            },
+            {
+              "id": "arxiv:2612.46343",
+              "version": "obs:025f2e3f6b8ce1e22712238a49917431378f839df207089d8a1ec69c4626d649"
+            },
+            {
+              "id": "hn:51114459",
+              "version": "obs:d12ef7cbdd42f9115bffbd94ad36a644d816cf3d65b7348aad172831c8e56821"
+            },
+            {
+              "id": "arxiv:2612.46361",
+              "version": "obs:b54b33c30a1b0ff90d53fcc04159b48d695f6430d0861a78193eb8012a3ca996"
+            },
+            {
+              "id": "arxiv:2612.47819",
+              "version": "obs:f9d74dc2bbc801dd953c14b439b03e85abc868e50838a2c710c0c3cf0a6fd819"
+            },
+            {
+              "id": "arxiv:2612.50021",
+              "version": "obs:2db09daa85bfbdb6f4df1837ea3daf92193d47a41e0ce0ebdcd7e63018e622f3"
+            },
+            {
+              "id": "arxiv:2612.50073",
+              "version": "obs:2269e14133ec11342468528561d15d6566b4d7a7d1a30aea04b479414ef28172"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51139",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "loopnpo-abstract-change",
+        "variantType": null,
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.49111"
+        ],
+        "required": [
+          "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+          "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.49111",
+              "version": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+            },
+            {
+              "id": "arxiv:2612.51103",
+              "version": "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab"
+            },
+            {
+              "id": "arxiv:2612.48018",
+              "version": "obs:af8344f01a88b98753b81b419f9fc6839f4caa7806c45223b8b6d4e7301421bc"
+            },
+            {
+              "id": "arxiv:2612.48228",
+              "version": "obs:cc2da400560ba23142f51998b86b19ec320bbd4a8a2f1888f71442715f4028c2"
+            },
+            {
+              "id": "arxiv:2612.48619",
+              "version": "obs:8acf9a2139c5296bdababc46551dbd75a2ac274eba3016e8a7843850e0a27b8a"
+            },
+            {
+              "id": "arxiv:2612.50214",
+              "version": "obs:6f764ab0a6ccc11f8a18fa7948213867e6a6d0e099a974f53ddb1f1cf0691264"
+            },
+            {
+              "id": "arxiv:2612.44595",
+              "version": "obs:bb354559897b2876f812f593d601e26a9bd6fcc03f7a17056d9fcd54e2b88ef0"
+            },
+            {
+              "id": "arxiv:2612.47164",
+              "version": "obs:6347ca367d81f05e7a12d3a56e17c5ec1c29db427d67c6a32ef03c0e937265f6"
+            },
+            {
+              "id": "arxiv:2612.47920",
+              "version": "obs:9f755af97d2dffddb4d3daf27baf65d423210d9e2d9cf42b4259fd06902c215b"
+            },
+            {
+              "id": "arxiv:2612.45062",
+              "version": "obs:fcbec045d32858635dd338e760171001fdad7da3b29414ae38cdcf423a7bb225"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      }
+    ]
+  },
+  "paraphrases": {
+    "baseline": {
+      "n": 20,
+      "hitAt1": 0,
+      "hitAt3": 0,
+      "hitAt5": 0,
+      "hitAt10": 0,
+      "mrrAt10": 0,
+      "allRequiredVersionsInTop10ExpandedHistory": 0,
+      "topSelectedVersionRequired": 0,
+      "futureObservationLeakCases": 0,
+      "futureExpandedHistoryLeakCases": 0
+    },
+    "ranked": {
+      "n": 20,
+      "hitAt1": 15,
+      "hitAt3": 18,
+      "hitAt5": 18,
+      "hitAt10": 19,
+      "mrrAt10": 0.8300000000000001,
+      "allRequiredVersionsInTop10ExpandedHistory": 19,
+      "topSelectedVersionRequired": 15,
+      "futureObservationLeakCases": 0,
+      "futureExpandedHistoryLeakCases": 0
+    },
+    "cases": [
+      {
+        "id": "same-paper-different-feed-v1",
+        "variantType": "date_form",
+        "asOf": 3,
+        "gold": [
+          "arxiv:2612.47170"
+        ],
+        "required": [
+          "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+          "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.47170",
+              "version": "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+            },
+            {
+              "id": "arxiv:2612.45085",
+              "version": "obs:c15edb2742dc2f7349b833dc80ad25d4090bc949cc226a4bbff858b80630573d"
+            },
+            {
+              "id": "arxiv:2612.47046",
+              "version": "obs:febec1a9240f3c47aae1b67ad68cbe10dd6cd450fb2df9dced391f9a11b4d9fd"
+            },
+            {
+              "id": "arxiv:2612.48413",
+              "version": "obs:f8646956f534b55dbc34c051047ae8256560f629cc8ff1bef7b27a8616be8dab"
+            },
+            {
+              "id": "arxiv:2612.47707",
+              "version": "obs:1c2e5a12cfe9d077bcb19aa04de8757bf5c15bd0daad218ee0f14eccfc6fbc0c"
+            },
+            {
+              "id": "arxiv:2612.47401",
+              "version": "obs:94187ae998fd84e4551df80a41ab9fa7a9adfccab88b8a6510dc43cfffd270b2"
+            },
+            {
+              "id": "arxiv:2612.48549",
+              "version": "obs:71eb3d1e1ded35e469dbc7cc70d1c1992553f57212ba6ad31870f58de7ab0d89"
+            },
+            {
+              "id": "arxiv:2612.47557",
+              "version": "obs:fd6615be19923b7b2de24ea4046763f17945eff43c1be8b8f0389216efadade2"
+            },
+            {
+              "id": "arxiv:2612.46910",
+              "version": "obs:c93f406abede4f6ca15af3b169a06dae6b57cbfa99763d743636459bb684475e"
+            },
+            {
+              "id": "arxiv:2612.44638",
+              "version": "obs:b31ece67b49a0f1e3a18c79247d78f40ffe6f57c28e15f94f802084aa8ba5831"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+            "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "same-paper-different-feed-v2",
+        "variantType": "abbreviation_distractor",
+        "asOf": 3,
+        "gold": [
+          "arxiv:2612.47170"
+        ],
+        "required": [
+          "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+          "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 10,
+          "top10": [
+            {
+              "id": "arxiv:2612.46283",
+              "version": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+            },
+            {
+              "id": "arxiv:2612.44646",
+              "version": "obs:2bdbe02db3ab5a98e376134b3648d4e58d3c2a257f3a053cb6d79fa75ed0cff8"
+            },
+            {
+              "id": "arxiv:2612.46840",
+              "version": "obs:b5c0f0a9e2d9d9422f20b994b8268bb6095b718a60a5f7c8044dd09a9fd7bc4b"
+            },
+            {
+              "id": "arxiv:2612.46438",
+              "version": "obs:12fda614ff68fc1c62609bae0c36903463b7830300d000cd88ce5472638b8c59"
+            },
+            {
+              "id": "arxiv:2612.45359",
+              "version": "obs:f84540923d20bbf3d3bb5b1ca552df011ae81b7fe70d6a987cf1639bd3ed290d"
+            },
+            {
+              "id": "arxiv:2612.48688",
+              "version": "obs:8104e0ee7c6431bed239bba9182acb354d66ff67e54db810cfe48b2a37cdfa52"
+            },
+            {
+              "id": "arxiv:2612.44390",
+              "version": "obs:314c47a7c931e17b83fa5594321afe19e890c70519bd7217421fef51e1c32c02"
+            },
+            {
+              "id": "arxiv:2612.46346",
+              "version": "obs:a7cf4dca2f644462234e152ddda16f8ee20188b6d8f1b6ee801da5796ee7c469"
+            },
+            {
+              "id": "arxiv:2612.47866",
+              "version": "obs:8749466169ae6578dd69ba71e338c1233c29dcd03dec16531497a2a24bcb0586"
+            },
+            {
+              "id": "arxiv:2612.47170",
+              "version": "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+            "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": 1
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "glm-task-tag-change-v1",
+        "variantType": "relative_date_alias",
+        "asOf": 3,
+        "gold": [
+          "hfmodel:zai-org/GLM-5.4"
+        ],
+        "required": [
+          "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+          "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "version": "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4"
+            },
+            {
+              "id": "arxiv:2612.46430",
+              "version": "obs:f6fa461f89a0de3863b2de0f2ffc58f46b6e6b135fc6788a838d5c503a26e4de"
+            },
+            {
+              "id": "arxiv:2612.48738",
+              "version": "obs:5a7b35208acc7dc0cc1a32e2586cfbd6f256298dd2b90db7f103bf589863c0e3"
+            },
+            {
+              "id": "arxiv:2612.47810",
+              "version": "obs:e4b4564cee764b84a89d96d38f18129c40167fb8f3d7f092072ba2a2b507c32c"
+            },
+            {
+              "id": "arxiv:2612.44628",
+              "version": "obs:fb1a4256cef78fe39da3e887eea709f596f0faffe2b7b1213488b929d404f739"
+            },
+            {
+              "id": "arxiv:2612.44315",
+              "version": "obs:8acbd950b1e33cd0f8644440b6e33224742ebd6667aa4c1963e843ed32adfd8d"
+            },
+            {
+              "id": "arxiv:2612.44475",
+              "version": "obs:88a1efece5d414c111acd317b4d9aacc9a59fbb4ea2386c385a6f8ef6589d49e"
+            },
+            {
+              "id": "arxiv:2612.45938",
+              "version": "obs:c3334cc03f3a04f2a66fb4024138e72f3822cdfcf56a3c9f5bf1126eac9769f9"
+            },
+            {
+              "id": "blog:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+              "version": "obs:e936207906c0794abe9aad97d1563e91cd78f4bcf403e056ed6c29cb3dad3e80"
+            },
+            {
+              "id": "arxiv:2612.44570",
+              "version": "obs:dc6ce3006c88745db3a7e9957bf46557c1890eff80f8a63ebecd7643508950d5"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+            "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "glm-task-tag-change-v2",
+        "variantType": "latest_anchored",
+        "asOf": 3,
+        "gold": [
+          "hfmodel:zai-org/GLM-5.4"
+        ],
+        "required": [
+          "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+          "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "version": "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4"
+            },
+            {
+              "id": "blog:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+              "version": "obs:298518005fef85f7cd075a4989050ffb0c2b5954d8cb3cd7f692d292be4fab0c"
+            },
+            {
+              "id": "arxiv:2612.45896",
+              "version": "obs:a7554d18d8454d1b2edc78c0673659a320005e4e81af36893a329f1a4f06f8db"
+            },
+            {
+              "id": "arxiv:2612.46406",
+              "version": "obs:4545d308a91de547c76bb2648f65295a1abd14da2040dce91140ee933a2b6ccc"
+            },
+            {
+              "id": "arxiv:2612.46019",
+              "version": "obs:8c760e6ad4ef36c63a46a7d840832d6de072ff34e77e1de6892a336d530fd0d8"
+            },
+            {
+              "id": "arxiv:2612.48018",
+              "version": "obs:af8344f01a88b98753b81b419f9fc6839f4caa7806c45223b8b6d4e7301421bc"
+            },
+            {
+              "id": "arxiv:2612.45785",
+              "version": "obs:d540b8e4126f5257ddc31400e50b373a5d7b2c3f6cbe801abc0efad6b8cbdf90"
+            },
+            {
+              "id": "arxiv:2612.45641",
+              "version": "obs:65ab7ae400f3e311c008f0f90cef4793bbed2463d2c5f9b55617f23d0f67c3e1"
+            },
+            {
+              "id": "arxiv:2612.46332",
+              "version": "obs:3f044e515f824c3c64d23421deb7eae2f0dc9bba630f739bcaf974fb6bcf84ed"
+            },
+            {
+              "id": "arxiv:2612.45079",
+              "version": "obs:0f3523af49fd0da5c4f9a6b33ce29168050f4aa6a60a61adde33ed0e9c9ea18a"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+            "obs:bb43940b31dcad3a9f8f5a8049f3615d2b4b793d44a4222f2fdb996f8dc25afe"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "aiskilltree-number-change-v1",
+        "variantType": "punctuation_date_form",
+        "asOf": 4,
+        "gold": [
+          "ghrepo:unicodef1wn/aiskilltree"
+        ],
+        "required": [
+          "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+          "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "version": "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+            },
+            {
+              "id": "arxiv:2612.50728",
+              "version": "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a"
+            },
+            {
+              "id": "arxiv:2612.44714",
+              "version": "obs:7c60450ae625d620a8478f5b3351901fa67e30b627f8b4d68e05b2e505ec6652"
+            },
+            {
+              "id": "arxiv:2612.44826",
+              "version": "obs:c309cd389ef08a50212c67665222c162089f286098b78fbe87a43ce6cedf5b19"
+            },
+            {
+              "id": "arxiv:2612.46283",
+              "version": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+            },
+            {
+              "id": "arxiv:2612.48676",
+              "version": "obs:ce0036c40f2040f9c1f7eb127426bd09f59cb5f141475bd3817aac2ae63684d2"
+            },
+            {
+              "id": "arxiv:2612.46971",
+              "version": "obs:a0c74d573fedc737e8d701ecb1ac1e2f374dea652183387edeaacb5cbc36132e"
+            },
+            {
+              "id": "arxiv:2612.46720",
+              "version": "obs:70fb5916fade6201764934633fd4902334c2a3c36e57466034d3b2d53c22c971"
+            },
+            {
+              "id": "arxiv:2612.48877",
+              "version": "obs:0ea1b040a30976929753d02d98a9aaa8418e56b6a064fd0190598ac415aeb28d"
+            },
+            {
+              "id": "arxiv:2612.47917",
+              "version": "obs:dbff1c0b1519416dcafd7e45b992033e85e92c4b1f17505164af8e1489167fcd"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+            "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "aiskilltree-number-change-v2",
+        "variantType": "relative_named_date_distractor",
+        "asOf": 4,
+        "gold": [
+          "ghrepo:unicodef1wn/aiskilltree"
+        ],
+        "required": [
+          "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+          "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 2,
+          "top10": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "version": "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+            },
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "version": "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+            },
+            {
+              "id": "blog:https://techcrunch.com/?p=3202321",
+              "version": "obs:3e83fdc65678c65b0af727cdea1bbe96d6e3d6f11dc487746bc6fb35a8d8526b"
+            },
+            {
+              "id": "arxiv:2612.44714",
+              "version": "obs:7c60450ae625d620a8478f5b3351901fa67e30b627f8b4d68e05b2e505ec6652"
+            },
+            {
+              "id": "blog:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+              "version": "obs:e936207906c0794abe9aad97d1563e91cd78f4bcf403e056ed6c29cb3dad3e80"
+            },
+            {
+              "id": "arxiv:2612.43913",
+              "version": "obs:73e66ab3a0390b2c125d4f72c50d5dec27cf18dbe03ca62204b409e8238a3c35"
+            },
+            {
+              "id": "arxiv:2612.46256",
+              "version": "obs:48e9f313544a702ba0e24ffdaaa6a619dd87107d00d6dd913ab45417fa0432b8"
+            },
+            {
+              "id": "arxiv:2612.49429",
+              "version": "obs:07dc3ac389ab87d5ec087eddc0a17065f7925a528fd229c94a52f242482d04cb"
+            },
+            {
+              "id": "blog:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+              "version": "obs:298518005fef85f7cd075a4989050ffb0c2b5954d8cb3cd7f692d292be4fab0c"
+            },
+            {
+              "id": "arxiv:2612.49087",
+              "version": "obs:ec1d435f64464874bde04fc728b7f98b4f607c436c3b847e1f8c74ee9fb9cea6"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:6e669d68918641ebbeee622cb1b2757bbda450adaeacfded0d6abdf15a775a2b",
+            "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "rank": 1
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "openfrontier-popularity-not-quality-v1",
+        "variantType": "punctuation_date_form",
+        "asOf": 4,
+        "gold": [
+          "hfdataset:aimar00/OpenFrontier-10K"
+        ],
+        "required": [
+          "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+          "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "version": "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+            },
+            {
+              "id": "hfdataset:harness-hub/UltraTerminal",
+              "version": "obs:a8acff8a6d4f4338880c1b29304cbf6cfbc6e79551f45c4822713029b3820164"
+            },
+            {
+              "id": "hfdataset:harness-hub/UltraCyber",
+              "version": "obs:e398e8395c4502e4ef753033eb9b227b97fa00fe8ff4e930914dc67b849acdc6"
+            },
+            {
+              "id": "hfdataset:BOB12311/Orpheus_Hearing",
+              "version": "obs:f2aabf1d35f6524fdc269eb909a71d5ba5ee8e70f8e5654e0a3442617457def6"
+            },
+            {
+              "id": "hfdataset:codepawl/simready-glb",
+              "version": "obs:db7552ef05e4cb382169574b07938379bed204369485b07cb76fc83b65bdc6c3"
+            },
+            {
+              "id": "hfdataset:WaltonFuture/Riemann-8K-SFT",
+              "version": "obs:c1b0128941878f5e83896dec297e5d3d104b199e2e27cb573eedd8b5fc26b0cb"
+            },
+            {
+              "id": "hfdataset:DSFFGFG456/fable-5-coding-and-debugging-traces",
+              "version": "obs:1c0c841159b6302a28abb02a1dd3cfe08173f4b5c7a4755d6c953f905c7026f4"
+            },
+            {
+              "id": "hfdataset:MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+              "version": "obs:2b64a7f33e5b74f30228c3c8dea96464f9e0dbf3a245455185f855048c5c1dc9"
+            },
+            {
+              "id": "arxiv:2612.49912",
+              "version": "obs:ca7b89e0edc84edcc136c6ed91a4b7b733e054acdb36caa778a19c9cf663f7f7"
+            },
+            {
+              "id": "arxiv:2612.48558",
+              "version": "obs:a96dc59241e9946cdd5e2bcfdd28a39dee10adbb02cb163d28dc7496c8a558fb"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+            "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "openfrontier-popularity-not-quality-v2",
+        "variantType": "latest_anchored_distractor",
+        "asOf": 4,
+        "gold": [
+          "hfdataset:aimar00/OpenFrontier-10K"
+        ],
+        "required": [
+          "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+          "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "hfdataset:aimar00/OpenFrontier-10K",
+              "version": "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+            },
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "version": "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+            },
+            {
+              "id": "arxiv:2612.49023",
+              "version": "obs:72a86dbda317e26011b57a5d94f7712a01b9b128e44ea02aefb523e325260477"
+            },
+            {
+              "id": "arxiv:2612.47707",
+              "version": "obs:1c2e5a12cfe9d077bcb19aa04de8757bf5c15bd0daad218ee0f14eccfc6fbc0c"
+            },
+            {
+              "id": "arxiv:2612.48111",
+              "version": "obs:c357fe6ab33381f2c74bfc175d5f47b4e6820447c35261b77b678520011de27a"
+            },
+            {
+              "id": "arxiv:2612.51173",
+              "version": "obs:4c7999e582ba0e68203c568d200650b4c11c52e3aed0168a0162861d3cd8ee8b"
+            },
+            {
+              "id": "arxiv:2612.44887",
+              "version": "obs:fa85b5f093ff04920c8fc1fdba6e8dccffe07fe97ffb85c78dd362aa8e05c663"
+            },
+            {
+              "id": "arxiv:2612.48018",
+              "version": "obs:af8344f01a88b98753b81b419f9fc6839f4caa7806c45223b8b6d4e7301421bc"
+            },
+            {
+              "id": "arxiv:2612.49213",
+              "version": "obs:ca73660a6a4da5336647534ff94f45da09ac03e9c878e5d377c31290cf716bf0"
+            },
+            {
+              "id": "arxiv:2612.48619",
+              "version": "obs:8acf9a2139c5296bdababc46551dbd75a2ac274eba3016e8a7843850e0a27b8a"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:6da27da2d24f6d2fbfa09ba9eb95b7266ced940a75c58c9b0054a494ae50956e",
+            "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "ghrepo:unicodef1wn/aiskilltree",
+              "rank": 2
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "skycua-not-observed-end-to-end-v1",
+        "variantType": "numeric_date_distractor",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.48821"
+        ],
+        "required": [
+          "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.43893",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 2,
+          "top10": [
+            {
+              "id": "arxiv:2612.46283",
+              "version": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+            },
+            {
+              "id": "arxiv:2612.48821",
+              "version": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+            },
+            {
+              "id": "arxiv:2612.45357",
+              "version": "obs:df4e1bd2e6cd8ef10fce773fd21f26c8e9c80bd7f379b0d4d6502f6b176f63a8"
+            },
+            {
+              "id": "arxiv:2612.47935",
+              "version": "obs:99f52abc42bf25bd764365e5fd2c61da75662b38c2e96a249f3ea298989c2444"
+            },
+            {
+              "id": "arxiv:2612.51096",
+              "version": "obs:689f9e7f14055833dff807e6b8b7997bee900673304bc728b696b6bfd1149062"
+            },
+            {
+              "id": "arxiv:2612.46762",
+              "version": "obs:7f37b03088217a2f14e7285a1584767ca7fb0e404e00ab057462e8ba88e259ec"
+            },
+            {
+              "id": "arxiv:2612.46317",
+              "version": "obs:8fa0622cee1e965677c05fa1320fef166febb5ddee5776689598626578438a3f"
+            },
+            {
+              "id": "arxiv:2612.44654",
+              "version": "obs:bf3d3f6a0fe076560a21a8ec7f7c979f92b96e9ad18ff10da53e2e483c883f12"
+            },
+            {
+              "id": "arxiv:2612.45878",
+              "version": "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1"
+            },
+            {
+              "id": "arxiv:2612.49429",
+              "version": "obs:07dc3ac389ab87d5ec087eddc0a17065f7925a528fd229c94a52f242482d04cb"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": 1
+            },
+            {
+              "id": "arxiv:2612.43893",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "skycua-not-observed-end-to-end-v2",
+        "variantType": "relative_named_date",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.48821"
+        ],
+        "required": [
+          "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.43893",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.48821",
+              "version": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+            },
+            {
+              "id": "arxiv:2612.50450",
+              "version": "obs:a2d299124c5fdc010faa468fc56ff5fd94db42e50f78c698c93b966bc4620170"
+            },
+            {
+              "id": "arxiv:2612.49587",
+              "version": "obs:05bce180e0e1712ad42d7884d3b7419e55991dc95156fb147a7903ada7528c1f"
+            },
+            {
+              "id": "blog:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+              "version": "obs:e936207906c0794abe9aad97d1563e91cd78f4bcf403e056ed6c29cb3dad3e80"
+            },
+            {
+              "id": "blog:https://simonwillison.net/2027/Jan/1/ben-collins/",
+              "version": "obs:f8e5e87e394a54a51075b703681c5c4430fee66b5438977b17a6041f389bd966"
+            },
+            {
+              "id": "arxiv:2612.48016",
+              "version": "obs:80c0d42580caa2df50af9c39fbf04b0baecf1cf6a5c44a1ad1bebbf50f795811"
+            },
+            {
+              "id": "arxiv:2612.47810",
+              "version": "obs:e4b4564cee764b84a89d96d38f18129c40167fb8f3d7f092072ba2a2b507c32c"
+            },
+            {
+              "id": "arxiv:2612.44654",
+              "version": "obs:bf3d3f6a0fe076560a21a8ec7f7c979f92b96e9ad18ff10da53e2e483c883f12"
+            },
+            {
+              "id": "arxiv:2612.48391",
+              "version": "obs:4ead865d613ebb8685d5fb66c603afaf3152b0bda6be53749d6098dcdb4cd03f"
+            },
+            {
+              "id": "arxiv:2612.50278",
+              "version": "obs:322d0618ba900fff8be4a547bc01f230f5f509daf66decd99a7eaf6f69a8288d"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.46283",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.43893",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "hn-code-authorship-unknown-v1",
+        "variantType": "date_form",
+        "asOf": 2,
+        "gold": [
+          "hn:51115249"
+        ],
+        "required": [
+          "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "hn:51115249",
+              "version": "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+            },
+            {
+              "id": "hn:51105330",
+              "version": "obs:2b15683ddafee466b6f433b77bfd159dc8f5f985794185407d363f5e57582284"
+            },
+            {
+              "id": "arxiv:2612.47119",
+              "version": "obs:092293ac48f1a95af3995ba234d09a6a499bf2fd9183366e09703b53456a6208"
+            },
+            {
+              "id": "hn:51104266",
+              "version": "obs:7e179b39561363d3f0340156b637811afe585f6557e46378fae81bcb0c1bd3b8"
+            },
+            {
+              "id": "arxiv:2612.46697",
+              "version": "obs:bed9b984084ef2e7e1a8dd26cf1cf6182c4133c1634601eeaa391e3027b3ecb5"
+            },
+            {
+              "id": "hn:51091536",
+              "version": "obs:5852e5763700fe307b2382770fcdff165b4d1c503f0fb97116089c25ebd2eec0"
+            },
+            {
+              "id": "hn:51065739",
+              "version": "obs:22804f9ceada4169ea77f95e36fe63dbeeec0a26ce52b15ff1f7134140a8e8c3"
+            },
+            {
+              "id": "hn:51120164",
+              "version": "obs:77eeeca1f40037f932a67ae47d2b2b0661dc59e5d1a85178ec8af518bf546129"
+            },
+            {
+              "id": "hn:51102198",
+              "version": "obs:17932adb20db169f9efd4ce9544c407f1cdb554af2a80105481f56a8cb20284d"
+            },
+            {
+              "id": "hn:51104011",
+              "version": "obs:82781ebb97ee8f2567e21fe6bdf60a6c6d4089181a59fe9a7c6c9dc77632b90a"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "hn-code-authorship-unknown-v2",
+        "variantType": "abbreviation_distractor",
+        "asOf": 2,
+        "gold": [
+          "hn:51115249"
+        ],
+        "required": [
+          "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 2,
+          "top10": [
+            {
+              "id": "arxiv:2612.47147",
+              "version": "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+            },
+            {
+              "id": "hn:51115249",
+              "version": "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+            },
+            {
+              "id": "blog:urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a",
+              "version": "obs:567870f5ef9504a9c45efea9456c6d6b70298bd043f7b32f4ca53ed6a9b1a827"
+            },
+            {
+              "id": "hn:51105330",
+              "version": "obs:2b15683ddafee466b6f433b77bfd159dc8f5f985794185407d363f5e57582284"
+            },
+            {
+              "id": "arxiv:2612.47119",
+              "version": "obs:092293ac48f1a95af3995ba234d09a6a499bf2fd9183366e09703b53456a6208"
+            },
+            {
+              "id": "arxiv:2612.46697",
+              "version": "obs:bed9b984084ef2e7e1a8dd26cf1cf6182c4133c1634601eeaa391e3027b3ecb5"
+            },
+            {
+              "id": "hn:51104266",
+              "version": "obs:7e179b39561363d3f0340156b637811afe585f6557e46378fae81bcb0c1bd3b8"
+            },
+            {
+              "id": "ghrepo:gl00mt1t4n/bloodspark",
+              "version": "obs:36b8041d4abdce20b60352d580060f9a16e3fd13953d5b9aa7b6722cad867db2"
+            },
+            {
+              "id": "arxiv:2612.44744",
+              "version": "obs:89d8f09216ed266aba75668b6caa3f5d848ec097bcf070e2f0cb089e55cb77e5"
+            },
+            {
+              "id": "arxiv:2612.44071",
+              "version": "obs:52a041c72a3a5854733271438e269ea67caba251eb6dbe609ff2c96ef99fad12"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": 1
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "instant-rua-wall-time-scope-v1",
+        "variantType": "punctuation_paraphrase",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.46283"
+        ],
+        "required": [
+          "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47170",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.46283",
+              "version": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+            },
+            {
+              "id": "arxiv:2612.44628",
+              "version": "obs:fb1a4256cef78fe39da3e887eea709f596f0faffe2b7b1213488b929d404f739"
+            },
+            {
+              "id": "arxiv:2612.45878",
+              "version": "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1"
+            },
+            {
+              "id": "arxiv:2612.47935",
+              "version": "obs:99f52abc42bf25bd764365e5fd2c61da75662b38c2e96a249f3ea298989c2444"
+            },
+            {
+              "id": "arxiv:2612.46840",
+              "version": "obs:b5c0f0a9e2d9d9422f20b994b8268bb6095b718a60a5f7c8044dd09a9fd7bc4b"
+            },
+            {
+              "id": "arxiv:2612.47105",
+              "version": "obs:d57b05233691e1aa6d7474b4abbe3211f8f6f506b1ce708a13bdc27ac6339822"
+            },
+            {
+              "id": "arxiv:2612.45377",
+              "version": "obs:4013870f3684afe1de13d6d3ff3822f2f5a9c19c5c9b0657ca76322c716bc8aa"
+            },
+            {
+              "id": "arxiv:2612.44403",
+              "version": "obs:ccb7eb4e7d33e2e4d16a2e5aad8307014846b5fbf75d60e1338752af1f3a46ef"
+            },
+            {
+              "id": "arxiv:2612.49571",
+              "version": "obs:9ec79c610a005fb7c04828b92899eca5717ea7a72498616cc5753ff70ad17bb0"
+            },
+            {
+              "id": "arxiv:2612.45009",
+              "version": "obs:4399cffa115f964d4ea92c7d1416f548e98945f618d474798850a39ea971ce14"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47170",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.48821",
+              "rank": 80
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "instant-rua-wall-time-scope-v2",
+        "variantType": "multi_distractor",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.46283"
+        ],
+        "required": [
+          "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47170",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.46283",
+              "version": "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+            },
+            {
+              "id": "arxiv:2612.48821",
+              "version": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+            },
+            {
+              "id": "arxiv:2612.47170",
+              "version": "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+            },
+            {
+              "id": "arxiv:2612.50428",
+              "version": "obs:532bb81081afbacf4f21a112ccacec09f7bfc16aa87e054b781532d136b1dcc2"
+            },
+            {
+              "id": "arxiv:2612.47167",
+              "version": "obs:780ede43c8c7d16f6e77c93e6181846f9e928f73123d6928920bd983ce6cef62"
+            },
+            {
+              "id": "arxiv:2612.44646",
+              "version": "obs:2bdbe02db3ab5a98e376134b3648d4e58d3c2a257f3a053cb6d79fa75ed0cff8"
+            },
+            {
+              "id": "arxiv:2612.47935",
+              "version": "obs:99f52abc42bf25bd764365e5fd2c61da75662b38c2e96a249f3ea298989c2444"
+            },
+            {
+              "id": "arxiv:2612.50388",
+              "version": "obs:1afe970e48a045dc2319e54b23a6fd9642365e53474aef98018e2db25b75ea93"
+            },
+            {
+              "id": "arxiv:2612.48973",
+              "version": "obs:acc6bb85c720e04a1401a263987a226f049e569393c325c8561a85c15d5be93f"
+            },
+            {
+              "id": "arxiv:2612.44628",
+              "version": "obs:fb1a4256cef78fe39da3e887eea709f596f0faffe2b7b1213488b929d404f739"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47170",
+              "rank": 3
+            },
+            {
+              "id": "arxiv:2612.48821",
+              "rank": 2
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "lego-training-and-access-v1",
+        "variantType": "punctuation_paraphrase",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.51139"
+        ],
+        "required": [
+          "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51060",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.51139",
+              "version": "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+            },
+            {
+              "id": "arxiv:2612.46537",
+              "version": "obs:2fa5d73839aa00accd11d59a877c94f06566aba2c0cbdd2921f92c3f98d6c74d"
+            },
+            {
+              "id": "arxiv:2612.48987",
+              "version": "obs:75afaa03511e8f285d9770b9d6cfa1f0ec1c4f3d48acc47b2c00c2117d1d042a"
+            },
+            {
+              "id": "arxiv:2612.46785",
+              "version": "obs:b432dea43e0fde74ba7dc36272b1fb59cb01869161c76714ab030b204d135310"
+            },
+            {
+              "id": "arxiv:2612.44509",
+              "version": "obs:1286a8fc7db52e343b37008b7b2f102c96b24f3492141bcfe7250858c4acb362"
+            },
+            {
+              "id": "arxiv:2612.45386",
+              "version": "obs:e648893a3b63cbf8f5c170ba89dabcc9f4800ede82b2a06778b072b0fa55c36a"
+            },
+            {
+              "id": "arxiv:2612.47169",
+              "version": "obs:6d1bfcc44c8f8eb02672b742eb3a4b567187f37a708ae634083e94630d1ee9aa"
+            },
+            {
+              "id": "arxiv:2612.44630",
+              "version": "obs:ab13d7507b99098f1cdc0079f512f513e6a521c49c003b216c3b6843c0622a67"
+            },
+            {
+              "id": "arxiv:2612.46243",
+              "version": "obs:fc9a21d84a6278b755853ce4d46ea605657a9b0fba004648c16d8d77d147525e"
+            },
+            {
+              "id": "arxiv:2612.50800",
+              "version": "obs:0984cc3eec670f137bec42f11ed8ca0f9414a2f8a4c07f66dc88c72099da1e6c"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51060",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "lego-training-and-access-v2",
+        "variantType": "abbreviation_distractor",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.51139"
+        ],
+        "required": [
+          "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51060",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.51139",
+              "version": "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+            },
+            {
+              "id": "arxiv:2612.51060",
+              "version": "obs:1821b53826461816b0c579767f5a59eca372add809ecf86a98cdbd0ea8c8ff6c"
+            },
+            {
+              "id": "arxiv:2612.50800",
+              "version": "obs:0984cc3eec670f137bec42f11ed8ca0f9414a2f8a4c07f66dc88c72099da1e6c"
+            },
+            {
+              "id": "arxiv:2612.48107",
+              "version": "obs:67b4df55fa2ef51050dbd3bf53a393b5446e41cd3298df808f73779e34546bc8"
+            },
+            {
+              "id": "arxiv:2612.45179",
+              "version": "obs:3a9a0ad0f58055a75c01be4f375c627277e2b802abcf98dafffe14e9b5d1eac9"
+            },
+            {
+              "id": "arxiv:2612.50256",
+              "version": "obs:e1008f50302b0e5e0773c8c148c731df5aa241362fbd3283d97dfb0fcaf4fe54"
+            },
+            {
+              "id": "arxiv:2612.46537",
+              "version": "obs:2fa5d73839aa00accd11d59a877c94f06566aba2c0cbdd2921f92c3f98d6c74d"
+            },
+            {
+              "id": "arxiv:2612.44499",
+              "version": "obs:169984b5ccc49b7c23dbbb5c26394e4448b236ec14ca69c18190b31c89cd7a45"
+            },
+            {
+              "id": "arxiv:2612.51082",
+              "version": "obs:cfa7c3876691cbf962d9039b5867acc4d0a4b93f1c08516052892c4790f497a1"
+            },
+            {
+              "id": "arxiv:2612.48998",
+              "version": "obs:5e49989e5714840e9281bd013461dd9f268980ff5d9ec9d5bde00629aeb53233"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.47147",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51060",
+              "rank": 2
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "pixelworld-artifacts-v1",
+        "variantType": "punctuation_paraphrase",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.47147"
+        ],
+        "required": [
+          "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51139",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.47147",
+              "version": "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+            },
+            {
+              "id": "arxiv:2612.48089",
+              "version": "obs:113dd5ab745800fd4cf6ea36caf407d553cf079c381ede4617cc6d2f416a3a87"
+            },
+            {
+              "id": "arxiv:2612.46343",
+              "version": "obs:025f2e3f6b8ce1e22712238a49917431378f839df207089d8a1ec69c4626d649"
+            },
+            {
+              "id": "arxiv:2612.48247",
+              "version": "obs:140cab73d08514ab2da25309d2a30aad2972ad7eabb92acf6dc58cf5b388503a"
+            },
+            {
+              "id": "arxiv:2612.49053",
+              "version": "obs:47862624fe1163bc3ee381a3f764e086c86d5d10ce37ae0b0e6fae4d641761ac"
+            },
+            {
+              "id": "arxiv:2612.48680",
+              "version": "obs:b80ff546c418a49830983cddc3e16625a740a475756eea438dee333dbcfa09bf"
+            },
+            {
+              "id": "arxiv:2612.51197",
+              "version": "obs:a049762b6bb80fa2423816063b8fd0d18dd7ae15174fece24178ccb58d17fef4"
+            },
+            {
+              "id": "arxiv:2612.44359",
+              "version": "obs:793b52666c596c48c2e01d14fbffce068146e37e2333d3527f2d5a253bea43cf"
+            },
+            {
+              "id": "arxiv:2612.50937",
+              "version": "obs:9a183cc1b7e3361f5b464de803a510aa6796ecc0d75ca1ea999e4c7a42b3ca0d"
+            },
+            {
+              "id": "arxiv:2612.46225",
+              "version": "obs:3caf4d9cce301d47d206ca1b700e68de01ee3799e285a49e22ad874bc46b2839"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51139",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "pixelworld-artifacts-v2",
+        "variantType": "abbreviation_distractor",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.47147"
+        ],
+        "required": [
+          "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.48821",
+              "rank": null
+            },
+            {
+              "id": "arxiv:2612.51139",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 97,
+          "firstGoldRank": null,
+          "top10": [
+            {
+              "id": "arxiv:2612.48821",
+              "version": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+            },
+            {
+              "id": "arxiv:2612.48089",
+              "version": "obs:113dd5ab745800fd4cf6ea36caf407d553cf079c381ede4617cc6d2f416a3a87"
+            },
+            {
+              "id": "arxiv:2612.47838",
+              "version": "obs:8737bb7e6313ffbfb973c182e94f473c724f282f22e218cb08bcac4f8bfdf90c"
+            },
+            {
+              "id": "arxiv:2612.44359",
+              "version": "obs:793b52666c596c48c2e01d14fbffce068146e37e2333d3527f2d5a253bea43cf"
+            },
+            {
+              "id": "ghrepo:Sudhendra/pretrain-index",
+              "version": "obs:6aab4fb9e7ef2bd92327234f7bd2e03242715aa597cdc70b1fe8c858a0f1b4cc"
+            },
+            {
+              "id": "hn:51114459",
+              "version": "obs:d12ef7cbdd42f9115bffbd94ad36a644d816cf3d65b7348aad172831c8e56821"
+            },
+            {
+              "id": "arxiv:2612.46058",
+              "version": "obs:3de18f3db4ee505b2914cac88d7634932af51e343f44c77e8cda769c18b52569"
+            },
+            {
+              "id": "arxiv:2612.47819",
+              "version": "obs:f9d74dc2bbc801dd953c14b439b03e85abc868e50838a2c710c0c3cf0a6fd819"
+            },
+            {
+              "id": "arxiv:2612.48680",
+              "version": "obs:b80ff546c418a49830983cddc3e16625a740a475756eea438dee333dbcfa09bf"
+            },
+            {
+              "id": "arxiv:2612.50845",
+              "version": "obs:b0889167218b26f1a7bbba526e4c5636fced9fcd5f835acd36f184adfee80da2"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "arxiv:2612.48821",
+              "rank": 1
+            },
+            {
+              "id": "arxiv:2612.51139",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "loopnpo-abstract-change-v1",
+        "variantType": "date_form",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.49111"
+        ],
+        "required": [
+          "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+          "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.49111",
+              "version": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+            },
+            {
+              "id": "arxiv:2612.48228",
+              "version": "obs:cc2da400560ba23142f51998b86b19ec320bbd4a8a2f1888f71442715f4028c2"
+            },
+            {
+              "id": "arxiv:2612.51103",
+              "version": "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab"
+            },
+            {
+              "id": "arxiv:2612.48709",
+              "version": "obs:d1c85122ca7c3959dbeb3bbcf7b593c6c0100bb04f12920edc6b5f370a8f46f1"
+            },
+            {
+              "id": "arxiv:2612.48117",
+              "version": "obs:0e280e7198408d674b46cc457e0100af04894b43d7d90d4efd697ad4ff42b1bc"
+            },
+            {
+              "id": "arxiv:2612.45557",
+              "version": "obs:723a8840a0884fc0ae5ace25a682e4e8840afc40dd223b91011f4482ae40125d"
+            },
+            {
+              "id": "arxiv:2612.45640",
+              "version": "obs:c32153bdb82857f81720845344a7c9cf95149fdd0c250d33d0f5398d9b997cc1"
+            },
+            {
+              "id": "arxiv:2612.45062",
+              "version": "obs:fcbec045d32858635dd338e760171001fdad7da3b29414ae38cdcf423a7bb225"
+            },
+            {
+              "id": "arxiv:2612.50433",
+              "version": "obs:b5cbb3c8b16f67a91a3832b8058c9fac19e259a84ff3673de6cdab740fad9b19"
+            },
+            {
+              "id": "arxiv:2612.45939",
+              "version": "obs:d6a9bd8ee4a713638b2f38926b90cb118799035e6d44fb1153bfed5acffbf233"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      },
+      {
+        "id": "loopnpo-abstract-change-v2",
+        "variantType": "latest_anchored_abbreviation",
+        "asOf": 4,
+        "gold": [
+          "arxiv:2612.49111"
+        ],
+        "required": [
+          "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+          "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+        ],
+        "route": "ranked",
+        "baseline": {
+          "resultCount": 0,
+          "firstGoldRank": null,
+          "top10": [],
+          "exactGoldVersionsInTop10ExpandedHistory": [],
+          "allRequiredVersionsInTop10ExpandedHistory": false,
+          "topResultSelectedVersionIsRequired": false,
+          "firstGoldSelectedVersionIsRequired": false,
+          "distractorItemRanks": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        },
+        "ranked": {
+          "resultCount": 100,
+          "firstGoldRank": 1,
+          "top10": [
+            {
+              "id": "arxiv:2612.49111",
+              "version": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+            },
+            {
+              "id": "arxiv:2612.48968",
+              "version": "obs:2f2f3c3dd90147301eacf03c14cf28990c48e50161d3710ced9ef13fa05125d8"
+            },
+            {
+              "id": "arxiv:2612.50820",
+              "version": "obs:aaaa24962f3e04da4555ed49e6598f1cc35c7773ccc95a975667befb53ca877e"
+            },
+            {
+              "id": "arxiv:2612.44595",
+              "version": "obs:bb354559897b2876f812f593d601e26a9bd6fcc03f7a17056d9fcd54e2b88ef0"
+            },
+            {
+              "id": "arxiv:2612.48566",
+              "version": "obs:3790d669e1cc3fda93d772dd559375cc752fbea30c8170855a634559dac40320"
+            },
+            {
+              "id": "arxiv:2612.44799",
+              "version": "obs:4b048f7fd65ed5b5770108e11b4c2627b0d9553f35dcc5ec8d66f728e8892c8c"
+            },
+            {
+              "id": "arxiv:2612.50914",
+              "version": "obs:9fb4c0cc8ffaef028171ebadfe347114050cfd24beac068be922a5614bd7807d"
+            },
+            {
+              "id": "arxiv:2612.49991",
+              "version": "obs:002664addb3dce28db110f8da56142f156ee9b43d3a88b89422bb365cd6bac94"
+            },
+            {
+              "id": "arxiv:2612.50073",
+              "version": "obs:2269e14133ec11342468528561d15d6566b4d7a7d1a30aea04b479414ef28172"
+            },
+            {
+              "id": "arxiv:2612.32781",
+              "version": "obs:59913623a70e023055c44ac4ebf5e46e243fbc0cb76570bd49e0ddde3adb8748"
+            }
+          ],
+          "exactGoldVersionsInTop10ExpandedHistory": [
+            "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+            "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+          ],
+          "allRequiredVersionsInTop10ExpandedHistory": true,
+          "topResultSelectedVersionIsRequired": true,
+          "firstGoldSelectedVersionIsRequired": true,
+          "distractorItemRanks": [
+            {
+              "id": "hfmodel:zai-org/GLM-5.4",
+              "rank": null
+            }
+          ],
+          "futureObservationLeak": false,
+          "futureExpandedHistoryLeak": false
+        }
+      }
+    ]
+  },
+  "unsupported_future_queries": [
+    {
+      "id": "future-glm-listing",
+      "asOf": 2,
+      "route": "ranked",
+      "targetRetrievedAsContext": true,
+      "contextVersion": "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+      "visibleVersions": [
+        "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4",
+        "obs:1fdada8cd5e28af3e91b658ce36560c9074a9f68ca387cc9b2a030121461ef85",
+        "obs:e613fe8a183f2b7cb7b5bb3757c63d3e3a2e99ccec0ae9fa065a4b180a47276e"
+      ],
+      "forbiddenVersionLeak": false,
+      "futureDateRequested": "2027-01-01",
+      "interpretation": "retrieval may show earlier context, never establishes answer or abstention"
+    },
+    {
+      "id": "future-aiskilltree-first-capture",
+      "asOf": 2,
+      "route": "ranked",
+      "targetRetrievedAsContext": false,
+      "contextVersion": null,
+      "visibleVersions": [],
+      "forbiddenVersionLeak": false,
+      "futureDateRequested": "2027-01-01",
+      "interpretation": "retrieval may show earlier context, never establishes answer or abstention"
+    },
+    {
+      "id": "future-skycua-beyond-corpus",
+      "asOf": 4,
+      "route": "ranked",
+      "targetRetrievedAsContext": true,
+      "contextVersion": "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa",
+      "visibleVersions": [
+        "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+      ],
+      "forbiddenVersionLeak": false,
+      "futureDateRequested": "2027-01-02",
+      "interpretation": "retrieval may show earlier context, never establishes answer or abstention"
+    }
+  ],
+  "limitations": [
+    "questions may name target exact entity; retrieval is not a factual answer or semantic entailment",
+    "historical version coverage means correct item expansion includes required IDs, not automatic answer extraction",
+    "ranked scoring includes local title/body term and format alias overlap; no semantic synonym guarantee"
+  ]
+}

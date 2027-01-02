@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "status": "open_development_post_capture_diagnostic",
+  "predeclaration_file_sha256": "71e6d78c5f94f72d7ad995bc56b09f591c7958d92a72d9fe80d5c7e287faa5bf",
+  "sample_size": 6,
+  "full_text_access_success": 6,
+  "full_text_access_failure": 0,
+  "bounded_discovery_abstract_sufficient": 6,
+  "material_decision_escalation": 5,
+  "abstract_sufficient_descriptive_only": 1,
+  "results": [
+    {
+      "item_id": "arxiv:2612.45986",
+      "title": "Density of positive metric entropy in convex billiards",
+      "source_version_url": "https://arxiv.org/pdf/2612.45986v1",
+      "locator": "Theorem 1, pp.1–2",
+      "finding": "The abstract accurately states a theorem about arbitrarily small smooth perturbations and the special positive-curvature arc condition. The full text gives a per-collision lower bound log(16)/m on invariant-region entropy; this does not materially change a broad mathematical discovery pointer.",
+      "classification": "abstract_sufficient_for_descriptive_pointer",
+      "safe_decision": "No AI engineering adoption decision warranted; proof validity not independently assessed. Do not force an empirical outcome gate.",
+      "full_text_access": "success_later_pinned_primary_source",
+      "captured_body_sha256": "a56a9e69f304dbb1faf41240118335d13b03b361a8fc4ba2dcbf6bb10e85bce9",
+      "capture_version_authenticated": false,
+      "bounded_discovery_abstract_sufficient": true
+    },
+    {
+      "item_id": "arxiv:2612.46165",
+      "title": "Two Birds, One Token",
+      "source_version_url": "https://arxiv.org/html/2612.46165v1",
+      "locator": "Introduction lines 91–94; §5.2 Table 3",
+      "finding": "The 2× representation is visually competitive, but reported action results are mixed and lower on all three VPT action metrics. At 64 tokens, 18.63 FPS 3D diagonal decoding trades quality against causal AR: FVD 1377.58 vs 922.10 (lower better) and F1 43.42% vs45.37%. The abstract’s throughput alone does not justify adopting it.",
+      "classification": "must_fulltext_material",
+      "safe_decision": "Benchmark speed and policy quality jointly; no near-real-time quality claim from FPS alone.",
+      "full_text_access": "success_later_pinned_primary_source",
+      "captured_body_sha256": "bf4592aabe9035305ff1ab9d1d0134012134f9f4bb9daad3e253c9140839c27b",
+      "capture_version_authenticated": false,
+      "bounded_discovery_abstract_sufficient": true
+    },
+    {
+      "item_id": "arxiv:2612.46127",
+      "title": "Zero-Shot Evaluation of Originality",
+      "source_version_url": "https://arxiv.org/html/2612.46127v1",
+      "locator": "§4.1–4.2 Table 1; §8.1–8.3",
+      "finding": "Only 48 creative stories in expert-rated TTCW; one ensemble, 14-story case set; low reward can mean incoherence or toxicity, and human-origin proxy assumption is contestable. Authors expressly reject sole training objective without separate safety/coherence controls.",
+      "classification": "must_fulltext_material",
+      "safe_decision": "Treat inverse reward as exploratory signal within quality-controlled samples, not generic creativity optimization.",
+      "full_text_access": "success_later_pinned_primary_source",
+      "captured_body_sha256": "59883b81a9ea9a98f3312c13e8f9121727daf4d8219ca51aa4c54fe64f322e34",
+      "capture_version_authenticated": false,
+      "bounded_discovery_abstract_sufficient": true
+    },
+    {
+      "item_id": "arxiv:2612.45908",
+      "title": "ReKey",
+      "source_version_url": "https://arxiv.org/html/2612.45908v1",
+      "locator": "Introduction; §6 Limitations, Appendix D/E.3",
+      "finding": "+13.3/+15.9 are over specific Qwen3.5-9B baseline; downstream +7 points. Fixed image editor/video generator may introduce artifacts and temporal inconsistency; VLM and specialized benchmark scoring measures adherence rather than perceptual naturalness.",
+      "classification": "must_fulltext_material",
+      "safe_decision": "Compare end-to-end video continuity, human quality and compute, not keyframe scores only.",
+      "full_text_access": "success_later_pinned_primary_source",
+      "captured_body_sha256": "9903e9469c2c63a4cc4843c58d4471c2a30f45fd5e1c8e6137f27c10633f1f0f",
+      "capture_version_authenticated": false,
+      "bounded_discovery_abstract_sufficient": true
+    },
+    {
+      "item_id": "arxiv:2612.47085",
+      "title": "False Witnesses",
+      "source_version_url": "https://arxiv.org/html/2612.47085v1",
+      "locator": "§2; Figure 5; appendix thinking-mode results lines 855–864",
+      "finding": "Headline Qwen3-14B 57.1→91.3% is no-thinking hint-before-question setting on synthetic pairs, 1000 pairs. In thinking-mode the corresponding 99.3→88.7% false-witness following direction reverses (remaining error is high). Strong counterexample to universal causal framing.",
+      "classification": "must_fulltext_material",
+      "safe_decision": "Test distractor relevance and reasoning settings separately; report interaction and baseline, not universal 2× risk.",
+      "full_text_access": "success_later_pinned_primary_source",
+      "captured_body_sha256": "422216d3574a91eca199cee7a10aaead6599154251109c76141762bed7829117",
+      "capture_version_authenticated": false,
+      "bounded_discovery_abstract_sufficient": true
+    },
+    {
+      "item_id": "arxiv:2612.45878",
+      "title": "SchemaRUA",
+      "source_version_url": "https://arxiv.org/html/2612.45878v1",
+      "locator": "§4 five-phase results, Figure 6; Appendix H",
+      "finding": "Quantitative learning entirely MuJoCo, harness-signaled phase boundaries. Replay of 20-phase histories is not live online adaptation; 2/5 Barkour runs clear, and purely onboard self-evaluation diverges under severe outage (42/128 vs 118/128); box pushing strict hold below 10%.",
+      "classification": "must_fulltext_material",
+      "safe_decision": "Test in simulation with bounded fallback, phase detection and external scoring. Abstain from real-hardware readiness.",
+      "full_text_access": "success_later_pinned_primary_source",
+      "captured_body_sha256": "b0a0b75bc4e7a03bc7253fd199d91292913da774adfc2714c70569686f6575f0",
+      "capture_version_authenticated": false,
+      "bounded_discovery_abstract_sufficient": true
+    }
+  ],
+  "limitations": "Fixed sample, one per six strata from earlier stratified 64 sample. Six successful later versioned source reads; no independent replication, version attestation, heldout, human reader grading, exact live-body hashes, representative corpus rate or fresh Jan2 corpus. Judgment schema and sample were set before opening selected titles/full texts; judgments are manual post hoc."
+}

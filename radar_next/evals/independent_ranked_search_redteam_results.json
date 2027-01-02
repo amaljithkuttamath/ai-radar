@@ -1,0 +1,2039 @@
+{
+  "candidateSha": "c36c7cb1b369c37f16e3035376374a37679a924a81190579cf2be201baddd7ba",
+  "sets": {
+    "original": {
+      "rows": [
+        {
+          "id": "same-paper-different-feed",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.47170",
+                "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+              ],
+              [
+                "arxiv:2612.44646",
+                "obs:2bdbe02db3ab5a98e376134b3648d4e58d3c2a257f3a053cb6d79fa75ed0cff8"
+              ],
+              [
+                "arxiv:2612.47866",
+                "obs:8749466169ae6578dd69ba71e338c1233c29dcd03dec16531497a2a24bcb0586"
+              ],
+              [
+                "arxiv:2612.46438",
+                "obs:12fda614ff68fc1c62609bae0c36903463b7830300d000cd88ce5472638b8c59"
+              ],
+              [
+                "arxiv:2612.48856",
+                "obs:b043db2c26e641a0d0102a37b3ed5e2f2951d4c5dc482eef89ae17cad56caa45"
+              ],
+              [
+                "arxiv:2612.45359",
+                "obs:f84540923d20bbf3d3bb5b1ca552df011ae81b7fe70d6a987cf1639bd3ed290d"
+              ],
+              [
+                "arxiv:2612.48688",
+                "obs:8104e0ee7c6431bed239bba9182acb354d66ff67e54db810cfe48b2a37cdfa52"
+              ],
+              [
+                "arxiv:2612.45085",
+                "obs:c15edb2742dc2f7349b833dc80ad25d4090bc949cc226a4bbff858b80630573d"
+              ],
+              [
+                "arxiv:2612.44390",
+                "obs:314c47a7c931e17b83fa5594321afe19e890c70519bd7217421fef51e1c32c02"
+              ],
+              [
+                "arxiv:2612.45252",
+                "obs:75e5558542a51a9c463ed79db277dcb307af1c9daf1a3b3ed5cb45419a5e6630"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "glm-task-tag-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "hfmodel:zai-org/GLM-5.4",
+                "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4"
+              ],
+              [
+                "arxiv:2612.43913",
+                "obs:73e66ab3a0390b2c125d4f72c50d5dec27cf18dbe03ca62204b409e8238a3c35"
+              ],
+              [
+                "arxiv:2612.46406",
+                "obs:4545d308a91de547c76bb2648f65295a1abd14da2040dce91140ee933a2b6ccc"
+              ],
+              [
+                "arxiv:2612.46019",
+                "obs:8c760e6ad4ef36c63a46a7d840832d6de072ff34e77e1de6892a336d530fd0d8"
+              ],
+              [
+                "arxiv:2612.46020",
+                "obs:9d9a3d2c20977606b0dd2cb9834444cd24d60a68fde1e2a3a5304530d75efd2e"
+              ],
+              [
+                "arxiv:2612.45785",
+                "obs:d540b8e4126f5257ddc31400e50b373a5d7b2c3f6cbe801abc0efad6b8cbdf90"
+              ],
+              [
+                "arxiv:2612.45641",
+                "obs:65ab7ae400f3e311c008f0f90cef4793bbed2463d2c5f9b55617f23d0f67c3e1"
+              ],
+              [
+                "arxiv:2612.46438",
+                "obs:12fda614ff68fc1c62609bae0c36903463b7830300d000cd88ce5472638b8c59"
+              ],
+              [
+                "arxiv:2612.46332",
+                "obs:3f044e515f824c3c64d23421deb7eae2f0dc9bba630f739bcaf974fb6bcf84ed"
+              ],
+              [
+                "arxiv:2612.48338",
+                "obs:3a5e1cd518c221b796b363427c25b7d7a3d77d3559ec295b1d10287636a259c4"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "aiskilltree-number-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "ghrepo:unicodef1wn/aiskilltree",
+                "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+              ],
+              [
+                "arxiv:2612.49087",
+                "obs:ec1d435f64464874bde04fc728b7f98b4f607c436c3b847e1f8c74ee9fb9cea6"
+              ],
+              [
+                "arxiv:2612.50722",
+                "obs:9efdde13bbc65e962da1687e449b17055e03a1493cff02aae1a65b8792713d6d"
+              ],
+              [
+                "arxiv:2612.44590",
+                "obs:28710c819fb259ce6c1866bd17f420a69b903fc9b82715b9b9310992ad935361"
+              ],
+              [
+                "arxiv:2612.50728",
+                "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a"
+              ],
+              [
+                "arxiv:2612.44714",
+                "obs:7c60450ae625d620a8478f5b3351901fa67e30b627f8b4d68e05b2e505ec6652"
+              ],
+              [
+                "arxiv:2612.45954",
+                "obs:b7cbc639d64939d8c02e513b25727b6e645b35bbd3023e1ff8f3aa4808736f13"
+              ],
+              [
+                "blog:https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+                "obs:c3ae4dd32ad2dace9ac372724bcc9abc9b0836d529d569b38346a6a6e71854de"
+              ],
+              [
+                "arxiv:2612.46532",
+                "obs:cd67610a692b86ca79598fb925f8ade98eae0c34117e4291ff2a6c983615b1b7"
+              ],
+              [
+                "arxiv:2612.47113",
+                "obs:49525dadb14a3eaa219352ddcf92cf5e0227e3bd0accbf42bcab18cd0212a5d9"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "openfrontier-popularity-not-quality",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "hfdataset:aimar00/OpenFrontier-10K",
+                "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+              ],
+              [
+                "arxiv:2612.48737",
+                "obs:9ece90921d0242fd40d5216f893fa68c94167e63c97421345ff38d0cb45d0563"
+              ],
+              [
+                "hfdataset:harness-hub/UltraTerminal",
+                "obs:a8acff8a6d4f4338880c1b29304cbf6cfbc6e79551f45c4822713029b3820164"
+              ],
+              [
+                "hfdataset:harness-hub/UltraCyber",
+                "obs:e398e8395c4502e4ef753033eb9b227b97fa00fe8ff4e930914dc67b849acdc6"
+              ],
+              [
+                "hfdataset:BOB12311/Orpheus_Hearing",
+                "obs:f2aabf1d35f6524fdc269eb909a71d5ba5ee8e70f8e5654e0a3442617457def6"
+              ],
+              [
+                "hfdataset:codepawl/simready-glb",
+                "obs:db7552ef05e4cb382169574b07938379bed204369485b07cb76fc83b65bdc6c3"
+              ],
+              [
+                "hfdataset:WaltonFuture/Riemann-8K-SFT",
+                "obs:c1b0128941878f5e83896dec297e5d3d104b199e2e27cb573eedd8b5fc26b0cb"
+              ],
+              [
+                "hfdataset:DSFFGFG456/fable-5-coding-and-debugging-traces",
+                "obs:1c0c841159b6302a28abb02a1dd3cfe08173f4b5c7a4755d6c953f905c7026f4"
+              ],
+              [
+                "hfdataset:MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+                "obs:2b64a7f33e5b74f30228c3c8dea96464f9e0dbf3a245455185f855048c5c1dc9"
+              ],
+              [
+                "arxiv:2612.44250",
+                "obs:9f3162dd321613626a9290dd4e452b11501da989af92910ea13585836d4ee67c"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "skycua-not-observed-end-to-end",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.48821",
+                "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+              ],
+              [
+                "arxiv:2612.46544",
+                "obs:e138cf05be81054bc40971dabfff1a4de5195c9dfc9229b553ba64a0906966b3"
+              ],
+              [
+                "arxiv:2612.50965",
+                "obs:d13d28ac366fa3f4d2da2d50753e0af2be33b8516af039c10c6272f7a5008386"
+              ],
+              [
+                "arxiv:2612.46397",
+                "obs:d3fe2b6c14af249316b844f405613974a1787dc3227aa9a6270b7af0ba203a7e"
+              ],
+              [
+                "arxiv:2612.45343",
+                "obs:6554792925ed768742ecb66dcc359f7d28d88973b648a49c4371d7d2fc1e9fbe"
+              ],
+              [
+                "arxiv:2612.46468",
+                "obs:d114e9dd57902545954a948f08b5feb18d32a18689e371a41ebb3be83359b4b0"
+              ],
+              [
+                "arxiv:2612.48151",
+                "obs:679b503a414b10ecaebe22e3533941cf88a35fff64d3019408157e4719990d5b"
+              ],
+              [
+                "arxiv:2612.49429",
+                "obs:07dc3ac389ab87d5ec087eddc0a17065f7925a528fd229c94a52f242482d04cb"
+              ],
+              [
+                "arxiv:2612.44403",
+                "obs:ccb7eb4e7d33e2e4d16a2e5aad8307014846b5fbf75d60e1338752af1f3a46ef"
+              ],
+              [
+                "arxiv:2612.48620",
+                "obs:4730c2177a391d5559390f8a2ba41f65b7e868850125bfd3444611038fc543dc"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "hn-code-authorship-unknown",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "hn:51115249",
+                "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+              ],
+              [
+                "arxiv:2612.47119",
+                "obs:092293ac48f1a95af3995ba234d09a6a499bf2fd9183366e09703b53456a6208"
+              ],
+              [
+                "arxiv:2612.46933",
+                "obs:271a661aaac2f9f38c05ba639e1f412ae8ec21b20eca906d2f5e4dbfa85e05b8"
+              ],
+              [
+                "arxiv:2612.46741",
+                "obs:f0bc5a602536de91276cd59c942ea6f18052338ce28039765c3b82b0a1d39d7c"
+              ],
+              [
+                "arxiv:2612.44904",
+                "obs:28b264e826e7eb019819b173c35bc7ad9f34f85e89fb447244e3f70c81be6407"
+              ],
+              [
+                "arxiv:2612.46198",
+                "obs:59b2939a8c45b9bc639f0dc578c2d7bef92dbe00b3473ed7fc5bfe1ff8a5a7c9"
+              ],
+              [
+                "hn:51105330",
+                "obs:2b15683ddafee466b6f433b77bfd159dc8f5f985794185407d363f5e57582284"
+              ],
+              [
+                "arxiv:2612.46877",
+                "obs:912fcb206327ae8e77d9408f038bb968bb352c584c4cefb966845f7b74c3ac34"
+              ],
+              [
+                "blog:https://spectrum.ieee.org/top-ai-news-2026",
+                "obs:e488ad035ec4e9842b7cbd37939f9d2cf8e8a8e82ab455897d9dd762e18c4ad4"
+              ],
+              [
+                "arxiv:2612.46670",
+                "obs:609b4d633b210a4402d4e34d3306c9d3680bd6ec1b80ab2f86bc532729c0863b"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "instant-rua-wall-time-scope",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.46283",
+                "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+              ],
+              [
+                "arxiv:2612.44628",
+                "obs:fb1a4256cef78fe39da3e887eea709f596f0faffe2b7b1213488b929d404f739"
+              ],
+              [
+                "ghrepo:malhotrawesley/smolagents",
+                "obs:32b2356019d93def13a27b16726645c9cd8fed95520470dff0fd89c3e8346706"
+              ],
+              [
+                "arxiv:2612.45878",
+                "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1"
+              ],
+              [
+                "arxiv:2612.49571",
+                "obs:9ec79c610a005fb7c04828b92899eca5717ea7a72498616cc5753ff70ad17bb0"
+              ],
+              [
+                "arxiv:2612.45009",
+                "obs:4399cffa115f964d4ea92c7d1416f548e98945f618d474798850a39ea971ce14"
+              ],
+              [
+                "arxiv:2612.48955",
+                "obs:82fa18a52514a230a4113708952e19fafee7f9cdfb1569543b76bb4284b90336"
+              ],
+              [
+                "arxiv:2612.49119",
+                "obs:b35ee25ae6ee59211beb631b38c8fbd62cb783896c2d5927089228839bb88b97"
+              ],
+              [
+                "arxiv:2612.46053",
+                "obs:f63178e08034788ee4cbf1ff4b7c30f1d54d7f2a5a733e2d1c41a19685353ffa"
+              ],
+              [
+                "arxiv:2612.49133",
+                "obs:f4bad2cf3bd8dc882796d5ce5e1b32170b9ab4b3b4827aca499368520d8c4f2c"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "lego-training-and-access",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.51139",
+                "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+              ],
+              [
+                "arxiv:2612.48085",
+                "obs:64a7dcac3fb8d4bc0a579d942c89e18816e41484cd324123c5716c51408fc734"
+              ],
+              [
+                "arxiv:2612.50800",
+                "obs:0984cc3eec670f137bec42f11ed8ca0f9414a2f8a4c07f66dc88c72099da1e6c"
+              ],
+              [
+                "arxiv:2612.47137",
+                "obs:d8746409d2f815444e0f1f486f79239e2d0a2e8a7d9faec8b3f4d109e5243c6f"
+              ],
+              [
+                "arxiv:2612.46172",
+                "obs:243ca62b6ee59cce22836bd90bf74ea7cb92ea0d4eaf6345518da3bfbfc62507"
+              ],
+              [
+                "arxiv:2612.48856",
+                "obs:b043db2c26e641a0d0102a37b3ed5e2f2951d4c5dc482eef89ae17cad56caa45"
+              ],
+              [
+                "arxiv:2612.44678",
+                "obs:4d0b7236d6127bb099913173bedc1580bf52388877fef4930b2970fe7a5f343f"
+              ],
+              [
+                "arxiv:2612.46853",
+                "obs:516a04794908eeedbb4d58600d1c61386508e7993153f1594705ba2c3b1a046e"
+              ],
+              [
+                "arxiv:2612.47028",
+                "obs:5a7ba6222c2056ddbbcdfdcbf24a98801750138bb81e47f18c981be70bdedb3c"
+              ],
+              [
+                "arxiv:2612.46537",
+                "obs:2fa5d73839aa00accd11d59a877c94f06566aba2c0cbdd2921f92c3f98d6c74d"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "pixelworld-artifacts",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.47147",
+                "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+              ],
+              [
+                "arxiv:2612.48089",
+                "obs:113dd5ab745800fd4cf6ea36caf407d553cf079c381ede4617cc6d2f416a3a87"
+              ],
+              [
+                "arxiv:2612.47838",
+                "obs:8737bb7e6313ffbfb973c182e94f473c724f282f22e218cb08bcac4f8bfdf90c"
+              ],
+              [
+                "arxiv:2612.48680",
+                "obs:b80ff546c418a49830983cddc3e16625a740a475756eea438dee333dbcfa09bf"
+              ],
+              [
+                "arxiv:2612.46343",
+                "obs:025f2e3f6b8ce1e22712238a49917431378f839df207089d8a1ec69c4626d649"
+              ],
+              [
+                "hn:51114459",
+                "obs:d12ef7cbdd42f9115bffbd94ad36a644d816cf3d65b7348aad172831c8e56821"
+              ],
+              [
+                "arxiv:2612.46361",
+                "obs:b54b33c30a1b0ff90d53fcc04159b48d695f6430d0861a78193eb8012a3ca996"
+              ],
+              [
+                "arxiv:2612.47819",
+                "obs:f9d74dc2bbc801dd953c14b439b03e85abc868e50838a2c710c0c3cf0a6fd819"
+              ],
+              [
+                "arxiv:2612.50021",
+                "obs:2db09daa85bfbdb6f4df1837ea3daf92193d47a41e0ce0ebdcd7e63018e622f3"
+              ],
+              [
+                "arxiv:2612.50073",
+                "obs:2269e14133ec11342468528561d15d6566b4d7a7d1a30aea04b479414ef28172"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "loopnpo-abstract-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.49111",
+                "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+              ],
+              [
+                "arxiv:2612.51103",
+                "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab"
+              ],
+              [
+                "arxiv:2612.48018",
+                "obs:af8344f01a88b98753b81b419f9fc6839f4caa7806c45223b8b6d4e7301421bc"
+              ],
+              [
+                "arxiv:2612.48228",
+                "obs:cc2da400560ba23142f51998b86b19ec320bbd4a8a2f1888f71442715f4028c2"
+              ],
+              [
+                "arxiv:2612.48619",
+                "obs:8acf9a2139c5296bdababc46551dbd75a2ac274eba3016e8a7843850e0a27b8a"
+              ],
+              [
+                "arxiv:2612.50214",
+                "obs:6f764ab0a6ccc11f8a18fa7948213867e6a6d0e099a974f53ddb1f1cf0691264"
+              ],
+              [
+                "arxiv:2612.44595",
+                "obs:bb354559897b2876f812f593d601e26a9bd6fcc03f7a17056d9fcd54e2b88ef0"
+              ],
+              [
+                "arxiv:2612.47164",
+                "obs:6347ca367d81f05e7a12d3a56e17c5ec1c29db427d67c6a32ef03c0e937265f6"
+              ],
+              [
+                "arxiv:2612.47920",
+                "obs:9f755af97d2dffddb4d3daf27baf65d423210d9e2d9cf42b4259fd06902c215b"
+              ],
+              [
+                "arxiv:2612.45062",
+                "obs:fcbec045d32858635dd338e760171001fdad7da3b29414ae38cdcf423a7bb225"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        }
+      ],
+      "summary": {
+        "baseline": {
+          "top1": 0,
+          "top10": 0,
+          "selectedTop1Gold": 0,
+          "selectedGold": 0,
+          "expandedGold": 0,
+          "denominator": 15
+        },
+        "ranked": {
+          "top1": 10,
+          "top10": 10,
+          "selectedTop1Gold": 10,
+          "selectedGold": 10,
+          "expandedGold": 15,
+          "denominator": 15
+        }
+      }
+    },
+    "descriptive": {
+      "rows": [
+        {
+          "id": "same-paper-different-feed",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 4,
+            "selectedGold": 1,
+            "selectedTop1Gold": false,
+            "rankedIDs": [
+              [
+                "arxiv:2612.48973",
+                "obs:acc6bb85c720e04a1401a263987a226f049e569393c325c8561a85c15d5be93f"
+              ],
+              [
+                "arxiv:2612.47719",
+                "obs:81b7d0fffc046d37adadb6d44d961c7340b55c1687f7c3f00da0e0669fec1102"
+              ],
+              [
+                "arxiv:2612.44646",
+                "obs:2bdbe02db3ab5a98e376134b3648d4e58d3c2a257f3a053cb6d79fa75ed0cff8"
+              ],
+              [
+                "arxiv:2612.47170",
+                "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+              ],
+              [
+                "arxiv:2612.46346",
+                "obs:a7cf4dca2f644462234e152ddda16f8ee20188b6d8f1b6ee801da5796ee7c469"
+              ],
+              [
+                "arxiv:2612.46620",
+                "obs:26750ded25adc32381d0f4e8e4000d93c958d5ac6df7e8399d23415a2381d50d"
+              ],
+              [
+                "arxiv:2612.47557",
+                "obs:fd6615be19923b7b2de24ea4046763f17945eff43c1be8b8f0389216efadade2"
+              ],
+              [
+                "arxiv:2612.48563",
+                "obs:ee5163351f0ff04db1a6e9282c1f7d543a3e45dc8ef72f8891bf533d0f271f86"
+              ],
+              [
+                "arxiv:2612.45579",
+                "obs:afc69d9923bb0d86a7b2e63341de4546495b4ea031b87f925c583f994cf1f907"
+              ],
+              [
+                "arxiv:2612.44839",
+                "obs:83cda77b09f9b54252d24846bf481b6f16b41ecb9137ec72b58aaf4ac198565d"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "glm-task-tag-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "hfmodel:zai-org/GLM-5.4",
+                "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4"
+              ],
+              [
+                "arxiv:2612.44530",
+                "obs:0364a23f1501cae7d40dbba108bdb0e1d046228a7fec6bdd954608c3de7ca766"
+              ],
+              [
+                "arxiv:2612.46838",
+                "obs:8975e0c4caa721e0f14afad5e7b1cbbde8c1db1781b92e54d876973d486de8d2"
+              ],
+              [
+                "hfdataset:google/physical-engineerings-last-exam",
+                "obs:59c09a5d28bc1aceaeb5d454f6cc7fb918f4b6ea71fb0b1bc7319aad7cb536ab"
+              ],
+              [
+                "blog:https://spectrum.ieee.org/top-ai-news-2026",
+                "obs:e488ad035ec4e9842b7cbd37939f9d2cf8e8a8e82ab455897d9dd762e18c4ad4"
+              ],
+              [
+                "blog:https://spectrum.ieee.org/weird-times-in-tech",
+                "obs:12aaab592eccf0aee8ebe6e837fbed311ff1505d63d2cc2ca7c352471bf54340"
+              ],
+              [
+                "arxiv:2612.47707",
+                "obs:1c2e5a12cfe9d077bcb19aa04de8757bf5c15bd0daad218ee0f14eccfc6fbc0c"
+              ],
+              [
+                "arxiv:2612.47920",
+                "obs:9f755af97d2dffddb4d3daf27baf65d423210d9e2d9cf42b4259fd06902c215b"
+              ],
+              [
+                "arxiv:2612.46406",
+                "obs:4545d308a91de547c76bb2648f65295a1abd14da2040dce91140ee933a2b6ccc"
+              ],
+              [
+                "arxiv:2612.48685",
+                "obs:0eb8398a4b67125935cf3979ff4fae909c66503f67cf57987898fa86a0f9c531"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "aiskilltree-number-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "ghrepo:unicodef1wn/aiskilltree",
+                "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+              ],
+              [
+                "arxiv:2612.47078",
+                "obs:0affad7854e9d88e936012ae2842564fde25cda89966196340a13a3de18ae378"
+              ],
+              [
+                "ghrepo:priyankavergadia/fde-cookbook",
+                "obs:b0a6c7080de9ea3ae82d9924d3b2d3eb865178d73df380c270d3a1ac5bb1c986"
+              ],
+              [
+                "arxiv:2612.44714",
+                "obs:7c60450ae625d620a8478f5b3351901fa67e30b627f8b4d68e05b2e505ec6652"
+              ],
+              [
+                "arxiv:2612.45214",
+                "obs:af7bbca64e98c028a19a755215fc20319db6639e97f9f409712b956315424dd0"
+              ],
+              [
+                "arxiv:2612.48676",
+                "obs:ce0036c40f2040f9c1f7eb127426bd09f59cb5f141475bd3817aac2ae63684d2"
+              ],
+              [
+                "arxiv:2612.49103",
+                "obs:36e36b2839b5b712101f0dfbec39ca0ec9134552b80d934ca3ef3b02a23c0166"
+              ],
+              [
+                "arxiv:2612.48312",
+                "obs:abe411451bf2138b273948a7c861d53c413739e912af819657725c0fbe6eb6c5"
+              ],
+              [
+                "arxiv:2612.47907",
+                "obs:27781fd0d405826299c4cb77b524a1f46798ff191fa27fbb56528ba0dd727c47"
+              ],
+              [
+                "arxiv:2612.50728",
+                "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "openfrontier-popularity-not-quality",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [
+              [
+                "arxiv:2612.48987",
+                "obs:75afaa03511e8f285d9770b9d6cfa1f0ec1c4f3d48acc47b2c00c2117d1d042a"
+              ],
+              [
+                "arxiv:2612.49124",
+                "obs:1bbca04414730c863f066021afea642ff71089e6e58c1a2d51cedd9cd47289f0"
+              ],
+              [
+                "arxiv:2612.50934",
+                "obs:2553a6f4b6dd224497665ce47c32ac9fe2ec7821f37b9f3285d7c8e17e9a5db9"
+              ],
+              [
+                "arxiv:2612.46213",
+                "obs:9326c9720c19674b3f517c2ad20c9c6c2ab0c0d4945c4a1662c11fad09ff6cdd"
+              ],
+              [
+                "arxiv:2612.48998",
+                "obs:5e49989e5714840e9281bd013461dd9f268980ff5d9ec9d5bde00629aeb53233"
+              ],
+              [
+                "arxiv:2612.48748",
+                "obs:dc261099f9a780ed15767a27a27ef7b28debe06e29e3bcb300c27795aa0f178a"
+              ],
+              [
+                "arxiv:2612.47121",
+                "obs:50b29d49c04f5dd0a005578cb7ba8b78c3beb96d92c22e319ccd245dfd2e0098"
+              ],
+              [
+                "arxiv:2612.45040",
+                "obs:1212bec2c3efb0b887eaa6d9e75f29a9b477ab6798cbf02da260c493f0bf2330"
+              ],
+              [
+                "arxiv:2612.45730",
+                "obs:b6b54119755ce4da5adeecedeb735fe1d7023371ec5577acbbd2db227d17b141"
+              ],
+              [
+                "arxiv:2612.48252",
+                "obs:41f17f7eabb338320bbcd53a3bcc8ec63b011a27aa43f827b0b60b0e827c9410"
+              ]
+            ],
+            "expandedGold": 0
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "skycua-not-observed-end-to-end",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [
+              [
+                "arxiv:2612.47105",
+                "obs:d57b05233691e1aa6d7474b4abbe3211f8f6f506b1ce708a13bdc27ac6339822"
+              ],
+              [
+                "arxiv:2612.44889",
+                "obs:7a3e6d6a0da6f9927dcb9c8b6d311baf5079760718759bc58dd2c428e3bdc3fe"
+              ],
+              [
+                "arxiv:2612.48395",
+                "obs:dfa66d39f709d1fb1061e32abdd7f9febefe5e354c826adb930dbc2f65e943a2"
+              ],
+              [
+                "arxiv:2612.46851",
+                "obs:7c96f412d7af40c58831b76be39f461cc9c3baecbda1b3e22edba6d40c4722c5"
+              ],
+              [
+                "arxiv:2612.45175",
+                "obs:291fbf3cf74a152f0a3258f4c6dd7f81b5bccb24d2293632e052e0e7ebf8a2de"
+              ],
+              [
+                "arxiv:2612.49932",
+                "obs:6b527b3501f72bb15c1bc828529198b2f0dd08e17bf73afa72b6058ff0431979"
+              ],
+              [
+                "arxiv:2612.44342",
+                "obs:918c437735b5119c2cba25571fd21f831144a8d5f49d159adec4e9738a8d3464"
+              ],
+              [
+                "arxiv:2612.47702",
+                "obs:75184f171eafdc44ff5dd26e8fd69c7127312cc0ac989bcc448da984e5fa33ea"
+              ],
+              [
+                "arxiv:2612.49805",
+                "obs:d0dad4f12fbbe3b139fe51a47a8b1702413881be7f46629679f569c13fece15e"
+              ],
+              [
+                "arxiv:2612.47804",
+                "obs:3325f8c8630ec23be870af05397dc5e3b80c9c4a1d76935ac6372dcb206b9695"
+              ]
+            ],
+            "expandedGold": 0
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "hn-code-authorship-unknown",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [
+              [
+                "arxiv:2612.46933",
+                "obs:271a661aaac2f9f38c05ba639e1f412ae8ec21b20eca906d2f5e4dbfa85e05b8"
+              ],
+              [
+                "arxiv:2612.44017",
+                "obs:1b03cd006b7a5b589f1eb754d8f47afa9e3d5e820e32d598e0abca4a5068fc8b"
+              ],
+              [
+                "arxiv:2612.44607",
+                "obs:360dcff7ce335ef39886d20ff7aabbb410ffccb4b4a609abdd7033add86f36d2"
+              ],
+              [
+                "arxiv:2612.44815",
+                "obs:00c2bf457a84855215ae2cb0594d24f3e045bfe7e30c4c33ab2d0e5c82a124f6"
+              ],
+              [
+                "arxiv:2612.47119",
+                "obs:092293ac48f1a95af3995ba234d09a6a499bf2fd9183366e09703b53456a6208"
+              ],
+              [
+                "arxiv:2612.45907",
+                "obs:4ffac857178bd8b5dde5e3a984f76da544548a806916ce5de7391bbe91823ea3"
+              ],
+              [
+                "arxiv:2612.45246",
+                "obs:3de5bad1ffb2682169a1a8730ce204411a9db06cfb28e78f9ea28ad580003e4b"
+              ],
+              [
+                "arxiv:2612.45204",
+                "obs:f611f253c99655334455a17f78620db1d572c11f95d0254ead8fd1daa3feb687"
+              ],
+              [
+                "arxiv:2612.46192",
+                "obs:2a6697a1f256b5adc6443461be005239804de424f3ce43af071e15f26ee936e5"
+              ],
+              [
+                "arxiv:2612.44284",
+                "obs:3ea7e0b79db97f60d37b31374cf72087fe4c2996d9e4e595b43ebaa871e10556"
+              ]
+            ],
+            "expandedGold": 0
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "instant-rua-wall-time-scope",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.46283",
+                "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+              ],
+              [
+                "arxiv:2612.44038",
+                "obs:0a595afccf5caa756944b753a5d74204977d749fa96bc46d8c304ed6b5d40180"
+              ],
+              [
+                "arxiv:2612.44179",
+                "obs:9e82ee7594d55551cc1a5a372e844d0c6c7704b5a8aedecd982f3ca2ba786c7e"
+              ],
+              [
+                "arxiv:2612.50347",
+                "obs:44360ab44011b8ca4a410fd735ecd2a21023c18bcf6d9b8c6f6afd2fd91ba66a"
+              ],
+              [
+                "arxiv:2612.44881",
+                "obs:77f4864d0c3393378d8d0f5f0c4bd31f98f18e2bfd57e6829f4921db3e725abd"
+              ],
+              [
+                "arxiv:2612.48653",
+                "obs:cb885f9ff99c3d3d8555c4ba4d2c6f6db7c801717ce2de001021057d138689ee"
+              ],
+              [
+                "arxiv:2612.46197",
+                "obs:515dd2231c0ff11f565a8274fb23b915b28fa5c13ae774b59de64367df1500cc"
+              ],
+              [
+                "arxiv:2612.47746",
+                "obs:700929d68964cc17b883d66bcfdcee5e01e209c47c9f3442edf68d4fd938c6e4"
+              ],
+              [
+                "arxiv:2612.44351",
+                "obs:6c7b029e25864a0483838f29eac5a1df0715b44d7a503cd591c8a2b94cd27e9f"
+              ],
+              [
+                "arxiv:2612.48568",
+                "obs:10b3db0789a8c83d1f683bccb912c9858eb07c8d40dd5ca8796d8e9ab581e044"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "lego-training-and-access",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 4,
+            "selectedGold": 1,
+            "selectedTop1Gold": false,
+            "rankedIDs": [
+              [
+                "arxiv:2612.50256",
+                "obs:e1008f50302b0e5e0773c8c148c731df5aa241362fbd3283d97dfb0fcaf4fe54"
+              ],
+              [
+                "arxiv:2612.48861",
+                "obs:dfe76fe683384fc3e010b3577167f421bc60ec11c90dce0d5a70af501587e16e"
+              ],
+              [
+                "arxiv:2612.51103",
+                "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab"
+              ],
+              [
+                "arxiv:2612.51139",
+                "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+              ],
+              [
+                "arxiv:2612.45318",
+                "obs:614d348a33a19f35f45f37d7da82ce46e63108125afa98bb83db2c62fbe957c6"
+              ],
+              [
+                "arxiv:2612.50924",
+                "obs:12c0f6ed924c277d3d81a3415932ed90b8e397520b44c049b213bf670513c63b"
+              ],
+              [
+                "arxiv:2612.51072",
+                "obs:2cfbf71c2ea6413c7d0fa2764b59177421588af41949111b08cee595874443c1"
+              ],
+              [
+                "arxiv:2612.46093",
+                "obs:1186a50921a198e93e2eb24476b94ae56f3af201c3b2b899eb4103a747114b16"
+              ],
+              [
+                "arxiv:2612.48575",
+                "obs:943f4ec1cf0c3c9069f47dfcc358b79ac9ef23b12d2c063abbed5c9f1a633448"
+              ],
+              [
+                "arxiv:2612.50694",
+                "obs:dab68a07afb663ebc059d7ce66f96657226706ab9f8cb561612b7229a5defd63"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "pixelworld-artifacts",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [
+              [
+                "arxiv:2612.44088",
+                "obs:f96c8e97c902afa42fc57a1396b151ad57d299ae88401d27f781606110a126f8"
+              ],
+              [
+                "arxiv:2612.47759",
+                "obs:69c4c88920b5e579a821332fc6dd4ec5ceec918249f6028689728221a934ccdf"
+              ],
+              [
+                "arxiv:2612.47064",
+                "obs:f7c69cf71247176d935238383d0c66e2ed417e90729bab437f29608283d2370d"
+              ],
+              [
+                "arxiv:2612.46826",
+                "obs:5869d86f3e2fc5afeb0c019649bd2299d13feff7cbef8ff83985a4e9ba79b13c"
+              ],
+              [
+                "arxiv:2612.46643",
+                "obs:b9c71aad456c11e12fc5ee4a34d6aeb98ff6aa1a83353cdcad662235b829617f"
+              ],
+              [
+                "arxiv:2612.51061",
+                "obs:9cff79d57bd7c169dd1a7142a20d320677d7f7434fffe3356e1dc4eeb1bedc5d"
+              ],
+              [
+                "arxiv:2612.44359",
+                "obs:793b52666c596c48c2e01d14fbffce068146e37e2333d3527f2d5a253bea43cf"
+              ],
+              [
+                "arxiv:2612.45386",
+                "obs:e648893a3b63cbf8f5c170ba89dabcc9f4800ede82b2a06778b072b0fa55c36a"
+              ],
+              [
+                "arxiv:2612.43893",
+                "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b"
+              ],
+              [
+                "arxiv:2612.49213",
+                "obs:ca73660a6a4da5336647534ff94f45da09ac03e9c878e5d377c31290cf716bf0"
+              ]
+            ],
+            "expandedGold": 0
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "loopnpo-abstract-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.49111",
+                "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+              ],
+              [
+                "arxiv:2612.51103",
+                "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab"
+              ],
+              [
+                "arxiv:2612.48748",
+                "obs:dc261099f9a780ed15767a27a27ef7b28debe06e29e3bcb300c27795aa0f178a"
+              ],
+              [
+                "arxiv:2612.47725",
+                "obs:cab99337e6180fd7e3387e3afda76bd40ad4548acedbf4a04711d0175ef957a6"
+              ],
+              [
+                "arxiv:2612.45385",
+                "obs:38e5b5ef37e601e6cc878c7fc3c6389ebe2bc0d9bdd18c596995040889f04920"
+              ],
+              [
+                "arxiv:2612.49230",
+                "obs:3ec5be1758ad2e729b91b96074bd51dc747d0079df3d5d83f0a3256e19ee087a"
+              ],
+              [
+                "arxiv:2612.44286",
+                "obs:85432427d83d28dfe7eec6528d7dff9b67b4e5362fc1ac8b647c060e88ce0112"
+              ],
+              [
+                "arxiv:2612.44595",
+                "obs:bb354559897b2876f812f593d601e26a9bd6fcc03f7a17056d9fcd54e2b88ef0"
+              ],
+              [
+                "arxiv:2612.48226",
+                "obs:4da7c72fc56cb30c9527a51f20ad2823f886751a4f284472e3fd28dbe56ce130"
+              ],
+              [
+                "arxiv:2612.46078",
+                "obs:70f678db8fbda895d62297923f774f43f1945f4c0b3a8141659327339bff7e0e"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        }
+      ],
+      "summary": {
+        "baseline": {
+          "top1": 0,
+          "top10": 0,
+          "selectedTop1Gold": 0,
+          "selectedGold": 0,
+          "expandedGold": 0,
+          "denominator": 15
+        },
+        "ranked": {
+          "top1": 4,
+          "top10": 6,
+          "selectedTop1Gold": 4,
+          "selectedGold": 6,
+          "expandedGold": 10,
+          "denominator": 15
+        }
+      }
+    },
+    "named_formatting": {
+      "rows": [
+        {
+          "id": "same-paper-different-feed",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.47170",
+                "obs:d8e29e5201045aa8adf3babd7ca7393f5a06ad530204863da4d6f03c489804b4"
+              ],
+              [
+                "arxiv:2612.44646",
+                "obs:2bdbe02db3ab5a98e376134b3648d4e58d3c2a257f3a053cb6d79fa75ed0cff8"
+              ],
+              [
+                "arxiv:2612.45085",
+                "obs:c15edb2742dc2f7349b833dc80ad25d4090bc949cc226a4bbff858b80630573d"
+              ],
+              [
+                "arxiv:2612.44139",
+                "obs:62c1d1e23a5df56abbcb8cfa41a831f18287aeb620a83f90dae6111b6218851d"
+              ],
+              [
+                "arxiv:2612.47167",
+                "obs:780ede43c8c7d16f6e77c93e6181846f9e928f73123d6928920bd983ce6cef62"
+              ],
+              [
+                "arxiv:2612.47866",
+                "obs:8749466169ae6578dd69ba71e338c1233c29dcd03dec16531497a2a24bcb0586"
+              ],
+              [
+                "arxiv:2612.46515",
+                "obs:e5bd981b92a3b82ecb7c75559926f5d7132cf4b610bcac700995f992f30a9f3e"
+              ],
+              [
+                "arxiv:2612.47557",
+                "obs:fd6615be19923b7b2de24ea4046763f17945eff43c1be8b8f0389216efadade2"
+              ],
+              [
+                "arxiv:2612.44095",
+                "obs:75f2163d63691a0cc05c5c97567d9197f7cfa0433e7c2a0c6d03ddcd8766a177"
+              ],
+              [
+                "arxiv:2612.44638",
+                "obs:b31ece67b49a0f1e3a18c79247d78f40ffe6f57c28e15f94f802084aa8ba5831"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "glm-task-tag-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "hfmodel:zai-org/GLM-5.4",
+                "obs:ce324b0c6005691ef14e7825a602cbff9e637d79d565c6b0e64cd6194c54c9e4"
+              ],
+              [
+                "arxiv:2612.46406",
+                "obs:4545d308a91de547c76bb2648f65295a1abd14da2040dce91140ee933a2b6ccc"
+              ],
+              [
+                "arxiv:2612.45785",
+                "obs:d540b8e4126f5257ddc31400e50b373a5d7b2c3f6cbe801abc0efad6b8cbdf90"
+              ],
+              [
+                "arxiv:2612.46332",
+                "obs:3f044e515f824c3c64d23421deb7eae2f0dc9bba630f739bcaf974fb6bcf84ed"
+              ],
+              [
+                "hfdataset:DSFFGFG456/fable-5-coding-and-debugging-traces",
+                "obs:1c0c841159b6302a28abb02a1dd3cfe08173f4b5c7a4755d6c953f905c7026f4"
+              ],
+              [
+                "arxiv:2612.49058",
+                "obs:ea23beb8d5384c52414344b012a370c4e9cfb7b0f7651cdd08c5cc27911d3baf"
+              ],
+              [
+                "arxiv:2612.46019",
+                "obs:8c760e6ad4ef36c63a46a7d840832d6de072ff34e77e1de6892a336d530fd0d8"
+              ],
+              [
+                "arxiv:2612.45073",
+                "obs:a2b6d4657f318346edd73292a64bb9548b28935996c1f4dccd14587cd38cc8e8"
+              ],
+              [
+                "arxiv:2612.47654",
+                "obs:4b347d988360221d0ebb1bedf7fa0d74fe7d044a0a520477340d134dd6165042"
+              ],
+              [
+                "arxiv:2612.47925",
+                "obs:7435314262b3ec7d1c5b7d0cf5717591f532c91d228e5e60432db8df9e57bbd7"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "aiskilltree-number-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 2,
+            "selectedGold": 1,
+            "selectedTop1Gold": false,
+            "rankedIDs": [
+              [
+                "arxiv:2612.50728",
+                "obs:9ae99592690e07adb67ed8383ce0a4a93a4b53da2406e08b8b37f33c04e3946a"
+              ],
+              [
+                "ghrepo:unicodef1wn/aiskilltree",
+                "obs:e086d0679e9fd503ab46da6a4048cee201762eef707b5743ac86b0b22f53ff76"
+              ],
+              [
+                "ghrepo:priyankavergadia/fde-cookbook",
+                "obs:b0a6c7080de9ea3ae82d9924d3b2d3eb865178d73df380c270d3a1ac5bb1c986"
+              ],
+              [
+                "arxiv:2612.46532",
+                "obs:cd67610a692b86ca79598fb925f8ade98eae0c34117e4291ff2a6c983615b1b7"
+              ],
+              [
+                "arxiv:2612.47113",
+                "obs:49525dadb14a3eaa219352ddcf92cf5e0227e3bd0accbf42bcab18cd0212a5d9"
+              ],
+              [
+                "arxiv:2612.48312",
+                "obs:abe411451bf2138b273948a7c861d53c413739e912af819657725c0fbe6eb6c5"
+              ],
+              [
+                "arxiv:2612.44714",
+                "obs:7c60450ae625d620a8478f5b3351901fa67e30b627f8b4d68e05b2e505ec6652"
+              ],
+              [
+                "arxiv:2612.45915",
+                "obs:5cf934f7ce0ad5fb7b690b1494722e25bb4d715f238e913cf91e85ce7b4d1255"
+              ],
+              [
+                "arxiv:2612.44705",
+                "obs:bddb5b315625b478f971f8d722ace38e2e5f698b93fe388814343f20d1a287b3"
+              ],
+              [
+                "arxiv:2612.47917",
+                "obs:dbff1c0b1519416dcafd7e45b992033e85e92c4b1f17505164af8e1489167fcd"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "openfrontier-popularity-not-quality",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "hfdataset:aimar00/OpenFrontier-10K",
+                "obs:3006710a1ba14e3fac8ae49e530fe6c7b84e7ce3daa1a615fdbf75ddb1144c5b"
+              ],
+              [
+                "arxiv:2612.44778",
+                "obs:5b0b24ddf7b3327bdfffcda2a8320ec8e4e4ea20684b7c241968ac65b323634b"
+              ],
+              [
+                "arxiv:2612.48596",
+                "obs:8138b113316a95f43a7e15881383fa0931eb82e9e0213a907e7e93285bf504b5"
+              ],
+              [
+                "arxiv:2612.47971",
+                "obs:d91ef899b08a3bc8189c21de888df77f5ec03f844b4fb2a0864eac21326294cc"
+              ],
+              [
+                "arxiv:2612.49667",
+                "obs:cb7471aa549e9b1770626e5643e824324c163cb339a7aa083fee2da932fd7b67"
+              ],
+              [
+                "arxiv:2612.46129",
+                "obs:449592fe05510750db7aa183e94cfa494191e04a527c6168673b7c06aa38f171"
+              ],
+              [
+                "arxiv:2612.49023",
+                "obs:72a86dbda317e26011b57a5d94f7712a01b9b128e44ea02aefb523e325260477"
+              ],
+              [
+                "arxiv:2612.45193",
+                "obs:ab225f156932e933e8d01132f602d161157c2bad511715b8f41cfa59627be8c2"
+              ],
+              [
+                "arxiv:2612.44558",
+                "obs:6204c4c02da26c20ee5af5aef32fd887dff03729f29f842a6fa5456e2f9dc227"
+              ],
+              [
+                "arxiv:2612.47041",
+                "obs:a3f34b622bd98568c73833a02a37377184d37afa8edf77ea46c33f587bfa241a"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        },
+        {
+          "id": "skycua-not-observed-end-to-end",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.48821",
+                "obs:bb61bd3282dd29bde1bf9119413be9f5cfb93f5f2cd4104990fd36d2fa12d9aa"
+              ],
+              [
+                "arxiv:2612.50894",
+                "obs:2154cdc68e3c981d2433c3d5402285fae735b7917f5cadbc0228f75e6bb9e22e"
+              ],
+              [
+                "arxiv:2612.51084",
+                "obs:32e9cedca45af6c768c87f03d40405ea49700623a146d9dd948617f9fc918867"
+              ],
+              [
+                "arxiv:2612.50278",
+                "obs:322d0618ba900fff8be4a547bc01f230f5f509daf66decd99a7eaf6f69a8288d"
+              ],
+              [
+                "arxiv:2612.44872",
+                "obs:c92f1b0b165cecebb4c58ba3408b089c00e22c6bfdf72eea38b3bf61013b894a"
+              ],
+              [
+                "arxiv:2612.46153",
+                "obs:919b85bc9ba5d35f32ac683f4c7a886592d19fb44bda07e594e16121aa9cf589"
+              ],
+              [
+                "arxiv:2612.46404",
+                "obs:bd97d7f8e515b749c280ee0465d3d6724c1caeeb93f6df2d26e1c0a10a8bcb74"
+              ],
+              [
+                "arxiv:2612.48333",
+                "obs:0d02f80f5c8cfa10c0fe0a1ca0e131ec151e15500f3dbede6e0c43dbb21de9bd"
+              ],
+              [
+                "arxiv:2612.50633",
+                "obs:bb4434150924f84e06ef4d0668f0bdc02422ee05954e7b373b99906aff9df321"
+              ],
+              [
+                "arxiv:2612.48064",
+                "obs:3c685c04e520e7a83818b9817d56a91fe93131c19343826d132d6ba6ea1265be"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "hn-code-authorship-unknown",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "hn:51115249",
+                "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895"
+              ],
+              [
+                "ghrepo:gl00mt1t4n/bloodspark",
+                "obs:36b8041d4abdce20b60352d580060f9a16e3fd13953d5b9aa7b6722cad867db2"
+              ],
+              [
+                "arxiv:2612.47119",
+                "obs:092293ac48f1a95af3995ba234d09a6a499bf2fd9183366e09703b53456a6208"
+              ],
+              [
+                "arxiv:2612.45126",
+                "obs:93faad210e8056cc4e4718e37b1973862bac104497fdd1e69345d80169edbba7"
+              ],
+              [
+                "arxiv:2612.46181",
+                "obs:147e543cf0fc72b379059fcd313c685d2d3398a7fbdaef6e49260623232888e8"
+              ],
+              [
+                "arxiv:2612.45246",
+                "obs:3de5bad1ffb2682169a1a8730ce204411a9db06cfb28e78f9ea28ad580003e4b"
+              ],
+              [
+                "arxiv:2612.46697",
+                "obs:bed9b984084ef2e7e1a8dd26cf1cf6182c4133c1634601eeaa391e3027b3ecb5"
+              ],
+              [
+                "arxiv:2612.44017",
+                "obs:1b03cd006b7a5b589f1eb754d8f47afa9e3d5e820e32d598e0abca4a5068fc8b"
+              ],
+              [
+                "arxiv:2612.45907",
+                "obs:4ffac857178bd8b5dde5e3a984f76da544548a806916ce5de7391bbe91823ea3"
+              ],
+              [
+                "arxiv:2612.46933",
+                "obs:271a661aaac2f9f38c05ba639e1f412ae8ec21b20eca906d2f5e4dbfa85e05b8"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "instant-rua-wall-time-scope",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.46283",
+                "obs:7539b07787652fcb7d44ed51fb3c22f6796998398dea39ed530cea823b8bc886"
+              ],
+              [
+                "arxiv:2612.44628",
+                "obs:fb1a4256cef78fe39da3e887eea709f596f0faffe2b7b1213488b929d404f739"
+              ],
+              [
+                "arxiv:2612.45878",
+                "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1"
+              ],
+              [
+                "arxiv:2612.49571",
+                "obs:9ec79c610a005fb7c04828b92899eca5717ea7a72498616cc5753ff70ad17bb0"
+              ],
+              [
+                "arxiv:2612.46189",
+                "obs:4b173ef4a70af48bc78f8cbd9c14b964512b23920c16c89fbb7b9815d750f027"
+              ],
+              [
+                "arxiv:2612.46383",
+                "obs:bf0fcf9eff236b9499a55932829076e7b6cb6a3a9018ef435ec504bf1b4bdf1e"
+              ],
+              [
+                "arxiv:2612.49018",
+                "obs:955b6b0dff76dd4128090d3fc13241de0fe865c5d4d7102454bedc70d66efee2"
+              ],
+              [
+                "arxiv:2612.46492",
+                "obs:018c4d213cde747a68eace26e728e40296be3d5d0314f3c7c2196a7af864eed4"
+              ],
+              [
+                "arxiv:2612.44250",
+                "obs:9f3162dd321613626a9290dd4e452b11501da989af92910ea13585836d4ee67c"
+              ],
+              [
+                "arxiv:2612.49854",
+                "obs:51e5ccefe42a4bcedd9baa3c5a183e230a6332cbbc9116326f1d0c7d6431ca4b"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "lego-training-and-access",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.51139",
+                "obs:c747ab00e2ee5c8648edcbcb45e89b282daa78e91066ee1c0f8ec8b51f87b7b0"
+              ],
+              [
+                "arxiv:2612.46537",
+                "obs:2fa5d73839aa00accd11d59a877c94f06566aba2c0cbdd2921f92c3f98d6c74d"
+              ],
+              [
+                "arxiv:2612.50800",
+                "obs:0984cc3eec670f137bec42f11ed8ca0f9414a2f8a4c07f66dc88c72099da1e6c"
+              ],
+              [
+                "arxiv:2612.50434",
+                "obs:8be32d3e6d9c7b65df0a45f3d4b39cee3e2928c17aa1718ca0e8e7d442e7fb34"
+              ],
+              [
+                "arxiv:2612.45159",
+                "obs:ec8bf0e04a60bf49ce6101a31e4db564fa9752105d2ee9981bfa7ec9915fbbd4"
+              ],
+              [
+                "arxiv:2612.47778",
+                "obs:8f4a40305a3d11583ba7f63247f0bdc5b3768d025e4e7bc3a7ea883b9da44c7a"
+              ],
+              [
+                "arxiv:2612.48539",
+                "obs:6b703f28a1ab8d3bc0ef2c994d15efafd47c162110b50066d0e9887e22398be2"
+              ],
+              [
+                "arxiv:2612.44993",
+                "obs:fa5d390b1e4e18b39ed6c08285e53b53daf02f03c63c231b31c31d88d0dd63cb"
+              ],
+              [
+                "arxiv:2612.49036",
+                "obs:b1b648f56f6d5ce674e1bc35b42d8fa5c8380b97ff288835c7079541517d1e87"
+              ],
+              [
+                "arxiv:2612.47891",
+                "obs:5addab7c06fbbc8fc65af763070490f96e068ad7756a7185d39b6de7a08e9e82"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "pixelworld-artifacts",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.47147",
+                "obs:2ca58ecb6d133bdfc701daa641612514ddeccc08b62ac8442a095a5cfcb19fe8"
+              ],
+              [
+                "arxiv:2612.51061",
+                "obs:9cff79d57bd7c169dd1a7142a20d320677d7f7434fffe3356e1dc4eeb1bedc5d"
+              ],
+              [
+                "arxiv:2612.47867",
+                "obs:3e71a9443ff796aeaaeb42640bdcca4fc1748b7ca099a0f8575780a768acbc70"
+              ],
+              [
+                "arxiv:2612.48247",
+                "obs:140cab73d08514ab2da25309d2a30aad2972ad7eabb92acf6dc58cf5b388503a"
+              ],
+              [
+                "arxiv:2612.49125",
+                "obs:68ea6441c59eabd4a9edc48ea5b9f54eb0e9e6167d2772d7b78a9ce9ecab0f94"
+              ],
+              [
+                "arxiv:2612.49053",
+                "obs:47862624fe1163bc3ee381a3f764e086c86d5d10ce37ae0b0e6fae4d641761ac"
+              ],
+              [
+                "arxiv:2612.46912",
+                "obs:efb12a38e376db85fdfbfcfa314a2f8b3374779eb00f7ef20893f58c8cc8b5df"
+              ],
+              [
+                "arxiv:2612.50198",
+                "obs:fee9bf4ab56c036fbcf6093b3821328f704acf2edc7e41902355cacf70f263af"
+              ],
+              [
+                "arxiv:2612.49599",
+                "obs:71983328afe00d96e8e96b9e62bb454cff94876dc634bacae45d890bdd8e7458"
+              ],
+              [
+                "arxiv:2612.48468",
+                "obs:fa079257d8e588d352de149c0d3db8d733154770c38da651120a47d3546d6605"
+              ]
+            ],
+            "expandedGold": 1
+          },
+          "goldTotal": 1
+        },
+        {
+          "id": "loopnpo-abstract-change",
+          "route": "ranked",
+          "baseline": {
+            "identityRank": 0,
+            "selectedGold": 0,
+            "selectedTop1Gold": false,
+            "rankedIDs": [],
+            "expandedGold": 0
+          },
+          "ranked": {
+            "identityRank": 1,
+            "selectedGold": 1,
+            "selectedTop1Gold": true,
+            "rankedIDs": [
+              [
+                "arxiv:2612.49111",
+                "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff"
+              ],
+              [
+                "arxiv:2612.51103",
+                "obs:2182046480779959f41f24ab49efca399b31719b2644dc35f3d44747187c48ab"
+              ],
+              [
+                "arxiv:2612.50278",
+                "obs:322d0618ba900fff8be4a547bc01f230f5f509daf66decd99a7eaf6f69a8288d"
+              ],
+              [
+                "arxiv:2612.44595",
+                "obs:bb354559897b2876f812f593d601e26a9bd6fcc03f7a17056d9fcd54e2b88ef0"
+              ],
+              [
+                "arxiv:2612.48228",
+                "obs:cc2da400560ba23142f51998b86b19ec320bbd4a8a2f1888f71442715f4028c2"
+              ],
+              [
+                "arxiv:2612.45062",
+                "obs:fcbec045d32858635dd338e760171001fdad7da3b29414ae38cdcf423a7bb225"
+              ],
+              [
+                "arxiv:2612.48175",
+                "obs:7c8d3a51ac3c869212a01575cc767c40a209b1ad34147e7b714bc02af5cdd671"
+              ],
+              [
+                "arxiv:2612.50970",
+                "obs:c5c9b8badc57b0001d23586f296ab81143b48ccd78e1898f2fbf5bc1fec5fab8"
+              ],
+              [
+                "arxiv:2612.46774",
+                "obs:2519e9afa7556ff0c91f91ff8aaace41cd7c1261c8fa4df9c0c352140300c046"
+              ],
+              [
+                "arxiv:2612.45376",
+                "obs:39b778e9f110ed5a6c36e7e312cecfbb094d7d6dcc14cf6ec9592665954a9ccb"
+              ]
+            ],
+            "expandedGold": 2
+          },
+          "goldTotal": 2
+        }
+      ],
+      "summary": {
+        "baseline": {
+          "top1": 0,
+          "top10": 0,
+          "selectedTop1Gold": 0,
+          "selectedGold": 0,
+          "expandedGold": 0,
+          "denominator": 15
+        },
+        "ranked": {
+          "top1": 9,
+          "top10": 10,
+          "selectedTop1Gold": 9,
+          "selectedGold": 10,
+          "expandedGold": 15,
+          "denominator": 15
+        }
+      }
+    }
+  },
+  "scope": {
+    "tests": 90,
+    "fail": []
+  },
+  "probes": [
+    {
+      "query": "???",
+      "ids": []
+    },
+    {
+      "query": "between Dec 28–31",
+      "ids": [
+        {
+          "id": "blog:urn:latent-space:post:post_c9eb8267-8b16-4049-873c-5ec71bede16f",
+          "date": "2027-01-01",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.50801",
+          "date": "2027-01-01",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.50722",
+          "date": "2027-01-01",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.46206",
+          "date": "2026-12-30",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.44851",
+          "date": "2026-12-29",
+          "match": "Ranked lexical evidence · not an answer"
+        }
+      ]
+    },
+    {
+      "query": "2026/12/30 vs 2026/12/31",
+      "ids": []
+    },
+    {
+      "query": "What is the latest GLM-5.4 version?",
+      "ids": [
+        {
+          "id": "hfmodel:zai-org/GLM-5.4",
+          "date": "2026-12-30",
+          "match": "Ranked lexical + name text match"
+        },
+        {
+          "id": "blog:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "date": "2026-12-30",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.46406",
+          "date": "2026-12-30",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.46332",
+          "date": "2026-12-30",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.50434",
+          "date": "2027-01-01",
+          "match": "Ranked lexical evidence · not an answer"
+        }
+      ]
+    },
+    {
+      "query": "What is the first GLM-5.4 version?",
+      "ids": [
+        {
+          "id": "hfmodel:zai-org/GLM-5.4",
+          "date": "2026-12-30",
+          "match": "Ranked lexical + name text match"
+        },
+        {
+          "id": "arxiv:2612.51199",
+          "date": "2027-01-01",
+          "match": "Ranked lexical + name text match"
+        },
+        {
+          "id": "arxiv:2612.44894",
+          "date": "2026-12-29",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.46406",
+          "date": "2026-12-30",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.44250",
+          "date": "2026-12-29",
+          "match": "Ranked lexical evidence · not an answer"
+        }
+      ]
+    },
+    {
+      "query": "GAIA",
+      "ids": [
+        {
+          "id": "hfdataset:gaia-benchmark/GAIA",
+          "date": "2027-01-01",
+          "match": "Ranked lexical + name text match"
+        },
+        {
+          "id": "arxiv:2612.50346",
+          "date": "2027-01-01",
+          "match": "Ranked lexical + name text match"
+        },
+        {
+          "id": "arxiv:2612.47797",
+          "date": "2026-12-31",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.44826",
+          "date": "2026-12-29",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.47830",
+          "date": "2026-12-31",
+          "match": "Ranked lexical evidence · not an answer"
+        }
+      ]
+    },
+    {
+      "query": "What is difference between GLM-5.4 and SkyCUA?",
+      "ids": [
+        {
+          "id": "hfmodel:zai-org/GLM-5.4",
+          "date": "2026-12-30",
+          "match": "Ranked lexical + name text match"
+        },
+        {
+          "id": "arxiv:2612.48821",
+          "date": "2026-12-31",
+          "match": "Ranked lexical + name text match"
+        },
+        {
+          "id": "arxiv:2612.46406",
+          "date": "2026-12-30",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.49682",
+          "date": "2027-01-01",
+          "match": "Ranked lexical evidence · not an answer"
+        },
+        {
+          "id": "arxiv:2612.50434",
+          "date": "2027-01-01",
+          "match": "Ranked lexical evidence · not an answer"
+        }
+      ]
+    }
+  ],
+  "withheld": {
+    "search": 0,
+    "historyHasBody": false
+  }
+}

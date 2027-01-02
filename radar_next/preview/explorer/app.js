@@ -2,12 +2,14 @@
 const $=id=>document.getElementById(id), el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const typeLabel={paper_metadata:"Paper metadata · author-reported, not independent replication",community:"Community discussion · not primary research evidence",unassessed:"Unassessed source class"};
 const shortType={paper_metadata:"Paper / author claim",community:"Community discussion",unassessed:"Unassessed source"};
-let idx, results=[], page=0, selectedItem=null, selectedVersion=null, timer;
+let idx,rankedIdx,rankedState=null, results=[], page=0, selectedItem=null, selectedVersion=null, timer;
 const PAGE=20;
 const SAVED_KEY="radar-next-private-shortlist-v1";let saved=new Set(),localPersist=true;
 function updateSaved(){ $("saved-count").textContent="("+RadarSearch.savedCount(idx,Number($("as-of").value),saved)+")";try{localStorage.setItem(SAVED_KEY,JSON.stringify([...saved]));}catch{localPersist=false;} $("save-note").textContent=localPersist?"Browser-local only · not synced":"Session-only · browser storage unavailable"; }
 function option(select,value,label){const n=el("option",label);n.value=value;select.append(n)}
 function opts(){return {query:$("search").value,asOf:Number($("as-of").value),date:$("capture-date").value,source:$("source").value,kind:$("kind").value}}
+function rankedMode(){return $("search-mode").value==="ranked"}
+function activeHistory(item,o=opts()){return rankedMode()&&rankedIdx?RadarRankedResearchLeads.history(rankedIdx,item,{...o,mode:"ranked"}):RadarSearch.history(idx,item,Number(o.asOf));}
 function syncDates(){
  const select=$("capture-date"), old=select.value;
  select.replaceChildren();option(select,"","All dates");
@@ -45,7 +47,8 @@ function renderResults(){
  const list=$("results-list");list.replaceChildren();
  if(!results.length){
   const raw=$("search").value.trim();
-  list.append(el("p",raw&&!RadarSearch.normalize(raw)?"Invalid search: enter a name, item ID or keywords. Clear the query to browse.":"No exact-term matches in the selected captured scope. Try a different spelling or filters; partial collection does not establish absence.","no-results"));
+  if(rankedMode()){list.append(el("p",rankedState?.guidance||"No ranked lexical leads in the selected captured scope. Partial capture does not establish absence.","no-results"));}
+  else list.append(el("p",raw&&!RadarSearch.normalize(raw)?"Invalid search: enter a name, item ID or keywords. Clear the query to browse.":"No exact-term matches in the selected captured scope. Try a different spelling or filters; partial collection does not establish absence.","no-results"));
  }else{
   for(const r of results.slice(page*PAGE,(page+1)*PAGE)){
    const b=el("button",undefined,"result");b.type="button";b.setAttribute("aria-controls","inspector");b.setAttribute("aria-pressed",String(r.id===selectedItem));
@@ -61,11 +64,12 @@ function focusEvidence(){const pane=$("inspector");pane.focus({preventScroll:tru
 function renderInspector(){
  const inspector=$("inspector");inspector.replaceChildren();
  if(!selectedVersion){inspector.append(el("p","No selected captured observation.","empty"));return}
- const history=RadarSearch.history(idx,selectedItem,Number($("as-of").value));
+ const history=activeHistory(selectedItem);
  const v=history.find(r=>r.id===selectedVersion);if(!v){inspector.append(el("p","Observation is outside the selected as-of boundary.","empty"));return}
  const back=el("a","Back to results","back-link");back.href="#results-title";inspector.append(back);
  inspector.append(el("p","SELECTED EVIDENCE","eyebrow"),el("h2",v.title),el("p",v.source+" · "+typeLabel[v.kind],"source-context"));
  const save=el("button",saved.has(v.item_id)?"Remove from my shortlist":"Add to my shortlist","save");save.type="button";save.setAttribute("aria-pressed",String(saved.has(v.item_id)));save.addEventListener("click",()=>{if(saved.has(v.item_id))saved.delete(v.item_id);else saved.add(v.item_id);updateSaved();if($("shortlist-only").checked)refresh();else{renderInspector();$("inspector").querySelector(".save")?.focus();}});inspector.append(save);
+ const notebook=el("a","Start an investigation","back-link");notebook.href="../notebook/?id="+encodeURIComponent(v.item_id);inspector.append(notebook);
  const captures=v.captures.map(i=>idx.data.snapshots[i].date);
  inspector.append(el("p","Captured "+captures.join(", ")+" UTC · Source-reported publication "+(v.published_at?v.published_at.slice(0,10):"unknown"),"source-context"));
  const urls=el("div",undefined,"source-links");
@@ -73,9 +77,9 @@ function renderInspector(){
  v.links.forEach(link=>{const a=href(link.url,({github:"Captured code link",project:"Captured project link",discussion:"Captured discussion link"})[link.kind]||"Captured related link");if(a)urls.append(a)});
  if(urls.children.length)inspector.append(urls);
  inspector.append(el("p","Source links are historical references; current access, release status and source authenticity not verified.","method"));
- inspector.append(el("p","Captured text","label"),el("p",idx.data.bodies[v.body_sha]||(v.body_status==="withheld"?"Captured body withheld from this export.":"No source body text captured."),"bodytext"+(v.body_status!=="captured"?" empty":"")));
+ inspector.append(el("p","Captured text","label"),el("p",(v.body_status==="captured"?(idx.data.bodies[v.body_sha]||"No source body text captured."):(v.body_status==="withheld"?"Captured body withheld from this export.":"No source body text captured.")),"bodytext"+(v.body_status!=="captured"?" empty":"")));
  inspector.append(el("p","Prior captures of exact item ID · "+history.length,"label"));
- inspector.append(el("p","History includes all prior captures of this exact item through the chosen as-of cutoff, independently of search filters.","method"));
+ inspector.append(el("p",rankedMode()?"Ranked-mode history is limited to the same selected as-of, date, source and evidence type. Clear filters to view additional eligible captures. This is evidence navigation, not a temporal answer.":"History includes all prior captures of this exact item through the chosen as-of cutoff, independently of search filters.","method"));
  history.forEach(h=>{
    const dates=h.captures.map(i=>idx.data.snapshots[i].date).join(", ");
    const b=el("button",dates+" · "+h.source,"history");b.type="button";b.setAttribute("aria-pressed",String(h.id===v.id));
@@ -87,8 +91,14 @@ function renderInspector(){
 }
 function refresh(){
  if(!idx)return;
- syncSources();updateSaved();const o=opts();results=RadarSearch.search(idx,o);if($("shortlist-only").checked)results=results.filter(r=>saved.has(r.id));page=0;
- if(!results.some(r=>r.id===selectedItem)||!RadarSearch.history(idx,selectedItem,Number(o.asOf)).some(r=>r.id===selectedVersion)){
+ syncSources();updateSaved();const o=opts();
+ const note=$("ranked-note");note.hidden=!rankedMode();
+ if(rankedMode()){
+   try{if(!rankedIdx)rankedIdx=RadarRankedResearchLeads.index(idx.data);rankedState=RadarRankedResearchLeads.search(rankedIdx,{...o,mode:"ranked",limit:2000});results=rankedState.results;note.textContent=rankedState.interpretation+(rankedState.guidance?" "+rankedState.guidance:"");}
+   catch{rankedState={guidance:"Ranked mode failed. Switch to exact names and keywords."};results=[];note.textContent=rankedState.guidance;}
+ }else{rankedState=null;results=RadarSearch.search(idx,o);note.textContent="";}
+ if($("shortlist-only").checked)results=results.filter(r=>saved.has(r.id));page=0;
+ if(!results.some(r=>r.id===selectedItem)||!activeHistory(selectedItem,o).some(r=>r.id===selectedVersion)){
    selectedItem=results[0]?.id||null;selectedVersion=results[0]?.version||null;
  }else{
    // When filters change, selected evidence defaults to the matching result;
@@ -101,7 +111,7 @@ async function main(){
  const response=await fetch("corpus.json");if(!response.ok)throw Error("Corpus fetch failed");
  idx=RadarSearch.index(await response.json());
  try{const stored=JSON.parse(localStorage.getItem(SAVED_KEY)||"[]");if(Array.isArray(stored))saved=new Set(stored.filter(id=>typeof id==="string"&&id in idx.data.entities));}catch{localPersist=false;}
- $("shortlist-only").addEventListener("change",refresh);
+ $("shortlist-only").addEventListener("change",refresh);$("search-mode").addEventListener("change",refresh);
  idx.data.snapshots.forEach((s,i)=>option($("as-of"),String(i),s.date));$("as-of").value=String(idx.data.snapshots.length-1);syncDates();
  $("digest").textContent="Referenced export SHA-256 (not recomputed here): "+idx.data.export_sha256+" · structure/count checks passed.";
  $("search").addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(refresh,110)});
@@ -117,6 +127,7 @@ async function main(){
  if(exact&&Object.prototype.hasOwnProperty.call(idx.data.entities,exact))$("search").value=exact;
  else if(q!==null)$("search").value=q.slice(0,300);
  else if(exact)$("search").value=exact.slice(0,300);
+ if(!exact&&q&&params.get("mode")==="ranked")$("search-mode").value="ranked";
  refresh();
  if(exact&&results.some(r=>r.id===exact)){const matched=results.find(r=>r.id===exact);choose(matched.id,matched.version,false);}
 }

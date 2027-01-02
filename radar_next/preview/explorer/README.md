@@ -70,3 +70,27 @@ All observations are historical metadata, not synthesized answers.
   at its heading, 305px client/scroll width after scrollbar (no horizontal
   overflow). Native mobile browser, screen reader, real reader speed and
   preferences not measured.
+
+## Experimental ranked lexical leads
+
+Keyword lookup remains the default. The reader may opt into a separate
+BM25-like lexical ranking module, loaded on demand, over the same private
+captured index. It can surface evidence leads for a longer query, but is
+not a question-answering engine, semantic similarity proof, or verified
+temporal interpretation. Explicit date/source/evidence-type controls define
+the scope; the ranked mode's prior-history list obeys all those selected
+controls, whereas the keyword mode shows the exact item's previous
+versions through the selected as-of cutoff (visibly labeled). Clear
+additional filters to access other eligible captures. Empty and date-only
+ranked requests ask for topic terms. The cutoff is an analytical filter,
+not a replacement for owner-private access control.
+
+Frozen open-development results distinguish identity matches from exact
+observation rankings and the extra historical versions accessible through
+a chosen identity. Independent red-team suites found failures with
+descriptive paraphrases. Do not treat history-expanded recall as ranked
+observation recall or evidence of semantic answer quality. Exact keyword
+lookup remains available. No promotion to the production pipeline.
+
+For an owner-private preview also copy ranked_search.js and
+ranked_search_v2.js alongside the existing search/app assets.

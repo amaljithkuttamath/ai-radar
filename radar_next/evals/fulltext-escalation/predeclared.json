@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "status": "predeclared_before_sample_title_or_fulltext_open",
+  "pool_sha256": "097a8b86d95cba2c1e73b6113a8ba2e48a35b58078ab1c13c6f685abae0111a5",
+  "archive": {
+    "artifact_id": 18264138797,
+    "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "manifest_sha256": "fc7a76d94951aafb376944c1f31d43c3c972d029946b61e1b128d201b73f3009",
+    "population_observations": 572
+  },
+  "rule": "one paper per existing six paper strata, lowest SHA256 UTF8(seed + \"|\" + item_id); no replacement even for access failure",
+  "seed": "radar-fulltext-escalation-dec30-v1",
+  "selected": [
+    {
+      "archive_member": "raw/research/2026-12-30/047ebcdc47ec444744735804.json",
+      "record_sha256": "3811897f2bc3faae38dff951bef7060216b9e95dc612a188ce34974d94ae50e2",
+      "item_id": "arxiv:2612.45986",
+      "source": "HF Daily Papers",
+      "category": "research",
+      "observation_id": "obs:b5793ec43acf118f91c2383a89c177dfc393858674e5b0192f721e0301355378",
+      "body_sha256": "a56a9e69f304dbb1faf41240118335d13b03b361a8fc4ba2dcbf6bb10e85bce9",
+      "stratum": "HF Daily Papers",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/a840c6a18244593202e7b996.json",
+      "record_sha256": "9ff27dbec5caf99f2d2d82ba980f45f593526a86912f02658137114699f903b9",
+      "item_id": "arxiv:2612.46165",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "observation_id": "obs:62a2b23ad4305c37415775e7648a91979dfecca96a515a03d4a71a36e9b32a89",
+      "body_sha256": "bf4592aabe9035305ff1ab9d1d0134012134f9f4bb9daad3e253c9140839c27b",
+      "stratum": "arXiv cs.AI",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/17771fcc076e0d6865c30cf0.json",
+      "record_sha256": "44109f46bb6c47058fb8a4bb4af916693f8564d94148a79ebbe7e683376e09c1",
+      "item_id": "arxiv:2612.46127",
+      "source": "arXiv cs.CL",
+      "category": "research",
+      "observation_id": "obs:e053be1f5bef4872edfeb938c4a816055cb654735e214e7c057ad40ca90df5a8",
+      "body_sha256": "59883b81a9ea9a98f3312c13e8f9121727daf4d8219ca51aa4c54fe64f322e34",
+      "stratum": "arXiv cs.CL",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/9c8469960cb5dc5a223178b9.json",
+      "record_sha256": "4e66d8f39fc902282790f488eddf00c3df857be13b90c24add9512a9cf0f4046",
+      "item_id": "arxiv:2612.45908",
+      "source": "arXiv cs.CV",
+      "category": "research",
+      "observation_id": "obs:708af8e81f2962be6b752a39a4f3a5a6214d32918ca71be6b5a6ce13dadddd7a",
+      "body_sha256": "9903e9469c2c63a4cc4843c58d4471c2a30f45fd5e1c8e6137f27c10633f1f0f",
+      "stratum": "arXiv cs.CV",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/b763f9b91f61e3873d895eb4.json",
+      "record_sha256": "7ea8b54096a5101c0091ecb75b90bdf6ac6e649d94a81c20ffdc46b0cfb623bf",
+      "item_id": "arxiv:2612.47085",
+      "source": "arXiv cs.LG",
+      "category": "research",
+      "observation_id": "obs:a5e68fa9e97e5e469c4bc2dc3c96f9a3545dc2bacf8d2780efd29f75064f4ceb",
+      "body_sha256": "422216d3574a91eca199cee7a10aaead6599154251109c76141762bed7829117",
+      "stratum": "arXiv cs.LG",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/c52c62fdb53f4a97d9e7259b.json",
+      "record_sha256": "3fe28a27f5218eea0589a87a786d3b1615df966e63a43425950a1a95d74919ff",
+      "item_id": "arxiv:2612.45878",
+      "source": "arXiv cs.RO",
+      "category": "research",
+      "observation_id": "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1",
+      "body_sha256": "b0a0b75bc4e7a03bc7253fd199d91292913da774adfc2714c70569686f6575f0",
+      "stratum": "arXiv cs.RO",
+      "source_group": "paper"
+    }
+  ],
+  "prior_exposure": "auditor has previously inspected some Dec30 abstracts and unrelated full texts; sample is not heldout or independent human audit",
+  "rubric": "abstract sufficient for bounded discovery? full text material detail changes decisions about reliability, adoption, reproduction or comparison? access failure retained; classify must-fulltext/abstract sufficient for bounded discovery or descriptive decision/abstain when inaccessible"
+}
