@@ -1,0 +1,405 @@
+{
+  "schema": "editorial-comparison-demonstration-v1",
+  "prior_public_preview_sha256": "17fbde50202b12338918c043149cd1f95657febb2d486c49d8a5b8b9a1f71099",
+  "prior_public_preview_provenance": {
+    "base_commit": "494725834f2199c752b765ddc26b86cce3c5b874",
+    "fixture": "prior_public_preview_v34.json",
+    "raw_sha256": "8b606a93443207c24dcbe9783bf6fbd04cb36c799c6785245379064ff1cc4247"
+  },
+  "prior": {
+    "lead": "Trained on one GPU. Solved 46 of 164 coding tasks.",
+    "research_notes": [
+      "confrac",
+      "tots"
+    ],
+    "engineering_notes": [
+      "magi2",
+      "hermes",
+      "opencode",
+      "llamacpp"
+    ]
+  },
+  "scope": "Open development on selected public source summaries and context-separated same-family editorial labels; not authenticated, held out or learned accuracy. This draft is not publication eligible.",
+  "candidate": {
+    "schema": "radar-editorial-issue-v2",
+    "window_start": "2027-01-01T18:40:36.642327Z",
+    "cutoff": "2027-01-02T10:57:39Z",
+    "coverage": {
+      "status": "selective",
+      "checked": [
+        "Supplied GitHub and paper receipts",
+        "Prior public preview",
+        "arXiv source recheck"
+      ],
+      "gaps": [
+        "Jan 2 ordinary archive pending",
+        "All five prior captures degraded",
+        "Selective source scan, not a global census",
+        "Per-source observation times not retained; upper bounds only"
+      ]
+    },
+    "major": [
+      {
+        "event_id": "codex-privacy-remediation",
+        "topic": "Agent privacy",
+        "title": "Codex privacy report: new follow-up, unresolved safeguards",
+        "previous_state": "The Dec 31 issue reporter described four live network observations in controlled synthetic-workspace Linux tests, two with same-turn native analytics disabled flags. HTTP 200 acceptance was reported, not actual credential disclosure or retention/training.",
+        "new_state": "At 00:36 UTC a Jan 2 auditor comment asks for per-user receipts/deletion visibility and raises retention concerns. In a separate 04:01 UTC issue, a reporter says old raw-diff identifiers were not found in the updated Windows bundle; distinct Git-state code remains.",
+        "consequence": "Enterprise agent privacy: verify opt-out and inspect evidence before treating the boundary as resolved.",
+        "scope": "Dec 31 controlled synthetic-workspace Linux report; Jan 2 auditor comment and separate limited Windows static inspection/post-update logs.",
+        "limitations": "No verified new breach or recorded successful specific post-update submission. Earlier raw-diff mitigation was reported, not independently verified here; the remaining Git-state, opt-out gating and deletion questions lack vendor-verified resolution in this packet. The absence of a log result is not proof of absence.",
+        "event_type": "followup",
+        "event_time": "2027-01-02T00:36:48Z",
+        "precision": "timestamp",
+        "anchor_occurrence_id": "codex-privacy-remediation:anchor",
+        "receipts": [
+          {
+            "receipt_id": "codex-comment",
+            "url": "https://github.com/openai/codex/issues/71902#issuecomment-8294833502",
+            "role": "primary",
+            "support_role": "occurrence",
+            "occurrence_id": "codex-privacy-remediation:anchor",
+            "time_field": "followup",
+            "source_time": "2027-01-02T00:36:48Z",
+            "precision": "timestamp",
+            "observed_by": "2027-01-02T10:53:00Z",
+            "observation_precision": "upper_bound",
+            "support": "Auditor comment requests per-user receipts/deletion visibility and raises local storage and retention concerns; earlier EU exports reportedly excluded payloads/sessions, not independent verification of user data.",
+            "source_status": "public_source_read"
+          },
+          {
+            "receipt_id": "codex-dec31-context",
+            "url": "https://github.com/openai/codex/issues/71902",
+            "role": "primary",
+            "support_role": "context",
+            "occurrence_id": null,
+            "time_field": "published",
+            "source_time": "2026-12-31",
+            "precision": "day",
+            "observed_by": "2027-01-02T10:53:00Z",
+            "observation_precision": "upper_bound",
+            "support": "Original Linux synthetic-workspace report: four live network observations, including two same-turn native analytics disabled flags; HTTP 200 acceptance reported, no real credential disclosure or retention/training established.",
+            "source_status": "public_source_read"
+          },
+          {
+            "receipt_id": "codex-windows-followup",
+            "url": "https://github.com/openai/codex/issues/72162",
+            "role": "primary",
+            "support_role": "occurrence",
+            "occurrence_id": "codex-privacy-remediation:windows-followup",
+            "time_field": "followup",
+            "source_time": "2027-01-02T04:01:59Z",
+            "precision": "timestamp",
+            "observed_by": "2027-01-02T10:53:00Z",
+            "observation_precision": "upper_bound",
+            "support": "Reporter describes Windows static bundle inspection: old raw-diff identifiers not found, distinct Git-state code remains. Limited post-update logs show no successful specific submission; no opt-out bypass confirmed.",
+            "source_status": "public_source_read"
+          }
+        ],
+        "temporal_label": "in_window_source_reported_timestamp",
+        "matching_occurrence_receipt_ids": [
+          "codex-comment"
+        ],
+        "editorial_review": {
+          "event_id": "codex-privacy-remediation",
+          "event_sha256": "c2b7d4ec8ec8a514086c1fa4e940c516e6ffd7c75ba040e0f7ad86ed75082ed1",
+          "reviewer": "separate-editor-label-transcription",
+          "review_origin": "transcribed_editorial_label",
+          "tier": "major",
+          "reason": "Strong relevance to daily Codex use and enterprise privacy; new follow-up, not incident.",
+          "supports_delta": true,
+          "supports_scope": true,
+          "material_consequence": true,
+          "primary_occurrence_reviewed": true,
+          "dedup_reviewed": true
+        }
+      }
+    ],
+    "worth_reading": [
+      {
+        "event_id": "abforge",
+        "topic": "Evaluation",
+        "title": "ABForge tests whether models can design controlled ablations",
+        "previous_state": "Qwen-3-8B base scored 45.8 on objective identification and 51.8 on experiment synthesis.",
+        "new_state": "Ab Forge-8B scored 59.2 and 67.8 on the same fixed 200-instance subset; removing audit-in-the-loop training synthesis reduced task 2 by 10.3 points.",
+        "consequence": "Worth inspecting the separation of target identification from test design and comparing against a matched judge/workload before adopting.",
+        "scope": "Dec 31 arXiv v1 author report, fixed 200-instance Ablation-Eval subset.",
+        "limitations": "The main numbers are LLM-judged, not execution validity; baseline decoding uses temperature 1.0, trained model greedy.",
+        "event_type": "submitted",
+        "event_time": "2026-12-31T07:26:24Z",
+        "precision": "timestamp",
+        "anchor_occurrence_id": "abforge:anchor",
+        "receipts": [
+          {
+            "receipt_id": "abforge-v1",
+            "url": "https://arxiv.org/html/2612.49973v1",
+            "role": "primary",
+            "support_role": "occurrence",
+            "occurrence_id": "abforge:anchor",
+            "time_field": "submitted",
+            "source_time": "2026-12-31T07:26:24Z",
+            "precision": "timestamp",
+            "observed_by": "2027-01-02T10:57:39Z",
+            "observation_precision": "upper_bound",
+            "support": "Table 2 and 3: base versus full model and removal of audit-in-the-loop; different decoding.",
+            "source_status": "public_source_read"
+          }
+        ],
+        "temporal_label": "dated_context_not_strictly_fresh",
+        "matching_occurrence_receipt_ids": [
+          "abforge-v1"
+        ],
+        "editorial_review": {
+          "event_id": "abforge",
+          "event_sha256": "e75316e596466415c58bf19a9db27342bd2d32734881e080d5273889faa49025",
+          "reviewer": "separate-editor-label-transcription",
+          "review_origin": "transcribed_editorial_label",
+          "tier": "worth_reading",
+          "reason": "Substantive eval technique, old source date.",
+          "supports_delta": true,
+          "supports_scope": true,
+          "material_consequence": false,
+          "primary_occurrence_reviewed": true,
+          "dedup_reviewed": true
+        }
+      },
+      {
+        "event_id": "webprogrambench",
+        "topic": "Agent evaluation",
+        "title": "webProgramBench checks more than a visual clone",
+        "previous_state": "Earlier reconstruction evaluations can rely on visual similarity or partial functional checks.",
+        "new_state": "The authors report 40 apps and 14,302 verified executable tests spanning interface, service and persistence; none of five evaluated models hit 95% on any app.",
+        "consequence": "A useful reference for stronger end-to-end agent acceptance tests.",
+        "scope": "Submitted Dec 28, revised Dec 29 11:24:37 UTC; author-reported application reconstruction without source access.",
+        "limitations": "Not a new Jan 2 paper, not a general claim about all coding tasks or agents.",
+        "event_type": "submitted",
+        "event_time": "2026-12-28T06:59:09Z",
+        "precision": "timestamp",
+        "anchor_occurrence_id": "webprogrambench:anchor",
+        "receipts": [
+          {
+            "receipt_id": "webprogrambench-v1",
+            "url": "https://arxiv.org/abs/2612.44359v1",
+            "role": "primary",
+            "support_role": "occurrence",
+            "occurrence_id": "webprogrambench:anchor",
+            "time_field": "submitted",
+            "source_time": "2026-12-28T06:59:09Z",
+            "precision": "timestamp",
+            "observed_by": "2027-01-02T10:57:39Z",
+            "observation_precision": "upper_bound",
+            "support": "arXiv submission history identifies first submission.",
+            "source_status": "public_source_read"
+          },
+          {
+            "receipt_id": "webprogrambench-v2",
+            "url": "https://arxiv.org/abs/2612.44359v2",
+            "role": "primary",
+            "support_role": "occurrence",
+            "occurrence_id": "webprogrambench:v2",
+            "time_field": "revised",
+            "source_time": "2026-12-29T11:24:37Z",
+            "precision": "timestamp",
+            "observed_by": "2027-01-02T10:57:39Z",
+            "observation_precision": "upper_bound",
+            "support": "Abstract reports cross-layer test counts and five-model result; version history gives Dec 29 revision.",
+            "source_status": "public_source_read"
+          }
+        ],
+        "temporal_label": "dated_context_not_strictly_fresh",
+        "matching_occurrence_receipt_ids": [
+          "webprogrambench-v1"
+        ],
+        "editorial_review": {
+          "event_id": "webprogrambench",
+          "event_sha256": "918a4d2af52ad25820ef862b55e2c1aae9c7092066fa22cc27ec6c4c06e8ac69",
+          "reviewer": "separate-editor-label-transcription",
+          "review_origin": "transcribed_editorial_label",
+          "tier": "worth_reading",
+          "reason": "Relevant cross-layer agent evaluation, older paper.",
+          "supports_delta": true,
+          "supports_scope": true,
+          "material_consequence": false,
+          "primary_occurrence_reviewed": true,
+          "dedup_reviewed": true
+        }
+      }
+    ],
+    "tape": [],
+    "dated_tape": [
+      {
+        "event_id": "magi2",
+        "topic": "Engineering",
+        "title": "A smaller add-on for MAGI-2 video generation",
+        "previous_state": "Existing base and previous 16-step preset.",
+        "new_state": "The cookbook adds a 1.14 GiB BF16 LoRA for the existing base. Its example uses six steps instead of the old 16-step preset. Disable the old cache presets.",
+        "consequence": "Test output quality and end-to-end latency on the same prompts before switching.",
+        "scope": "Merged integration PR · Jan 2",
+        "limitations": "The PR reports load, merge, unmerge and a 720p/25 fps output format on 8×B300. That is not measured generation speed.",
+        "event_type": "merged",
+        "event_time": "2027-01-02",
+        "precision": "day",
+        "anchor_occurrence_id": "magi2:anchor",
+        "receipts": [
+          {
+            "receipt_id": "magi2:0",
+            "url": "https://github.com/sgl-project/sglang/pull/63981",
+            "role": "primary",
+            "support_role": "occurrence",
+            "occurrence_id": "magi2:anchor",
+            "time_field": "merged",
+            "source_time": "2027-01-02",
+            "precision": "day",
+            "observed_by": "2027-01-02T10:53:00Z",
+            "observation_precision": "upper_bound",
+            "support": "The cookbook adds a 1.14 GiB BF16 LoRA for the existing base. Its example uses six steps instead of the old 16-step preset. Disable the old cache presets.",
+            "source_status": "public_source_read"
+          },
+          {
+            "receipt_id": "magi2:1",
+            "url": "https://docs.sglang.io/cookbook/diffusion/SandAI/MAGI-2#prepare-the-checkpoint",
+            "role": "primary",
+            "support_role": "context",
+            "occurrence_id": null,
+            "time_field": "unknown",
+            "source_time": null,
+            "precision": "unknown",
+            "observed_by": "2027-01-02T10:53:00Z",
+            "observation_precision": "upper_bound",
+            "support": "The cookbook adds a 1.14 GiB BF16 LoRA for the existing base. Its example uses six steps instead of the old 16-step preset. Disable the old cache presets.",
+            "source_status": "public_source_read"
+          }
+        ],
+        "temporal_label": "dated_context_not_strictly_fresh",
+        "matching_occurrence_receipt_ids": [
+          "magi2:0"
+        ],
+        "editorial_review": {
+          "event_id": "magi2",
+          "event_sha256": "f7115b5a82aa0e669fe6528b7b12575ab35944db5a1366956897ea22cd06afb2",
+          "reviewer": "separate-editor-label-transcription",
+          "review_origin": "transcribed_editorial_label",
+          "tier": "tape",
+          "reason": "Niche implementation, not measured performance gain.",
+          "supports_delta": true,
+          "supports_scope": true,
+          "material_consequence": false,
+          "primary_occurrence_reviewed": true,
+          "dedup_reviewed": true
+        }
+      },
+      {
+        "event_id": "hermes",
+        "topic": "Engineering",
+        "title": "One less retry step after context overflow",
+        "previous_state": "Overflow could involve extra summarization and retry sleep.",
+        "new_state": "The canary skips a second summary only when the compacted request fits. It also removes a two-second sleep after overflow.",
+        "consequence": "Replay a long session and check that context survives compaction.",
+        "scope": "Canary · Jan 1, 19:28 UTC",
+        "limitations": "No general runtime gain has been measured here.",
+        "event_type": "released",
+        "event_time": "2027-01-01",
+        "precision": "day",
+        "anchor_occurrence_id": "hermes:anchor",
+        "receipts": [
+          {
+            "receipt_id": "hermes:0",
+            "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T192859Z-v1.1.3",
+            "role": "primary",
+            "support_role": "occurrence",
+            "occurrence_id": "hermes:anchor",
+            "time_field": "released",
+            "source_time": "2027-01-01",
+            "precision": "day",
+            "observed_by": "2027-01-02T10:53:00Z",
+            "observation_precision": "upper_bound",
+            "support": "The canary skips a second summary only when the compacted request fits. It also removes a two-second sleep after overflow.",
+            "source_status": "public_source_read"
+          }
+        ],
+        "temporal_label": "dated_context_not_strictly_fresh",
+        "matching_occurrence_receipt_ids": [
+          "hermes:0"
+        ],
+        "editorial_review": {
+          "event_id": "hermes",
+          "event_sha256": "e69d02dfae9b1ae8eed5200422ac0bd162e402ec6429312c23f4de6da049010b",
+          "reviewer": "separate-editor-label-transcription",
+          "review_origin": "transcribed_editorial_label",
+          "tier": "tape",
+          "reason": "Small scoped canary update.",
+          "supports_delta": true,
+          "supports_scope": true,
+          "material_consequence": false,
+          "primary_occurrence_reviewed": true,
+          "dedup_reviewed": true
+        }
+      },
+      {
+        "event_id": "opencode",
+        "topic": "Engineering",
+        "title": "New pairing flow needs a newer server",
+        "previous_state": "Bundled server 2.7.0 supports the standard URL/QR pairing path.",
+        "new_state": "The Rust client updates login, pairing and HTTP/JSON telemetry. Four-word pairing needs a newer development server; URL or QR pairing still works with bundled server 2.7.0.",
+        "consequence": "Check the server version before testing the new client.",
+        "scope": "Rust client · preview.12 · Jan 1 as displayed",
+        "limitations": "An experimental preview, not a production guarantee.",
+        "event_type": "released",
+        "event_time": "2027-01-01",
+        "precision": "day",
+        "anchor_occurrence_id": "opencode:anchor",
+        "receipts": [
+          {
+            "receipt_id": "opencode:0",
+            "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
+            "role": "primary",
+            "support_role": "occurrence",
+            "occurrence_id": "opencode:anchor",
+            "time_field": "released",
+            "source_time": "2027-01-01",
+            "precision": "day",
+            "observed_by": "2027-01-02T10:53:00Z",
+            "observation_precision": "upper_bound",
+            "support": "The Rust client updates login, pairing and HTTP/JSON telemetry. Four-word pairing needs a newer development server; URL or QR pairing still works with bundled server 2.7.0.",
+            "source_status": "public_source_read"
+          }
+        ],
+        "temporal_label": "dated_context_not_strictly_fresh",
+        "matching_occurrence_receipt_ids": [
+          "opencode:0"
+        ],
+        "editorial_review": {
+          "event_id": "opencode",
+          "event_sha256": "1268095aba4680bc0e4c447c3d7645bb53b48069ca3ca231672d57ceabb69823",
+          "reviewer": "separate-editor-label-transcription",
+          "review_origin": "transcribed_editorial_label",
+          "tier": "tape",
+          "reason": "Experimental client compatibility note.",
+          "supports_delta": true,
+          "supports_scope": true,
+          "material_consequence": false,
+          "primary_occurrence_reviewed": true,
+          "dedup_reviewed": true
+        }
+      }
+    ],
+    "held": [
+      {
+        "event_id": "llamacpp",
+        "reason": "required claimed review or matching dated primary occurrence receipt absent"
+      },
+      {
+        "event_id": "confrac",
+        "reason": "editorial hold"
+      },
+      {
+        "event_id": "tots",
+        "reason": "editorial hold"
+      }
+    ],
+    "review_authentication": "unassessed",
+    "semantic_support": "unassessed",
+    "publication_eligible": false,
+    "major_status": "candidate_major_present"
+  }
+}

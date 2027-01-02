@@ -1,0 +1,24 @@
+{
+  "schema": "public-connector-search-cap-demo-v1",
+  "scope": "Two read-only connector searches of a public repository; not the repository list endpoint, not the ordinary Radar capture, not exhaustive discovery or a source authentication claim.",
+  "query": "repo:openai/codex is:issue created:2027-01-02",
+  "sort": "created",
+  "order": "desc",
+  "observed_by_utc": "2027-01-02T11:04:59Z",
+  "observation_time_precision": "upper_bound",
+  "metadata_projection_sha256": "5d609fb16b6166854196f1fdf90ddc972960d2d7a1bb3ca6e89094d7889b7461",
+  "projection_scope": "Selected public issue identity, locator and source timestamps; exact retained metadata projection, not raw HTTP response. No titles or bodies retained in the projection. Not independently authenticated.",
+  "target": {
+    "url": "https://github.com/openai/codex/issues/72162",
+    "source_reported_created_at": "2027-01-02T04:01:59Z",
+    "selection": "Known editorially relevant privacy follow-up, not a randomly sampled or blinded relevance label."
+  },
+  "results": [
+    {"requested_top_n": 30, "returned_count": 30, "target_rank": null, "cap_reached": true},
+    {"requested_top_n": 60, "returned_count": 60, "target_rank": 33, "cap_reached": true}
+  ],
+  "first_30_metadata_rows_equal": true,
+  "interpretation": "The smaller capped search missed this known relevant follow-up; the wider capped search contained it. This is one observed example, not a general recall rate, exhaustive count, or proof that either query covered the whole day.",
+  "source_completeness": "unassessed",
+  "publication_eligible": false
+}
