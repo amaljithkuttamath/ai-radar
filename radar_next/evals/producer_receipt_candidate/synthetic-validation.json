@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "scope": "offline normalized supplied metadata integrity only",
+  "binding": "caller_pins_match_supplied_unverified_metadata_and_archive",
+  "producer_receipt_sha256": "211fe13f5c593c2dfb1fb1c05ecb02b3da88d68a81c85245db6f238b6e7c66c5",
+  "run_metadata_sha256": "eb5fda5d16959bc3e6eca9dfcbc919d5bd472ccbc07e59b6649c341620f2a3d9",
+  "artifact_metadata_sha256": "1389fd56318e9c6cf3524f7378165e624144505c9350ed8976334158ea380bdd",
+  "workflow_id": "92",
+  "workflow_name": "collect-corpus",
+  "event": "schedule",
+  "repository_id": "91",
+  "artifact_created_at": "2030-01-02T10:02:10Z",
+  "artifact_expires_at": "2030-01-09T10:02:10Z",
+  "run_metadata_observed_at": "2030-01-02T10:03:00Z",
+  "artifact_metadata_observed_at": "2030-01-02T10:03:00Z",
+  "completion_time_basis": "caller_supplied_explicit_completion_time_unverified",
+  "attempt_binding_basis": "caller_supplied_explicit_attempt_association_unverified",
+  "producer_identity_authenticated": false,
+  "connector_identity_authenticated": false,
+  "artifact_origin_authenticated": false,
+  "publication_eligible": false,
+  "provider_calls": 0,
+  "sidecar_validation": {
+    "schema": "radar-next-receipt-sidecar-v1",
+    "as_of": "2030-01-02T10:03:00.000000+00:00",
+    "max_age_seconds": 86400,
+    "archive_sha256": "1434172d0b52d5d3af4d110b5b1695223238f880d784ef02b9d3cf4837d20964",
+    "manifest_sha256": "35f693c474dee6f1a5afafe571d9ff48b838e8a1878ddbfbd0602fcc953d7932",
+    "collection_started_at": "2030-01-02T10:00:00.000000+00:00",
+    "collection_finished_at": "2030-01-02T10:02:00.000000+00:00",
+    "manifest_status": "degraded",
+    "observation_count": 1,
+    "membership_digest": "4e9b21aa974b220829e24b29cbe88ec45f562ace1d8a7281ed3a74c14454df3b",
+    "membership_integrity": "exact",
+    "observed_range": [
+      "2030-01-02T10:00:00.000000+00:00",
+      "2030-01-02T10:00:00.000000+00:00"
+    ],
+    "reported_publication_range": null,
+    "missing_reported_publication_count": 1,
+    "publication_field_absent_count": 0,
+    "publication_field_null_count": 1,
+    "body_present_count": 1,
+    "source_class_counts": {
+      "paper_metadata": 1
+    },
+    "collector_status_counts": {
+      "degraded": 1
+    },
+    "source_status_counts": {
+      "failed": 1
+    },
+    "external_coverage": "unassessed",
+    "semantic_support": "unassessed",
+    "publication_eligible": false,
+    "provider_calls": 0,
+    "producer_receipt_sha256": "211fe13f5c593c2dfb1fb1c05ecb02b3da88d68a81c85245db6f238b6e7c66c5",
+    "producer_provenance": "synthetic_fixture",
+    "producer_identity_authenticated": false,
+    "producer_binding": "caller_pins_match_supplied_unverified_receipt",
+    "run_id": "7",
+    "run_attempt": 1,
+    "artifact_id": "8",
+    "head_sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "run_started_at": "2030-01-02T10:00:00.000000+00:00",
+    "run_completed_at": "2030-01-02T10:02:30.000000+00:00"
+  }
+}

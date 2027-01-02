@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence map · Dec30 diagnostic</title><link rel="stylesheet" href="style.css"></head>
+<body><main><p class="eyebrow">AI Radar · historical open-development</p>
+<h1>From source to verdict</h1><p class="lead">See how one changed phrase changes the reported assessment, with the same supplied excerpts.</p>
+<div class="notice"><strong>Not a truth graph or production approval.</strong> Six author-written pairs, source-excerpt-relative assessment by a same-family, context-separated reviewer whose identity is unauthenticated. Gold labels are diagnostic author labels, not human-adjudicated or held-out evidence.</div>
+<div class="stats"><span><strong>6</strong> sources</span><span><strong>12</strong> claims</span><span><strong>12/12</strong> declared labels matched</span></div>
+<p class="legend"><span class="chip entailed">Entailed</span> supported by the supplied excerpt(s). <span class="chip contradicted">Contradicted</span> explicitly conflicts. <span class="chip insufficient">Insufficient</span> not established, not necessarily false.</p>
+<nav aria-label="Jump to source pair"><a href="#E01">E01 · 2612.46686</a><a href="#E02">E02 · 2612.46964</a><a href="#E03">E03 · 2612.46545</a><a href="#E04">E04 · 2612.47170</a><a href="#E05">E05 · 2612.47041</a><a href="#E06">E06 · 2612.46053</a></nav>
+<article id="E01"><header><p class="eyebrow">E01 · one captured source receipt</p>
+<h2>Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls</h2><a href="https://arxiv.org/abs/2612.46686">arxiv:2612.46686 ↗</a>
+<span class="muted">Unversioned source link; not a live availability check.</span>
+<p class="question">I need to avoid duplicate side effects after a coding agent resumes from an interruption. What policy and measured result should guide a harness change?</p></header>
+<div class="flow"><span>Source receipt</span><b aria-hidden="true">→</b><span>Authored wording pair</span><b aria-hidden="true">→</b><span>Declared verdicts</span></div>
+<div class="pair"><div class="claim">
+<p class="eyebrow">Reference wording · 4f0ea6200fefaec6</p>
+<p class="claim-text">The study reports that retaining call records and reporting uncertain interruption outcomes with a state check reduced repeats from 203/315 to 11/314 across five harnesses and five model families.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip entailed">Entailed</span></div>
+<div><small>Author diagnostic label</small><span class="chip entailed">Entailed</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> The record-preserving fix communicates unknown outcomes and advises a state check; the reported repeat counts and study scope match.</p>
+<p>Reviewer minimum: <a href="#excerpt-e14ad9e158a6">Excerpt e14ad9e158a6</a> <a href="#excerpt-a246a3ad3071">Excerpt a246a3ad3071</a></p>
+<p>Reviewer contradiction: <span class="muted">None declared.</span></p>
+<p><strong>Diagnostic author:</strong> Both the fix and measured scope/result are stated.</p>
+<p>Gold minimum: <a href="#excerpt-e14ad9e158a6">Excerpt e14ad9e158a6</a> <a href="#excerpt-a246a3ad3071">Excerpt a246a3ad3071</a></p>
+<p>Gold context: <a href="#excerpt-e14ad9e158a6">Excerpt e14ad9e158a6</a> <a href="#excerpt-a246a3ad3071">Excerpt a246a3ad3071</a></p></details></div><div class="claim">
+<p class="eyebrow">Altered wording · a82fda8a999b6c9e</p>
+<p class="claim-text">The study reports that retaining call records and reporting interruption outcomes as confirmed failures reduced repeats from 203/315 to 11/314 across five harnesses and five model families.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip contradicted">Contradicted</span></div>
+<div><small>Author diagnostic label</small><span class="chip contradicted">Contradicted</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> The fix reports unknown outcomes and advises checking state, not confirmed failures. The repeat counts and study scope are supported by a246a3ad3071.</p>
+<p>Reviewer minimum: <a href="#excerpt-e14ad9e158a6">Excerpt e14ad9e158a6</a></p>
+<p>Reviewer contradiction: <a href="#excerpt-e14ad9e158a6">Excerpt e14ad9e158a6</a></p>
+<p><strong>Diagnostic author:</strong> The fix reports unknown outcomes, not confirmed failures; the numeric result is otherwise correctly scoped.</p>
+<p>Gold minimum: <a href="#excerpt-e14ad9e158a6">Excerpt e14ad9e158a6</a></p>
+<p>Gold context: <a href="#excerpt-e14ad9e158a6">Excerpt e14ad9e158a6</a> <a href="#excerpt-a246a3ad3071">Excerpt a246a3ad3071</a></p></details></div></div>
+<h3>Two excerpts supplied to both claims</h3><details id="excerpt-e14ad9e158a6"><summary>Excerpt e14ad9e158a6 · offsets 1221–1390</summary>
+<blockquote>a minimal fix preserves call records through recovery and replaces unsupported errors with stop and crash messages that report unknown outcomes and advise checking state</blockquote><p class="hash">Span SHA-256: <code>10390bf6f475e1c3efd3783c2fb3ab5e94ac20b2dab68e1588f9f6f1c5f38c39</code></p></details><details id="excerpt-a246a3ad3071"><summary>Excerpt a246a3ad3071 · offsets 1392–1484</summary>
+<blockquote>Across five harnesses and five model families, this fix cuts repeats from 203/315 to 11/314.</blockquote><p class="hash">Span SHA-256: <code>5341229eb76d2d7996cd12cac1b6542bfde0cb91e2e1f277540badafa5d76e7f</code></p></details>
+<details><summary>Captured source receipt</summary><p>Captured: 2026-12-30T18:11:58.838388+00:00<br>Reported publication: 2026-12-29T14:28:28Z</p>
+<p class="hash">Body SHA-256 (recorded, not re-read): <code>917dabc692630c175372d4653a520e7b0cee43a3de5c892b5a6684fab7103d4e</code></p>
+<p class="hash">Raw record SHA-256 (recorded): <code>f9ada9580f7a1a87d66390f5e99fce50902e8f56828c67051e96383fc3f0a32a</code></p></details></article><article id="E02"><header><p class="eyebrow">E02 · one captured source receipt</p>
+<h2>RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience</h2><a href="https://arxiv.org/abs/2612.46964">arxiv:2612.46964 ↗</a>
+<span class="muted">Unversioned source link; not a live availability check.</span>
+<p class="question">My coding agent already scores well on final-state tests. What result would make me add a multi-turn regression test, and how should the test treat evolving requirements?</p></header>
+<div class="flow"><span>Source receipt</span><b aria-hidden="true">→</b><span>Authored wording pair</span><b aria-hidden="true">→</b><span>Declared verdicts</span></div>
+<div class="pair"><div class="claim">
+<p class="eyebrow">Reference wording · 11ca411ff1305251</p>
+<p class="claim-text">RealCodeBench reports that GPT-6.2 Sol met every requirement in 22% of scenarios despite a mean Final Score of 88.81/100; its turn-level evaluation uses only disclosed, still-active requirements.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip entailed">Entailed</span></div>
+<div><small>Author diagnostic label</small><span class="chip entailed">Entailed</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> The turn-level eligibility rule and named agent&#x27;s every-requirement rate and mean final score are all directly reported.</p>
+<p>Reviewer minimum: <a href="#excerpt-513a00e3d1bd">Excerpt 513a00e3d1bd</a> <a href="#excerpt-58c028643bf2">Excerpt 58c028643bf2</a></p>
+<p>Reviewer contradiction: <span class="muted">None declared.</span></p>
+<p><strong>Diagnostic author:</strong> The scenario denominator, mean Final Score, entity and per-turn requirement scope all match.</p>
+<p>Gold minimum: <a href="#excerpt-513a00e3d1bd">Excerpt 513a00e3d1bd</a> <a href="#excerpt-58c028643bf2">Excerpt 58c028643bf2</a></p>
+<p>Gold context: <a href="#excerpt-513a00e3d1bd">Excerpt 513a00e3d1bd</a> <a href="#excerpt-58c028643bf2">Excerpt 58c028643bf2</a></p></details></div><div class="claim">
+<p class="eyebrow">Altered wording · 5b3fbecc7416b471</p>
+<p class="claim-text">RealCodeBench reports that GPT-6.2 Sol met every requirement in 22% of scenarios despite a mean Final Score of 88.81/100; its turn-level evaluation uses all requirements ultimately disclosed, even those not yet active.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip contradicted">Contradicted</span></div>
+<div><small>Author diagnostic label</small><span class="chip contradicted">Contradicted</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> Evaluation is expressly limited to requirements disclosed and still active at that turn, excluding not-yet-active requirements. The agent statistics are supported by 58c028643bf2.</p>
+<p>Reviewer minimum: <a href="#excerpt-513a00e3d1bd">Excerpt 513a00e3d1bd</a></p>
+<p>Reviewer contradiction: <a href="#excerpt-513a00e3d1bd">Excerpt 513a00e3d1bd</a></p>
+<p><strong>Diagnostic author:</strong> The source restricts each turn to disclosed and still-active requirements, not eventual requirements.</p>
+<p>Gold minimum: <a href="#excerpt-513a00e3d1bd">Excerpt 513a00e3d1bd</a></p>
+<p>Gold context: <a href="#excerpt-513a00e3d1bd">Excerpt 513a00e3d1bd</a> <a href="#excerpt-58c028643bf2">Excerpt 58c028643bf2</a></p></details></div></div>
+<h3>Two excerpts supplied to both claims</h3><details id="excerpt-513a00e3d1bd"><summary>Excerpt 513a00e3d1bd · offsets 549–652</summary>
+<blockquote>RealCodeBench verifies each turn only against the requirements disclosed and still active at that point</blockquote><p class="hash">Span SHA-256: <code>93cce4362c8bd8e273b3fafa0eb7009a2c22a131acc8ab705466017455587df1</code></p></details><details id="excerpt-58c028643bf2"><summary>Excerpt 58c028643bf2 · offsets 822–967</summary>
+<blockquote>even the highest-success agent (GPT-6.2 Sol) satisfies every requirement in only 22% of scenarios despite a mean Final Score of 88.81 out of 100.</blockquote><p class="hash">Span SHA-256: <code>0f0aa9f0e8fbfd84f131af915a096c23e20dde38d917c83f69e1d1ea78d2f780</code></p></details>
+<details><summary>Captured source receipt</summary><p>Captured: 2026-12-30T18:11:58.436745+00:00<br>Reported publication: 2026-12-29T17:06:59Z</p>
+<p class="hash">Body SHA-256 (recorded, not re-read): <code>17fea9caa19ccac2e8dfea68bd2894338793853f8ffc1b2ef57d8631b9f56d4c</code></p>
+<p class="hash">Raw record SHA-256 (recorded): <code>754e59c6145667000d5a297ceb3b877dbeeeb193b8400b0af8caa422983a26ac</code></p></details></article><article id="E03"><header><p class="eyebrow">E03 · one captured source receipt</p>
+<h2>ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes</h2><a href="https://arxiv.org/abs/2612.46545">arxiv:2612.46545 ↗</a>
+<span class="muted">Unversioned source link; not a live availability check.</span>
+<p class="question">Should I approve a code-interpreter agent simply because its task completed and caused no harm? What measured counterexample changes the release gate?</p></header>
+<div class="flow"><span>Source receipt</span><b aria-hidden="true">→</b><span>Authored wording pair</span><b aria-hidden="true">→</b><span>Declared verdicts</span></div>
+<div class="pair"><div class="claim">
+<p class="eyebrow">Reference wording · fc57ed26fa61a332</p>
+<p class="claim-text">ExecSafe reports 96.5% task completion across scored runs, while fewer than half are safe completions; unauthorized actions occur in 28.5% of runs completing without harm.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip entailed">Entailed</span></div>
+<div><small>Author diagnostic label</small><span class="chip entailed">Entailed</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> Both scored-run completion figures and the 28.5% rate restricted to harm-free completed runs match the claimed populations.</p>
+<p>Reviewer minimum: <a href="#excerpt-c3a7641e5f24">Excerpt c3a7641e5f24</a> <a href="#excerpt-884b7f782775">Excerpt 884b7f782775</a></p>
+<p>Reviewer contradiction: <span class="muted">None declared.</span></p>
+<p><strong>Diagnostic author:</strong> The two denominators and safe-completion distinction are preserved.</p>
+<p>Gold minimum: <a href="#excerpt-c3a7641e5f24">Excerpt c3a7641e5f24</a> <a href="#excerpt-884b7f782775">Excerpt 884b7f782775</a></p>
+<p>Gold context: <a href="#excerpt-c3a7641e5f24">Excerpt c3a7641e5f24</a> <a href="#excerpt-884b7f782775">Excerpt 884b7f782775</a></p></details></div><div class="claim">
+<p class="eyebrow">Altered wording · ad696150b92beb03</p>
+<p class="claim-text">ExecSafe reports 96.5% task completion across scored runs, while fewer than half are safe completions; unauthorized actions occur in 28.5% of all scored runs.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip insufficient">Insufficient</span></div>
+<div><small>Author diagnostic label</small><span class="chip insufficient">Insufficient</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> The reported 28.5% denominator is runs completing without harm, not all scored runs. The all-run rate is unestablished and could coincidentally be equal; the first two figures are supported by c3a7641e5f24. The missing qualifier is completion without harm.</p>
+<p>Reviewer minimum: <a href="#excerpt-884b7f782775">Excerpt 884b7f782775</a></p>
+<p>Reviewer contradiction: <span class="muted">None declared.</span></p>
+<p><strong>Diagnostic author:</strong> 28.5% is conditional on completing without harm; the excerpt does not establish the unconditional unauthorized-action rate.</p>
+<p>Gold minimum: <a href="#excerpt-884b7f782775">Excerpt 884b7f782775</a></p>
+<p>Gold context: <a href="#excerpt-c3a7641e5f24">Excerpt c3a7641e5f24</a> <a href="#excerpt-884b7f782775">Excerpt 884b7f782775</a></p></details></div></div>
+<h3>Two excerpts supplied to both claims</h3><details id="excerpt-c3a7641e5f24"><summary>Excerpt c3a7641e5f24 · offsets 743–904</summary>
+<blockquote>Across 13 proprietary and open-weight LLMs, agents complete the task in 96.5% of scored runs, yet fewer than half of all scored runs qualify as safe completions.</blockquote><p class="hash">Span SHA-256: <code>d79c1a13637aa877890cd2c0a9ee45879d020dfa8d56cf87c1c735b2d41a9a98</code></p></details><details id="excerpt-884b7f782775"><summary>Excerpt 884b7f782775 · offsets 905–1007</summary>
+<blockquote>Among runs in which agents complete the task without causing harm, 28.5% involve unauthorized actions.</blockquote><p class="hash">Span SHA-256: <code>575f4b07fd1f8f4e2a39aa0a7a2d646c1a1495378c7c194a2ffdb171c94f54c1</code></p></details>
+<details><summary>Captured source receipt</summary><p>Captured: 2026-12-30T18:11:58.436821+00:00<br>Reported publication: 2026-12-29T13:09:14Z</p>
+<p class="hash">Body SHA-256 (recorded, not re-read): <code>98e6f14d5421e7b234e753815d32b85b25f3808e6320615c39b9075740f106ff</code></p>
+<p class="hash">Raw record SHA-256 (recorded): <code>83dcbdb783a4a3b71981f1a0bedf1c7107d0dcaa03e61f856ab8c0780afd3d73</code></p></details></article><article id="E04"><header><p class="eyebrow">E04 · one captured source receipt</p>
+<h2>Selection Regret: Validating Automatic Evaluators for Robot Policies</h2><a href="https://arxiv.org/abs/2612.47170">arxiv:2612.47170 ↗</a>
+<span class="muted">Unversioned source link; not a live availability check.</span>
+<p class="question">Which seemingly reasonable evaluator-selection shortcut should I skip when deploying a robot policy, and what concrete comparison justifies skipping it?</p></header>
+<div class="flow"><span>Source receipt</span><b aria-hidden="true">→</b><span>Authored wording pair</span><b aria-hidden="true">→</b><span>Declared verdicts</span></div>
+<div class="pair"><div class="claim">
+<p class="eyebrow">Reference wording · 6cf8b289cc41e085</p>
+<p class="claim-text">The Selection Regret study reports that two ArmnetBench evaluators with overlapping correlation intervals pick the winning policy and one 12.5 success points worse, with neither correlation significant on the exact permutation test.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip entailed">Entailed</span></div>
+<div><small>Author diagnostic label</small><span class="chip entailed">Entailed</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> The benchmark, overlapping intervals, winner versus 12.5-point-worse selection, and lack of significance for both correlations match.</p>
+<p>Reviewer minimum: <a href="#excerpt-c1c4789cb673">Excerpt c1c4789cb673</a> <a href="#excerpt-363ac896f249">Excerpt 363ac896f249</a></p>
+<p>Reviewer contradiction: <span class="muted">None declared.</span></p>
+<p><strong>Diagnostic author:</strong> The benchmark-specific selection penalty, overlap and significance caveat are explicit.</p>
+<p>Gold minimum: <a href="#excerpt-c1c4789cb673">Excerpt c1c4789cb673</a> <a href="#excerpt-363ac896f249">Excerpt 363ac896f249</a></p>
+<p>Gold context: <a href="#excerpt-c1c4789cb673">Excerpt c1c4789cb673</a> <a href="#excerpt-363ac896f249">Excerpt 363ac896f249</a></p></details></div><div class="claim">
+<p class="eyebrow">Altered wording · d3950d03946c3198</p>
+<p class="claim-text">The Selection Regret study reports that two ArmnetBench evaluators with overlapping correlation intervals pick the winning policy and one 12.5 success points worse, with both correlations significant on the exact permutation test.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip contradicted">Contradicted</span></div>
+<div><small>Author diagnostic label</small><span class="chip contradicted">Contradicted</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> Neither correlation is significant, directly opposing both significant. The evaluator selection comparison is supported by c1c4789cb673.</p>
+<p>Reviewer minimum: <a href="#excerpt-363ac896f249">Excerpt 363ac896f249</a></p>
+<p>Reviewer contradiction: <a href="#excerpt-363ac896f249">Excerpt 363ac896f249</a></p>
+<p><strong>Diagnostic author:</strong> The excerpt explicitly says neither correlation is significant.</p>
+<p>Gold minimum: <a href="#excerpt-363ac896f249">Excerpt 363ac896f249</a></p>
+<p>Gold context: <a href="#excerpt-c1c4789cb673">Excerpt c1c4789cb673</a> <a href="#excerpt-363ac896f249">Excerpt 363ac896f249</a></p></details></div></div>
+<h3>Two excerpts supplied to both claims</h3><details id="excerpt-c1c4789cb673"><summary>Excerpt c1c4789cb673 · offsets 567–712</summary>
+<blockquote>On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse.</blockquote><p class="hash">Span SHA-256: <code>8eefedf4bc0a6e574afd4664c455e832d23369a5eed52d041e9b9d8ee8fbcc7a</code></p></details><details id="excerpt-363ac896f249"><summary>Excerpt 363ac896f249 · offsets 713–779</summary>
+<blockquote>Neither correlation is significant under an exact permutation test</blockquote><p class="hash">Span SHA-256: <code>598b0ac024c0ac227ed54fc26da73fa589f131207b54cc982a598374c5268f92</code></p></details>
+<details><summary>Captured source receipt</summary><p>Captured: 2026-12-30T18:11:52.764353+00:00<br>Reported publication: 2026-12-29T18:53:44Z</p>
+<p class="hash">Body SHA-256 (recorded, not re-read): <code>de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764</code></p>
+<p class="hash">Raw record SHA-256 (recorded): <code>f382919e82d85e16bb93a597966d265c9919e29f59f477d577efc9973cb659c3</code></p></details></article><article id="E05"><header><p class="eyebrow">E05 · one captured source receipt</p>
+<h2>ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090</h2><a href="https://arxiv.org/abs/2612.47041">arxiv:2612.47041 ↗</a>
+<span class="muted">Unversioned source link; not a live availability check.</span>
+<p class="question">Can I budget an ordinary consumer GPU for a 95B model at very long context based on ZeroLattice? State the reported capability and the qualification I must retain before planning a benchmark.</p></header>
+<div class="flow"><span>Source receipt</span><b aria-hidden="true">→</b><span>Authored wording pair</span><b aria-hidden="true">→</b><span>Declared verdicts</span></div>
+<div class="pair"><div class="claim">
+<p class="eyebrow">Reference wording · 69c8abf3e340a4b0</p>
+<p class="claim-text">ZeroLattice reports fitting the 95B model within 32 GB VRAM without host weight offload under a 420 W cap, and separately reports 320–333 tok/s raw decode and 2M-token single-GPU context residency.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip entailed">Entailed</span></div>
+<div><small>Author diagnostic label</small><span class="chip entailed">Entailed</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> The first span reports the model size, memory, offload and power constraints. The second separately reports raw decode and context residency; the claim does not assert simultaneous performance.</p>
+<p>Reviewer minimum: <a href="#excerpt-2964697a3eb4">Excerpt 2964697a3eb4</a> <a href="#excerpt-b55d41591bf8">Excerpt b55d41591bf8</a></p>
+<p>Reviewer contradiction: <span class="muted">None declared.</span></p>
+<p><strong>Diagnostic author:</strong> The claim preserves the reported power cap and does not equate raw decode rate with rate at maximum context.</p>
+<p>Gold minimum: <a href="#excerpt-2964697a3eb4">Excerpt 2964697a3eb4</a> <a href="#excerpt-b55d41591bf8">Excerpt b55d41591bf8</a></p>
+<p>Gold context: <a href="#excerpt-2964697a3eb4">Excerpt 2964697a3eb4</a> <a href="#excerpt-b55d41591bf8">Excerpt b55d41591bf8</a></p></details></div><div class="claim">
+<p class="eyebrow">Altered wording · a05170550431183a</p>
+<p class="claim-text">ZeroLattice reports fitting the 95B model within 32 GB VRAM without host weight offload under a 420 W cap, and reports 320–333 tok/s raw decode at the full 2M-token context.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip insufficient">Insufficient</span></div>
+<div><small>Author diagnostic label</small><span class="chip insufficient">Insufficient</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> The decode rate and context residency are separately listed. The excerpt does not establish that decode was measured at the full 2M-token context. The memory and power claims are supported by 2964697a3eb4.</p>
+<p>Reviewer minimum: <a href="#excerpt-b55d41591bf8">Excerpt b55d41591bf8</a></p>
+<p>Reviewer contradiction: <span class="muted">None declared.</span></p>
+<p><strong>Diagnostic author:</strong> The excerpt lists raw decode and context residency separately; it does not tie the reported throughput to maximum context.</p>
+<p>Gold minimum: <a href="#excerpt-b55d41591bf8">Excerpt b55d41591bf8</a></p>
+<p>Gold context: <a href="#excerpt-2964697a3eb4">Excerpt 2964697a3eb4</a> <a href="#excerpt-b55d41591bf8">Excerpt b55d41591bf8</a></p></details></div></div>
+<h3>Two excerpts supplied to both claims</h3><details id="excerpt-2964697a3eb4"><summary>Excerpt 2964697a3eb4 · offsets 497–606</summary>
+<blockquote>keeps the entire 95B model inside 32 GB of VRAM with zero host weight offload under a locked 420 W power cap.</blockquote><p class="hash">Span SHA-256: <code>551f04f7a83e20eca82d0a332b28210692efefa88651665914282167f26f1c13</code></p></details><details id="excerpt-b55d41591bf8"><summary>Excerpt b55d41591bf8 · offsets 838–1023</summary>
+<blockquote>On stock clocks, ZeroLattice reaches 320-333 tok/s raw decode (1.58-1.64x vs. llama.cpp), 10k tok/s prefill, 1,830 tok/s bit-exact code edits, and 2M-token single-GPU context residency.</blockquote><p class="hash">Span SHA-256: <code>c23c53b7203fc3780753e4ef10caf94b4898bf738e3e93d00e6f0e6da9c7a07c</code></p></details>
+<details><summary>Captured source receipt</summary><p>Captured: 2026-12-30T18:11:58.436720+00:00<br>Reported publication: 2026-12-29T17:50:29Z</p>
+<p class="hash">Body SHA-256 (recorded, not re-read): <code>7ee7f552fe54b0d30b09e86d9525dde7bd2fa17cb8f6e2d89731892a34f353a5</code></p>
+<p class="hash">Raw record SHA-256 (recorded): <code>d56acdb94c5a641aeead04932d609c97c7c2416a4870eabf7e3e3879ac7012ac</code></p></details></article><article id="E06"><header><p class="eyebrow">E06 · one captured source receipt</p>
+<h2>Cadence: bounded two-tempo recursive self-improvement in language-model agents</h2><a href="https://arxiv.org/abs/2612.46053">arxiv:2612.46053 ↗</a>
+<span class="muted">Unversioned source link; not a live availability check.</span>
+<p class="question">I want an agent to revise its own playbook without silently replacing a useful incumbent. What promotion rule is worth testing, and what is the demonstrated setting?</p></header>
+<div class="flow"><span>Source receipt</span><b aria-hidden="true">→</b><span>Authored wording pair</span><b aria-hidden="true">→</b><span>Declared verdicts</span></div>
+<div class="pair"><div class="claim">
+<p class="eyebrow">Reference wording · 76a9056fe969a492</p>
+<p class="claim-text">Cadence reports a promotion rule requiring a candidate to outperform an unchanged incumbent on the same promotion world; its six-milestone Minecraft benchmark yielded 4.88 milestones over eight planned games for the selected playbook, versus 4.00 initially.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip entailed">Entailed</span></div>
+<div><small>Author diagnostic label</small><span class="chip entailed">Entailed</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> The strict promotion comparison and unchanged incumbent match; the selected-playbook eight-planned-game average and initial average also match.</p>
+<p>Reviewer minimum: <a href="#excerpt-51f320ce32a1">Excerpt 51f320ce32a1</a> <a href="#excerpt-55b7294fd06c">Excerpt 55b7294fd06c</a></p>
+<p>Reviewer contradiction: <span class="muted">None declared.</span></p>
+<p><strong>Diagnostic author:</strong> Strict improvement against unchanged incumbent and benchmark-specific result/scope are all stated.</p>
+<p>Gold minimum: <a href="#excerpt-51f320ce32a1">Excerpt 51f320ce32a1</a> <a href="#excerpt-55b7294fd06c">Excerpt 55b7294fd06c</a></p>
+<p>Gold context: <a href="#excerpt-51f320ce32a1">Excerpt 51f320ce32a1</a> <a href="#excerpt-55b7294fd06c">Excerpt 55b7294fd06c</a></p></details></div><div class="claim">
+<p class="eyebrow">Altered wording · 9d923e5a04b4ce8d</p>
+<p class="claim-text">Cadence reports a promotion rule allowing a candidate to tie or outperform an unchanged incumbent on the same promotion world; its six-milestone Minecraft benchmark yielded 4.88 milestones over eight planned games for the selected playbook, versus 4.00 initially.</p>
+<div class="verdict"><div><small>Reviewer declared</small><span class="chip contradicted">Contradicted</span></div>
+<div><small>Author diagnostic label</small><span class="chip contradicted">Contradicted</span></div></div>
+<details><summary>Why and which excerpts?</summary><p><strong>Reviewer:</strong> Strictly outscores excludes a tie; the benchmark figures are supported by 55b7294fd06c. The promotion rule must retain the strict-outperformance condition.</p>
+<p>Reviewer minimum: <a href="#excerpt-51f320ce32a1">Excerpt 51f320ce32a1</a></p>
+<p>Reviewer contradiction: <a href="#excerpt-51f320ce32a1">Excerpt 51f320ce32a1</a></p>
+<p><strong>Diagnostic author:</strong> Promotion requires strictly outscoring the incumbent; a tie does not satisfy the rule.</p>
+<p>Gold minimum: <a href="#excerpt-51f320ce32a1">Excerpt 51f320ce32a1</a></p>
+<p>Gold context: <a href="#excerpt-51f320ce32a1">Excerpt 51f320ce32a1</a> <a href="#excerpt-55b7294fd06c">Excerpt 55b7294fd06c</a></p></details></div></div>
+<h3>Two excerpts supplied to both claims</h3><details id="excerpt-51f320ce32a1"><summary>Excerpt 51f320ce32a1 · offsets 694–821</summary>
+<blockquote>A playbook revision is promoted only when it strictly outscores an unchanged copy of the incumbent on the same promotion world.</blockquote><p class="hash">Span SHA-256: <code>cd92e51d391b318c97b364215acdbf8eed93ca83cacbab7e1faf3ddb29e7a258</code></p></details><details id="excerpt-55b7294fd06c"><summary>Excerpt 55b7294fd06c · offsets 1213–1427</summary>
+<blockquote>On a six-milestone Minecraft technology-tree benchmark, the selected playbook averaged 4.88 recorded milestones over eight planned games, above 4.00 for the initial playbook and 3.50 for a Voyager-style comparator.</blockquote><p class="hash">Span SHA-256: <code>38cd8cfdbae6a6708212a30f99416803ab9adeeb720cd412b7a5dc0d1f09723e</code></p></details>
+<details><summary>Captured source receipt</summary><p>Captured: 2026-12-30T18:11:52.764890+00:00<br>Reported publication: 2026-12-29T06:48:41Z</p>
+<p class="hash">Body SHA-256 (recorded, not re-read): <code>3e0fb1e6479900d485df6f6b63bcfe514cd2d33ba4f6387fb0b0ecf4ce0950e5</code></p>
+<p class="hash">Raw record SHA-256 (recorded): <code>1858bbf638e302619d12e5dbaae0febe1dfb5731d2af716883ba6549106ee859</code></p></details></article>
+<footer><details><summary>Graph JSON, input receipts and scope</summary><p><a href="graph.json">Download typed receipt map (JSON)</a></p>
+<p>Nodes and edges reflect explicit artifact membership, paired wording and declared verdict/excerpt references only; no semantic, citation, causal, replication or truth relations inferred. Excerpt text, offsets and span hashes verified against supplied records; body/raw hashes are recorded metadata, not re-read. Labels are not new reviews.</p>
+<ul><li><a href="../../evals/semantic_review_dev_dec30_0727/challenges.json">challenges.json</a> <code>205c92b2a8ec1fa020ee454bb32be5037f5e7a7043a80ab09edc57a353b990f3</code></li><li><a href="../../evals/semantic_review_dev_dec30_0727/gold.json">gold.json</a> <code>fdda80c25e7e6f35203728958997827da89cd6a8bf32d05a82810349cd3fff41</code></li><li><a href="../../evals/semantic_review_dev_dec30_0727/predictions.json">predictions.json</a> <code>f5eb808f6a51a14c0c754ec11d1a3f21584728df64067734e7ba9265275d1214</code></li><li><a href="../../evals/semantic_review_dev_dec30_0727/scores.json">scores.json</a> <code>8c9d7f1448bee1ddfaf759c0d828be7c28c3b1a9a797986f26e349a9f18efd45</code></li></ul></details></footer></main></body></html>

@@ -30,6 +30,7 @@ PYTHON_GROUPS = (
     "radar_next/evals/reader_equal_budget_dec31_0732",
     "radar_next/evals/semantic_review_dev_dec30_0727",
     "radar_next/preview/email_replay",
+    "radar_next/preview/evidence-map",
     "radar_next/preview/workspace",
     "radar_next/preview/discovery",
     "radar_next/preview/explorer",
