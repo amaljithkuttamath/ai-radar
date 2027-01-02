@@ -1,0 +1,72 @@
+{
+  "arms": {
+    "baseline": {
+      "actual_chars": 15756,
+      "explicit_alternate_adjudications": 0,
+      "gaps": {
+        "actual_chars": 5381,
+        "local_reference_vs_target": 3,
+        "n": 6,
+        "reader_vs_target": 3,
+        "strict_joint": 6,
+        "target_and_local_exact_joint": 3
+      },
+      "intended_proof_eligible_n": 12,
+      "intended_proof_target_and_local_joint": 8,
+      "joint_sensitivity_explicit_proof_only": 17,
+      "label_sensitivity": 18,
+      "local_reference_vs_target": 13,
+      "n": 18,
+      "out_of_packet_citations": 0,
+      "reader_vs_target": 14,
+      "strict_joint": 17
+    },
+    "centered": {
+      "actual_chars": 15456,
+      "explicit_alternate_adjudications": 3,
+      "gaps": {
+        "actual_chars": 5270,
+        "local_reference_vs_target": 5,
+        "n": 6,
+        "reader_vs_target": 6,
+        "strict_joint": 5,
+        "target_and_local_exact_joint": 5
+      },
+      "intended_proof_eligible_n": 12,
+      "intended_proof_target_and_local_joint": 10,
+      "joint_sensitivity_explicit_proof_only": 18,
+      "label_sensitivity": 18,
+      "local_reference_vs_target": 16,
+      "n": 18,
+      "out_of_packet_citations": 0,
+      "reader_vs_target": 18,
+      "strict_joint": 16
+    }
+  },
+  "grade_receipt_sha256": "d60c78425c1bfa4f496f70c489f601ba8fd9990614c4f3e4e8c481b046dc8628",
+  "limitations": [
+    "18 reused distinct queries, six correlated target families, different context-isolated same-family readers and local references.",
+    "Local exact joint agreement is not truth or semantic support certification; intended-target agreement is descriptive only.",
+    "Character ceiling matched per document/query; actual characters lower, not equal realized cost or measured tokens.",
+    "Historical development only; no human, held-out, provider, production or general superiority claim."
+  ],
+  "negative_interpretation": "Two centered strict disagreements involve clipped attribution or governing predicate. The reader interpreted the partial source context as sufficient, but the strict reference held both as insufficient. The reference explicitly documented contingent alternative label and proof readings for those cases.",
+  "paired_strict_local_joint": {
+    "loss": 2,
+    "tie": 15,
+    "win": 1
+  },
+  "paired_target_reader": {
+    "loss": 0,
+    "tie": 14,
+    "win": 4
+  },
+  "paired_target_reference": {
+    "loss": 1,
+    "tie": 13,
+    "win": 4
+  },
+  "publication_eligible": false,
+  "scope": "historical_open_development_centered_matched_semantic_aggregate_only",
+  "third_alternate": "A separate claim attributes a measured contrast to a different evaluation setting. The strict reference marks insufficient; the alternative interprets the attribution as contradicted. Reader matched the primary label."
+}

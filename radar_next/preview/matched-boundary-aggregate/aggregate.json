@@ -1,0 +1,248 @@
+{
+  "aggregate": {
+    "correlated_cases": {
+      "baseline_exact": {
+        "actual_selected_chars_all_documents": 21137,
+        "complete_boundary_union": 4,
+        "covered_boundary_chars": 4028,
+        "insufficient_scope_boundary_complete": 1,
+        "insufficient_target_n": 6,
+        "n": 24,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 67,
+          "less": 0,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 3,
+        "proof_eligible_n": 18,
+        "total_boundary_chars": 4684
+      },
+      "centered_matched": {
+        "actual_selected_chars_all_documents": 20726,
+        "complete_boundary_union": 21,
+        "covered_boundary_chars": 4579,
+        "insufficient_scope_boundary_complete": 6,
+        "insufficient_target_n": 6,
+        "n": 24,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 10,
+          "less": 57,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 15,
+        "proof_eligible_n": 18,
+        "total_boundary_chars": 4684
+      },
+      "rightward_matched": {
+        "actual_selected_chars_all_documents": 20870,
+        "complete_boundary_union": 20,
+        "covered_boundary_chars": 4458,
+        "insufficient_scope_boundary_complete": 5,
+        "insufficient_target_n": 6,
+        "n": 24,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 18,
+          "less": 49,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 15,
+        "proof_eligible_n": 18,
+        "total_boundary_chars": 4684
+      }
+    },
+    "distinct_queries": {
+      "baseline_exact": {
+        "actual_selected_chars_all_documents": 15756,
+        "complete_boundary_union": 3,
+        "covered_boundary_chars": 3005,
+        "insufficient_scope_boundary_complete": 1,
+        "insufficient_target_n": 6,
+        "n": 18,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 50,
+          "less": 0,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 2,
+        "proof_eligible_n": 12,
+        "total_boundary_chars": 3513
+      },
+      "centered_matched": {
+        "actual_selected_chars_all_documents": 15456,
+        "complete_boundary_union": 16,
+        "covered_boundary_chars": 3443,
+        "insufficient_scope_boundary_complete": 6,
+        "insufficient_target_n": 6,
+        "n": 18,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 8,
+          "less": 42,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 10,
+        "proof_eligible_n": 12,
+        "total_boundary_chars": 3513
+      },
+      "rightward_matched": {
+        "actual_selected_chars_all_documents": 15561,
+        "complete_boundary_union": 15,
+        "covered_boundary_chars": 3346,
+        "insufficient_scope_boundary_complete": 5,
+        "insufficient_target_n": 6,
+        "n": 18,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 14,
+          "less": 36,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 10,
+        "proof_eligible_n": 12,
+        "total_boundary_chars": 3513
+      }
+    },
+    "engineered_local_gaps": {
+      "baseline_exact": {
+        "actual_selected_chars_all_documents": 5381,
+        "complete_boundary_union": 1,
+        "covered_boundary_chars": 1023,
+        "insufficient_scope_boundary_complete": 0,
+        "insufficient_target_n": 0,
+        "n": 6,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 17,
+          "less": 0,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 1,
+        "proof_eligible_n": 6,
+        "total_boundary_chars": 1171
+      },
+      "centered_matched": {
+        "actual_selected_chars_all_documents": 5270,
+        "complete_boundary_union": 5,
+        "covered_boundary_chars": 1136,
+        "insufficient_scope_boundary_complete": 0,
+        "insufficient_target_n": 0,
+        "n": 6,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 2,
+          "less": 15,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 5,
+        "proof_eligible_n": 6,
+        "total_boundary_chars": 1171
+      },
+      "rightward_matched": {
+        "actual_selected_chars_all_documents": 5309,
+        "complete_boundary_union": 5,
+        "covered_boundary_chars": 1112,
+        "insufficient_scope_boundary_complete": 0,
+        "insufficient_target_n": 0,
+        "n": 6,
+        "per_document_actual_char_comparison_to_baseline": {
+          "equal": 4,
+          "less": 13,
+          "more": 0
+        },
+        "proof_eligible_complete_boundary": 5,
+        "proof_eligible_n": 6,
+        "total_boundary_chars": 1171
+      }
+    }
+  },
+  "grade_receipt_sha256": "2cdf9f02185dc0b721e37d104ba9578263d140787edb92e367888acdcb72ca4d",
+  "limitations": [
+    "Fixed BM25 rankings and selected document identities, 18 distinct reused queries, 6 engineered gaps.",
+    "Each variant no greater than baseline actual characters per document/query, lower realized totals after whole-word trimming; not measured tokens or equal monetary cost.",
+    "Exact authored boundary coverage is not semantic proof; insufficient scope examples excluded from proof-eligible counts.",
+    "Historical open development, not human, heldout, provider, broad corpus or production result."
+  ],
+  "paired_comparison": {
+    "correlated_cases": {
+      "centered_matched": {
+        "actual_chars_down": 24,
+        "actual_chars_tied": 0,
+        "actual_chars_up": 0,
+        "boundary_chars_down": 0,
+        "boundary_chars_tied": 4,
+        "boundary_chars_up": 20,
+        "boundary_gain_at_no_greater_actual_cost": 20,
+        "boundary_loss_at_no_lower_actual_cost": 0,
+        "complete_boundary_loss": 0,
+        "complete_boundary_tie": 7,
+        "complete_boundary_win": 17
+      },
+      "rightward_matched": {
+        "actual_chars_down": 24,
+        "actual_chars_tied": 0,
+        "actual_chars_up": 0,
+        "boundary_chars_down": 1,
+        "boundary_chars_tied": 7,
+        "boundary_chars_up": 16,
+        "boundary_gain_at_no_greater_actual_cost": 16,
+        "boundary_loss_at_no_lower_actual_cost": 0,
+        "complete_boundary_loss": 0,
+        "complete_boundary_tie": 8,
+        "complete_boundary_win": 16
+      }
+    },
+    "distinct_queries": {
+      "centered_matched": {
+        "actual_chars_down": 18,
+        "actual_chars_tied": 0,
+        "actual_chars_up": 0,
+        "boundary_chars_down": 0,
+        "boundary_chars_tied": 3,
+        "boundary_chars_up": 15,
+        "boundary_gain_at_no_greater_actual_cost": 15,
+        "boundary_loss_at_no_lower_actual_cost": 0,
+        "complete_boundary_loss": 0,
+        "complete_boundary_tie": 5,
+        "complete_boundary_win": 13
+      },
+      "rightward_matched": {
+        "actual_chars_down": 18,
+        "actual_chars_tied": 0,
+        "actual_chars_up": 0,
+        "boundary_chars_down": 1,
+        "boundary_chars_tied": 5,
+        "boundary_chars_up": 12,
+        "boundary_gain_at_no_greater_actual_cost": 12,
+        "boundary_loss_at_no_lower_actual_cost": 0,
+        "complete_boundary_loss": 0,
+        "complete_boundary_tie": 6,
+        "complete_boundary_win": 12
+      }
+    },
+    "engineered_local_gaps": {
+      "centered_matched": {
+        "actual_chars_down": 6,
+        "actual_chars_tied": 0,
+        "actual_chars_up": 0,
+        "boundary_chars_down": 0,
+        "boundary_chars_tied": 1,
+        "boundary_chars_up": 5,
+        "boundary_gain_at_no_greater_actual_cost": 5,
+        "boundary_loss_at_no_lower_actual_cost": 0,
+        "complete_boundary_loss": 0,
+        "complete_boundary_tie": 2,
+        "complete_boundary_win": 4
+      },
+      "rightward_matched": {
+        "actual_chars_down": 6,
+        "actual_chars_tied": 0,
+        "actual_chars_up": 0,
+        "boundary_chars_down": 0,
+        "boundary_chars_tied": 2,
+        "boundary_chars_up": 4,
+        "boundary_gain_at_no_greater_actual_cost": 4,
+        "boundary_loss_at_no_lower_actual_cost": 0,
+        "complete_boundary_loss": 0,
+        "complete_boundary_tie": 2,
+        "complete_boundary_win": 4
+      }
+    }
+  },
+  "scope": "historical_open_development_matched_actual_character_boundary_only"
+}

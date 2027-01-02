@@ -162,8 +162,10 @@ def render(d):
     orig, adj, greedy = passages
     delta = d["rankers"]["rare_numeric_vs_bm25"]
     basechars = orig["actual_selected_chars_all_documents"]
+
     def pct(x):
         return 100 * (x - basechars) / basechars
+
     parts = [
         """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Radar Next | Evidence recovery diagnostic</title><link rel="stylesheet" href="style.css"></head><body><main>
 <header><nav aria-label="Research diagnostic"><a href="../../">Research workspace</a><a href="../packet-diagnostic/">Earlier packet-evidence diagnostic</a></nav><p class="eyebrow">HISTORICAL DEC 31 · INDEPENDENT AGGREGATE AUDIT</p><h1>Rank 1 is not enough.</h1><p class="lede">Finding the right paper is not the same as retrieving the condition, comparator and measured result needed to use it.</p><p class="scope">12 selected captured documents · 24 authored cases / 18 distinct query texts · 6 engineered missing-source cases repeat supported text. Open development, not a broad-corpus or human outcome study.</p></header>
@@ -208,7 +210,7 @@ def render(d):
             '<p class="small">* Authored proof-eligible subset means reference-supported or reference-contradicted targets; completing the boundary is still not proof. For intended-insufficient targets, boundary coverage is only a scope cue.</p>',
             f"<p><b>Paired outcome:</b> adjacent expansion won {a['complete_boundary_win']}, lost {a['complete_boundary_loss']}, tied {a['complete_boundary_tie']} on complete boundary. Greedy coverage won {g['complete_boundary_win']}, lost {g['complete_boundary_loss']}, tied {g['complete_boundary_tie']}.</p>",
             f'<p class="call hold"><b>Promising, not promoted.</b> Adjacent context selected {adj["actual_selected_chars_all_documents"] - basechars:,} more characters (+{pct(adj["actual_selected_chars_all_documents"]):.2f}%) across the distinct-query set. All {a["actual_chars_up"]}/{n} used more actual characters; <b>{a["boundary_gain_at_no_greater_actual_cost"]} boundary-character gains at no greater actual character count</b>. No equal-consumed-budget, token, dollar-cost, semantic, held-out or end-to-end success claim.</p></section>',
-            """<section aria-labelledby="action-title"><h2 id="action-title">What to change in Radar</h2><ol class="next-actions"><li><b>Keep the baseline ranker.</b> This diagnostic supplies no evidence to promote the extra rarity/number boost.</li><li><b>Test passage boundaries.</b> Try contiguous surrounding context before adding a second distant fragment; preserve condition, comparator, denominator and outcome within an explicit budget.</li><li><b>Use separate acceptance gates.</b> Measure exact-boundary coverage and actual consumed characters, then independently evaluate support/abstention and useful reader decisions on unseen sources. If required evidence is missing, keep the answer insufficient.</li></ol><p class="small">Proposed next experiment: compare adjacent expansion against baseline at matched actual character budgets, then run independent semantic and reader-task tests. Not yet executed.</p></section>
+            """<section aria-labelledby="action-title"><h2 id="action-title">What to change in Radar</h2><ol class="next-actions"><li><b>Keep the baseline ranker.</b> This diagnostic supplies no evidence to promote the extra rarity/number boost.</li><li><b>Test passage boundaries.</b> Try contiguous surrounding context before adding a second distant fragment; preserve condition, comparator, denominator and outcome within an explicit budget.</li><li><b>Use separate acceptance gates.</b> Measure exact-boundary coverage and actual consumed characters, then independently evaluate support/abstention and useful reader decisions on unseen sources. If required evidence is missing, keep the answer insufficient.</li></ol><p class="small">Follow-up below: distinct same-family semantic readers and a no-greater-actual-character boundary comparison. Unseen-source and human reader-task tests remain unexecuted.</p></section>
 <section class="provenance"><h2>Methods and limits</h2><details><summary>Frozen configuration and aggregate provenance</summary><p>Rank comparison: document BM25 versus fixed rare-term and numeric exact-token bonuses; positive top three selected, at most two nonoverlapping bounded passages. Passage comparison: original BM25 receipts, balanced adjacent context around the original primary, and greedy newly covered literal query terms on the same windows. Document ranks and identities unchanged.</p><p>Independent aggregate reconstruction of authored exact intervals, not an authenticated external-provider evaluation or human judgment. No raw source bodies or individual query texts in this aggregate export.</p>""",
         ]
     )
@@ -217,7 +219,21 @@ def render(d):
     parts.append(
         """</details><p><a href="aggregate.json" download>Download aggregate-only diagnostic data (JSON)</a> · <a href="../packet-diagnostic/">Read the earlier missing-source packet diagnostic</a></p></section><footer>Frozen historical open-development diagnostic · no production promotion or semantic proof.</footer></main></body></html>"""
     )
-    return "\n".join(parts) + "\n"
+    page_html = "\n".join(parts) + "\n"
+    fragments = (
+        ("semantic-recovery-aggregate", "329ec762c2cfaad6d60f7584b71942daff6f707d2a6d6fab8644842fec3089c1"),
+        ("matched-boundary-aggregate", "74de85085ad69fe950cf8a1d22aed938db8db646ebd0d70f465f2dfb115a2079"),
+        ("centered-semantic-aggregate", "b1e8ba2c61c553244279021b37f99c07cb1aa8cf81fa6d41431aa1a2d1e80997"),
+    )
+    sections = []
+    for folder, digest in fragments:
+        raw = (HERE.parent / folder / "section.html").read_bytes()
+        if hashlib.sha256(raw).hexdigest() != digest:
+            raise ValueError("Frozen reader diagnostic section changed")
+        sections.append(raw.decode("utf-8"))
+    return page_html.replace(
+        '<section class="provenance">', "\n".join(sections) + '<section class="provenance">', 1
+    )
 
 
 def main():

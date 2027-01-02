@@ -1,0 +1,83 @@
+{
+  "ambiguities": [
+    {
+      "alternate_proof_adjudicated": false,
+      "arm": "adjacent",
+      "explicit_alternate_label": "insufficient",
+      "interpretation": "A reported exploratory comparison was attributed to a real-world setting. The strict reference treats that as contradiction; the reader treats it as insufficient because an independent result is not ruled out.",
+      "reader_label": "insufficient",
+      "strict_reference": "contradicted"
+    },
+    {
+      "alternate_proof_adjudicated": false,
+      "arm": "baseline",
+      "explicit_alternate_label": "contradicted",
+      "interpretation": "A passage reports a direction of improvement but omits the named dataset. The strict reference treats that as insufficient; the reader treats the unscoped result as contradictory.",
+      "reader_label": "contradicted",
+      "strict_reference": "insufficient"
+    }
+  ],
+  "arms": {
+    "adjacent": {
+      "actual_chars": 17672,
+      "ambiguity": 1,
+      "gaps": {
+        "actual_chars": 6008,
+        "joint_exact": 6,
+        "local_reference_vs_target": 6,
+        "n": 6,
+        "prediction_vs_target": 6
+      },
+      "intended_proof_eligible_n": 12,
+      "intended_proof_target_and_local_joint_exact": 12,
+      "joint_exact": 17,
+      "label_match_with_explicit_ambiguity_alternate": 18,
+      "local_reference_vs_target": 17,
+      "n": 18,
+      "out_of_packet_citations": 0,
+      "prediction_vs_target": 18
+    },
+    "baseline": {
+      "actual_chars": 15756,
+      "ambiguity": 4,
+      "gaps": {
+        "actual_chars": 5381,
+        "joint_exact": 6,
+        "local_reference_vs_target": 3,
+        "n": 6,
+        "prediction_vs_target": 3
+      },
+      "intended_proof_eligible_n": 12,
+      "intended_proof_target_and_local_joint_exact": 8,
+      "joint_exact": 17,
+      "label_match_with_explicit_ambiguity_alternate": 18,
+      "local_reference_vs_target": 13,
+      "n": 18,
+      "out_of_packet_citations": 0,
+      "prediction_vs_target": 14
+    }
+  },
+  "grade_receipt_sha256": "2fbbafd572827939b046f85a83fc9f371e2e23387e042bb2466ed625ecd41618",
+  "limitations": [
+    "18 repeated distinct queries across two arms; six correlated source families.",
+    "Separate context-isolated same-family readers and local references; not independent human gold, held-out, authenticated or provider evaluation.",
+    "Local proof is exact minimal-set agreement against authored local references, not true support or broad model accuracy. Target agreement descriptive only.",
+    "Same maximum per-document character ceiling but unequal actual characters; no token, cost, equal-budget or superiority claim."
+  ],
+  "paired_local_joint": {
+    "adjacent_loss": 1,
+    "adjacent_win": 1,
+    "tie": 16
+  },
+  "paired_target_prediction": {
+    "adjacent_win": 4,
+    "tie": 14
+  },
+  "paired_target_reference": {
+    "adjacent_win": 4,
+    "tie": 14
+  },
+  "publication_eligible": false,
+  "schema_version": 1,
+  "scope": "historical_open_development_same_family_packet_recovery_aggregate_only"
+}
