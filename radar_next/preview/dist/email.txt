@@ -1,0 +1,43 @@
+AI Radar | The test is whether agents finish
+
+Partial coverage: Import AI feed unavailable. 590 observations; completeness unassessed.
+
+One engineering thesis: make agents deliver valid artifacts, use fast reasoning selectively, and preserve context when learning repairs.
+
+ADOPT | FOLLOW-UP · DEC 31 | Test the artifact, not the answer
+
+OmniALE’s best tested setup scored 62.34/100 across 88 professional AV tasks. Missing files or failed verification accounted for 70.5% of zero scores, not all tasks.
+
+Add artifact-existence and validity gates to your evals.
+
+https://arxiv.org/abs/2612.48994v1
+
+https://github.com/NJU-LINK/OmniALE
+
+TEST | FOLLOW-UP · DEC 31 | Fast clicks need a slow path
+
+SkyCUA on 27B: OSWorld-50 57.62→65.62%; model time 307.1→75.9s. But WebGames-22 fell 63.64→54.55%. Model time excludes environment delays.
+
+Compare fast/slow routing across your own task suite.
+
+https://arxiv.org/html/2612.48821v1#S4.T4
+
+https://github.com/Accio-org/SkyCUA
+
+TEST | JAN 1 WATCH-LIST · ELEVATED | Repair memory
+
+SERG reports +4.2–15 pp over stronger baselines on two synthetic enterprise benchmarks without weight updates. Try scoped repairs; test another policy context.
+
+https://arxiv.org/abs/2612.51092v1
+
+WATCH | DEC 31 ANNOUNCEMENTS | Don't confuse launch with access
+
+Grok 5: request-access beta. River-1-Base: pretrained completion weights, not chat-tuned (5.32 TB on disk).
+
+Verify access and serving costs before switching.
+
+https://spacexsi.com/news/grok-5
+
+https://huggingface.co/riverai-org/River-1-Base
+
+Manually composed preview, not sent by Radar Next. Results are author-reported, not independently replicated.

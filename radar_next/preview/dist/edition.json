@@ -1,0 +1,129 @@
+{
+  "edition": "2027-01-01",
+  "subject": "AI Radar | The test is whether agents finish",
+  "preheader": "Artifact completion, fourfold model-time gains, and repairs that remember context.",
+  "thesis": "The useful shift in agents is from answering well to finishing reliably.",
+  "lead": "Three research threads make that concrete: evaluate the delivered artifact, route fast and slow reasoning deliberately, and learn repairs without leaking policy across contexts.",
+  "coverage": "Partial source coverage: Import AI feed failed. 590 observations were collected; outside coverage is unassessed.",
+  "status": "Manually source-checked editorial preview of the Jan 1 edition. Not automatically generated or sent by Radar Next.",
+  "cards": [
+    {
+      "id": "omniale",
+      "action": "ADOPT",
+      "topic": "Evaluation",
+      "freshness": "FOLLOW-UP · DEC 31",
+      "title": "Test the artifact, not the answer",
+      "name": "OmniALE",
+      "metric": "62.34/100",
+      "metric_label": "Best tested model–harness configuration",
+      "finding": "On 88 professional audio-visual tasks across eight domains, the strongest tested setup averaged 62.34/100. Missing deliverables or failed verification accounted for 70.5% of zero scores.",
+      "decision": "Add file existence, render and validation checks to your agent evals.",
+      "caveat": "70.5% refers to zero scores, not all tasks. These are authors’ benchmark results, not production reliability.",
+      "evidence": "The paper reports 88 tasks across eight domains, and the best average across 17 model–harness configurations. Host-side checks evaluate deliverables.",
+      "sources": [
+        {
+          "label": "Paper v1 · Abstract",
+          "url": "https://arxiv.org/abs/2612.48994v1"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/NJU-LINK/OmniALE"
+        }
+      ],
+      "email_title": "Test the artifact, not the answer",
+      "email_finding": "OmniALE’s best tested setup scored 62.34/100 across 88 professional AV tasks. Missing files or failed verification accounted for 70.5% of zero scores, not all tasks.",
+      "email_decision": "Add artifact-existence and validity gates to your evals."
+    },
+    {
+      "id": "skycua",
+      "action": "TEST",
+      "topic": "Agent systems",
+      "freshness": "FOLLOW-UP · DEC 31",
+      "title": "Fast clicks need a slow path",
+      "name": "SkyCUA",
+      "metric": "4.04×",
+      "metric_label": "Less model time per OSWorld-50 task",
+      "finding": "On OSWorld-50, the 27B backbone’s score rose from 57.62% to 65.62%, while model time fell from 307.1s to 75.9s. But WebGames-22 fell from 63.64% to 54.55%.",
+      "decision": "Test fast/slow routing across representative workflows, not just a single benchmark.",
+      "caveat": "The timing is model time, not end-to-end latency. The WebGames score fell 9.09 percentage points.",
+      "evidence": "Table 4 compares native reasoning with SkyCUA on the same Qwen3.8-27B backbone. Evaluate results separately by benchmark; these are reported experiments, not independent replication.",
+      "sources": [
+        {
+          "label": "Paper v1 · Table 4",
+          "url": "https://arxiv.org/html/2612.48821v1#S4.T4"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Accio-org/SkyCUA"
+        }
+      ],
+      "email_title": "Fast clicks need a slow path",
+      "email_finding": "SkyCUA on 27B: OSWorld-50 57.62→65.62%; model time 307.1→75.9s. But WebGames-22 fell 63.64→54.55%. Model time excludes environment delays.",
+      "email_decision": "Compare fast/slow routing across your own task suite."
+    },
+    {
+      "id": "serg",
+      "action": "TEST",
+      "topic": "Continual learning",
+      "freshness": "JAN 1 WATCH-LIST · ELEVATED",
+      "title": "Remember repairs, not just successes",
+      "name": "SERG",
+      "metric": "+4.2–15 pp",
+      "metric_label": "Over stronger plain/few-shot baselines",
+      "finding": "Scoped Error Repair Graph stores failures, validated repairs and their contexts. Across three backbones on two synthetic OrgWorld enterprise benchmarks, the authors report gains of 4.2–15.0 percentage points without updating model weights.",
+      "decision": "Add scoped repair memory; replay in a different policy context before keeping a fix.",
+      "caveat": "Synthetic organizational benchmarks do not establish real deployment efficacy.",
+      "evidence": "The first version describes an error-fix graph and a separate workflow graph. It reports improvements across both synthetic OrgWorld benchmarks.",
+      "sources": [
+        {
+          "label": "Paper v1 · Abstract",
+          "url": "https://arxiv.org/abs/2612.51092v1"
+        }
+      ],
+      "email_title": "Repair memory",
+      "email_finding": "SERG reports +4.2–15 pp over stronger baselines on two synthetic enterprise benchmarks without weight updates. Try scoped repairs; test another policy context."
+    },
+    {
+      "id": "releases",
+      "action": "WATCH",
+      "topic": "Model releases",
+      "freshness": "DEC 31 ANNOUNCEMENTS",
+      "title": "Two launches, not two interchangeable APIs",
+      "name": "Grok 5 · River-1",
+      "metric": "Beta / Base",
+      "metric_label": "Availability and model type, not benchmark rank",
+      "finding": "Grok 5 was announced as a request-access beta. River-1-Base is a pretrained completion checkpoint, not chat-tuned. Its model card lists 5.32 TB of BF16 weights.",
+      "decision": "Confirm access, licensing and serving requirements before a stack evaluation.",
+      "caveat": "No claim of universal access, direct chat compatibility or independent leaderboard superiority.",
+      "evidence": "First-party launch and model card provide different kinds of product evidence. Availability and checkpoint type determine real adoption options.",
+      "sources": [
+        {
+          "label": "Grok announcement",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "label": "River-1 model card",
+          "url": "https://huggingface.co/riverai-org/River-1-Base"
+        }
+      ],
+      "email_title": "Don't confuse launch with access",
+      "email_finding": "Grok 5: request-access beta. River-1-Base: pretrained completion weights, not chat-tuned (5.32 TB on disk).",
+      "email_decision": "Verify access and serving costs before switching."
+    }
+  ],
+  "corrections": [
+    {
+      "title": "ARM-FAT: distinguish adversarial input robustness from poisoning",
+      "text": "The original implies a defense against poisoning. The reported experiments evaluate adversarial input perturbations; poisoning and backdoors are future work. Do not adopt as anti-poisoning evidence.",
+      "source": "https://arxiv.org/pdf/2612.51060v1#page=27"
+    },
+    {
+      "title": "LEGO SAM: distinguish training-free method from trained derivative",
+      "text": "Chain-of-Disassembly is training-free; LEGO SAM Flash is trained on generated annotations. The paper says code/data will be made available; do not infer shipping status.",
+      "source": "https://arxiv.org/abs/2612.51139v1"
+    }
+  ],
+  "email_lead": "One engineering thesis: make agents deliver valid artifacts, use fast reasoning selectively, and preserve context when learning repairs.",
+  "email_coverage": "Partial coverage: Import AI feed unavailable. 590 observations; completeness unassessed.",
+  "email_status": "Manually composed preview, not sent by Radar Next. Results are author-reported, not independently replicated."
+}
