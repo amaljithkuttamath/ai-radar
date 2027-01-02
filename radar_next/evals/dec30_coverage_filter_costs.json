@@ -1,0 +1,60 @@
+{
+  "status": "literal_identity_and_counting_only",
+  "population": 572,
+  "sample": 64,
+  "manual_literal_anchors_verified": 63,
+  "verified_empty_anchor_rows": 1,
+  "small_edition_membership_exact": {
+    "old": 10,
+    "curated": 3,
+    "expanded": 7
+  },
+  "filter_costs": {
+    "literal_percentage": {
+      "research_population_kept": 197,
+      "research_population_total": 429,
+      "research_sample_kept": 17,
+      "research_sample_total": 34,
+      "manual_decision_candidate_omitted": 13,
+      "manual_decision_candidate_total": 30
+    },
+    "possible_result_language": {
+      "research_population_kept": 364,
+      "research_population_total": 429,
+      "research_sample_kept": 30,
+      "research_sample_total": 34,
+      "manual_decision_candidate_omitted": 3,
+      "manual_decision_candidate_total": 30
+    },
+    "structured_github_project": {
+      "research_population_kept": 12,
+      "research_population_total": 429,
+      "research_sample_kept": 2,
+      "research_sample_total": 34,
+      "manual_decision_candidate_omitted": 28,
+      "manual_decision_candidate_total": 30
+    },
+    "body_url": {
+      "research_population_kept": 43,
+      "research_population_total": 429,
+      "research_sample_kept": 6,
+      "research_sample_total": 34,
+      "manual_decision_candidate_omitted": 24,
+      "manual_decision_candidate_total": 30
+    },
+    "nonempty": {
+      "research_population_kept": 429,
+      "research_population_total": 429,
+      "research_sample_kept": 34,
+      "research_sample_total": 34,
+      "manual_decision_candidate_omitted": 0,
+      "manual_decision_candidate_total": 30
+    }
+  },
+  "not_measured": [
+    "semantic truth",
+    "global importance",
+    "external coverage",
+    "held-out selection recall"
+  ]
+}

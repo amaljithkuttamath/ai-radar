@@ -1,0 +1,37 @@
+{
+  "graph_compact_sha256": "69add958e5bd5c440249899414d38b7842cb36ea2f6d4e4ca0dd987824fb71fb",
+  "title_map_sha256": "7bb6fde339a2cc758b58f946912b901b8b88e4f4660ea4630551b5032dd3df0d",
+  "explorer_export_sha256": "60127e1d2d6e8b3907ced1f4aea3fe392d81be34e05a2d1413e70a6ea3b380bd",
+  "graph_file_sha256": "c4c5e974e04fb1e59a4e44875a07d1c0abd10d16b4bc83a50371f9f36ee4fbc5",
+  "title_map_file_sha256": "faedd463255c7ee9465af06ee8c33ac39f3d3c260541856d48f84056a36f2904",
+  "graph_bytes": 1966359,
+  "title_map_bytes": 545094,
+  "counts": {
+    "memberships": 2444,
+    "distinct_exact_ids": 1979,
+    "duplicate_memberships": 465,
+    "admitted_nodes": 1937,
+    "excluded_nodes": 42,
+    "vectorless_nodes": 0,
+    "vocabulary_terms": 9051,
+    "body_vectors_truncated": 1,
+    "hf_administrative_tags_removed": 105,
+    "similarity_candidate_pairs_at_min_sweep_threshold": 4107,
+    "lexical_edges": 324,
+    "exploration_edges_at_min_threshold": 1875,
+    "connected_nodes": 403,
+    "isolated_nodes": 1534,
+    "communities_size_ge_2": 131,
+    "largest_community": 29,
+    "duplicate_cleaned_vector_input_groups": 0
+  },
+  "snapshot_ids": [
+    "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+    "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+    "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+    "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049"
+  ],
+  "external_coverage": "unassessed",
+  "publication": "owner-private/local only; generated graph and title map ignored from Git"
+}

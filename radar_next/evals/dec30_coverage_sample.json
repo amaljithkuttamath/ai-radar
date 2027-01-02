@@ -1,0 +1,873 @@
+{
+  "schema_version": 1,
+  "status": "open_development_sample_predeclared_before_sample_title_label_inspection",
+  "interpretation": "Previously inspected some Dec30 records for other tasks; sample chosen only from metadata source and exact IDs using fixed hash before opening sampled titles or contents for this audit. Not heldout or independent human evaluator. Conditional on one degraded captured archive, not external coverage.",
+  "archive": {
+    "artifact_id": 18264138797,
+    "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "manifest_sha256": "fc7a76d94951aafb376944c1f31d43c3c972d029946b61e1b128d201b73f3009",
+    "population_observations": 572
+  },
+  "seed": "radar-coverage-dec30-v1-stable-sample-no-rank",
+  "strata": [
+    {
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "n_population": 73,
+      "n_sample": 6
+    },
+    {
+      "source": "arXiv cs.CL",
+      "source_group": "paper",
+      "n_population": 94,
+      "n_sample": 6
+    },
+    {
+      "source": "arXiv cs.CV",
+      "source_group": "paper",
+      "n_population": 72,
+      "n_sample": 6
+    },
+    {
+      "source": "arXiv cs.LG",
+      "source_group": "paper",
+      "n_population": 120,
+      "n_sample": 6
+    },
+    {
+      "source": "arXiv cs.RO",
+      "source_group": "paper",
+      "n_population": 66,
+      "n_sample": 6
+    },
+    {
+      "source": "HF Daily Papers",
+      "source_group": "paper",
+      "n_population": 4,
+      "n_sample": 4
+    },
+    {
+      "source": "GitHub Search",
+      "source_group": "repository",
+      "n_population": 58,
+      "n_sample": 6
+    },
+    {
+      "source": "HF Trending Models",
+      "source_group": "model",
+      "n_population": 20,
+      "n_sample": 4
+    },
+    {
+      "source": "HF Trending Datasets",
+      "source_group": "dataset",
+      "n_population": 20,
+      "n_sample": 4
+    },
+    {
+      "source": "Hacker News",
+      "source_group": "community",
+      "n_population": 4,
+      "n_sample": 4
+    },
+    {
+      "source": "AWS Machine Learning Blog",
+      "source_group": "vendor",
+      "n_population": 4,
+      "n_sample": 2
+    },
+    {
+      "source": "Anthropic News",
+      "source_group": "vendor",
+      "n_population": 5,
+      "n_sample": 1
+    },
+    {
+      "source": "Google AI Blog",
+      "source_group": "vendor",
+      "n_population": 2,
+      "n_sample": 1
+    },
+    {
+      "source": "Meta AI Blog",
+      "source_group": "vendor",
+      "n_population": 5,
+      "n_sample": 1
+    },
+    {
+      "source": "Mistral AI News",
+      "source_group": "vendor",
+      "n_population": 5,
+      "n_sample": 1
+    },
+    {
+      "source": "IEEE Spectrum AI",
+      "source_group": "media_expert",
+      "n_population": 3,
+      "n_sample": 1
+    },
+    {
+      "source": "Interconnects",
+      "source_group": "media_expert",
+      "n_population": 1,
+      "n_sample": 1
+    },
+    {
+      "source": "Latent Space",
+      "source_group": "media_expert",
+      "n_population": 3,
+      "n_sample": 1
+    },
+    {
+      "source": "Simon Willison",
+      "source_group": "media_expert",
+      "n_population": 4,
+      "n_sample": 1
+    },
+    {
+      "source": "TechCrunch AI",
+      "source_group": "media_expert",
+      "n_population": 9,
+      "n_sample": 2
+    }
+  ],
+  "sample_size": 64,
+  "sample_items": [
+    {
+      "archive_member": "raw/research/2026-12-30/b05dc4b3d66cfb98f1dd327c.json",
+      "record_sha256": "fd68268e036599b0516daa50d36d8d8a60ac88330c333a06da0dfe621168603b",
+      "item_id": "arxiv:2612.46279",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "observation_id": "obs:314a1798e8024ff139564f89814ac888f522df6d0a23b2e10d80332be13d6855",
+      "body_sha256": "a98939a26057922968acf353a9fa02896cec60f5aeddc4ee6cb9d0b29024d375",
+      "stratum": "arXiv cs.AI",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/177c247da3cfef24ea4daef1.json",
+      "record_sha256": "cb622f10b94f43f70a45e8d3e73ac7b869692f1534e6221f6bfcc252fb561e58",
+      "item_id": "arxiv:2612.46468",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "observation_id": "obs:d114e9dd57902545954a948f08b5feb18d32a18689e371a41ebb3be83359b4b0",
+      "body_sha256": "065a0f30fbd6ea84e4039b6b589251a9b81a74313e462635bf9618e2ed428514",
+      "stratum": "arXiv cs.AI",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/49e811023feb85338d278a11.json",
+      "record_sha256": "e0c05d2ff51ef99033ee60b33db0c59a27d0ba8adca53790a6b974702f7121d3",
+      "item_id": "arxiv:2612.46493",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "observation_id": "obs:2f2161b827c9548409b7d453ead3067710bb42a731719b5eff9bac9b3cc59715",
+      "body_sha256": "6348396448431e380b9e8ccbcdf2bbc899928b874cea5f3dd83dc8c82a027366",
+      "stratum": "arXiv cs.AI",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/e54fb17b216da4103f9feadc.json",
+      "record_sha256": "032e829587a21498ba7f548d5ade7f6067d10ac3efc5aaf9e97c91d51abfdb75",
+      "item_id": "arxiv:2612.46439",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "observation_id": "obs:0d8bb1bdb65f3cded638f3e19267a004375f2f288d113d99f468722f289f1422",
+      "body_sha256": "19672d6029d60a5aaa72a3d10fdece51341e68bfd3a863c76d8c888e7493c365",
+      "stratum": "arXiv cs.AI",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/636900a87e2bece2a9a9db4d.json",
+      "record_sha256": "659b6c47edb0fcdac73af66d5a456ee20eac9c542110f557da2fb70830fca1c3",
+      "item_id": "arxiv:2612.46393",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "observation_id": "obs:39f93e943d15e3d411fe943e65563f2696a18b20d493c56ead454f8b8c46c303",
+      "body_sha256": "4e54797dccd7ab7c8cb2cb78ddbc4992224b38678ff0710819ff3355fa43f23c",
+      "stratum": "arXiv cs.AI",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/a840c6a18244593202e7b996.json",
+      "record_sha256": "9ff27dbec5caf99f2d2d82ba980f45f593526a86912f02658137114699f903b9",
+      "item_id": "arxiv:2612.46165",
+      "source": "arXiv cs.AI",
+      "category": "research",
+      "observation_id": "obs:62a2b23ad4305c37415775e7648a91979dfecca96a515a03d4a71a36e9b32a89",
+      "body_sha256": "bf4592aabe9035305ff1ab9d1d0134012134f9f4bb9daad3e253c9140839c27b",
+      "stratum": "arXiv cs.AI",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/17bb2bdbd5a4891904033cf1.json",
+      "record_sha256": "2176ed83c6f42d115dd063f4515f4de42e5bd48bd39f17f57a20a129bd60f216",
+      "item_id": "arxiv:2612.45637",
+      "source": "arXiv cs.CL",
+      "category": "research",
+      "observation_id": "obs:57abc06f56e4d4fb8ca606a943ee3e3716dfc596487c97a4e8cbaadc8c344166",
+      "body_sha256": "886b487954155f0738789d0ddf7b64924fd1a1d8bdabf73c3d92b6668ce7a89f",
+      "stratum": "arXiv cs.CL",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/ab72a515151578a6792c5963.json",
+      "record_sha256": "0dbcde086610ecfa7049a68bef074376fa2363ce53760263cb5518a5114eabd6",
+      "item_id": "arxiv:2612.45732",
+      "source": "arXiv cs.CL",
+      "category": "research",
+      "observation_id": "obs:2da7176ea2265f502f51cae0595b9353ff375264d0aa6f576d9c2b422ba3be97",
+      "body_sha256": "3f2eda5e046e90e4a3d957c055b1074616417bb13c79117f23b2b6c0f9e4464a",
+      "stratum": "arXiv cs.CL",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/17771fcc076e0d6865c30cf0.json",
+      "record_sha256": "44109f46bb6c47058fb8a4bb4af916693f8564d94148a79ebbe7e683376e09c1",
+      "item_id": "arxiv:2612.46127",
+      "source": "arXiv cs.CL",
+      "category": "research",
+      "observation_id": "obs:e053be1f5bef4872edfeb938c4a816055cb654735e214e7c057ad40ca90df5a8",
+      "body_sha256": "59883b81a9ea9a98f3312c13e8f9121727daf4d8219ca51aa4c54fe64f322e34",
+      "stratum": "arXiv cs.CL",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/c0c4a73e90752f9012afcfa3.json",
+      "record_sha256": "66989153556d0dc00fd16972c0e19643cfca48a01038f52c3dc40aaa6b49ace7",
+      "item_id": "arxiv:2612.45342",
+      "source": "arXiv cs.CL",
+      "category": "research",
+      "observation_id": "obs:c8d07c1d16ea3b06bb4d3cc0643353937f1796917769e2b24fc9cf9c021088e7",
+      "body_sha256": "4b758ab45d00d8c49326096021f32cec909fc828c03745bb217caa60af8e2b2e",
+      "stratum": "arXiv cs.CL",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/a01c886d883accf674f62bef.json",
+      "record_sha256": "54f74b8a3cafc6d508304ae5ddaf3daac8d3df39c961a800a4834a9a7093ed66",
+      "item_id": "arxiv:2612.46110",
+      "source": "arXiv cs.CL",
+      "category": "research",
+      "observation_id": "obs:d0bbf6b382919603156af06f30e884a4dc3155e91d88f7c26051d2e3500a90e7",
+      "body_sha256": "1f7fcc5bb1b15fec8f71e9457d8f97a0d99ddaa2486a933cd848254961de71e7",
+      "stratum": "arXiv cs.CL",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/523fc2a3a3f8df1db7c7f1b0.json",
+      "record_sha256": "0943db4b818e9de18033c7d55ea7c48890f5bb7692eea07c730978799da09a6d",
+      "item_id": "arxiv:2612.46667",
+      "source": "arXiv cs.CL",
+      "category": "research",
+      "observation_id": "obs:230f7168a24af9642d365ef4f20580538ce29cce294593af38235956b075c482",
+      "body_sha256": "6755da995e54722d5e19aa838eef142017303675adf309f76f14bf7337c805ef",
+      "stratum": "arXiv cs.CL",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/69ed3e5f6d363a0799da287a.json",
+      "record_sha256": "2c943a1c662e11ba4618295f177576763a37ac9d3c1f06676fe60ef9b594b598",
+      "item_id": "arxiv:2612.46920",
+      "source": "arXiv cs.CV",
+      "category": "research",
+      "observation_id": "obs:872b48ce5468b29df4ffc0302a97891c6d273c55c4af77a11fc1b486443ad0c0",
+      "body_sha256": "a3e7ed09b07006e19f57a7a5fc065925540749ba9c56aae30cf411572389558b",
+      "stratum": "arXiv cs.CV",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/94129a1704e816e4513cdeb2.json",
+      "record_sha256": "f0b89b84f3a033ccc99ef33a6ecf11595bb058b23b41c588febe0928175ef4b0",
+      "item_id": "arxiv:2612.46415",
+      "source": "arXiv cs.CV",
+      "category": "research",
+      "observation_id": "obs:47b7b9af10a65819dc6ce7a60571a464890f49198ee50e592cbeabe664cd7d18",
+      "body_sha256": "48ca8e9d37670a5c9e07c77d029c5b3b39148afd6e067f904a441ad39fedd8f4",
+      "stratum": "arXiv cs.CV",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/677989e29c5d5704e33bfa81.json",
+      "record_sha256": "d88502f3ad5baaa99979e3843d0ffe0a9fd732475963c5dea2345b6a14a1bfd0",
+      "item_id": "arxiv:2612.46827",
+      "source": "arXiv cs.CV",
+      "category": "research",
+      "observation_id": "obs:09eba4cf02bd284ec081b33e3a79ad02ef2a484a0aba12a11cbe1a7db96ab33c",
+      "body_sha256": "595ead6ae97628244552ff28f2c22bc612cbd7a787f3327eb26f11bc9c4506f4",
+      "stratum": "arXiv cs.CV",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/c34aa33d0e90b6afebc29a76.json",
+      "record_sha256": "e2611805a7174373e5c31fef4b5e5d32b255af615a8bc9b7c1e98db7b7bc7063",
+      "item_id": "arxiv:2612.47005",
+      "source": "arXiv cs.CV",
+      "category": "research",
+      "observation_id": "obs:7cfd13c468d25b83ce44d5f9ea0bc348f8b64084338e2797bee7726ba440a103",
+      "body_sha256": "be2fd77517ad0985da336b117716a0b90ff53d2b45efa57dfb05aa5a39f52d26",
+      "stratum": "arXiv cs.CV",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/7fb5b695a9bca33b728edee5.json",
+      "record_sha256": "ac7672549ef8153dfb39ad39cbc3f2cd8fea4a8188b06b631a4dfb9498eb26b4",
+      "item_id": "arxiv:2612.46459",
+      "source": "arXiv cs.CV",
+      "category": "research",
+      "observation_id": "obs:fe194104ebfbdfea40b21490b55c8af65dd556876dc464359e5ead1731dd8e42",
+      "body_sha256": "ef78bdd33aa8840cb69a77feeae8fc78513e19c2fa3be21d4863956faab4ee21",
+      "stratum": "arXiv cs.CV",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/9c8469960cb5dc5a223178b9.json",
+      "record_sha256": "4e66d8f39fc902282790f488eddf00c3df857be13b90c24add9512a9cf0f4046",
+      "item_id": "arxiv:2612.45908",
+      "source": "arXiv cs.CV",
+      "category": "research",
+      "observation_id": "obs:708af8e81f2962be6b752a39a4f3a5a6214d32918ca71be6b5a6ce13dadddd7a",
+      "body_sha256": "9903e9469c2c63a4cc4843c58d4471c2a30f45fd5e1c8e6137f27c10633f1f0f",
+      "stratum": "arXiv cs.CV",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/bab44c53e15249de9b51ac39.json",
+      "record_sha256": "784f4bd15de2befd5501ae65cc0f1a89ee4a1de6d06e37a6db8b25f0b166fb49",
+      "item_id": "arxiv:2612.46055",
+      "source": "arXiv cs.LG",
+      "category": "research",
+      "observation_id": "obs:1cc6190e89931fdf3102e87c48b9f42905ee0fbb818f689083a4bb97eafdce64",
+      "body_sha256": "76df2fc74b99a1733f678ab39c7ab463dc3428434f5c021b6d4e3b81746e1985",
+      "stratum": "arXiv cs.LG",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/eb0e3f13edc3dbc10927bfcf.json",
+      "record_sha256": "39f52db2aedb6eee07dfa3864dda40fc31c5e746b710ef17438f345e6af9d752",
+      "item_id": "arxiv:2612.46515",
+      "source": "arXiv cs.LG",
+      "category": "research",
+      "observation_id": "obs:e5bd981b92a3b82ecb7c75559926f5d7132cf4b610bcac700995f992f30a9f3e",
+      "body_sha256": "d7853426ea0f5701937ff0ca149be2cc0730988b8f84f77a602703db6ef600b7",
+      "stratum": "arXiv cs.LG",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/be519856ba1647326a2bdddc.json",
+      "record_sha256": "b307ac091840f2bccbf32c5676fa2dac0d991278a60906ead48736a24ecf4593",
+      "item_id": "arxiv:2612.46192",
+      "source": "arXiv cs.LG",
+      "category": "research",
+      "observation_id": "obs:2a6697a1f256b5adc6443461be005239804de424f3ce43af071e15f26ee936e5",
+      "body_sha256": "7714427506cad394e09dc8496879433a16dcb47fbc7297ea9c836eeb8afcc6fc",
+      "stratum": "arXiv cs.LG",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/b763f9b91f61e3873d895eb4.json",
+      "record_sha256": "7ea8b54096a5101c0091ecb75b90bdf6ac6e649d94a81c20ffdc46b0cfb623bf",
+      "item_id": "arxiv:2612.47085",
+      "source": "arXiv cs.LG",
+      "category": "research",
+      "observation_id": "obs:a5e68fa9e97e5e469c4bc2dc3c96f9a3545dc2bacf8d2780efd29f75064f4ceb",
+      "body_sha256": "422216d3574a91eca199cee7a10aaead6599154251109c76141762bed7829117",
+      "stratum": "arXiv cs.LG",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/d61afa2eb92085433463aba8.json",
+      "record_sha256": "6cd1486928722fd18a516032052eebe4f4def0a8d3cbfb95fe48a80b3cb85bea",
+      "item_id": "arxiv:2612.47167",
+      "source": "arXiv cs.LG",
+      "category": "research",
+      "observation_id": "obs:780ede43c8c7d16f6e77c93e6181846f9e928f73123d6928920bd983ce6cef62",
+      "body_sha256": "c505d85f8fc5c962bb101fc49460127f65044547370945e450945260078b5e0e",
+      "stratum": "arXiv cs.LG",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/471e376509a54161b48886eb.json",
+      "record_sha256": "a938733ecccf4d7515ed85ed6c6e2058822c255b48f0dbca0f53df9b0bdc6fd5",
+      "item_id": "arxiv:2612.46850",
+      "source": "arXiv cs.LG",
+      "category": "research",
+      "observation_id": "obs:bb19fb85d6545f10f27ff2f3bdbef320be36af35357148430724257c2bc055ea",
+      "body_sha256": "b2f888fac94797030e5e9020cf4fc8464d74d876d71b9a0a8c9705bc92d1ab49",
+      "stratum": "arXiv cs.LG",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/cd8a72c77504d5cfcb63e144.json",
+      "record_sha256": "97e04cf03198a716d2cf352e578e940118e1c82efd79dff24f2e789324c4e546",
+      "item_id": "arxiv:2612.46631",
+      "source": "arXiv cs.RO",
+      "category": "research",
+      "observation_id": "obs:1fb4a634cacb2d3da88d3c2cb38bbc5146b951a574bd5eb7adaccafeb1e4a5d2",
+      "body_sha256": "cca58769c432ce45d13c80d3ad68d8e794a51b592db359b5eab779e6b0068f5d",
+      "stratum": "arXiv cs.RO",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/f6b5b9d0c50d8b806c22dd97.json",
+      "record_sha256": "cf75b85cdf8fa3d1a799532b90c6c882c9fea883f22f76e3c3aada2755fcc892",
+      "item_id": "arxiv:2612.45950",
+      "source": "arXiv cs.RO",
+      "category": "research",
+      "observation_id": "obs:f0e21cf87df928f61324b665edb5e68e3dcfeac3dcc189a30e6c5157e6c9288f",
+      "body_sha256": "a0c641de651f4f6585a3539bfa6dd4830d00029a16f73868310686867fc879f8",
+      "stratum": "arXiv cs.RO",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/4f8bd3bd8bcc6818e523bfb2.json",
+      "record_sha256": "ff495fa7922517f63772ebea7b5419f6b54e34c37aa27fe95bdeda4f96a79569",
+      "item_id": "arxiv:2612.45830",
+      "source": "arXiv cs.RO",
+      "category": "research",
+      "observation_id": "obs:12c4c0e90df1d2995bffd1a7503b350e0ec0d0c79900043006820bf1297d5bcb",
+      "body_sha256": "ce8200be5f720d83d77081da241e7e3a399e09be1c47894e96094f528867e7e9",
+      "stratum": "arXiv cs.RO",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/26d82a762f9e5593c724ea23.json",
+      "record_sha256": "99ca4c9ee620889397a8906459ca88242f29b1dd2c29eeaa8a8c0739dd83cd52",
+      "item_id": "arxiv:2612.46251",
+      "source": "arXiv cs.RO",
+      "category": "research",
+      "observation_id": "obs:ff01c2c43911c233704e9508d707a4657d58549927973bbdcb7e8528e8947b28",
+      "body_sha256": "6fe74b10761f860e050f2b464e357bd05650e136507c1f562aed19da85879886",
+      "stratum": "arXiv cs.RO",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/c52c62fdb53f4a97d9e7259b.json",
+      "record_sha256": "3fe28a27f5218eea0589a87a786d3b1615df966e63a43425950a1a95d74919ff",
+      "item_id": "arxiv:2612.45878",
+      "source": "arXiv cs.RO",
+      "category": "research",
+      "observation_id": "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1",
+      "body_sha256": "b0a0b75bc4e7a03bc7253fd199d91292913da774adfc2714c70569686f6575f0",
+      "stratum": "arXiv cs.RO",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/eafc50660ae603ab86ba9c28.json",
+      "record_sha256": "75313c2ddff0f3140272b62d0548b060456217b456bc87ccef5152b41ad61801",
+      "item_id": "arxiv:2612.46176",
+      "source": "arXiv cs.RO",
+      "category": "research",
+      "observation_id": "obs:d9773cb300cd703f73e7fb3cbca01b041d12e9359a10b109a1c1f3d4d3c1bdb6",
+      "body_sha256": "15f3c15445c8af5ab27280838b8327fd4ade797dc286d501c23c454147d3c4fd",
+      "stratum": "arXiv cs.RO",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/047ebcdc47ec444744735804.json",
+      "record_sha256": "3811897f2bc3faae38dff951bef7060216b9e95dc612a188ce34974d94ae50e2",
+      "item_id": "arxiv:2612.45986",
+      "source": "HF Daily Papers",
+      "category": "research",
+      "observation_id": "obs:b5793ec43acf118f91c2383a89c177dfc393858674e5b0192f721e0301355378",
+      "body_sha256": "a56a9e69f304dbb1faf41240118335d13b03b361a8fc4ba2dcbf6bb10e85bce9",
+      "stratum": "HF Daily Papers",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/4f5dfd2524964a0e5f571043.json",
+      "record_sha256": "a8cd9159c0476a1bb3bb56350043caf9ad61cf004ed08444dc88ac0395b42cd8",
+      "item_id": "arxiv:2612.46239",
+      "source": "HF Daily Papers",
+      "category": "research",
+      "observation_id": "obs:de34a2b056151d735c7c5cd4f0764a30cc7be006c152e3c554b6455dee66af76",
+      "body_sha256": "53cb4744566da6f6e14785cc65256b0229f3681cfc7985bb0eca5e878b05cd1d",
+      "stratum": "HF Daily Papers",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/58e07fd3d43eb73046a3930a.json",
+      "record_sha256": "f9c82e2efff0b1d20eecc24fbcf267d989a859bf564a2b09dfba91ca92d7e457",
+      "item_id": "arxiv:2612.43893",
+      "source": "HF Daily Papers",
+      "category": "research",
+      "observation_id": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+      "body_sha256": "f645095ff4afd5e460fd512460fd394140e4338b533042313ff09e6a7553cde3",
+      "stratum": "HF Daily Papers",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/research/2026-12-30/ac1f7bdd12dbb3f69dd70e76.json",
+      "record_sha256": "e17c8f34df3003f0d69af07946a97ae062ba86ac90c5e6a9bf4d80768a23b77b",
+      "item_id": "arxiv:2612.32781",
+      "source": "HF Daily Papers",
+      "category": "research",
+      "observation_id": "obs:59913623a70e023055c44ac4ebf5e46e243fbc0cb76570bd49e0ddde3adb8748",
+      "body_sha256": "526d71f58621a40116b8e8e5ae7cb8abb90f73327fe5f9d816fff3cca39f671e",
+      "stratum": "HF Daily Papers",
+      "source_group": "paper"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/e45bbb893b24079743cca7ba.json",
+      "record_sha256": "5903db0344e9212f67bb829bc110c249e3749f849d149734ceab9555be07bda8",
+      "item_id": "ghrepo:Gunesmonica86/milvus",
+      "source": "GitHub Search",
+      "category": "releases",
+      "observation_id": "obs:da8e58928329229314539e8a16ccdb40cacfdd98ab0d76f1a481917348df978c",
+      "body_sha256": "aeddebabdfcb1627b2bce49632bb0f2d284b0bb9ee4eb33b21e425db98b0fefe",
+      "stratum": "GitHub Search",
+      "source_group": "repository"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/fcff3218a9720fe975324c3c.json",
+      "record_sha256": "cec0e3b57299a0a20c2f82ca19eca4652cdf7c77ed8e75a0078fbc272c258565",
+      "item_id": "ghrepo:jacquelineflores1998/cherry-audio-synth-stack-4",
+      "source": "GitHub Search",
+      "category": "releases",
+      "observation_id": "obs:bced153b0553931b2f0dcae47bc73604cbaf190523c59662a75c3467b2796a6d",
+      "body_sha256": "b3b8784717d54c563da6f2ee6ed68e3bfb5b7159d14e822731a51ab65b384b22",
+      "stratum": "GitHub Search",
+      "source_group": "repository"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/ff997d4e01de6669b7476bfe.json",
+      "record_sha256": "0f933e330932e85bbbc6c32f39a48d1188e88ae5ad268fed330347896cc2ba70",
+      "item_id": "ghrepo:hui-labs/gpt-pilot",
+      "source": "GitHub Search",
+      "category": "releases",
+      "observation_id": "obs:3264615d99613d4abad395f37db4990eb203961a646e7d69a5aa4f5b4b25cc89",
+      "body_sha256": "192a46e59d4c3dab55b4307954081273e7bc7a9a3bc1cc15467574e99ea7f921",
+      "stratum": "GitHub Search",
+      "source_group": "repository"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/82a69933b1a45f07cb5dc98e.json",
+      "record_sha256": "df7477c8cba31e558c47b8c3c637412275c320fa27bd96596ca028d6946c7cc5",
+      "item_id": "ghrepo:NVlabs/nanolize",
+      "source": "GitHub Search",
+      "category": "releases",
+      "observation_id": "obs:4d19558984983e5dd1dae1afd493931abf120c9334edbf823c7f5527b21c4ebb",
+      "body_sha256": "94ba7fc1b73e3658fcb9e6351e9ef923a1d1f35e13ed35828bb4e0b73a6020f1",
+      "stratum": "GitHub Search",
+      "source_group": "repository"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/f819bc8cf4b4921ba447f208.json",
+      "record_sha256": "6abe869e8260a3d13250af722ac6513ef50993c3f8294c0a7c8216d7035e2ee9",
+      "item_id": "ghrepo:kozlov-monica-10/vespa-ai",
+      "source": "GitHub Search",
+      "category": "releases",
+      "observation_id": "obs:2b5d220c794b64817fbc984cb26a7ec9c75507cbc5895819961cb1419a55ae5c",
+      "body_sha256": "de732dd4f7e71b9493d26a1b5241ae2fd5d314601489c68fb5c6e8618354869b",
+      "stratum": "GitHub Search",
+      "source_group": "repository"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/45483c5cf8a50d32d1c02522.json",
+      "record_sha256": "9a331fcd5f46eae6294814fb1d360a8a6d9271daa9ba00bc5070da654881776f",
+      "item_id": "ghrepo:HKUDS/Game-Anything",
+      "source": "GitHub Search",
+      "category": "releases",
+      "observation_id": "obs:f818cd7de4b3ac935d8fa37eeeec837d94de76a91202a1d4bf5d6c295bae2df2",
+      "body_sha256": "ab41334f0acec14dd6f55f85132af4ee0d8c2437f05bb517cd3db14d9e489de2",
+      "stratum": "GitHub Search",
+      "source_group": "repository"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/dc79cb2ebc5fbb7c9ab2e27b.json",
+      "record_sha256": "647c58a1cd79f060f07aafdc8273ce5ca34091864085616d2ae70e4dfff25682",
+      "item_id": "hfmodel:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "source": "HF Trending Models",
+      "category": "releases",
+      "observation_id": "obs:c67f2c3666fde44fe397e4d322e6eb7a6a168b16e9dc75c62b464a194028fbeb",
+      "body_sha256": "c3bebbd9042f4ba7b21da46518d67218067530acb147059ed8c3813bbbf117d7",
+      "stratum": "HF Trending Models",
+      "source_group": "model"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/2f3a11a5c860234957cde6bc.json",
+      "record_sha256": "cb48d074f576922389e6828d8cc9cc2849c665974b7bf0a576686641eb468aca",
+      "item_id": "hfmodel:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "source": "HF Trending Models",
+      "category": "releases",
+      "observation_id": "obs:39114284116a847f47a465e1679e1325813f35ae1993ba8a2019b67c8adb1fac",
+      "body_sha256": "9e8bf1978277331d64d17d134aecfb52881f8fa3e2a9f9110495138655b276b8",
+      "stratum": "HF Trending Models",
+      "source_group": "model"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/ba1bccab2620187c116cfec2.json",
+      "record_sha256": "f19d0e3f8b3edb2f9c4aae3c0865c5e99d51f7daca1ade95d8f9e7fc6bcdc515",
+      "item_id": "hfmodel:TelegramMessenger/TinyASR",
+      "source": "HF Trending Models",
+      "category": "releases",
+      "observation_id": "obs:2246859bce19b7ea9c3d64c1424a6033bf334eb722917f75e03d36288232bd99",
+      "body_sha256": "036a33af98008b963c800a20ffe9722a057edb10889979f0de1d95b1987fb85c",
+      "stratum": "HF Trending Models",
+      "source_group": "model"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/bb4cc43531457c05b5e2a6d4.json",
+      "record_sha256": "30d532745de7144560a8143fe7fe101e98a907910aa745ffad814c0116da7f29",
+      "item_id": "hfmodel:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "HF Trending Models",
+      "category": "releases",
+      "observation_id": "obs:1c9ce573f2b6cbda6938e6315673780fa7a25f02646efdef2530bc44b52b6972",
+      "body_sha256": "5d993cafccaf924376c94f02110fa07b15b035ac18162bc76c862d4ad9b30a5d",
+      "stratum": "HF Trending Models",
+      "source_group": "model"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/efc5fe22b67fe7bdc4168df4.json",
+      "record_sha256": "797d84370e9a8dabc4ca0d753e84adba1ecb9df12ecec63ef6f05d20b451cefb",
+      "item_id": "hfdataset:DSFFGFG456/fable-5-coding-and-debugging-traces",
+      "source": "HF Trending Datasets",
+      "category": "releases",
+      "observation_id": "obs:1c0c841159b6302a28abb02a1dd3cfe08173f4b5c7a4755d6c953f905c7026f4",
+      "body_sha256": "5ccb0ae38f022ee4d295a1eff28002e461176e93aebdb4fddf52208533df228b",
+      "stratum": "HF Trending Datasets",
+      "source_group": "dataset"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/d55d9702cfd201260fc2b1d0.json",
+      "record_sha256": "aa05119b94705503ca30920d3318d05eb242d2482fc95ea828195b96a25717bb",
+      "item_id": "hfdataset:google/physical-engineerings-last-exam",
+      "source": "HF Trending Datasets",
+      "category": "releases",
+      "observation_id": "obs:919b7a2c7f1c10a6839bfedd985106b602b7045af00158a6e391d733fb6aa776",
+      "body_sha256": "024da8b27545bee22f1981169fe5b03a134b370c1aa59143ac88d5afbe781ee4",
+      "stratum": "HF Trending Datasets",
+      "source_group": "dataset"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/b6ddd1402c91f705e13ec17c.json",
+      "record_sha256": "5f09741c9b3ce89887e1d2781cc22a5b1a2190cb87a60430204d4967298719fc",
+      "item_id": "hfdataset:lllab/LLScenes",
+      "source": "HF Trending Datasets",
+      "category": "releases",
+      "observation_id": "obs:452c40ad18f0059096ffd5ed44bbf96cd79b2a5bcaceb5db54f12323ade42871",
+      "body_sha256": "cec316618ec9a2ca67fb7fce098fb0d91027009c270f4c50453a9921f05f60fd",
+      "stratum": "HF Trending Datasets",
+      "source_group": "dataset"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/8786af423e731e45cdc987b8.json",
+      "record_sha256": "8ceda96153d719f1af3fd4240e0a51edce09b52f8e57c9ba67f9bf00fc0bdaa8",
+      "item_id": "hfdataset:cyberplayground-bench/cyberplayground",
+      "source": "HF Trending Datasets",
+      "category": "releases",
+      "observation_id": "obs:adeddc1ebc288a65a8ac8a8e7a16e2eefe8c5d3158def16ec3658098fe9d01c5",
+      "body_sha256": "08333ff72baa2b9627e17338c56afae9ed46694970c0ed3ce84365b8903348b2",
+      "stratum": "HF Trending Datasets",
+      "source_group": "dataset"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/655dbc982d27aa220d1e5e11.json",
+      "record_sha256": "883576ca5372cef7cd90421c8da3a4cdb99dedfbf5f70c3754ac4b46f196c761",
+      "item_id": "hn:51120884",
+      "source": "Hacker News",
+      "category": "releases",
+      "observation_id": "obs:a502a4f14624cde1c462e74a4268443df96e4a566939c412972ce8c4d60e9ea3",
+      "body_sha256": "6e6357d16345167cae08474c4b94d9c5c3ad637700048953596445a1ba0d2389",
+      "stratum": "Hacker News",
+      "source_group": "community"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/a4247aa0840763053f171add.json",
+      "record_sha256": "0a19b885ee47e0952a3f325747ec9709a7bebf6ee107852a1391468b13525f50",
+      "item_id": "hn:51114459",
+      "source": "Hacker News",
+      "category": "releases",
+      "observation_id": "obs:d12ef7cbdd42f9115bffbd94ad36a644d816cf3d65b7348aad172831c8e56821",
+      "body_sha256": "a6371eedcf111091415ba2ca35b9fedb1a18cbe482be5aaa27a3da40ea19d985",
+      "stratum": "Hacker News",
+      "source_group": "community"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/35d83224ad6ca5eeea4a6762.json",
+      "record_sha256": "a7d4b582140f8684f96320fe699a463c9e5ee074047764c74d99bdf63159c850",
+      "item_id": "hn:51120164",
+      "source": "Hacker News",
+      "category": "releases",
+      "observation_id": "obs:77eeeca1f40037f932a67ae47d2b2b0661dc59e5d1a85178ec8af518bf546129",
+      "body_sha256": "e5272a01faf6f5bee81cc832f0d4d4afc75583fc944194d05a194b22f013807b",
+      "stratum": "Hacker News",
+      "source_group": "community"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/979969e088de1b56f2c374eb.json",
+      "record_sha256": "d41f7874d33105b5c5b8f7d321e9f5f25bf6166d98cb8dc4dcf84817e5e39d2a",
+      "item_id": "hn:51115249",
+      "source": "Hacker News",
+      "category": "releases",
+      "observation_id": "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895",
+      "body_sha256": "689fd681e7db1b29d6e0c3d17dd61405e6eb4f0d5660df09a445e8de7286c4e4",
+      "stratum": "Hacker News",
+      "source_group": "community"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/f918a9c69d8b25cb9ace8223.json",
+      "record_sha256": "abc18a15d78f898307caaa506f7993f8049b48d8c108d23fdabaf9d6fcd2e9d3",
+      "item_id": "blog:d648ddeb83fbe3c5786c464d7e5c9f1eb1217d2e",
+      "source": "AWS Machine Learning Blog",
+      "category": "releases",
+      "observation_id": "obs:856d13339aa4ebcdabe17286f9dadc5092fe2b695485f3b9d76d071a9c3e38eb",
+      "body_sha256": "7ecdb494e712c1e0b862650d878f5a8ac8303eaa0aaa5e82ce305e817b4bd473",
+      "stratum": "AWS Machine Learning Blog",
+      "source_group": "vendor"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/626f4b251e6adae8758671d8.json",
+      "record_sha256": "7b11f23cac26276f50127ab0b04066e90a7c8d80af43ddc69b11cff7a3b09081",
+      "item_id": "blog:e6f6b605727709f33d22e0a1f7cd0edffde60c4a",
+      "source": "AWS Machine Learning Blog",
+      "category": "releases",
+      "observation_id": "obs:1d466caf5c70b6ce67c46a28af533b2c1d257425f1488cf24ed5137c35c73fc4",
+      "body_sha256": "d37aee5b9f10ea7887d1d5878810397b3b329c776f6b2aedfda5762ad6943507",
+      "stratum": "AWS Machine Learning Blog",
+      "source_group": "vendor"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/5f0a5224182e84a0d4336806.json",
+      "record_sha256": "21518834d5416a68d46f738b245258c72aeb7ce1fd5635ca0a3bf2f30d7e2d5d",
+      "item_id": "blog:https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic News",
+      "category": "releases",
+      "observation_id": "obs:33b1a5bddb3e9a97e4101ac7d3aded99001ffdf7230860aa5bf2cd9348b6f229",
+      "body_sha256": "c6be676706a79dbae4705e2563339feeeff649c8416a09870fdb4d1ed3e86807",
+      "stratum": "Anthropic News",
+      "source_group": "vendor"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/245e824d3f41e6b01d7a78e6.json",
+      "record_sha256": "1d4c205409e2bdfd3825f8e0418b3ad72b46834aed41272c37219b1875b810cb",
+      "item_id": "blog:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI Blog",
+      "category": "releases",
+      "observation_id": "obs:298518005fef85f7cd075a4989050ffb0c2b5954d8cb3cd7f692d292be4fab0c",
+      "body_sha256": "24fc67ca5f93195652f3392e96cd8dc35af9f55d78f37b1fc5a8e9a424aa6df3",
+      "stratum": "Google AI Blog",
+      "source_group": "vendor"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/f866894c1d97d6723220dcbf.json",
+      "record_sha256": "3680b71706d5037a000e86014907f469e410c6dd2d6494518f38f2b9e0a3b935",
+      "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "source": "Meta AI Blog",
+      "category": "releases",
+      "observation_id": "obs:04196ee4190e0db94c3043b97ff12f8e7cd35ea1a618594cfc466c9630c1d38d",
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stratum": "Meta AI Blog",
+      "source_group": "vendor"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/d751e37a2f056f8f4270ad8e.json",
+      "record_sha256": "0a858d0a376935ee308766fec8007c029bf7fd3a95fd8c578d6af86cffea4f26",
+      "item_id": "blog:https://mistral.ai/news/mistral-crash-dynamics/",
+      "source": "Mistral AI News",
+      "category": "releases",
+      "observation_id": "obs:b36b16b7b8d41d358c9c8ab685f3bfe194a3f39785a38523edb3b7555031139d",
+      "body_sha256": "979d6300fd9884ff8d8e03391d524fed8e88cd5560788f065ba2444db3b7b20c",
+      "stratum": "Mistral AI News",
+      "source_group": "vendor"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/25ba119cbd44e521a8e604b6.json",
+      "record_sha256": "cc1b0b2374898f03e459d29f786658069c102717e5097f5c102188bc189cccd6",
+      "item_id": "blog:https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "source": "IEEE Spectrum AI",
+      "category": "releases",
+      "observation_id": "obs:3e700943909f8608d01fcdc1d5272ca63a0a3a1399cc4b4a75149323d4180f73",
+      "body_sha256": "54985ae0f82e6894211666da544916abbe3c1a65b4968bc1c28256f281024500",
+      "stratum": "IEEE Spectrum AI",
+      "source_group": "media_expert"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/355846fc0a9ef6c3a41a3d46.json",
+      "record_sha256": "12e1d454ed2f7857df35454c52261274adc2c2ded582608ff960c8ef868eb397",
+      "item_id": "blog:https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "source": "Interconnects",
+      "category": "releases",
+      "observation_id": "obs:7bbcb00fb2c51000e3586ed444ad78b1fed74a39d5cd66f1fe06ef983ab5b473",
+      "body_sha256": "5aa056fa61efe3f7e82977958218e7f212d2dfed71ced862a2f00d05c16e3a09",
+      "stratum": "Interconnects",
+      "source_group": "media_expert"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/88f7623eb9035aab5446dc33.json",
+      "record_sha256": "530e1e9bf3fda1cd19b25c0a2a8e3724d9cd3666d6268b36706d2bb96fa7a52c",
+      "item_id": "blog:urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
+      "source": "Latent Space",
+      "category": "releases",
+      "observation_id": "obs:7998a167123a675c52d783d2521a15c79af99ef8d629635a9820d93e084cb18d",
+      "body_sha256": "633344330cf55594c0f8800bbe43f13767106dd7013705b4fad410a5f302f3ca",
+      "stratum": "Latent Space",
+      "source_group": "media_expert"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/62d7429798226e49c19d8955.json",
+      "record_sha256": "cef15cbd06852cfc7130876e7e2bf1a657d8395f903b4b5f5a8f22db98728bf3",
+      "item_id": "blog:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "Simon Willison",
+      "category": "releases",
+      "observation_id": "obs:b63ce154b47431eefc03693e02cf7d0a993d8b207744becf6ba461c26771bfd2",
+      "body_sha256": "73abbca4dc2b4f0455551713923a6cae2770984ff8e8d629d3cb766df6542c33",
+      "stratum": "Simon Willison",
+      "source_group": "media_expert"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/43953e9101cb299ef4ae97f5.json",
+      "record_sha256": "f1af2d276ef0980f2c0310d3eb43060accd3a16b299022fd4015bda74fa8e714",
+      "item_id": "blog:https://techcrunch.com/?p=3203814",
+      "source": "TechCrunch AI",
+      "category": "releases",
+      "observation_id": "obs:1f58cff3ce6a9db8c8053c2ff256ce7748371ac0b9b24358bb23d56802dbd97a",
+      "body_sha256": "35b0cd9d81df7117d2aabd2356e97584bac78f417a67642821bdfc1d9ff807d1",
+      "stratum": "TechCrunch AI",
+      "source_group": "media_expert"
+    },
+    {
+      "archive_member": "raw/releases/2026-12-30/25aca5fefe54b59f0acf7e6b.json",
+      "record_sha256": "56e6bdbdbc7ab3f5dbeec9e0dae55a89418554b61e430a33001b05f27768cc50",
+      "item_id": "blog:https://techcrunch.com/?p=3203884",
+      "source": "TechCrunch AI",
+      "category": "releases",
+      "observation_id": "obs:061a1fd6aafa9e56169a49fced1c98fb57fa55681710ae1d52205ea5d90f429c",
+      "body_sha256": "c6a2666a5eafbf4a4651c9eac2420211f1db4d03d1c4d6f4c380e351486f5dc5",
+      "stratum": "TechCrunch AI",
+      "source_group": "media_expert"
+    }
+  ],
+  "comparison_scope": {
+    "old": "pinned 2026-12-30 production digest main list + watch-list + still developing; count exact observed item IDs and separately non-current link/carryover items; cooled separate",
+    "candidate": "curated 3 decision cards; optional 4 actual discovery pointers from latest candidate only if exact source identities supplied; match exact item IDs, no external universe claim"
+  },
+  "rubric": {
+    "result_type": [
+      "quantified_reported_outcome (numeric evaluated effect/score/comparison, not params/training size/metadata counts)",
+      "qualitative_reported_outcome (explicit author-described empirical or evaluated result, no quantitative effect)",
+      "method_or_product_only (describes method/capability/release without clear empirical result)",
+      "metadata_or_popularity_only (tags, repository description without tested claim, social points)",
+      "empty_or_unassessed (no substantive body)"
+    ],
+    "discovery_eligibility": [
+      "decision_evidence_candidate (source body states concrete scoped result or access artifact and limitation/condition relevant to an engineering decision, still independently unverified)",
+      "bounded_discovery_pointer (substantive source topic/method/result/product metadata sufficient for a cautious follow-up link, but not enough for confident decision claim)",
+      "insufficient_or_unknown (empty body, pure popularity or unclear meaning; title/source link only, do not claim result)"
+    ],
+    "relevance": [
+      "core_ai_builder (agents, eval/reliability, model architecture/training/inference, RAG/data/AI application/operations)",
+      "adjacent_research_or_application (vision/robotics/domain application with plausible engineering research use)",
+      "peripheral_or_unclear (specific niche or insufficient context; not an assertion of low absolute importance)"
+    ],
+    "topic": "Human-readable category assigned from source content after roster freeze; keep source stratum independent of manual topic category.",
+    "importance_rule": "No rank or truth claim; relevance is separate from eligibility. All decision/discovery eligible omitted observations count as plausible missed discovery, not proven high-value omissions; identify concrete examples only within sample, no hand-picking additional records.",
+    "census_proxies": {
+      "percentage_lexeme": "r\"(?<![A-Za-z0-9])\\d+(?:\\.\\d+)?\\s*%\" (counts percent string only, not outcome or true evidence)",
+      "result_language": "r\"\\b(?:results?|experiments?|evaluat(?:ion|e|ed|es)|benchmark(?:s|ed)?|outperform(?:s|ed)?|achiev(?:e|es|ed)|improv(?:e|es|ed|ement)|demonstrat(?:e|es|ed)|show(?:s|ed)|performance)\\b\" case insensitive (contains possible result language, not actual result)",
+      "body_url": "HTTP(S) URL string in summary (not verified availability or primary source)",
+      "structured_links": "github/project field nonempty"
+    },
+    "reporting": "Report exact full-corpus metadata counts and language proxies; manually label fixed sample and separate observed result counts from proxies. If showing design-weighted exploratory proportions use stratum population/sample weights, label subjective; avoid confidence inference beyond one corpus. Disclosure of sampling shortfall or ambiguous label remains."
+  }
+}

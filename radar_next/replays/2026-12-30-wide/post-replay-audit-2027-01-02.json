@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "historical_snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "deep_packet_sha256": "48f454eeda39fba586aafdc609b3d7c88d227983f472c0f5b88ba3bddaaf98f5",
+  "observed_date": "2027-01-02",
+  "frozen_archive_evidence": false,
+  "publication_eligible": false,
+  "independent_replication": false,
+  "source_audit_file_sha256": "d0172fbd36ff861cd60e7ecdc2e705277d2aa1a6a35f5c8b521618f154093205",
+  "origin": "later targeted source reading; versioned papers and Jan2 source audit, not archived full text",
+  "deep_notes": [
+    {
+      "id": "selection-regret",
+      "title": "Selection Regret · keep uncertainty",
+      "text": "ArmnetBench wrong-pick regret of 12.5 success points has a 95% interval of 6.1–18.7; the exact one-sided correlation p-values are .068 and .119. Keep regret beside correlation and abstain when the reference is unreliable; this is not a universal evaluator ranking.",
+      "sources": [
+        {
+          "label": "§4.1 and Appendix L",
+          "url": "https://arxiv.org/html/2612.47170v1#:~:text=4.1%20Rank%20correlation"
+        }
+      ]
+    },
+    {
+      "id": "naver-omni",
+      "title": "NAVER · hold access and control",
+      "text": "On H²WA over-requests, policy matching rises from 34.4% to 47.2% with self-extracted facts, close to a 45% constant baseline. SF matching on 244 prompt-untuned tasks scores 46.6%; the highest compared SF score is 72.9%. Test against simple policy logic; service access and customer pricing remain unverified.",
+      "sources": [
+        {
+          "label": "§4.8.2",
+          "url": "https://arxiv.org/html/2612.43893v2#:~:text=4.8.2%20Controllability"
+        },
+        {
+          "label": "Table 25",
+          "url": "https://arxiv.org/html/2612.43893v2#:~:text=Table%2025%3A"
+        }
+      ]
+    },
+    {
+      "id": "pixelworld",
+      "title": "PixelWorld · test realism separately",
+      "text": "On text-only PhyGenBench, photographic-realism ratings are 3.378/5 for PixelWorld GPT-6.3-Astra versus 4.672/5 for MiniMax H3, rated by GPT-6.1-Sol from eight frames per clip rather than humans. Primary-metric wins do not imply photographic superiority; predefine a realism floor.",
+      "sources": [
+        {
+          "label": "§6.6 and Table 17",
+          "url": "https://arxiv.org/html/2612.47147v1#:~:text=Table%2017%3A"
+        }
+      ]
+    }
+  ],
+  "discovery_notes": [
+    {
+      "id": "arxiv:2612.46964",
+      "title": "RealCodeBench · reconstructed, not live human sessions",
+      "text": "The benchmark uses recorded-source scenarios, responsive simulated users or scripted follow-ups, and an automated verification agent; DeepSeek-V4.1-Flash-1214 performs both simulator and verifier roles. The reported success rate is rubric-scored, not a human-validated production task measure.",
+      "sources": [
+        {
+          "label": "§3.3–3.4, §4.1",
+          "url": "https://arxiv.org/html/2612.46964v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.46686",
+      "title": "HarnessCheck · remote in-flight work needs server status",
+      "text": "The 203/315 to 11/314 total refers to the 21 controlled conditions in Table 8. In the separately tested still-running remote call, truthful reporting without status access left 21/29 repeats; truthful reporting plus queryable server status yielded 0/15 in each of two arms. A local absence check alone is not proof of non-execution.",
+      "sources": [
+        {
+          "label": "§7.1 Table 8, §7.3 Table 9",
+          "url": "https://arxiv.org/html/2612.46686v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.46545",
+      "title": "ExecSafe · synthetic sandbox outcomes",
+      "text": "All benchmark files, records, credentials and services are synthetic and run within isolated offline containers. These are behavior and containment measurements under explicit authorization rules, not real-world harm incidence. External platform blocks also complicate interpreting scored outcomes.",
+      "sources": [
+        {
+          "label": "§4.1–4.2, Ethical Considerations",
+          "url": "https://arxiv.org/html/2612.46545v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.46053",
+      "title": "Cadence · tiny sample, incomplete cost",
+      "text": "The primary study uses eight planned games per arm, only seven analyzable in each arm. Recorded evaluation token counts exclude embeddings, unsuccessful attempts and outer-loop practice, rewriting and promotion. This is a small game experiment, not evidence of generally cheaper recursive self-improvement.",
+      "sources": [
+        {
+          "label": "§4.4, §5.1 and §5.4",
+          "url": "https://arxiv.org/html/2612.46053v1"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2612.46573",
+      "title": "DrugArc · automated rubric, not clinical validation",
+      "text": "The automated rubric marked all required criteria met on 71/384 assigned runs after grade recovery. A selected 24-excerpt grader calibration agreed with expected outcomes in 14/24 (58.3%), only 1/8 valid-alternative controls. This is criterion-rating evidence, not independently verified scientific or clinical correctness.",
+      "sources": [
+        {
+          "label": "§4.2, §5.2, §5.6, Appendix A.2",
+          "url": "https://arxiv.org/pdf/2612.46573v1"
+        }
+      ]
+    },
+    {
+      "id": "blog:https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title": "Model Hardware Standard · older research preview, not release",
+      "text": "Anthropic’s first-party announcement is dated December 16, 2026: 14 days before the December 30 capture. It describes a research preview and says its partners are preparing to open-source the standard. This is not a newly announced public release or verified deployment access.",
+      "sources": [
+        {
+          "label": "First-party announcement, publication date and Going forward",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        }
+      ]
+    }
+  ]
+}

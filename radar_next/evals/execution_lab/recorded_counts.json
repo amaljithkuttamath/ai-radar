@@ -1,0 +1,2450 @@
+{
+  "status": "open_development_reused_questions_not_heldout",
+  "source_files_sha256": {
+    "independent_redteam_retrieval_v2_results.json": "0dad47bd405ec378a91badc5a83eb165f0ab35e8d7c4cf8a212a2e20fe3ea096",
+    "independent_redteam_retrieval_results.json": "a9f7953024e97d40a1e6bf2eee1284bf4f99c4b6faa62be035371d59f82550cb",
+    "open_dev_retrieval_lexical_results.json": "570de4996992b74c7da77351e9727bd37a2d3ffb92593f892382dcc8afa1fd2f",
+    "open_dev_temporal_lexical_results.json": "0a365164cb8bdc36ee8314cf096b853b15127b0f772e90568d55d3cd92f301bc"
+  },
+  "source_commit": "d390d809d2a581a7d03f8e51c5184f69c282a5f0",
+  "v2_sha256": "7482a68c7fc156913f007e68a10afa701dde6b2c763cef58f63dd7684155bf37",
+  "fixture_sha256": "cfdc15c320149cc5a71707233a2696173ca474f9a1e7b7d89244e8de0c147847",
+  "rows": {
+    "original": [
+      {
+        "id": "same-paper-different-feed",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "glm-task-tag-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "aiskilltree-number-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "openfrontier-popularity-not-quality",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "skycua-not-observed-end-to-end",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "hn-code-authorship-unknown",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "instant-rua-wall-time-scope",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "lego-training-and-access",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "pixelworld-artifacts",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "loopnpo-abstract-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      }
+    ],
+    "descriptive": [
+      {
+        "id": "same-paper-different-feed",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "glm-task-tag-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "aiskilltree-number-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "openfrontier-popularity-not-quality",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "skycua-not-observed-end-to-end",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "hn-code-authorship-unknown",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "instant-rua-wall-time-scope",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "lego-training-and-access",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "pixelworld-artifacts",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "loopnpo-abstract-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      }
+    ],
+    "named_formatting": [
+      {
+        "id": "same-paper-different-feed",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "glm-task-tag-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "aiskilltree-number-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "openfrontier-popularity-not-quality",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "skycua-not-observed-end-to-end",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "hn-code-authorship-unknown",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "instant-rua-wall-time-scope",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "lego-training-and-access",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "pixelworld-artifacts",
+        "BM25": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 1,
+            "gold_total": 1,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 0,
+            "gold_total": 1,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      },
+      {
+        "id": "loopnpo-abstract-change",
+        "BM25": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v1": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        },
+        "v2": {
+          "1": {
+            "gold_hits": 1,
+            "gold_total": 2,
+            "all_gold": 0,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "3": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "5": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          },
+          "10": {
+            "gold_hits": 2,
+            "gold_total": 2,
+            "all_gold": 1,
+            "out_of_cutoff_or_unknown_hits": 0
+          }
+        }
+      }
+    ]
+  }
+}

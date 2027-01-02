@@ -1,0 +1,72 @@
+# Radar Next research explorer
+
+A static, owner-private research workspace across the entire five-snapshot
+frozen corpus. Search locally over all captured identities, filter by
+as-of snapshot, capture date, exact source feed and evidence type, then
+inspect the actual captured body, separately typed related links, and prior
+observations of the selected exact item ID. The shortlist is browser-local
+only and stores item IDs, not text or account information; it is not synced.
+
+## Reproduce
+
+From the repository root, use the original authorized archives, ordered
+or unordered (the generator orders by capture completion):
+
+```sh
+python -m radar_next.preview.explorer.export_corpus --archive "$DEC28" --archive "$DEC29" --archive "$DEC30" --archive "$DEC31" --archive "$JAN1" --out radar_next/preview/explorer/corpus.json
+node radar_next/preview/explorer/test_search.js
+node radar_next/preview/explorer/test_full_corpus.js
+```
+
+The complete `corpus.json` is **private/local only, excluded from Git** by
+the local .gitignore. The manifest, generator, static files and tiny
+synthetic test do not include the full captured text. The browser validates structural references and counts; hashes are captured references, not recomputed digest verification. Signal metadata is excluded, so popularity/download statistics may be absent even when present in raw archives. Use short names/keywords plus date dropdowns and prior captures; not natural-language question answering. The full-corpus test
+requires the privately generated export. Copy `index.html`, `style.css`,
+`app.js`, `search.js` and the exact private `corpus.json` into the
+owner-private Site's `dist/explorer/`; do not publish that corpus or include
+it in a public repository. Link `/explorer/?q=Selection%20Regret` for a
+prefilled search, or `/explorer/?id=arxiv%3A2612.47147` to focus an exact
+captured identity. Url parameters are used as a bounded search input, not HTML.
+
+## Scope and integrity
+
+2,444 unique observations/memberships across five partial captures,
+1,979 exact identities, 1,974 deduplicated exported bodies; one unsafe link
+omitted, zero sensitive-pattern bodies withheld. Full export 4,439,100 bytes.
+See `corpus_manifest.json` for exact file/canonical hashes, counts and
+snapshot provenance. The exporter excludes arbitrary raw JSON, signal
+metadata, nonallowlisted linked fields and unsafe URL schemes/credentials.
+The public-source text is rendered with textContent only; source links
+are clicked explicitly by the reader, never fetched automatically. Bodies
+with detected contact/credential patterns would be withheld rather than
+edited into a fake exact receipt.
+
+The local search requires all normalized terms across title, canonical ID,
+captured text and source fields, with exact identity and phrase preference.
+The result label distinguishes exact canonical ID (literal input only), matching aliases (ambiguous when shared by multiple eligible IDs), exact phrase, and separate term
+matches (not necessarily the same named entity). Sorting by lexical
+relevance and observation time is not popularity ranking. Source links
+are captured historical references, not live availability checks; exact
+item IDs do not establish semantic equivalence of distinct entities. Punctuation-only queries are invalid, not browse mode. Scope source options, reported issues and the visible shortlist counter to the chosen cutoff; saved IDs remain local so later selections reappear when advancing the date.
+Semantic support, global novelty and external coverage remain unassessed.
+All observations are historical metadata, not synthesized answers.
+
+## Dogfood receipts
+
+- Empty query: all 1,979 identities searchable, 2,444 memberships, four
+  filters and paginated 20-row result list.
+- `GLM-5.4`: three results, matching HF model alias first; one actual
+  phrase match in a paper and one incidental all-term match, explicitly
+  differentiated. No conflation.
+- `Selection Regret` with capture/as-of Dec 30: two results, exact
+  paper first, one prior observation and 572 eligible identities; full
+  Jan 1 cutoff shows two prior observations of that exact item.
+- Import AI source filter: zero captured matches with five dated reported
+  failure records; explicitly not world-state absence.
+- Browser desktop (1363 CSS px): tested keyboard Enter search, local
+  shortlist add/filter/remove, date cutoff, failed source, URL query prefill,
+  exact ID deep-link to PixelWorld with both captured project/code links.
+  At 320px iframe, search and keyboard selection worked, inspector focused
+  at its heading, 305px client/scroll width after scrollbar (no horizontal
+  overflow). Native mobile browser, screen reader, real reader speed and
+  preferences not measured.

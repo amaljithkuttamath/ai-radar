@@ -1,0 +1,90 @@
+{
+  "mode": "private_frozen_full_corpus_search",
+  "schema_version": 1,
+  "export_sha256": "60127e1d2d6e8b3907ced1f4aea3fe392d81be34e05a2d1413e70a6ea3b380bd",
+  "file_sha256": "c4effeba86de3987eb9611f6e66d24c6beee470b54d9fd7889353625b87dc85e",
+  "bytes": 4439100,
+  "counts": {
+    "distinct_exported_bodies": 1974,
+    "identities": 1979,
+    "memberships": 2444,
+    "omitted_unsafe_links": 1,
+    "unique_observations": 2444,
+    "withheld_sensitive_bodies": 0
+  },
+  "snapshots": [
+    {
+      "completed_at": "2026-12-28T21:17:28.360694+00:00",
+      "count": 132,
+      "date": "2026-12-28",
+      "id": "snapshot:f393d4f3ff4fd795c450fcf5831ddf57fc42b05e9f8c315a958dd3d0aad5d32d",
+      "issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "status": "degraded"
+    },
+    {
+      "completed_at": "2026-12-29T18:26:42.526260+00:00",
+      "count": 555,
+      "date": "2026-12-29",
+      "id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba",
+      "issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "status": "degraded"
+    },
+    {
+      "completed_at": "2026-12-30T18:12:13.336793+00:00",
+      "count": 572,
+      "date": "2026-12-30",
+      "id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+      "issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "status": "degraded"
+    },
+    {
+      "completed_at": "2026-12-31T18:20:26.656458+00:00",
+      "count": 595,
+      "date": "2026-12-31",
+      "id": "snapshot:eeca103880abd8b05282121be2f784b6aa7cf21d4c1f73eae2b3b4aa5d118fcb",
+      "issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "status": "degraded"
+    },
+    {
+      "completed_at": "2027-01-01T18:40:36.642327+00:00",
+      "count": 590,
+      "date": "2027-01-01",
+      "id": "snapshot:a5a5c8f251779c0b6290d5f82c3eb0cf6e8ffa243e9425189013cca35fc9f049",
+      "issues": [
+        {
+          "collector": "lab_blogs",
+          "source": "Import AI",
+          "status": "failed"
+        }
+      ],
+      "status": "degraded"
+    }
+  ],
+  "external_coverage": "unassessed",
+  "semantic_support": "unassessed",
+  "publication": "private_local_only; full index ignored from Git"
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar Next — Research themes</title><link rel="stylesheet" href="style.css"><script src="themes.js" defer></script><script src="app.js" defer></script></head>
+<body><a class="skip" href="#cluster-search">Skip to theme search</a>
+<header class="masthead"><a class="brand" href="../"><span>R</span> RADAR / NEXT</a><nav aria-label="Radar"><a href="../">Brief</a><a href="../explorer/">Explorer</a><a href="./" aria-current="page">Themes</a><a href="../questions/">Questions</a><a href="../trends/">History</a></nav></header>
+<main>
+<section class="intro"><p class="eyebrow">LEXICAL THEME MAP · FROZEN CAPTURES</p><h1>Find nearby research.</h1><p>Explore connected groups of captured text. A link means shared lexical terms, never agreement, citation, causality or quality.</p><div class="scope" id="scope" role="status">Loading graph…</div><a class="all" href="../explorer/">Search every captured identity, including isolates and exclusions</a></section>
+<section class="filters" aria-label="Filter research communities"><div class="search"><label for="cluster-search">Search title terms, member titles or IDs</label><input type="search" id="cluster-search" placeholder="Try manipulation, GGUF, code, GLM"></div><div><label for="source">Source represented</label><select id="source"><option value="">All sources</option></select></div><div><label for="size">Community size</label><select id="size"><option value="">All sizes</option><option value="small">2–4 nodes</option><option value="medium">5–9 nodes</option><option value="large">10+ nodes</option></select></div></section>
+<div class="workspace">
+<aside class="selector"><h2>Default communities</h2><p id="cluster-count" role="status" aria-live="polite">Waiting for graph</p><div id="cluster-list"></div><nav id="pages" aria-label="Community pages"><button id="prev" type="button">Previous</button><span id="page"></span><button id="next" type="button">Next</button></nav><div class="mobile-select"><label for="cluster-select">Choose one community</label><select id="cluster-select"></select></div></aside>
+<section id="selected" tabindex="-1" aria-label="Selected theme community"><p id="selection-status" role="status">Select a captured community.</p><div id="community"></div></section>
+</div>
+<section class="limits"><h2>What the graph leaves out</h2><div id="excluded"></div><details><summary>Threshold sensitivity across the complete admitted graph</summary><div id="sensitivity"></div></details><details><summary>Source coverage and method</summary><div id="coverage"></div></details></section>
+<footer>Exact item-ID join to frozen Explorer catalog. Titles and snippets are source-reported; lexical links and connected components are exploratory, not semantic judgments. <span id="digest"></span></footer>
+</main>
+</body></html>

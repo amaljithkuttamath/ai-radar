@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar Next — Research Explorer</title><link rel="stylesheet" href="style.css"><script src="search.js" defer></script><script src="app.js" defer></script></head>
+<body><a class="skip" href="#search">Skip to research search</a>
+<header class="masthead"><a class="brand" href="../"><span>R</span> RADAR / NEXT</a><nav aria-label="Radar"><a href="../">Brief</a><a href="./" aria-current="page">Explorer</a><a href="../questions/">Questions</a><a href="../trends/">History</a></nav></header>
+<main>
+<section class="intro">
+ <p class="eyebrow">RESEARCH EXPLORER</p><h1>Go beyond the brief.</h1>
+ <p>Search captured names and keywords, compare versions, and inspect captured evidence.</p>
+ <div id="coverage" class="coverage" role="status">Loading capture index…</div>
+ <details class="health"><summary id="health-label">Collection health</summary><div id="health-list"></div></details>
+</section>
+<form id="filters" aria-label="Research search" autocomplete="off">
+ <label for="search">Search titles, exact item IDs or captured text</label>
+ <div class="searchline"><input id="search" type="search" placeholder="Try Selection Regret, GLM-5.4, or a paper ID"><button id="clear" type="button">Clear</button></div>
+ <div class="saved-control"><label><input id="shortlist-only" type="checkbox"> My shortlist as of capture <span id="saved-count">(0)</span></label><span id="save-note">Browser-local only</span></div>
+ <div class="selects"><div><label for="as-of">As of capture</label><select id="as-of"></select></div>
+ <div><label for="capture-date">Capture date</label><select id="capture-date"></select></div>
+ <div><label for="source">Source</label><select id="source"><option value="">All sources</option></select></div>
+ <div><label for="kind">Evidence type</label><select id="kind"><option value="">All types</option><option value="paper_metadata">Paper / author claim</option><option value="community">Community / discussion</option><option value="unassessed">Unassessed source</option></select></div></div>
+ <p class="method">Local name and keyword search across captured titles, item IDs, sources and text. Use short names/keywords, date dropdowns and prior captures. Not a natural-language answer engine; no semantic QA, popularity ranking or live availability check. Export excludes separate signal metadata (e.g. download counts); a missing value is unknown.</p>
+</form>
+<div id="workspace" class="workspace">
+ <section aria-labelledby="results-title" id="results-section"><div class="results-head"><h2 id="results-title">Results</h2><p id="results-status" aria-live="polite" role="status">Awaiting index</p></div>
+ <div id="results-list"></div><nav class="pages" aria-label="Result pages"><button id="previous" type="button">Previous</button><span id="page-label"></span><button id="next" type="button">Next</button></nav></section>
+ <section class="inspector" id="inspector" tabindex="-1" aria-label="Selected evidence"><p class="empty">Select a captured observation to inspect evidence.</p></section>
+</div>
+<footer>Frozen owner-private research preview · external source coverage and semantic support unassessed. Missing observations are not evidence of deletion or absence. <span id="digest"></span></footer>
+</main></body></html>

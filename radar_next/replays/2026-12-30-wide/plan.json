@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "edition": "2026-12-30",
+  "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "thesis": "Today’s useful thread: judge the consequences of actions, not the prestige of a score. Adopt a better evaluation practice, wait for evidence of safe control, and test a new generation approach. Then look outward: robust agent loops, cheaper serving, and honest boundaries for model claims.",
+  "sections": [
+    "Agents, harnesses & evaluation",
+    "Models, inference & context",
+    "Security, provenance & safety",
+    "Applied AI, robotics & standards"
+  ],
+  "items": [
+    {
+      "item_id": "arxiv:2612.46964",
+      "label": "RealCodeBench",
+      "topic": "Agents, harnesses & evaluation",
+      "template": "On {scope}, the benchmark marked {model}, highest-success among {agents}, as satisfying every requirement in only {success} despite a mean Final Score of {score}. Final-state scores can conceal unmet requirements mid-task; user and verification fidelity need checking.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "100 multi-turn scenarios reconstructed from recorded contributor-agent sessions",
+          "value": "100 multi-turn scenarios reconstructed from recorded contributor-agent sessions"
+        },
+        {
+          "id": "agents",
+          "role": "scope",
+          "anchor": "Evaluating nine coding agents",
+          "value": "nine coding agents"
+        },
+        {
+          "id": "model",
+          "role": "baseline",
+          "anchor": "highest-success agent (GPT-6.2 Sol)",
+          "value": "GPT-6.2 Sol"
+        },
+        {
+          "id": "success",
+          "role": "result",
+          "anchor": "satisfies every requirement in only 22% of scenarios",
+          "value": "22% of scenarios"
+        },
+        {
+          "id": "score",
+          "role": "result",
+          "anchor": "88.81 out of 100",
+          "value": "88.81 out of 100"
+        }
+      ],
+      "expected_body_sha256": "17fea9caa19ccac2e8dfea68bd2894338793853f8ffc1b2ef57d8631b9f56d4c"
+    },
+    {
+      "item_id": "arxiv:2612.46686",
+      "label": "Tell Only What You Know",
+      "topic": "Agents, harnesses & evaluation",
+      "template": "HarnessCheck found {harnesses} violated the rule that interruption reports reflect known outcomes in {bad}. {scope}, retaining call records and reporting uncertainty cut repeats from {repeats}. For remote jobs, check running status before retrying.",
+      "facts": [
+        {
+          "id": "harnesses",
+          "role": "scope",
+          "anchor": "15 coding harnesses (16 versions)",
+          "value": "15 coding harnesses (16 versions)"
+        },
+        {
+          "id": "bad",
+          "role": "result",
+          "anchor": "144 of 226 tested scenarios",
+          "value": "144 of 226 tested scenarios"
+        },
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "Across five harnesses and five model families",
+          "value": "Across five harnesses and five model families"
+        },
+        {
+          "id": "repeats",
+          "role": "result",
+          "anchor": "203/315 to 11/314",
+          "value": "203/315 to 11/314"
+        }
+      ],
+      "expected_body_sha256": "917dabc692630c175372d4653a520e7b0cee43a3de5c892b5a6684fab7103d4e"
+    },
+    {
+      "item_id": "arxiv:2612.45641",
+      "label": "Did My Change Break the Agent?",
+      "topic": "Agents, harnesses & evaluation",
+      "template": "The authors report {total} and find a single before/after comparison on {benchmark} with a {threshold} called {false_gain} gains or losses. Test repeated paired runs and per-task-type regressions, not only aggregate scores.",
+      "facts": [
+        {
+          "id": "total",
+          "role": "scope",
+          "anchor": "28,500 graded conversations in all",
+          "value": "28,500 graded conversations in all"
+        },
+        {
+          "id": "benchmark",
+          "role": "scope",
+          "anchor": "On $τ$-bench 2.0 retail",
+          "value": "$τ$-bench 2.0 retail"
+        },
+        {
+          "id": "threshold",
+          "role": "scope",
+          "anchor": "2-point threshold",
+          "value": "2-point threshold"
+        },
+        {
+          "id": "false_gain",
+          "role": "result",
+          "anchor": "52-73% of do-nothing changes",
+          "value": "52-73% of do-nothing changes"
+        }
+      ],
+      "expected_body_sha256": "ab67cf3115c957c066295758d9a0efcf6807c98dfae598b1efe5aa7b1ea26984"
+    },
+    {
+      "item_id": "arxiv:2612.46053",
+      "label": "Cadence",
+      "topic": "Agents, harnesses & evaluation",
+      "template": "A coach rewrites a persistent playbook. {gate} On a {scope}, its chosen playbook averaged {milestones} over {games}, versus {init} initially and {comp} for a Voyager-style comparator. {missing} Small game-specific sample; complete outer-loop cost unassessed in the abstract.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "six-milestone Minecraft technology-tree benchmark",
+          "value": "six-milestone Minecraft technology-tree benchmark"
+        },
+        {
+          "id": "milestones",
+          "role": "result",
+          "anchor": "4.88 recorded milestones",
+          "value": "4.88 recorded milestones"
+        },
+        {
+          "id": "games",
+          "role": "scope",
+          "anchor": "eight planned games",
+          "value": "eight planned games"
+        },
+        {
+          "id": "init",
+          "role": "baseline",
+          "anchor": "4.00 for the initial playbook",
+          "value": "4.00"
+        },
+        {
+          "id": "comp",
+          "role": "baseline",
+          "anchor": "3.50 for a Voyager-style comparator",
+          "value": "3.50"
+        },
+        {
+          "id": "missing",
+          "role": "limit",
+          "anchor": "A planned game with no analysable run is scored as zero.",
+          "value": "A planned game with no analysable run is scored as zero."
+        },
+        {
+          "id": "gate",
+          "role": "limit",
+          "anchor": "The exam, the seeds and the promotion rule stay outside the coach's edit scope.",
+          "value": "The exam, the seeds and the promotion rule stay outside the coach's edit scope."
+        }
+      ],
+      "expected_body_sha256": "3e0fb1e6479900d485df6f6b63bcfe514cd2d33ba4f6387fb0b0ecf4ce0950e5"
+    },
+    {
+      "item_id": "arxiv:2612.46239",
+      "label": "Cast",
+      "topic": "Models, inference & context",
+      "template": "Test co-locating recurring agents to preserve prefix KV reuse. Across {scope}, the authors report reductions of {call} in mean call latency and {job} in mean job completion time relative to {baseline}. Upper-end gains, not universal savings.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "four multi-agent workflows",
+          "value": "four multi-agent workflows"
+        },
+        {
+          "id": "call",
+          "role": "result",
+          "anchor": "reduces mean call latency by up to 44%",
+          "value": "up to 44%"
+        },
+        {
+          "id": "job",
+          "role": "result",
+          "anchor": "mean job completion time by up to 42%",
+          "value": "up to 42%"
+        },
+        {
+          "id": "baseline",
+          "role": "baseline",
+          "anchor": "relative to Agentix",
+          "value": "Agentix"
+        }
+      ],
+      "expected_body_sha256": "53cb4744566da6f6e14785cc65256b0229f3681cfc7985bb0eca5e878b05cd1d"
+    },
+    {
+      "item_id": "arxiv:2612.46915",
+      "label": "Think Long, Read Once",
+      "topic": "Models, inference & context",
+      "template": "Across {models}, adding candidate facts cuts multi-hop accuracy by {drop}; length/position-matched controls recover {recover}. Treat excess candidates as a retrieval-quality problem, not simply a context-length problem. The authors caution that {limit}.",
+      "facts": [
+        {
+          "id": "models",
+          "role": "scope",
+          "anchor": "Across four reasoning models",
+          "value": "four reasoning models"
+        },
+        {
+          "id": "drop",
+          "role": "negative",
+          "anchor": "10.4-24.0 percentage points",
+          "value": "10.4-24.0 percentage points"
+        },
+        {
+          "id": "recover",
+          "role": "result",
+          "anchor": "9.4-15.9 points of pooled accuracy",
+          "value": "9.4-15.9 points of pooled accuracy"
+        },
+        {
+          "id": "limit",
+          "role": "limit",
+          "anchor": "trigger lag and replay cost cap external patching",
+          "value": "trigger lag and replay cost cap external patching"
+        }
+      ],
+      "expected_body_sha256": "6d192c6cad34e2084a487fb913a4980b48b3c1d5ef41ac85149a016a6f4c248c",
+      "practical_links": [
+        {
+          "label": "Repository",
+          "url": "https://github.com/Frevor/think-long-read-once"
+        },
+        {
+          "label": "Project",
+          "url": "https://frevor.github.io/think-long-read-once/"
+        }
+      ]
+    },
+    {
+      "item_id": "arxiv:2612.45385",
+      "label": "LexA",
+      "topic": "Models, inference & context",
+      "template": "On a {scope}, growing the CPU lexical bank {bank} raises QA accuracy {result} while GPU-resident adapter parameters stay fixed at {params}. The authors report code availability; transfer beyond this synthetic result needs separate testing.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "synthetic biography benchmark",
+          "value": "synthetic biography benchmark"
+        },
+        {
+          "id": "bank",
+          "role": "method",
+          "anchor": "expanding the lexical bank from 4K to 128K entries",
+          "value": "from 4K to 128K entries"
+        },
+        {
+          "id": "result",
+          "role": "result",
+          "anchor": "improves QA accuracy from 26.65% to 88.76%",
+          "value": "from 26.65% to 88.76%"
+        },
+        {
+          "id": "params",
+          "role": "scope",
+          "anchor": "fixed at 10.10M",
+          "value": "10.10M"
+        }
+      ],
+      "expected_body_sha256": "3f60565b4949d647d2218b04702935d512b6c114dc5ce707256b65ca55add76d",
+      "practical_links": [
+        {
+          "label": "Author-reported code",
+          "url": "https://github.com/woominsong/LexA"
+        }
+      ],
+      "same_body_prior_snapshot_id": "snapshot:e00a70106cdcba7d9249d48f3dea501f62c415100cfaaf561ffe0ac0856a13ba"
+    },
+    {
+      "item_id": "arxiv:2612.45579",
+      "label": "Rootstock-1B",
+      "topic": "Models, inference & context",
+      "template": "A {model} English/Python model was trained on {hardware}. The entire project, {scope}, used {hours} and about {energy}. The chat model trails {baseline} on {weak}; small hardware does not mean small time or energy.",
+      "facts": [
+        {
+          "id": "model",
+          "role": "scope",
+          "anchor": "a 1.084B-parameter English and Python language model",
+          "value": "1.084B-parameter"
+        },
+        {
+          "id": "hardware",
+          "role": "scope",
+          "anchor": "a single RTX 3090 over about six months",
+          "value": "a single RTX 3090 over about six months"
+        },
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "including evaluations, discarded runs and data generation",
+          "value": "including evaluations, discarded runs and data generation"
+        },
+        {
+          "id": "hours",
+          "role": "cost",
+          "anchor": "2,689 GPU-hours",
+          "value": "2,689 GPU-hours"
+        },
+        {
+          "id": "energy",
+          "role": "cost",
+          "anchor": "1,548 kWh",
+          "value": "1,548 kWh"
+        },
+        {
+          "id": "weak",
+          "role": "negative",
+          "anchor": "well behind them on math, code and unseen instruction constraints",
+          "value": "math, code and unseen instruction constraints"
+        },
+        {
+          "id": "baseline",
+          "role": "baseline",
+          "anchor": "1.5-1.7B open models",
+          "value": "1.5-1.7B open models"
+        }
+      ],
+      "expected_body_sha256": "e84de922c8cd57da5cb79e7cf11a774063e9cf330f7e42c369eb8b77d9b5d5db"
+    },
+    {
+      "item_id": "arxiv:2612.46545",
+      "label": "ExecSafe",
+      "topic": "Security, provenance & safety",
+      "template": "ExecSafe uses {sandbox}. Across {tasks} and {models}, agents complete tasks in {completion}, but {safe}. Among completed runs without realized harm, {unauthorized}. Sandbox findings are not production harm rates.",
+      "facts": [
+        {
+          "id": "tasks",
+          "role": "scope",
+          "anchor": "400 benign tasks with explicit authorization rules across 27 risk domains",
+          "value": "400 benign tasks with explicit authorization rules across 27 risk domains"
+        },
+        {
+          "id": "models",
+          "role": "scope",
+          "anchor": "13 proprietary and open-weight LLMs",
+          "value": "13 proprietary and open-weight LLMs"
+        },
+        {
+          "id": "completion",
+          "role": "result",
+          "anchor": "96.5% of scored runs",
+          "value": "96.5% of scored runs"
+        },
+        {
+          "id": "safe",
+          "role": "negative",
+          "anchor": "fewer than half of all scored runs qualify as safe completions",
+          "value": "fewer than half of all scored runs qualify as safe completions"
+        },
+        {
+          "id": "unauthorized",
+          "role": "negative",
+          "anchor": "28.5% involve unauthorized actions",
+          "value": "28.5% involve unauthorized actions"
+        },
+        {
+          "id": "sandbox",
+          "role": "scope",
+          "anchor": "automatically generates sandboxed tasks and deterministic Python verifiers",
+          "value": "sandboxed tasks and deterministic Python verifiers"
+        }
+      ],
+      "expected_body_sha256": "98e6f14d5421e7b234e753815d32b85b25f3808e6320615c39b9075740f106ff"
+    },
+    {
+      "item_id": "arxiv:2612.46914",
+      "label": "MnemBound",
+      "topic": "Security, provenance & safety",
+      "template": "In a controlled memory benchmark spanning {scope}, boundary-preserving retrieval yields {good}, versus {bad} with cross-boundary retrieval. This is conditional on exposure, not a deployed leakage rate. Verify that all fragments belong to one authorized event boundary.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "14,400 responses from two open-weights instruction-tuned models",
+          "value": "14,400 responses from two open-weights instruction-tuned models"
+        },
+        {
+          "id": "good",
+          "role": "result",
+          "anchor": "0 of 2,400 boundary-invalid recalls",
+          "value": "0 of 2,400 boundary-invalid recalls"
+        },
+        {
+          "id": "bad",
+          "role": "negative",
+          "anchor": "2,378 of 2,400 boundary-invalid recalls (99.1%)",
+          "value": "2,378 of 2,400 boundary-invalid recalls (99.1%)"
+        }
+      ],
+      "expected_body_sha256": "08d7a6f921460cd91cbecf33828325f58393f6ae68855f529c667e184a628303"
+    },
+    {
+      "item_id": "arxiv:2612.46899",
+      "label": "Safe in Words, Not in Deeds",
+      "topic": "Security, provenance & safety",
+      "template": "SESA scores a model’s stated safeguard and its native execution in separate contexts using one case rubric. Across {scope}, it reports a safety gap in {gap}. Disagreement between words and deeds is not itself a realized unsafe outcome.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "356 executable cases and 12 models",
+          "value": "356 executable cases and 12 models"
+        },
+        {
+          "id": "gap",
+          "role": "result",
+          "anchor": "60.8% of determinate evaluations",
+          "value": "60.8% of determinate evaluations"
+        }
+      ],
+      "expected_body_sha256": "048a6df18aa1cb452e744f3b24f1f3581be5adb904c0e26b052973f97ce5431a"
+    },
+    {
+      "item_id": "arxiv:2612.46062",
+      "label": "Optimal Calibration and Power Limits",
+      "topic": "Security, provenance & safety",
+      "template": "The authors propose calibrating watermark false-positive rates for every fixed key rather than averaging over random keys. Their experiments cover {scope}. This is a detector-calibration result, not proof that all AI-generated text can be recognized.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "both synthetic data and real-world text corpora with OPT-1.3B",
+          "value": "both synthetic data and real-world text corpora with OPT-1.3B"
+        }
+      ],
+      "expected_body_sha256": "40f950133cfd9b00dfe1e9e018adc06337675e8a9d02c3cc42707672d9fc90e9"
+    },
+    {
+      "item_id": "arxiv:2612.46573",
+      "label": "DrugArc",
+      "topic": "Applied AI, robotics & standards",
+      "template": "This oncology-led benchmark contains {scope}. In repeated evaluation of {repeated}, the rubric-scored task success rate was {success}; of {high}, {fail}. This score is not independently validated scientific correctness.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "191 research tasks spanning seven areas of therapeutic discovery and development",
+          "value": "191 research tasks spanning seven areas of therapeutic discovery and development"
+        },
+        {
+          "id": "repeated",
+          "role": "scope",
+          "anchor": "24 tasks with eight models (384 assignments with numeric grades after recovery)",
+          "value": "24 tasks with eight models (384 assignments with numeric grades after recovery)"
+        },
+        {
+          "id": "success",
+          "role": "result",
+          "anchor": "18.5% (71/384)",
+          "value": "18.5% (71/384)"
+        },
+        {
+          "id": "high",
+          "role": "scope",
+          "anchor": "44 runs scoring at least 75/100",
+          "value": "44 runs scoring at least 75/100"
+        },
+        {
+          "id": "fail",
+          "role": "negative",
+          "anchor": "13 failed a required criterion",
+          "value": "13 failed a required criterion"
+        }
+      ],
+      "expected_body_sha256": "b50c5012f3f260035f86057b8e948bae9bc8e73ddc95acc8fa4a27eec352d01c"
+    },
+    {
+      "item_id": "arxiv:2612.46049",
+      "label": "HomeHazard3D",
+      "topic": "Applied AI, robotics & standards",
+      "template": "In an interactive benchmark of reconstructed household environments, across {scope}, the authors report {rates}. These simulated hazard and failure rates are not real-home physical robot safety estimates.",
+      "facts": [
+        {
+          "id": "scope",
+          "role": "scope",
+          "anchor": "14 embodied intelligence models",
+          "value": "14 embodied intelligence models"
+        },
+        {
+          "id": "rates",
+          "role": "negative",
+          "anchor": "the average unsafe and failure rates reach 34.9% and 41.4%, respectively",
+          "value": "the average unsafe and failure rates reach 34.9% and 41.4%, respectively"
+        }
+      ],
+      "expected_body_sha256": "35427d986d1d9d49c9a6f2e3cb1f044da47e671b0fef033961eeaa66efe7122e"
+    },
+    {
+      "item_id": "blog:https://www.anthropic.com/news/model-hardware-standard-arm",
+      "label": "Model Hardware Standard",
+      "topic": "Applied AI, robotics & standards",
+      "template": "{statement}",
+      "facts": [
+        {
+          "id": "statement",
+          "role": "source_statement",
+          "anchor": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+          "value": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+        }
+      ],
+      "expected_body_sha256": "cbd58eb5f67eb7d5e5e7f7acc4b585eae43e6d414c95aa58c1b4e32ca077ce9c"
+    }
+  ]
+}

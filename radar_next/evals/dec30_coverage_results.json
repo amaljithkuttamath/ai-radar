@@ -1,0 +1,1990 @@
+{
+  "schema_version": 1,
+  "status": "manual_open_development_stratified_source_eligibility_audit_not_truth",
+  "sample_fixture_sha256": "097a8b86d95cba2c1e73b6113a8ba2e48a35b58078ab1c13c6f685abae0111a5",
+  "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "baseline_commit": "fae217e82123843c22ee9d12c0f02ec3b52e2a2e",
+  "baseline_published_sha256": "adf2a1ebb1008d30beb2dea836095b98ff2a407059c8c6480a2a250f4787cd77",
+  "discovery_sha256": "d0b592adb5c74373da69beefa0eb73efc86d752f85c01a1847501f19702eb84a",
+  "discovery_fixture_file_sha256": "8c6cadf6378df63ab08025eb6e7ff4dd095537c37669e54daca801923a2db1ed",
+  "rubric_caveat": "Independent source-read agent relative to product authors, but not blinded human review or empirical truth. Manual eligibility and relevance are conservative judgments from sampled source text. Full corpus metadata proxies are lexical syntax only. Sample selection exact IDs frozen before titles/labels; previous exposure to some Dec30 items disclosed. Weighted counts approximate captured-archive composition only, not exact population labels or external coverage. No value or rank superiority claimed.",
+  "old_entries": [
+    {
+      "section": "Main list",
+      "title": "NAVER releases HyperCLOVA X OMNI multimodal agent for real-world services",
+      "url": "https://arxiv.org/abs/2612.43893",
+      "exact_current_item_id": "arxiv:2612.43893"
+    },
+    {
+      "section": "Main list",
+      "title": "Developer shows code beating neural networks on benchmark tasks",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "exact_current_item_id": "hn:51115249"
+    },
+    {
+      "section": "Main list",
+      "title": "Sphere AI Lab introduces PixelWorld for code-driven video generation",
+      "url": "https://arxiv.org/abs/2612.47147",
+      "exact_current_item_id": "arxiv:2612.47147"
+    },
+    {
+      "section": "Main list",
+      "title": "AI accelerates semiconductor fab investigations but engineers still diagnose root causes",
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "exact_current_item_id": "blog:https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations"
+    },
+    {
+      "section": "Main list",
+      "title": "Researchers propose selection regret audit for robot policy evaluators",
+      "url": "https://arxiv.org/abs/2612.47170",
+      "exact_current_item_id": "arxiv:2612.47170"
+    },
+    {
+      "section": "What changed",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.45387",
+      "exact_current_item_id": "arxiv:2612.45387"
+    },
+    {
+      "section": "Still developing",
+      "title": "LLaDA3.0-Live full-duplex speech model",
+      "url": "https://arxiv.org/abs/2612.44721",
+      "exact_current_item_id": null
+    },
+    {
+      "section": "Still developing",
+      "title": "OpenFrontier-10K reasoning dataset",
+      "url": "https://huggingface.co/datasets/aimar00/OpenFrontier-10K",
+      "exact_current_item_id": "hfdataset:aimar00/OpenFrontier-10K"
+    },
+    {
+      "section": "Still developing",
+      "title": "Mistral 5 Nano and Flash models",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "exact_current_item_id": "blog:https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "section": "Watch-list",
+      "title": "ZeroLattice runs 95B model on single consumer GPU",
+      "url": "https://arxiv.org/abs/2612.47041",
+      "exact_current_item_id": "arxiv:2612.47041"
+    },
+    {
+      "section": "Watch-list",
+      "title": "Instant-RUA reuses robot skills for 8x speedups",
+      "url": "https://arxiv.org/abs/2612.46283",
+      "exact_current_item_id": "arxiv:2612.46283"
+    },
+    {
+      "section": "Watch-list",
+      "title": "MiniCPM-o-5_5 multimodal model trending on Hugging Face",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "exact_current_item_id": "hfmodel:openbmb/MiniCPM-o-5_5"
+    }
+  ],
+  "labels": [
+    {
+      "item_id": "arxiv:2612.46279",
+      "observation_id": "obs:314a1798e8024ff139564f89814ac888f522df6d0a23b2e10d80332be13d6855",
+      "title": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "topic": "Agent reliability / coordination",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 945,
+        "end": 993,
+        "text": "co-starting drops from 58.25% to 11.99% for Qwen",
+        "span_sha256": "6f8454d5fae362397d5bbdc2f144c19eba7c9650390b0c2b040f9dc3c1d94cba"
+      },
+      "reason": "Reported replay of 312 tasks/four households; input order and coordination effects, not general deployment guarantee.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46468",
+      "observation_id": "obs:d114e9dd57902545954a948f08b5feb18d32a18689e371a41ebb3be83359b4b0",
+      "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "topic": "Agent evaluation / edge",
+      "result_type": "qualitative_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1121,
+        "end": 1173,
+        "text": "Our comparison of nineteen benchmarks and frameworks",
+        "span_sha256": "95a14431ce09e64062c724c4ea9a8ffa5780ded6cc358ee5540bacad2f3d9cd4"
+      },
+      "reason": "Survey evaluates benchmark coverage and identifies network, resilience, privacy gaps; actionable metric taxonomy, not own deployed system.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46493",
+      "observation_id": "obs:2f2161b827c9548409b7d453ead3067710bb42a731719b5eff9bac9b3cc59715",
+      "title": "CASS: Critical-Path-Aware Scheduling for Self-Speculative Decoding in Looped Language Models",
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "topic": "Inference efficiency",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1230,
+        "end": 1287,
+        "text": "outperforming the fastest competing method by 4.8%--18.1%",
+        "span_sha256": "461350a90025446846d1722ba12a4abff22fa9735fd00e84ac70b7e9e40656e7"
+      },
+      "reason": "Reported speedups on RTX 4090 across five checkpoints/two looped families; important scope.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46439",
+      "observation_id": "obs:0d8bb1bdb65f3cded638f3e19267a004375f2f288d113d99f468722f289f1422",
+      "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "topic": "Vision / video",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1322,
+        "end": 1354,
+        "text": "multi-group scenes, respectively",
+        "span_sha256": "ad4b37ae6a99f44431e9529b3e0ccc3a2d3736f8d3cd8fea4d99fb10ff771afe"
+      },
+      "reason": "Reported ATD reductions in specified crowd-flow scenes; domain-specific.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46393",
+      "observation_id": "obs:39f93e943d15e3d411fe943e65563f2696a18b20d493c56ead454f8b8c46c303",
+      "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "topic": "Recursive improvement / governance",
+      "result_type": "qualitative_reported_outcome",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1463,
+        "end": 1507,
+        "text": "Strong second-order RSI remains an open goal",
+        "span_sha256": "243cafb006fec1309c361f63ce4017cacf0be1eb70b2037f6a3f6566ebc79829"
+      },
+      "reason": "Survey taxonomy and cross-domain maturity assessment; no demonstrated strong RSI.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46165",
+      "observation_id": "obs:62a2b23ad4305c37415775e7648a91979dfecca96a515a03d4a71a36e9b32a89",
+      "title": "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft",
+      "source": "arXiv cs.AI",
+      "source_group": "paper",
+      "topic": "World models / robotics",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1415,
+        "end": 1423,
+        "text": "14.5 FPS",
+        "span_sha256": "c7eb4d9f57fdb6ee03f59295859bcc03b3a490c60bb01769c734b473ca2d61e5"
+      },
+      "reason": "Minecraft token compression, decoding FPS and target; not all games.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.45637",
+      "observation_id": "obs:57abc06f56e4d4fb8ca606a943ee3e3716dfc596487c97a4e8cbaadc8c344166",
+      "title": "TransLoopMPC: Model Predictive Control of Internal Computational Dynamics in Looped Transformers",
+      "source": "arXiv cs.CL",
+      "source_group": "paper",
+      "topic": "Model control / evaluation",
+      "result_type": "qualitative_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1111,
+        "end": 1179,
+        "text": "a clear advantage over simpler control strategies is not established",
+        "span_sha256": "28d777a8da3f5e4dd14f9bfedad151d31fdb0ddc12cebff7313bd0f2b095960b"
+      },
+      "reason": "Negative/limited evidence on pretrained Ouro; internal probability gains fail to transfer externally.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.45732",
+      "observation_id": "obs:2da7176ea2265f502f51cae0595b9353ff375264d0aa6f576d9c2b422ba3be97",
+      "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
+      "source": "arXiv cs.CL",
+      "source_group": "paper",
+      "topic": "Alignment / feedback",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 576,
+        "end": 628,
+        "text": "critique-based self-distillation harms the 8B policy",
+        "span_sha256": "957b36bb45121474d3030c4e2eae99c97b6f307250334881926ac8d0abd5321f"
+      },
+      "reason": "Single-seed proxy simulator, sign reversal at scales 8B/32B; not human transfer.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46127",
+      "observation_id": "obs:e053be1f5bef4872edfeb938c4a816055cb654735e214e7c057ad40ca90df5a8",
+      "title": "Zero-Shot Evaluation of Originality in Fluent Creative Writing",
+      "source": "arXiv cs.CL",
+      "source_group": "paper",
+      "topic": "Evaluation / creativity",
+      "result_type": "qualitative_reported_outcome",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 749,
+        "end": 800,
+        "text": "CRS is positively associated with expert judgements",
+        "span_sha256": "872a84c4a98d9781656c27cf3ca7d21b9513314ac5cd25ddeab73eaeed914255"
+      },
+      "reason": "Creative writing metric association without effect magnitude in abstract.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.45342",
+      "observation_id": "obs:c8d07c1d16ea3b06bb4d3cc0643353937f1796917769e2b24fc9cf9c021088e7",
+      "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+      "source": "arXiv cs.CL",
+      "source_group": "paper",
+      "topic": "Long-context training",
+      "result_type": "qualitative_reported_outcome",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1385,
+        "end": 1479,
+        "text": "achieve better performance than those trained on data selected by existing open-source methods",
+        "span_sha256": "3c8656a2c655322dd6addfad889fb42931bd720238feec1445a4c946981f89c7"
+      },
+      "reason": "Author-reported long-context benchmark gains, but no explicit benchmark magnitude; follow up.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46110",
+      "observation_id": "obs:d0bbf6b382919603156af06f30e884a4dc3155e91d88f7c26051d2e3500a90e7",
+      "title": "OpenGradeBench: A Teacher-Rubric Benchmark for Multimodal Open-Ended Response Grading",
+      "source": "arXiv cs.CL",
+      "source_group": "paper",
+      "topic": "Evaluation / grading",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 831,
+        "end": 880,
+        "text": "the best-performing model achieves 72.2% accuracy",
+        "span_sha256": "d94faef99159974c0ea2799092d698df49494db57f07665e69c53e28fb433c92"
+      },
+      "reason": "Chinese handwritten K-12 grading, rubric proposal/application disagreement; concrete scoped result.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46667",
+      "observation_id": "obs:230f7168a24af9642d365ef4f20580538ce29cce294593af38235956b075c482",
+      "title": "CompanySim: Beyond Industry Taxonomies with Open Embeddings for Comparable-Company Retrieval",
+      "source": "arXiv cs.CL",
+      "source_group": "paper",
+      "topic": "Retrieval / domain embeddings",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 748,
+        "end": 775,
+        "text": "NDCG@10 from 21.9% to 35.5%",
+        "span_sha256": "19118761e6c6a9ad74dc5a7c117654f4ad69fa54a7512c69fc1f81b26c09cf5f"
+      },
+      "reason": "Held-out US firm peer retrieval and cross-industry taxonomy trap, domain-specific.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46920",
+      "observation_id": "obs:872b48ce5468b29df4ffc0302a97891c6d273c55c4af77a11fc1b486443ad0c0",
+      "title": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+      "source": "arXiv cs.CV",
+      "source_group": "paper",
+      "topic": "Vision / grounded reasoning",
+      "result_type": "qualitative_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1444,
+        "end": 1506,
+        "text": "recovering less directly specified objects remains challenging",
+        "span_sha256": "07c2fa974f761b335c59744325a70ebcf6e3901aa728b597ec3a034e42ac3335"
+      },
+      "reason": "Task-relevant egocentric objects, modular pipelines improve coverage with fewer false positives; no magnitude.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46415",
+      "observation_id": "obs:47b7b9af10a65819dc6ce7a60571a464890f49198ee50e592cbeabe664cd7d18",
+      "title": "Reference-State Decoupling Regeneration for Restoring Image Editability",
+      "source": "arXiv cs.CV",
+      "source_group": "paper",
+      "topic": "Vision / image regeneration",
+      "result_type": "qualitative_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1491,
+        "end": 1569,
+        "text": "Experiments across four protection methods demonstrate consistent improvements",
+        "span_sha256": "5afc0a37a3d56ff6517e6172926c3d9cb8c3abe1f8c26b00c0d4afa4611cf0da"
+      },
+      "reason": "Four protection methods; code stated available, no effect magnitude in abstract.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46827",
+      "observation_id": "obs:09eba4cf02bd284ec081b33e3a79ad02ef2a484a0aba12a11cbe1a7db96ab33c",
+      "title": "Glass Inside the Patch: Explaining and Reducing False Alarms of a Diffusion-Based Artifact Detector on Prostate Biopsies",
+      "source": "arXiv cs.CV",
+      "source_group": "paper",
+      "topic": "Healthcare ML",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 835,
+        "end": 868,
+        "text": "artifact Dice from 0.216 to 0.258",
+        "span_sha256": "c8c1730c790b2ed63732cc6cc1c6bb9b4fea49e252f28476a5832b6bc3e5ecc0"
+      },
+      "reason": "28 blind multicenter sections with CI, tumor false-positive tradeoff; not clinical deployment advice.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.47005",
+      "observation_id": "obs:7cfd13c468d25b83ce44d5f9ea0bc348f8b64084338e2797bee7726ba440a103",
+      "title": "Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization",
+      "source": "arXiv cs.CV",
+      "source_group": "paper",
+      "topic": "Vision / spatial reasoning",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1242,
+        "end": 1277,
+        "text": "cuts collapse from 44.46% to 18.50%",
+        "span_sha256": "16d25f71b76fbb8b49e6146c4e21d59a4a920e57ed6bb155d47a78e83f7ab133"
+      },
+      "reason": "FoR-Bench controlled generation result; code/model/benchmark prospective.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46459",
+      "observation_id": "obs:fe194104ebfbdfea40b21490b55c8af65dd556876dc464359e5ead1731dd8e42",
+      "title": "DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution",
+      "source": "arXiv cs.CV",
+      "source_group": "paper",
+      "topic": "Vision / video",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1084,
+        "end": 1118,
+        "text": "improves Y-PSNR by 0.221--0.376 dB",
+        "span_sha256": "128a51eeda76a65f545c5760809d1b97417a3a7b3d69aff0bbd89ba3f2744480"
+      },
+      "reason": "48 image SR settings plus cross-model transfer; output adapter scope.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.45908",
+      "observation_id": "obs:708af8e81f2962be6b752a39a4f3a5a6214d32918ca71be6b5a6ce13dadddd7a",
+      "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
+      "source": "arXiv cs.CV",
+      "source_group": "paper",
+      "topic": "Agentic video evaluation",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 971,
+        "end": 1019,
+        "text": "gains of 13.3 points in keyframe verification F1",
+        "span_sha256": "e4292ebcff8b13e01c1cb550e2f8546e2f1f9a4624ce6f20bb867c23c689e6d0"
+      },
+      "reason": "ReKey-Bench and rectification scope; downstream video metrics also reported.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46055",
+      "observation_id": "obs:1cc6190e89931fdf3102e87c48b9f42905ee0fbb818f689083a4bb97eafdce64",
+      "title": "Interpretation of nonlinear relationships in process data using random forests",
+      "source": "arXiv cs.LG",
+      "source_group": "paper",
+      "topic": "Evaluation / process ML",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 758,
+        "end": 809,
+        "text": "the false-discovery rate was 0.07 at a nominal 0.05",
+        "span_sha256": "d14c62db6a6c4c2cc41501cd42b2428f79262778832dcc0ad36e942d557ff00c"
+      },
+      "reason": "Time-autocorrelation simulation and process-data warning; persistent samples lose power.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46515",
+      "observation_id": "obs:e5bd981b92a3b82ecb7c75559926f5d7132cf4b610bcac700995f992f30a9f3e",
+      "title": "GO-Flow: Positive-Only Graph Learning from Conditional Flow Fields",
+      "source": "arXiv cs.LG",
+      "source_group": "paper",
+      "topic": "Graph learning",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 539,
+        "end": 622,
+        "text": "improves over the learned one-class baselines on all eight link-prediction datasets",
+        "span_sha256": "9c4c2f2be24371e1c6f6d891071f8523478f2b0f0f26152ad20bf1677be24709"
+      },
+      "reason": "Quantified dataset-level win count, not effect magnitude; methods using negatives stronger in some regimes.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46192",
+      "observation_id": "obs:2a6697a1f256b5adc6443461be005239804de424f3ce43af071e15f26ee936e5",
+      "title": "TROPICS: Tropical Geometry for Structured Neural Network Compression through Zonotope Approximation",
+      "source": "arXiv cs.LG",
+      "source_group": "paper",
+      "topic": "Model compression",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 924,
+        "end": 981,
+        "text": "84.7% parameter reduction with only a 0.58% accuracy drop",
+        "span_sha256": "0d459c71ed9ce48c0a59863b8821c3199185bf1ae5fe3fe7f4f73d0159a3d319"
+      },
+      "reason": "Data-free ReLU compression on VGG16-BN CIFAR-10; scoped, not LLM claim.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.47085",
+      "observation_id": "obs:a5e68fa9e97e5e469c4bc2dc3c96f9a3545dc2bacf8d2780efd29f75064f4ceb",
+      "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+      "source": "arXiv cs.LG",
+      "source_group": "paper",
+      "topic": "RAG / reasoning robustness",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 785,
+        "end": 804,
+        "text": "from 20.1% to 41.3%",
+        "span_sha256": "b337b106b811b89fd2e71c38ed91cb289d571d66dfc49980a7312f4d6f9e4cf6"
+      },
+      "reason": "Controlled synthetic false-witness intervention plus pretrained models; do not claim universal RAG causal effect.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.47167",
+      "observation_id": "obs:780ede43c8c7d16f6e77c93e6181846f9e928f73123d6928920bd983ce6cef62",
+      "title": "Poisson Limits of Bernoulli Bandits",
+      "source": "arXiv cs.LG",
+      "source_group": "paper",
+      "topic": "Bandits / theory",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1338,
+        "end": 1385,
+        "text": "two to three orders of magnitude lower variance",
+        "span_sha256": "eaa834346dd07bbdceda0c796cd20787ebec01096e2ba606f72a2ade6cfe9d69"
+      },
+      "reason": "Reported estimator gain in hard-luck parameter regime; theoretical approximation, not general bandit.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46850",
+      "observation_id": "obs:bb19fb85d6545f10f27ff2f3bdbef320be36af35357148430724257c2bc055ea",
+      "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+      "source": "arXiv cs.LG",
+      "source_group": "paper",
+      "topic": "Self-improvement / training",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 626,
+        "end": 670,
+        "text": "79.4% of frontier problems compared to 51.4%",
+        "span_sha256": "73edb0ae8ba2069a11c53d891498d1930502de43ae145c37abfe335d1f1d6f0f"
+      },
+      "reason": "Compute-matched sampling vs evolution; held-out direct-generation pass@1 remains very low.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46631",
+      "observation_id": "obs:1fb4a634cacb2d3da88d3c2cb38bbc5146b951a574bd5eb7adaccafeb1e4a5d2",
+      "title": "ECoRetarget: Edge-based Coordinated Retargeting via Receding Horizon Optimization",
+      "source": "arXiv cs.RO",
+      "source_group": "paper",
+      "topic": "Robotics / retargeting",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 684,
+        "end": 732,
+        "text": "reduces interaction mesh loss by 32.4% on LaFAN1",
+        "span_sha256": "cc202f2b2c2424a36aaaf4d4a6266fe368beea18076e9fafd8fdb5d81554132a"
+      },
+      "reason": "Conditional subset and fixed-window matching; success scope matters.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.45950",
+      "observation_id": "obs:f0e21cf87df928f61324b665edb5e68e3dcfeac3dcc189a30e6c5157e6c9288f",
+      "title": "From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models",
+      "source": "arXiv cs.RO",
+      "source_group": "paper",
+      "topic": "Robotics / world models",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1306,
+        "end": 1344,
+        "text": "success rates of up to 99.0% on LIBERO",
+        "span_sha256": "e6f6110a6eb287c3ff92ea948f1dc61fb833dfbbe8a3c9e70db6f1991fd31bf2"
+      },
+      "reason": "Future-token dependence and 3D action RoPE; simulation benchmark values.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.45830",
+      "observation_id": "obs:12c4c0e90df1d2995bffd1a7503b350e0ec0d0c79900043006820bf1297d5bcb",
+      "title": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+      "source": "arXiv cs.RO",
+      "source_group": "paper",
+      "topic": "Robotics / VLA",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1033,
+        "end": 1099,
+        "text": "mean success rates of 98.30% on LIBERO and 68.2% on RoboCasa Panda",
+        "span_sha256": "4b06e4b4793bbc4240b2dfcfbcc8957250c43d1a0fe4cf201686760d0cf2dac7"
+      },
+      "reason": "Two separately fine-tuned simulation benchmarks; weights URL reported.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46251",
+      "observation_id": "obs:ff01c2c43911c233704e9508d707a4657d58549927973bbdcb7e8528e8947b28",
+      "title": "Code-Guided Policy Learning",
+      "source": "arXiv cs.RO",
+      "source_group": "paper",
+      "topic": "Robotics / agent distillation",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1274,
+        "end": 1340,
+        "text": "average success rates of 98.4% on DexJoCo and 94.4% on EmbodiedSWE",
+        "span_sha256": "e23e1e074acc102cf1ceb471ac965991c28bee2057e3a6bd4eb2012fd03446c0"
+      },
+      "reason": "Distillation from code-generated teachers; sim-to-real demo only three tasks.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.45878",
+      "observation_id": "obs:ee2d5f5db89c69c4ecc39626194e2cffe34088a44c0a463d78b1187a81de17f1",
+      "title": "SchemaRUA: Bootstrapping and Re-Bootstrapping Motor Skills for Robot-Use Agents",
+      "source": "arXiv cs.RO",
+      "source_group": "paper",
+      "topic": "Robotics / adaptation",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 954,
+        "end": 987,
+        "text": "recovers 745/768 returning trials",
+        "span_sha256": "41eb4270a2fc58ecf71ef4431781c7cacc9f020881249886e019beb212ecb981"
+      },
+      "reason": "Fault recovery in simulation, cached motor programs; compares current-only policy.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46176",
+      "observation_id": "obs:d9773cb300cd703f73e7fb3cbca01b041d12e9359a10b109a1c1f3d4d3c1bdb6",
+      "title": "Online Impedance Adaptation for Contact-Rich Manipulation via Diferentiable Reward Gradients",
+      "source": "arXiv cs.RO",
+      "source_group": "paper",
+      "topic": "Robotics / physical control",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 859,
+        "end": 918,
+        "text": "recovers near-optimal compliance within roughly six strokes",
+        "span_sha256": "c868d0e09ff2aaa02dcce7c1d0855cdbfb5b535af28f2b5783dd6f5515085c65"
+      },
+      "reason": "400 physical trials budget and constrained updates; specific tool/surface context.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.45986",
+      "observation_id": "obs:b5793ec43acf118f91c2383a89c177dfc393858674e5b0192f721e0301355378",
+      "title": "Density of positive metric entropy in convex billiards",
+      "source": "HF Daily Papers",
+      "source_group": "paper",
+      "topic": "Mathematical theory",
+      "result_type": "method_or_product_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "peripheral_or_unclear",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 14,
+        "end": 74,
+        "text": "every smooth convex planar billiard admits arbitrarily small",
+        "span_sha256": "0f397581b921bd14285e4d6c545451e92c09f88b8d10997a4f0d230114dbc5a7"
+      },
+      "reason": "Theoretical proof, not empirical ML result; possible mathematical interest, peripheral to current AI-builder use.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "arxiv:2612.46239",
+      "observation_id": "obs:de34a2b056151d735c7c5cd4f0764a30cc7be006c152e3c554b6455dee66af76",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "source": "HF Daily Papers",
+      "source_group": "paper",
+      "topic": "Multi-agent inference",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 890,
+        "end": 928,
+        "text": "reduces mean call latency by up to 44%",
+        "span_sha256": "7bc89800e8d095ae16249d9831c2553c88d2bd5b207cec056c8949d1eadfeaea"
+      },
+      "reason": "Four workflows vs Agentix; locality-aware serving and job-time metric.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": true
+      }
+    },
+    {
+      "item_id": "arxiv:2612.43893",
+      "observation_id": "obs:f672d774a08f8a74c9e64c6c25b8d34487496b1165ea92c0738ddecdd4bb278b",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "source": "HF Daily Papers",
+      "source_group": "paper",
+      "topic": "Agent economics / safety",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 323,
+        "end": 364,
+        "text": "it completes 88.3% in a vision-based mode",
+        "span_sha256": "ae638190bb2f95e539eb4f5060dd5a2bfc9a64ad37a5bb7aabb9b1fc14c12247"
+      },
+      "reason": "Internal 692 tasks/24 Korean sites; policy 47.2% with condition, modeled rental cost, future availability.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": true,
+        "curated_three": true,
+        "curated_plus_four_discovery": true
+      }
+    },
+    {
+      "item_id": "arxiv:2612.32781",
+      "observation_id": "obs:59913623a70e023055c44ac4ebf5e46e243fbc0cb76570bd49e0ddde3adb8748",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "source": "HF Daily Papers",
+      "source_group": "paper",
+      "topic": "World models / planning",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "decision_evidence_candidate",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 1151,
+        "end": 1188,
+        "text": "achieves 97.81% mean planning success",
+        "span_sha256": "ef74fcedeba741e8a6a71eecd37dee35a67760ca7cfd075490e1b7840d4dddf3"
+      },
+      "reason": "Four named geometric tasks; code URL reported; generality not established.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "ghrepo:Gunesmonica86/milvus",
+      "observation_id": "obs:da8e58928329229314539e8a16ccdb40cacfdd98ab0d76f1a481917348df978c",
+      "title": "Gunesmonica86/milvus — For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+      "source": "GitHub Search",
+      "source_group": "repository",
+      "topic": "Vector search / repositories",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 41,
+        "end": 75,
+        "text": "Milvus is the open-source database",
+        "span_sha256": "ddc7c661667208faea94b45e8e1c26a42f288779707a4221a327d7b24b00dbf8"
+      },
+      "reason": "Novel repo owner path distinct from canonical project; description only, verify provenance/license before use.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "ghrepo:jacquelineflores1998/cherry-audio-synth-stack-4",
+      "observation_id": "obs:bced153b0553931b2f0dcae47bc73604cbaf190523c59662a75c3467b2796a6d",
+      "title": "jacquelineflores1998/cherry-audio-synth-stack-4 — Stacks and layers modular synthesizer emulations with preset browsing and MIDI mapping in Cherry Audio Synth Stack 4.",
+      "source": "GitHub Search",
+      "source_group": "repository",
+      "topic": "Audio production / repository",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "peripheral_or_unclear",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 48,
+        "text": "Stacks and layers modular synthesizer emulations",
+        "span_sha256": "ba00c0b26f7b5627d5de8dadca0c53fc9bad1b89096b466ee833d4bc25f2e496"
+      },
+      "reason": "Non-AI product metadata, not evidence of implementation or distribution rights.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "ghrepo:hui-labs/gpt-pilot",
+      "observation_id": "obs:3264615d99613d4abad395f37db4990eb203961a646e7d69a5aa4f5b4b25cc89",
+      "title": "hui-labs/gpt-pilot — For developers who automate browser work, Gpt Pilot is the Windows app that drives a real browser session from a written task and returns the results.",
+      "source": "GitHub Search",
+      "source_group": "repository",
+      "topic": "Agent tools / repository",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 76,
+        "end": 125,
+        "text": "drives a real browser session from a written task",
+        "span_sha256": "d4d1ec4291ceed8b98544135b9acbd9ccc134283b8601a9f2d54f01809e17bd1"
+      },
+      "reason": "Repo description only, no operation verified or canonical provenance.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "ghrepo:NVlabs/nanolize",
+      "observation_id": "obs:4d19558984983e5dd1dae1afd493931abf120c9334edbf823c7f5527b21c4ebb",
+      "title": "NVlabs/nanolize — Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "source": "GitHub Search",
+      "source_group": "repository",
+      "topic": "Video generation / repository",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 23,
+        "end": 38,
+        "text": "Nano code2video",
+        "span_sha256": "699e502a3dead90d07bff8012f8fb31a00e691cee7aac22de214d992ce41d540"
+      },
+      "reason": "Short tagline only; cautiously follow repo, no metric/availability established.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "ghrepo:kozlov-monica-10/vespa-ai",
+      "observation_id": "obs:2b5d220c794b64817fbc984cb26a7ec9c75507cbc5895819961cb1419a55ae5c",
+      "title": "kozlov-monica-10/vespa-ai — Analyzes resumes and job descriptions to rank candidates against role requirements with Vespa AI.",
+      "source": "GitHub Search",
+      "source_group": "repository",
+      "topic": "HR application / repository",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 41,
+        "end": 82,
+        "text": "rank candidates against role requirements",
+        "span_sha256": "02b338cbdebae8aac25340d9e0819adc42c1b7e1d5493c554a0357cc06515d28"
+      },
+      "reason": "Description; no fairness, validity or implementation verified.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "ghrepo:HKUDS/Game-Anything",
+      "observation_id": "obs:f818cd7de4b3ac935d8fa37eeeec837d94de76a91202a1d4bf5d6c295bae2df2",
+      "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
+      "source": "GitHub Search",
+      "source_group": "repository",
+      "topic": "Games / repository",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "peripheral_or_unclear",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 41,
+        "text": "Game-Anything: Play Games. Learn Anything",
+        "span_sha256": "ab41334f0acec14dd6f55f85132af4ee0d8c2437f05bb517cd3db14d9e489de2"
+      },
+      "reason": "Slogan only, substantive capability and access unassessed.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hfmodel:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "observation_id": "obs:c67f2c3666fde44fe397e4d322e6eb7a6a168b16e9dc75c62b464a194028fbeb",
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF (HF Model)",
+      "source": "HF Trending Models",
+      "source_group": "model",
+      "topic": "Models / inference",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 39,
+        "text": "text-generation · tags: llama.cpp, gguf",
+        "span_sha256": "67d26695361eb27d8bcbd8291844ba93b112aa2521ca537cbf872777dd646aec"
+      },
+      "reason": "HF metadata type/format, no benchmark or license inference.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hfmodel:nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "observation_id": "obs:39114284116a847f47a465e1679e1325813f35ae1993ba8a2019b67c8adb1fac",
+      "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B (HF Model)",
+      "source": "HF Trending Models",
+      "source_group": "model",
+      "topic": "Models / inference",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 49,
+        "text": "text-generation · tags: transformers, safetensors",
+        "span_sha256": "3700c039a87234459f903f29addfd072d4bcffae4834e4565011ff48ac71e928"
+      },
+      "reason": "HF listing only; performance and access unverified.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hfmodel:TelegramMessenger/TinyASR",
+      "observation_id": "obs:2246859bce19b7ea9c3d64c1424a6033bf334eb722917f75e03d36288232bd99",
+      "title": "TelegramMessenger/TinyASR (HF Model)",
+      "source": "HF Trending Models",
+      "source_group": "model",
+      "topic": "Models / speech",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 44,
+        "text": "automatic-speech-recognition · tags: tinyasr",
+        "span_sha256": "ce7ec62941b8867d6a1ffc4a52435afb6934065f53fa68a98225ac1c21d4f3f2"
+      },
+      "reason": "Task metadata, not measured ASR performance.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hfmodel:mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "observation_id": "obs:1c9ce573f2b6cbda6938e6315673780fa7a25f02646efdef2530bc44b52b6972",
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview (HF Model)",
+      "source": "HF Trending Models",
+      "source_group": "model",
+      "topic": "Models / multimodal",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 31,
+        "text": "image-text-to-text · tags: vLLM",
+        "span_sha256": "bdf426aabfe66b19b8b179eccda096311ce62c1052659be3c98576fd8d082556"
+      },
+      "reason": "Task metadata only, no model capability validation.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hfdataset:DSFFGFG456/fable-5-coding-and-debugging-traces",
+      "observation_id": "obs:1c0c841159b6302a28abb02a1dd3cfe08173f4b5c7a4755d6c953f905c7026f4",
+      "title": "DSFFGFG456/fable-5-coding-and-debugging-traces (HF Dataset)",
+      "source": "HF Trending Datasets",
+      "source_group": "dataset",
+      "topic": "Datasets / code training",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 41,
+        "end": 79,
+        "text": "annotations_creators:machine-generated",
+        "span_sha256": "8e5b66b753542159b4853a24f59f37c990cd20d76892c6fec9fa5c43bcb214f2"
+      },
+      "reason": "Dataset metadata, verify quality/rights/licensing and provenance.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hfdataset:google/physical-engineerings-last-exam",
+      "observation_id": "obs:919b7a2c7f1c10a6839bfedd985106b602b7045af00158a6e391d733fb6aa776",
+      "title": "google/physical-engineerings-last-exam (HF Dataset)",
+      "source": "HF Trending Datasets",
+      "source_group": "dataset",
+      "topic": "Datasets / evaluation",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 8,
+        "end": 26,
+        "text": "benchmark:official",
+        "span_sha256": "d8269309ebfc726b011a660088ded0907fb47c15c7aa01a5d1c6e0a072823a42"
+      },
+      "reason": "HF metadata claims official benchmark; not verified provenance or quality.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hfdataset:lllab/LLScenes",
+      "observation_id": "obs:452c40ad18f0059096ffd5ed44bbf96cd79b2a5bcaceb5db54f12323ade42871",
+      "title": "lllab/LLScenes (HF Dataset)",
+      "source": "HF Trending Datasets",
+      "source_group": "dataset",
+      "topic": "Datasets / vision",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 23,
+        "end": 50,
+        "text": "modality:3d, modality:video",
+        "span_sha256": "4aa4e7d28cd7fdd07859e69d4716e882726665805be4a24a5b874026986020e8"
+      },
+      "reason": "Dataset tags only, no measured value.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hfdataset:cyberplayground-bench/cyberplayground",
+      "observation_id": "obs:adeddc1ebc288a65a8ac8a8e7a16e2eefe8c5d3158def16ec3658098fe9d01c5",
+      "title": "cyberplayground-bench/cyberplayground (HF Dataset)",
+      "source": "HF Trending Datasets",
+      "source_group": "dataset",
+      "topic": "Datasets / safety eval",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 36,
+        "end": 56,
+        "text": "size_categories:n<1K",
+        "span_sha256": "37e0162b7bf9a2bf23a02907649b8edbe3db030e27fbfcb771e0b9642357c12b"
+      },
+      "reason": "Dataset metadata only; safety/quality/access unassessed.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hn:51120884",
+      "observation_id": "obs:a502a4f14624cde1c462e74a4268443df96e4a566939c412972ce8c4d60e9ea3",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "Hacker News",
+      "source_group": "community",
+      "topic": "Community / education",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 24,
+        "end": 47,
+        "text": "157 points, 22 comments",
+        "span_sha256": "cc03cc9fda0ca1317b67e3ac2e0ba205b8f9cb47f8ad192cb6edb058e3c6ef37"
+      },
+      "reason": "HN popularity only; linked title is not substantive source content.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hn:51114459",
+      "observation_id": "obs:d12ef7cbdd42f9115bffbd94ad36a644d816cf3d65b7348aad172831c8e56821",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "Hacker News",
+      "source_group": "community",
+      "topic": "Community / agent safety",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 24,
+        "end": 49,
+        "text": "1194 points, 518 comments",
+        "span_sha256": "7cfaaf2f132bd0b32dd38fa31c4d43ae9a2648228b1516b9e111e0f1aea68689"
+      },
+      "reason": "Social claim about sabotage not established by points/comments.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hn:51120164",
+      "observation_id": "obs:77eeeca1f40037f932a67ae47d2b2b0661dc59e5d1a85178ec8af518bf546129",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "source": "Hacker News",
+      "source_group": "community",
+      "topic": "Community / security",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 24,
+        "end": 46,
+        "text": "43 points, 24 comments",
+        "span_sha256": "a5181debc302f5dddaae57ac96f76b9997dcac4ca116532ea5adc1a54c3e61c6"
+      },
+      "reason": "Social listing; underlying article not included in this record, no fact confirmation.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "hn:51115249",
+      "observation_id": "obs:9b16c1ff7589d960a6f373920451cde89c62c4286dd7bece8586e6ef768f8895",
+      "title": "Beating Neural Nets with Code",
+      "source": "Hacker News",
+      "source_group": "community",
+      "topic": "Community / code",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 24,
+        "end": 47,
+        "text": "261 points, 85 comments",
+        "span_sha256": "df443df91b7815833590463fc029f421657830279055efe16555584054061b74"
+      },
+      "reason": "No authorship or measured superiority proof; old digest inferred hand-written code.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": true,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:d648ddeb83fbe3c5786c464d7e5c9f1eb1217d2e",
+      "observation_id": "obs:856d13339aa4ebcdabe17286f9dadc5092fe2b695485f3b9d76d071a9c3e38eb",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "source": "AWS Machine Learning Blog",
+      "source_group": "vendor",
+      "topic": "Enterprise agents",
+      "result_type": "qualitative_reported_outcome",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 131,
+        "end": 164,
+        "text": "replaces a 40-hour manual process",
+        "span_sha256": "ee9b372962ea797530bb978ecbd6b6ab7a20da9da69cdc81c82e42f7fe0f2803"
+      },
+      "reason": "Vendor customer story claims workflow replacement; no measured new runtime/independent audit in excerpt.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:e6f6b605727709f33d22e0a1f7cd0edffde60c4a",
+      "observation_id": "obs:1d466caf5c70b6ce67c46a28af533b2c1d257425f1488cf24ed5137c35c73fc4",
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "source": "AWS Machine Learning Blog",
+      "source_group": "vendor",
+      "topic": "Enterprise agents / education",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 182,
+        "end": 223,
+        "text": "each built a working app in one afternoon",
+        "span_sha256": "3201bb2eae6232d1e0e86662e7674515874b280ef5cd316eb197ba46504e4e83"
+      },
+      "reason": "Vendor event reports 99 attendees; not controlled productivity benchmark.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://www.anthropic.com/news/joint-statement-cryptography",
+      "observation_id": "obs:33b1a5bddb3e9a97e4101ac7d3aded99001ffdf7230860aa5bf2cd9348b6f229",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "Anthropic News",
+      "source_group": "vendor",
+      "topic": "Security / standards",
+      "result_type": "method_or_product_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 93,
+        "end": 136,
+        "text": "weaknesses our researchers separately found",
+        "span_sha256": "6fdd836e2e8d58a071e82f393a825326936fc83fbf021068db2856029f711f45"
+      },
+      "reason": "First-party joint statement summary, technical evidence not captured here.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "observation_id": "obs:298518005fef85f7cd075a4989050ffb0c2b5954d8cb3cd7f692d292be4fab0c",
+      "title": "The latest AI news we announced in December 2026",
+      "source": "Google AI Blog",
+      "source_group": "vendor",
+      "topic": "Lab announcements",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "peripheral_or_unclear",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 32,
+        "text": "Curved arc highlighting Frontier",
+        "span_sha256": "1e4ef04bb0592f43cf030dbc45d595d2b5d7a4f4729ec3db729358923cad4097"
+      },
+      "reason": "Image alt text rather than technical result or actionable item details.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam-dino/",
+      "observation_id": "obs:04196ee4190e0db94c3043b97ff12f8e7cd35ea1a618594cfc466c9630c1d38d",
+      "title": "Reimagining Independence: How Meta’s AI Models Are Helping the University of Pittsburgh Transform Assistive Robotics",
+      "source": "Meta AI Blog",
+      "source_group": "vendor",
+      "topic": "Assistive robotics",
+      "result_type": "empty_or_unassessed",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "adjacent_research_or_application",
+      "anchor": null,
+      "reason": "Empty Meta body; title alone cannot establish capability.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://mistral.ai/news/mistral-crash-dynamics/",
+      "observation_id": "obs:b36b16b7b8d41d358c9c8ab685f3bfe194a3f39785a38523edb3b7555031139d",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "source": "Mistral AI News",
+      "source_group": "vendor",
+      "topic": "Lab announcements",
+      "result_type": "empty_or_unassessed",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "peripheral_or_unclear",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 8,
+        "text": "Research",
+        "span_sha256": "979d6300fd9884ff8d8e03391d524fed8e88cd5560788f065ba2444db3b7b20c"
+      },
+      "reason": "Generic category only, insufficient context.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "observation_id": "obs:3e700943909f8608d01fcdc1d5272ca63a0a3a1399cc4b4a75149323d4180f73",
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "source": "IEEE Spectrum AI",
+      "source_group": "media_expert",
+      "topic": "Industrial AI / sponsored",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 236,
+        "end": 269,
+        "text": "This article is brought to you by",
+        "span_sha256": "b67533519956487968bf4fe34b007abd4a157d4eefdcbd624057cca233cb8a71"
+      },
+      "reason": "Sponsored source quotes external studies/claims, useful pointers but not direct independent evidence.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": true,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "observation_id": "obs:7bbcb00fb2c51000e3586ed444ad78b1fed74a39d5cd66f1fe06ef983ab5b473",
+      "title": "2026 Interconnects year in review",
+      "source": "Interconnects",
+      "source_group": "media_expert",
+      "topic": "Editorial / retrospective",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "peripheral_or_unclear",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 39,
+        "text": "Four years writing every week about AI.",
+        "span_sha256": "5aa056fa61efe3f7e82977958218e7f212d2dfed71ced862a2f00d05c16e3a09"
+      },
+      "reason": "Teaser only; no substantive annual review captured.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:urn:latent-space:post:post_466a7d84-52c2-4272-bff5-069fb623ffea",
+      "observation_id": "obs:7998a167123a675c52d783d2521a15c79af99ef8d629635a9820d93e084cb18d",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "source": "Latent Space",
+      "source_group": "media_expert",
+      "topic": "Editorial / sentiment",
+      "result_type": "metadata_or_popularity_only",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 61,
+        "end": 105,
+        "text": "Three of the top four stories on Hacker News",
+        "span_sha256": "247dbeda9ba50900bbbd131cc7304e3fed213de526acc464887210692ae5c17b"
+      },
+      "reason": "Social/editorial anecdote and popularity, not representative sentiment measurement.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "observation_id": "obs:b63ce154b47431eefc03693e02cf7d0a993d8b207744becf6ba461c26771bfd2",
+      "title": "Datasette video advent calendar retrospective",
+      "source": "Simon Willison",
+      "source_group": "media_expert",
+      "topic": "Developer tools / first-party workflow",
+      "result_type": "quantified_reported_outcome",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "core_ai_builder",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 2890,
+        "end": 2930,
+        "text": "half an hour for five minutes of content",
+        "span_sha256": "e1695fcc2ed314c90f191618f6beeb3f9f9f36b987e000551e5c0faa755a824b"
+      },
+      "reason": "Personal workflow retrospective and self-reported timing, concrete tools but no controlled benchmark.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://techcrunch.com/?p=3203814",
+      "observation_id": "obs:1f58cff3ce6a9db8c8053c2ff256ce7748371ac0b9b24358bb23d56802dbd97a",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch AI",
+      "source_group": "media_expert",
+      "topic": "AI labor / security",
+      "result_type": "method_or_product_only",
+      "eligibility": "bounded_discovery_pointer",
+      "relevance": "adjacent_research_or_application",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 129,
+        "end": 183,
+        "text": "more demand for people to defend against cyber threats",
+        "span_sha256": "c69a0cc6551648512364e6e3990beaf5077615f824003a15495d50315361b9f9"
+      },
+      "reason": "Press teaser speculative effect; useful bounded pointer, no outcome verified.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    },
+    {
+      "item_id": "blog:https://techcrunch.com/?p=3203884",
+      "observation_id": "obs:061a1fd6aafa9e56169a49fced1c98fb57fa55681710ae1d52205ea5d90f429c",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "source": "TechCrunch AI",
+      "source_group": "media_expert",
+      "topic": "AI corporate news",
+      "result_type": "empty_or_unassessed",
+      "eligibility": "insufficient_or_unknown",
+      "relevance": "peripheral_or_unclear",
+      "anchor": {
+        "source_field": "raw_summary",
+        "start": 0,
+        "end": 40,
+        "text": "If you think anything is private anymore",
+        "span_sha256": "cef5a1ed8054b2c23351949837cd62ee962176054c7dfd9ba74516b2c51d8681"
+      },
+      "reason": "Vague teaser, cannot support substantive corporate claim.",
+      "independent_semantic_validation": "unassessed",
+      "present_in": {
+        "old_main_watch_still": false,
+        "curated_three": false,
+        "curated_plus_four_discovery": false
+      }
+    }
+  ],
+  "summary": {
+    "population_metadata_proxies": {
+      "all": {
+        "n": 572,
+        "empty_body": 5,
+        "literal_percentage_lexeme": 203,
+        "possible_result_language": 376,
+        "has_body_http_url": 51,
+        "has_structured_github_or_project": 12,
+        "body_150_chars_or_more": 479
+      },
+      "research": {
+        "n": 429,
+        "empty_body": 0,
+        "literal_percentage_lexeme": 197,
+        "possible_result_language": 364,
+        "has_body_http_url": 43,
+        "has_structured_github_or_project": 12,
+        "body_150_chars_or_more": 429
+      },
+      "releases": {
+        "n": 143,
+        "empty_body": 5,
+        "literal_percentage_lexeme": 6,
+        "possible_result_language": 12,
+        "has_body_http_url": 8,
+        "has_structured_github_or_project": 0,
+        "body_150_chars_or_more": 50
+      }
+    },
+    "sample_all": {
+      "n": 64,
+      "result_type": {
+        "quantified_reported_outcome": 29,
+        "qualitative_reported_outcome": 8,
+        "method_or_product_only": 3,
+        "metadata_or_popularity_only": 21,
+        "empty_or_unassessed": 3
+      },
+      "eligibility": {
+        "decision_evidence_candidate": 30,
+        "bounded_discovery_pointer": 23,
+        "insufficient_or_unknown": 11
+      },
+      "relevance": {
+        "core_ai_builder": 34,
+        "adjacent_research_or_application": 23,
+        "peripheral_or_unclear": 7
+      }
+    },
+    "sample_research": {
+      "n": 34,
+      "result_type": {
+        "quantified_reported_outcome": 26,
+        "qualitative_reported_outcome": 7,
+        "method_or_product_only": 1
+      },
+      "eligibility": {
+        "decision_evidence_candidate": 30,
+        "bounded_discovery_pointer": 4
+      },
+      "relevance": {
+        "core_ai_builder": 17,
+        "adjacent_research_or_application": 16,
+        "peripheral_or_unclear": 1
+      }
+    },
+    "sample_releases": {
+      "n": 30,
+      "result_type": {
+        "metadata_or_popularity_only": 21,
+        "qualitative_reported_outcome": 1,
+        "quantified_reported_outcome": 3,
+        "method_or_product_only": 2,
+        "empty_or_unassessed": 3
+      },
+      "eligibility": {
+        "bounded_discovery_pointer": 19,
+        "insufficient_or_unknown": 11
+      },
+      "relevance": {
+        "core_ai_builder": 17,
+        "peripheral_or_unclear": 6,
+        "adjacent_research_or_application": 7
+      }
+    },
+    "sample_source_groups": {
+      "community": {
+        "n": 4,
+        "result_type": {
+          "metadata_or_popularity_only": 4
+        },
+        "eligibility": {
+          "insufficient_or_unknown": 4
+        },
+        "relevance": {
+          "core_ai_builder": 3,
+          "adjacent_research_or_application": 1
+        }
+      },
+      "dataset": {
+        "n": 4,
+        "result_type": {
+          "metadata_or_popularity_only": 4
+        },
+        "eligibility": {
+          "bounded_discovery_pointer": 4
+        },
+        "relevance": {
+          "core_ai_builder": 3,
+          "adjacent_research_or_application": 1
+        }
+      },
+      "media_expert": {
+        "n": 6,
+        "result_type": {
+          "quantified_reported_outcome": 2,
+          "metadata_or_popularity_only": 2,
+          "method_or_product_only": 1,
+          "empty_or_unassessed": 1
+        },
+        "eligibility": {
+          "bounded_discovery_pointer": 3,
+          "insufficient_or_unknown": 3
+        },
+        "relevance": {
+          "adjacent_research_or_application": 2,
+          "peripheral_or_unclear": 2,
+          "core_ai_builder": 2
+        }
+      },
+      "model": {
+        "n": 4,
+        "result_type": {
+          "metadata_or_popularity_only": 4
+        },
+        "eligibility": {
+          "bounded_discovery_pointer": 4
+        },
+        "relevance": {
+          "core_ai_builder": 4
+        }
+      },
+      "paper": {
+        "n": 34,
+        "result_type": {
+          "quantified_reported_outcome": 26,
+          "qualitative_reported_outcome": 7,
+          "method_or_product_only": 1
+        },
+        "eligibility": {
+          "decision_evidence_candidate": 30,
+          "bounded_discovery_pointer": 4
+        },
+        "relevance": {
+          "core_ai_builder": 17,
+          "adjacent_research_or_application": 16,
+          "peripheral_or_unclear": 1
+        }
+      },
+      "repository": {
+        "n": 6,
+        "result_type": {
+          "metadata_or_popularity_only": 6
+        },
+        "eligibility": {
+          "bounded_discovery_pointer": 5,
+          "insufficient_or_unknown": 1
+        },
+        "relevance": {
+          "core_ai_builder": 2,
+          "peripheral_or_unclear": 2,
+          "adjacent_research_or_application": 2
+        }
+      },
+      "vendor": {
+        "n": 6,
+        "result_type": {
+          "qualitative_reported_outcome": 1,
+          "quantified_reported_outcome": 1,
+          "method_or_product_only": 1,
+          "metadata_or_popularity_only": 1,
+          "empty_or_unassessed": 2
+        },
+        "eligibility": {
+          "bounded_discovery_pointer": 3,
+          "insufficient_or_unknown": 3
+        },
+        "relevance": {
+          "core_ai_builder": 3,
+          "peripheral_or_unclear": 2,
+          "adjacent_research_or_application": 1
+        }
+      }
+    },
+    "sample_omissions": {
+      "old_main_watch_still": {
+        "eligible_n": 53,
+        "eligible_omitted": 51,
+        "eligible_omitted_core": 29,
+        "decision_candidate_omitted": 29,
+        "sample_selected": 3
+      },
+      "curated_three": {
+        "eligible_n": 53,
+        "eligible_omitted": 52,
+        "eligible_omitted_core": 29,
+        "decision_candidate_omitted": 29,
+        "sample_selected": 1
+      },
+      "curated_plus_four_discovery": {
+        "eligible_n": 53,
+        "eligible_omitted": 51,
+        "eligible_omitted_core": 28,
+        "decision_candidate_omitted": 28,
+        "sample_selected": 2
+      }
+    },
+    "sample_paper_omissions": {
+      "old_main_watch_still": {
+        "eligible_n": 34,
+        "eligible_omitted": 33,
+        "eligible_omitted_core": 16,
+        "decision_candidate_omitted": 29,
+        "sample_selected": 1
+      },
+      "curated_three": {
+        "eligible_n": 34,
+        "eligible_omitted": 33,
+        "eligible_omitted_core": 16,
+        "decision_candidate_omitted": 29,
+        "sample_selected": 1
+      },
+      "curated_plus_four_discovery": {
+        "eligible_n": 34,
+        "eligible_omitted": 32,
+        "eligible_omitted_core": 15,
+        "decision_candidate_omitted": 28,
+        "sample_selected": 2
+      }
+    },
+    "observed_full_corpus_membership": {
+      "old_main_watch_still_entries": 11,
+      "old_main_watch_still_current_exact_ids": [
+        "arxiv:2612.43893",
+        "arxiv:2612.46283",
+        "arxiv:2612.47041",
+        "arxiv:2612.47147",
+        "arxiv:2612.47170",
+        "blog:https://mistral.ai/news/mistral-5/",
+        "blog:https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+        "hfdataset:aimar00/OpenFrontier-10K",
+        "hfmodel:openbmb/MiniCPM-o-5_5",
+        "hn:51115249"
+      ],
+      "old_carryover_entries_without_current_exact_url": [
+        {
+          "section": "Still developing",
+          "title": "LLaDA3.0-Live full-duplex speech model",
+          "url": "https://arxiv.org/abs/2612.44721",
+          "exact_current_item_id": null
+        }
+      ],
+      "old_cooled_separate": [
+        {
+          "section": "What changed",
+          "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+          "url": "https://arxiv.org/abs/2612.45387",
+          "exact_current_item_id": "arxiv:2612.45387"
+        }
+      ],
+      "curated_three": [
+        "arxiv:2612.43893",
+        "arxiv:2612.47147",
+        "arxiv:2612.47170"
+      ],
+      "curated_plus_discovery": [
+        "arxiv:2612.43893",
+        "arxiv:2612.46239",
+        "arxiv:2612.46283",
+        "arxiv:2612.46964",
+        "arxiv:2612.47147",
+        "arxiv:2612.47170",
+        "blog:https://www.anthropic.com/news/model-hardware-standard-arm"
+      ],
+      "old_overlap_with_seven": [
+        "arxiv:2612.43893",
+        "arxiv:2612.46283",
+        "arxiv:2612.47147",
+        "arxiv:2612.47170"
+      ]
+    },
+    "design_weighted_descriptive_counts_not_census": {
+      "research_result_type": {
+        "method_or_product_only": 1.0,
+        "qualitative_reported_outcome": 95.33,
+        "quantified_reported_outcome": 332.67
+      },
+      "research_eligibility": {
+        "bounded_discovery_pointer": 44.5,
+        "decision_evidence_candidate": 384.5
+      },
+      "all_eligibility": {
+        "bounded_discovery_pointer": 153.33,
+        "decision_evidence_candidate": 384.5,
+        "insufficient_or_unknown": 34.17
+      }
+    }
+  }
+}
