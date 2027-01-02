@@ -29,3 +29,21 @@ layout checks, independent negative-retrieval diagnostics, and source audit.
 The integrated full-data page was not browser-previewed locally after the
 private-corpus preview approval denial. Do not represent static or Node checks
 as browser QA. The theme map is not a verified semantic/citation graph.
+
+### Inline method-choice guide
+The Build section contains six curated engineering decisions: evaluator
+selection regret, lexical-first cross-reference retrieval, budget-matched
+agent memory, cache-affinity scheduling, durable call/status recovery, and
+multi-loop unlearning. They are drawn from already collected selected public
+source receipt files and later source-reading records (Cast is capture-only;
+LoopNPO later comparison is abstract-only). No new source fetch or private
+raw corpus is necessary. The proposed baselines and experiments are not
+executed or ranked across unlike metrics. This is a curated methodological
+guide, not a source-verification service or automatic recommendation.
+
+`python radar_next/preview/workspace/methods.py --check` validates pinned public
+input hashes, exact identity/span provenance, source-anchor phrases, later
+source status and deterministic section/data rendering. To deliberately
+revise the guide after checking changed input evidence, update the pinned
+digests and curated rows and run without `--check`. The generated
+`methods.json` holds selected receipt metadata only, not raw source bodies.

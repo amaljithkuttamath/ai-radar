@@ -1,0 +1,86 @@
+{
+  "scope": "Frozen Dec30 open-development replay, existing agent-authored proposals and context-isolated same-family reported reviews; no new model or reviewer calls",
+  "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+  "request_sha256": "495bac9eb97e3ec65c03050652d7b2b749a92844d00d758222f9ecbec1957a5e",
+  "journal_state": {
+    "version": 1,
+    "head": "event:69a9ee7eb8c779525629e525bb335111fc25472685dfd5c753b9ccbc07b4d667",
+    "phase": "nonpublishable_candidate",
+    "reason": "structural_review_has_no_reported_blockers",
+    "request_sha256": "495bac9eb97e3ec65c03050652d7b2b749a92844d00d758222f9ecbec1957a5e",
+    "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+    "proposals": 3,
+    "repairs": 2,
+    "failures_in_phase": 0,
+    "receipts": [
+      {
+        "event_id": "event:c6a53b04f898db8dc2f9243e9193523e062cfb0f88d19d14cb6c2d4fc3ce0d41",
+        "kind": "snapshot",
+        "request_sha256": "495bac9eb97e3ec65c03050652d7b2b749a92844d00d758222f9ecbec1957a5e",
+        "snapshot_id": "snapshot:793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "archive_sha256": "793b483eb9d48b904521aa14f03e0129ac6c6a9830bb1324e587aba9da1c2d1a",
+        "author_protocol_sha256": "6d0b0676dfe672eaa9e00c25b19893e166dbdd476d1172e5cbf0b579526e87c4"
+      },
+      {
+        "event_id": "event:d05e870fa5bc662016b77a9cc868607efb951f047b2826a3ef32d5977395802c",
+        "kind": "proposal",
+        "response_sha256": "559237ef5ddf8202b6cc5c48d03a96f9bc68d979f3aa8f880829498c0ba0753b",
+        "validation_sha256": "e7d2aaf0a8cb149c00eb1864970bf791c98c71f2977592e6c3c1baef1bd5aa78",
+        "proposal_semantic_sha256": "a0b8c3bef6c2f4a4ff85c09ef9203b2c03f68521a9a5e783013f516c737f8bfa",
+        "challenge_sha256": "359005e3f0059013a5b41ddefbd80fb4a6ec42083b0c81047ecc8bdb90f067a3"
+      },
+      {
+        "event_id": "event:01095fba7eb131d8bc67b5f80d93439960973344ba4f43ac737d4ad3aec7ef51",
+        "kind": "review",
+        "report_sha256": "4800ba282e4c658ddf743e7ec4ae8c14a82a765c1372ae60b3fd9f8e50a368b0",
+        "check_sha256": "182d61be439e0b03aff75c15651f9fde2d88ee0b579a4e4106775fcb066fc340",
+        "challenge_sha256": "359005e3f0059013a5b41ddefbd80fb4a6ec42083b0c81047ecc8bdb90f067a3",
+        "reported_blocker_count": 3,
+        "unknown_author_slots": 5
+      },
+      {
+        "event_id": "event:d4177e761b6fe62a3b3b62f8b7d1f4a9d3de48064391ed7d18fc9be77781da19",
+        "kind": "proposal",
+        "response_sha256": "f12e8225d08dde6b1cc3a4031064dcd7e3bb61aba5977428be461d10e39c28e7",
+        "validation_sha256": "0a989b8f486d508e77bf2b2cc0592da4851547180137a55456c71c6932b65842",
+        "proposal_semantic_sha256": "92223ac7ca01410199363f153fc7bcd5bf1d25e1f8247ffd1db3b0a189fca0ac",
+        "challenge_sha256": "7ec3b67f17ac09fd17b32e93f4a984f7ac577a869726e83d1cae6473e5880b8e"
+      },
+      {
+        "event_id": "event:37b4aedbeb7ac0ff781d1d3b4bfd7afda72600c232ee92949be548fc7aad79d5",
+        "kind": "review",
+        "report_sha256": "d4a4a9f864026bf71306e812d8e0fb4a7e9fd041e1b9a528de21847517118b99",
+        "check_sha256": "8642f7baddd843ce49089760fca7ae048120c8ecb44ba79e207ceb3e5f56415f",
+        "challenge_sha256": "7ec3b67f17ac09fd17b32e93f4a984f7ac577a869726e83d1cae6473e5880b8e",
+        "reported_blocker_count": 1,
+        "unknown_author_slots": 5
+      },
+      {
+        "event_id": "event:db613bc850a19ec7c652bcdc280e598b46cc98636bf3a243947ec467a1ca1364",
+        "kind": "proposal",
+        "response_sha256": "970a29d5a0219fdf4f6b316ac8130dfb0f8a6a92ab203a0198a4fc54816b5814",
+        "validation_sha256": "d36b13009e7e7acca3db31ea2fa605384c446ee2df6bc5d559cba9c0feda335b",
+        "proposal_semantic_sha256": "4528469958cdf469c640740c2cae3f96a921d72b556a4e1b890647c72bcf125f",
+        "challenge_sha256": "1b9bfe0d2639a1e947f84bab592b984dc3e122bfcf852f4ebec5b3a2f8509593"
+      },
+      {
+        "event_id": "event:69a9ee7eb8c779525629e525bb335111fc25472685dfd5c753b9ccbc07b4d667",
+        "kind": "review",
+        "report_sha256": "acefa8475330a1f49264070c0d734d00fc1a4baacf4ef5393ce9dc65e1b090a1",
+        "check_sha256": "132249ba3685ff91d280c47da8f4920ff47e713bb8e5070803baa6217bfb24dc",
+        "challenge_sha256": "1b9bfe0d2639a1e947f84bab592b984dc3e122bfcf852f4ebec5b3a2f8509593",
+        "reported_blocker_count": 0,
+        "unknown_author_slots": 5
+      }
+    ],
+    "publication_eligible": false,
+    "author_identity_authenticated": false,
+    "reviewer_identity_authenticated": false,
+    "verified_semantic_support": "unassessed",
+    "provider_calls": 0
+  },
+  "journal_bytes_sha256": "429e5c28aa42820ba69ef72477274a19f54092f2170b9677eb48ea7b093036f1",
+  "reopened_state_exact": true,
+  "provider_calls": 0,
+  "publication_eligible": false
+}

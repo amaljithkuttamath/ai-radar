@@ -46,3 +46,12 @@ function showBlind(d){
  box.append(el("p","12 paired authored clusters · 24 variants · 72 arm episodes · 0 exceptions","meta"),grid,el("p","No real model, clinical workflow or free-text interpretation was evaluated. Same-family context separation and prescribed non-IID synthetic grammar; no population performance estimate. Do not tune on these cases.","limit"));
 }
 fetch("blind_recovery_0707/scores.json",{mode:"same-origin",redirect:"error"}).then(r=>{if(!r.ok)throw Error("Unavailable");return r.json()}).then(showBlind).catch(()=>{$("blind-results").textContent="Blind challenge receipt unavailable or unmatched."});
+function showTyped(d){
+ if(d.scope!=="separate_context_authored_typed_literal_development_challenge_non_iid"||d.metrics.case_variants!==32||d.metrics.base_clusters!==16)throw Error("Unexpected typed scope");
+ const m=d.metrics,box=$("typed-results");box.textContent="";
+ const list=el("ul");for(const [label,k,n] of [["Strict success","strict",32],["Exact answerable","correct_answerable",18],["Correct abstentions","correct_abstain",14],["Wrong/unsupported","wrong_or_unsupported_answer",32],["False abstention","false_abstain",18]]){
+  if(!Number.isInteger(m[k])||m[k]<0||m[k]>n)throw Error("Bad count");list.append(el("li",label+": "+m[k]+"/"+n));
+ }
+ box.append(list,el("p","No comparative superiority claim: typed scope and case distribution differ from the integer-only challenge. Same-family separate-context diagnostic, not tested at population scale or on actual clinical records.","limit"));
+}
+fetch("typed_blind_0713/scores.json",{mode:"same-origin",redirect:"error"}).then(r=>{if(!r.ok)throw Error("Unavailable");return r.json()}).then(showTyped).catch(()=>{$("typed-results").textContent="Typed challenge receipt unavailable or unmatched."});

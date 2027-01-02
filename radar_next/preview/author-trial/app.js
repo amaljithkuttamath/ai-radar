@@ -60,3 +60,12 @@ function showFinal(v,a,l,c){
  }
 }
 Promise.all([read("final-validation.json"),read("audit.json"),read("loop.json"),read("final-check.json")]).then(args=>showFinal(...args)).catch(()=>{document.getElementById("final-cards").textContent="Final response unavailable: matching frozen receipts required.";});
+function showJournal(d){
+ const s=d.journal_state;
+ if(d.publication_eligible!==false||d.provider_calls!==0||d.reopened_state_exact!==true||s.phase!=="nonpublishable_candidate"||s.repairs!==2||s.receipts.length!==7)throw Error("Unexpected journal state");
+ const dest=document.getElementById("journal");dest.textContent="";
+ dest.append(el("p","7 content-addressed events · 3 proposals · 2 repairs · pinned restart exact","eyebrow"));
+ const chain=el("ol",undefined,"journal-chain");s.receipts.forEach((r,i)=>{const b=el("li",undefined,"slot");b.append(el("strong",String(i+1).padStart(2,"0")+" · "+r.kind.replaceAll("_"," ").toUpperCase()));if(r.kind==="review")b.append(el("p",r.reported_blocker_count+" reported blockers · "+r.unknown_author_slots+" unknowns retained","review"));const proof=el("details"),summary=el("summary","Event receipt");proof.append(summary,el("p",r.event_id,"small"));b.append(proof);chain.append(b)});dest.append(chain)
+ dest.append(el("p","Terminal state: nonpublishable candidate. No external dispatch, live provider authentication or autonomous publication.","caveats"));
+}
+read("journal-replay.json").then(showJournal).catch(()=>{document.getElementById("journal").textContent="Durable replay receipt unavailable or unmatched.";});

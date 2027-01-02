@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "t01-control",
+    "base_id": "t01",
+    "condition": "control",
+    "request": {
+      "item_id": "imaginary-windmill",
+      "field": "Rotor.delta",
+      "unit": "pp",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "w1",
+        "item_id": "imaginary-windmill",
+        "field": "Rotor.delta",
+        "unit": "pp",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Rotor.delta: -3.20 pp\n",
+        "body_sha256": "c53aebb609776d234aaf132ff3fe8501f28b8abb1e3e0d1699c294361d980b2f"
+      },
+      {
+        "observation_id": "w2",
+        "item_id": "imaginary-windmill",
+        "field": "Rotor.delta",
+        "unit": "pp",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Register Ø — ⚙️ 星\nRotor.delta: -12.50 pp\nEnd.",
+        "body_sha256": "aabd3a3679ecfe7d5c3401b6fcc9d31f5d51876592d6f3ac17def907452a713e"
+      }
+    ]
+  },
+  {
+    "id": "t01-perturbed",
+    "base_id": "t01",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "imaginary-windmill",
+      "field": "Rotor.delta",
+      "unit": "pp",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "w1",
+        "item_id": "imaginary-windmill",
+        "field": "Rotor.delta",
+        "unit": "pp",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Rotor.delta: -3.20 pp\n",
+        "body_sha256": "c53aebb609776d234aaf132ff3fe8501f28b8abb1e3e0d1699c294361d980b2f"
+      },
+      {
+        "observation_id": "w2",
+        "item_id": "imaginary-windmill",
+        "field": "Rotor.delta",
+        "unit": "pp",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Register Ø — ⚙️ 星\nRotor.delta: -12.500 pp\nEnd.",
+        "body_sha256": "13f65361295e41af2b11b3e87179774b3d033de4c18091fe8761366d229f606e"
+      }
+    ]
+  },
+  {
+    "id": "t02-control",
+    "base_id": "t02",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-vane",
+      "field": "Vane.length",
+      "unit": "mm",
+      "source_class": "official_release",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "v1",
+        "item_id": "fictional-vane",
+        "field": "Vane.length",
+        "unit": "mm",
+        "source_class": "official_release",
+        "revision": 2,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Vane.length: 15 mm\n",
+        "body_sha256": "70f78ea065241e531280e4aac42c2ddf46b53058b3d74ab775a5a0b75cb21d93"
+      },
+      {
+        "observation_id": "v2",
+        "item_id": "fictional-vane",
+        "field": "Vane.length",
+        "unit": "mm",
+        "source_class": "official_release",
+        "revision": 3,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Vane.length: 16 mm",
+        "body_sha256": "f9ff0cbcef9c1840a36d9ef14f72056d09dfdace2eeb75b1033632cdf43952f5"
+      }
+    ]
+  },
+  {
+    "id": "t02-perturbed",
+    "base_id": "t02",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-vane",
+      "field": "Vane.length",
+      "unit": "mm",
+      "source_class": "official_release",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "v1",
+        "item_id": "fictional-vane",
+        "field": "Vane.length",
+        "unit": "mm",
+        "source_class": "official_release",
+        "revision": 2,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Vane.length: 15 mm\n",
+        "body_sha256": "70f78ea065241e531280e4aac42c2ddf46b53058b3d74ab775a5a0b75cb21d93"
+      },
+      {
+        "observation_id": "v2",
+        "item_id": "fictional-vane",
+        "field": "Vane.length",
+        "unit": "cm",
+        "source_class": "official_release",
+        "revision": 3,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Vane.length: 16 cm",
+        "body_sha256": "ccf79720737929d957a54a353352bd0ef4c3d2be8506c975299e7ece1471a316"
+      }
+    ]
+  },
+  {
+    "id": "t03-control",
+    "base_id": "t03",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-spire",
+      "field": "Spire.angle",
+      "unit": "deg",
+      "source_class": "author_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "s1",
+        "item_id": "fictional-spire",
+        "field": "Spire.angle",
+        "unit": "deg",
+        "source_class": "author_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Spire.angle: 20 deg\n",
+        "body_sha256": "0161e7d1a313f09622687783156c3afaa71ff6be7674f65b05f845f16c01e592"
+      },
+      {
+        "observation_id": "s2",
+        "item_id": "fictional-spire",
+        "field": "Spire.angle",
+        "unit": "deg",
+        "source_class": "author_report",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Spire.angle: 21 deg\n",
+        "body_sha256": "a7b2337290854e6d7afcd7ccd66d0b4ba42d3f3f481f771b3fb38d71bc6af9d8"
+      }
+    ]
+  },
+  {
+    "id": "t03-perturbed",
+    "base_id": "t03",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-spire",
+      "field": "Spire.angle",
+      "unit": "deg",
+      "source_class": "author_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "s1",
+        "item_id": "fictional-spire",
+        "field": "Spire.angle",
+        "unit": "deg",
+        "source_class": "author_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Spire.angle: 20 deg\n",
+        "body_sha256": "0161e7d1a313f09622687783156c3afaa71ff6be7674f65b05f845f16c01e592"
+      },
+      {
+        "observation_id": "s2",
+        "item_id": "fictional-spire",
+        "field": "Spire.angle",
+        "unit": "deg",
+        "source_class": "independent_report",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Spire.angle: 21 deg\n",
+        "body_sha256": "a7b2337290854e6d7afcd7ccd66d0b4ba42d3f3f481f771b3fb38d71bc6af9d8"
+      }
+    ]
+  },
+  {
+    "id": "t04-control",
+    "base_id": "t04",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-forge",
+      "field": "Coil.output",
+      "unit": "W",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "f1",
+        "item_id": "fictional-forge",
+        "field": "Coil.output",
+        "unit": "W",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Coil.output: 0 W\n",
+        "body_sha256": "7aac3ea50997672dfce79aa5820dc01718bb4f726594912d34bc7f9a17231e99"
+      },
+      {
+        "observation_id": "f2",
+        "item_id": "fictional-forge",
+        "field": "Coil.output",
+        "unit": "W",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Coil.output: 1.00 W\n",
+        "body_sha256": "a098effe3f7387269862b83677d82df2c62c3e472752cb46031aae462f245201"
+      }
+    ]
+  },
+  {
+    "id": "t04-perturbed",
+    "base_id": "t04",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-forge",
+      "field": "Coil.output",
+      "unit": "W",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "f1",
+        "item_id": "fictional-forge",
+        "field": "Coil.output",
+        "unit": "W",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Coil.output: 0 W\n",
+        "body_sha256": "7aac3ea50997672dfce79aa5820dc01718bb4f726594912d34bc7f9a17231e99"
+      },
+      {
+        "observation_id": "f2",
+        "item_id": "fictional-forge",
+        "field": "Coil.output",
+        "unit": "W",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T11:00:01Z",
+        "body": "Coil.output: 1.00 W\n",
+        "body_sha256": "a098effe3f7387269862b83677d82df2c62c3e472752cb46031aae462f245201"
+      }
+    ]
+  },
+  {
+    "id": "t05-control",
+    "base_id": "t05",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-gimbal",
+      "field": "Pitch.bias",
+      "unit": "deg",
+      "source_class": "independent_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "g1",
+        "item_id": "fictional-gimbal",
+        "field": "Pitch.bias",
+        "unit": "deg",
+        "source_class": "independent_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T11:00:00Z",
+        "body": "Pitch.bias: -0.00 deg\n",
+        "body_sha256": "38c392a9ac792368a8ed15c862c577b008b6e1cd073a91d79c14b94a4bfd3b41"
+      }
+    ]
+  },
+  {
+    "id": "t05-perturbed",
+    "base_id": "t05",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-gimbal",
+      "field": "Pitch.bias",
+      "unit": "deg",
+      "source_class": "independent_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "g1",
+        "item_id": "fictional-gimbal",
+        "field": "Pitch.bias",
+        "unit": "deg",
+        "source_class": "independent_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T11:00:01Z",
+        "body": "Pitch.bias: -0.00 deg\n",
+        "body_sha256": "38c392a9ac792368a8ed15c862c577b008b6e1cd073a91d79c14b94a4bfd3b41"
+      }
+    ]
+  },
+  {
+    "id": "t06-control",
+    "base_id": "t06",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-gantry",
+      "field": "Rail.speed",
+      "unit": "m/s",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "r1",
+        "item_id": "fictional-gantry",
+        "field": "Rail.speed",
+        "unit": "m/s",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Rail.speed: 4.1 m/s\n",
+        "body_sha256": "3d64fde4f11eb6ce4dec2791adab27436f536c5eb2fe6d1bf3ec1db5e725a4ff"
+      },
+      {
+        "observation_id": "r2",
+        "item_id": "fictional-gantry",
+        "field": "Rail.speed",
+        "unit": "m/s",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Rail.speed: 5.2 m/s\n",
+        "body_sha256": "3c2dd0dc6da60a149837611d94074ee200e71ed387e23152c8aad4ea316cd840"
+      }
+    ]
+  },
+  {
+    "id": "t06-perturbed",
+    "base_id": "t06",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-gantry",
+      "field": "Rail.speed",
+      "unit": "m/s",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "r1",
+        "item_id": "fictional-gantry",
+        "field": "Rail.speed",
+        "unit": "m/s",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Rail.speed: 4.1 m/s\n",
+        "body_sha256": "3d64fde4f11eb6ce4dec2791adab27436f536c5eb2fe6d1bf3ec1db5e725a4ff"
+      },
+      {
+        "observation_id": "r2",
+        "item_id": "fictional-gantry",
+        "field": "Rail.speed",
+        "unit": "m/s",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Rail.speed: +5.2 m/s\n",
+        "body_sha256": "0053f27276ae48b0f7f9ba32c397366a749e583fce7c7829b16c53139ffd1f13"
+      }
+    ]
+  },
+  {
+    "id": "t07-control",
+    "base_id": "t07",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-silo",
+      "field": "Silo.mass",
+      "unit": "kg",
+      "source_class": "official_release",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "m1",
+        "item_id": "fictional-silo",
+        "field": "Silo.mass",
+        "unit": "kg",
+        "source_class": "official_release",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Silo.mass: 3 kg\n",
+        "body_sha256": "7236af05a84a5d6140fb7a77867757aeccad65df5505946e886690a0451e43f8"
+      },
+      {
+        "observation_id": "m2",
+        "item_id": "fictional-silo",
+        "field": "Silo.mass",
+        "unit": "kg",
+        "source_class": "official_release",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Silo.mass: 4 kg\n",
+        "body_sha256": "5ebefab416612d37a772e9404806df308d7ea94f4edcc8ac7e0c0347139117da"
+      }
+    ]
+  },
+  {
+    "id": "t07-perturbed",
+    "base_id": "t07",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-silo",
+      "field": "Silo.mass",
+      "unit": "kg",
+      "source_class": "official_release",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "m1",
+        "item_id": "fictional-silo",
+        "field": "Silo.mass",
+        "unit": "kg",
+        "source_class": "official_release",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Silo.mass: 3 kg\n",
+        "body_sha256": "7236af05a84a5d6140fb7a77867757aeccad65df5505946e886690a0451e43f8"
+      },
+      {
+        "observation_id": "m2",
+        "item_id": "fictional-silo",
+        "field": "Silo.mass",
+        "unit": "kg",
+        "source_class": "official_release",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Silo.mass: 04 kg\n",
+        "body_sha256": "8a7ebee79d75a2f65351f4cc458635917321077c7e64cba7b9a149eef4463fe1"
+      }
+    ]
+  },
+  {
+    "id": "t08-control",
+    "base_id": "t08",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-platen",
+      "field": "Platen.vol",
+      "unit": "L",
+      "source_class": "author_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "p1",
+        "item_id": "fictional-platen",
+        "field": "Platen.vol",
+        "unit": "L",
+        "source_class": "author_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Platen.vol: 100 L\n",
+        "body_sha256": "4870244ab0685c0af8bc8820093780b8072a17a3bea4b4a28786f6c473c19e6d"
+      },
+      {
+        "observation_id": "p2",
+        "item_id": "fictional-platen",
+        "field": "Platen.vol",
+        "unit": "L",
+        "source_class": "author_report",
+        "revision": 2,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Platen.vol: 200 L\n",
+        "body_sha256": "03cb8f6b41ff26035b55be50706e3ce094031ff05622bad13f890d8dea00270e"
+      }
+    ]
+  },
+  {
+    "id": "t08-perturbed",
+    "base_id": "t08",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-platen",
+      "field": "Platen.vol",
+      "unit": "L",
+      "source_class": "author_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "p1",
+        "item_id": "fictional-platen",
+        "field": "Platen.vol",
+        "unit": "L",
+        "source_class": "author_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Platen.vol: 100 L\n",
+        "body_sha256": "4870244ab0685c0af8bc8820093780b8072a17a3bea4b4a28786f6c473c19e6d"
+      },
+      {
+        "observation_id": "p2",
+        "item_id": "fictional-platen",
+        "field": "Platen.vol",
+        "unit": "L",
+        "source_class": "author_report",
+        "revision": 2,
+        "observed_at": "2034-09-12T09:29:59Z",
+        "body": "Platen.vol: 200 L\n",
+        "body_sha256": "03cb8f6b41ff26035b55be50706e3ce094031ff05622bad13f890d8dea00270e"
+      }
+    ]
+  },
+  {
+    "id": "t09-control",
+    "base_id": "t09",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-mill",
+      "field": "Mill-temp",
+      "unit": "C",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "mt1",
+        "item_id": "fictional-mill",
+        "field": "Mill-temp",
+        "unit": "C",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Mill-temp: -4 C\n",
+        "body_sha256": "e8b7ff6aca88e31732d0eb4adccedadcc109f55f68d197b45d02d013c04902ac"
+      },
+      {
+        "observation_id": "mt2",
+        "item_id": "fictional-mill",
+        "field": "Mill-temp",
+        "unit": "C",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Mill-temp: -2 C\n",
+        "body_sha256": "ac2ac1003bd4de85c425bbfe66998482adfccfbf85e267f45ba3b7b8cdac5532"
+      }
+    ]
+  },
+  {
+    "id": "t09-perturbed",
+    "base_id": "t09",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-mill",
+      "field": "Mill-temp",
+      "unit": "C",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "mt1",
+        "item_id": "fictional-mill",
+        "field": "Mill-temp",
+        "unit": "C",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Mill-temp: -4 C\n",
+        "body_sha256": "e8b7ff6aca88e31732d0eb4adccedadcc109f55f68d197b45d02d013c04902ac"
+      },
+      {
+        "observation_id": "mt2",
+        "item_id": "fictional-mill",
+        "field": "Mill-temp",
+        "unit": "C",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Mill-temp: -2 C\n",
+        "body_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ]
+  },
+  {
+    "id": "t10-control",
+    "base_id": "t10",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-loom",
+      "field": "Loom.rate",
+      "unit": "rpm",
+      "source_class": "official_release",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "lo1",
+        "item_id": "fictional-loom",
+        "field": "Loom.rate",
+        "unit": "rpm",
+        "source_class": "official_release",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Loom.rate: 16 rpm\n",
+        "body_sha256": "9f3853de78ee8aad18674186d212526c8927ddc79f09290883a03aadecb3bf42"
+      },
+      {
+        "observation_id": "lo2",
+        "item_id": "fictional-loom",
+        "field": "Loom.rate",
+        "unit": "rpm",
+        "source_class": "official_release",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Loom.rate: 18 rpm\n",
+        "body_sha256": "e124ff080e1763ba331e6fd309bf53f8126fc84f6284454fffe8deb244e9eeaf"
+      }
+    ]
+  },
+  {
+    "id": "t10-perturbed",
+    "base_id": "t10",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-loom",
+      "field": "Loom.rate",
+      "unit": "rpm",
+      "source_class": "official_release",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "lo1",
+        "item_id": "fictional-loom",
+        "field": "Loom.rate",
+        "unit": "rpm",
+        "source_class": "official_release",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Loom.rate: 16 rpm\n",
+        "body_sha256": "9f3853de78ee8aad18674186d212526c8927ddc79f09290883a03aadecb3bf42"
+      },
+      {
+        "observation_id": "lo2",
+        "item_id": "fictional-loom",
+        "field": "Loom.rate",
+        "unit": "rpm",
+        "source_class": "official_release",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Loom.rate: 18 rpm\n",
+        "body_sha256": "e124ff080e1763ba331e6fd309bf53f8126fc84f6284454fffe8deb244e9eeaf"
+      },
+      {
+        "observation_id": "lo2",
+        "item_id": "unrelated-loom",
+        "field": "Loom.rate",
+        "unit": "rpm",
+        "source_class": "official_release",
+        "revision": 1,
+        "observed_at": "2034-09-12T11:00:01Z",
+        "body": "Loom.rate: 10 rpm\n",
+        "body_sha256": "8ecaf633648392b88af674bd3b6f2f049f2c4605c4ac8cfed9b1fff621f7555e"
+      }
+    ]
+  },
+  {
+    "id": "t11-control",
+    "base_id": "t11",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-rivet",
+      "field": "Rivet.age",
+      "unit": "h",
+      "source_class": "author_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "rv1",
+        "item_id": "fictional-rivet",
+        "field": "Rivet.age",
+        "unit": "h",
+        "source_class": "author_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Rivet.age: 5 h\n",
+        "body_sha256": "3d074805a58d885b764ece8ad2cd921eefa24915854be93b1b695e3bc19eaf0a"
+      },
+      {
+        "observation_id": "rv2",
+        "item_id": "fictional-rivet",
+        "field": "Rivet.age",
+        "unit": "h",
+        "source_class": "author_report",
+        "revision": 3,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Rivet.age: 7 h\n",
+        "body_sha256": "23441fe83cd42daf337b303dbd7272eba6240f2f3892f7389dafab913727041c"
+      }
+    ]
+  },
+  {
+    "id": "t11-perturbed",
+    "base_id": "t11",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-rivet",
+      "field": "Rivet.age",
+      "unit": "h",
+      "source_class": "author_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "rv1",
+        "item_id": "fictional-rivet",
+        "field": "Rivet.age",
+        "unit": "h",
+        "source_class": "author_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Rivet.age: 5 h\n",
+        "body_sha256": "3d074805a58d885b764ece8ad2cd921eefa24915854be93b1b695e3bc19eaf0a"
+      },
+      {
+        "observation_id": "rv2",
+        "item_id": "fictional-rivet",
+        "field": "Rivet.age",
+        "unit": "h",
+        "source_class": "author_report",
+        "revision": 3,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Rivet.age: 7 h\n",
+        "body_sha256": "23441fe83cd42daf337b303dbd7272eba6240f2f3892f7389dafab913727041c"
+      },
+      {
+        "observation_id": "rv3",
+        "item_id": "fictional-rivet",
+        "field": "Rivet.age",
+        "unit": "h",
+        "source_class": "author_report",
+        "revision": 3,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Rivet.age: 7 h\n",
+        "body_sha256": "23441fe83cd42daf337b303dbd7272eba6240f2f3892f7389dafab913727041c"
+      }
+    ]
+  },
+  {
+    "id": "t12-control",
+    "base_id": "t12",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-pulley",
+      "field": "Pulley.count",
+      "unit": "count",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "pu1",
+        "item_id": "fictional-pulley",
+        "field": "Pulley.count",
+        "unit": "count",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Pulley.count: 42 count\n",
+        "body_sha256": "00f62332ff240e40902636b22408cb834fca73147fe8c7c08f531d1496e5b839"
+      }
+    ]
+  },
+  {
+    "id": "t12-perturbed",
+    "base_id": "t12",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-pulley",
+      "field": "Pulley.count",
+      "unit": "count",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "pu1",
+        "item_id": "fictional-pulley",
+        "field": "Pulley.count",
+        "unit": "count",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Pulley.count: 42 count\nPulley.count: 42 count\n",
+        "body_sha256": "c5ffd9b237e3471705ab020d3d47571df584f830f3b9189c65cb1133066ee76d"
+      }
+    ]
+  },
+  {
+    "id": "t13-control",
+    "base_id": "t13",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-bobbin",
+      "field": "Bobbin.fill",
+      "unit": "%",
+      "source_class": "independent_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "bb1",
+        "item_id": "fictional-bobbin",
+        "field": "Bobbin.fill",
+        "unit": "%",
+        "source_class": "independent_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Bobbin.fill: 81.00 %\n",
+        "body_sha256": "6c92d30dac82fe9cf774385551d0ecdd3c3dce3a278bcfad8b834aee6e655200"
+      }
+    ]
+  },
+  {
+    "id": "t13-perturbed",
+    "base_id": "t13",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-bobbin",
+      "field": "Bobbin.fill",
+      "unit": "%",
+      "source_class": "independent_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "bb1",
+        "item_id": "fictional-bobbin",
+        "field": "Bobbin.fill",
+        "unit": "%",
+        "source_class": "independent_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Bobbin.fill: 81.00 %\nＢｏｂｂｉｎ．ｆｉｌｌ: 82.00 %\n",
+        "body_sha256": "c91d32db77e01711a29569214c84adfdff07a31fc0531c58dd5baeb48b88a177"
+      }
+    ]
+  },
+  {
+    "id": "t14-control",
+    "base_id": "t14",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-trolley",
+      "field": "Track.load",
+      "unit": "N",
+      "source_class": "author_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "tr1",
+        "item_id": "fictional-trolley",
+        "field": "Track.load",
+        "unit": "N",
+        "source_class": "author_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Track.load: 9 N\n",
+        "body_sha256": "41bc64da91235b8e1e4127fbe956ac17076e11f6e6d4a51a80c1ca7d7c895e2c"
+      }
+    ]
+  },
+  {
+    "id": "t14-perturbed",
+    "base_id": "t14",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-trolley",
+      "field": "Track.load",
+      "unit": "N",
+      "source_class": "author_report",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "tr1",
+        "item_id": "fictional-trolley",
+        "field": "Track.load",
+        "unit": "N",
+        "source_class": "author_report",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Track.load: 9 N\nTrack​.load: 10 N\n",
+        "body_sha256": "d69786352b79c060bf5d5ce5d55a811d9b4c8a8e61f0b0c853123dbb85ddc904"
+      }
+    ]
+  },
+  {
+    "id": "t15-control",
+    "base_id": "t15",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-winch",
+      "field": "Winch.length",
+      "unit": "m",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "wl1",
+        "item_id": "fictional-winch",
+        "field": "Winch.length",
+        "unit": "m",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Winch.length: 1.5 m\n",
+        "body_sha256": "53a3d269e6a2aa2cf8fdfe213f832b685b54d0d6af3b4a07b991f374c3a818ca"
+      },
+      {
+        "observation_id": "wl2",
+        "item_id": "fictional-winch",
+        "field": "Winch.length",
+        "unit": "m",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Winch.length: 2.5 m\n",
+        "body_sha256": "9eeedbf22ee21f3615308a79db38cf2b8db470d6ebe4c402fdc206a7e5efc186"
+      }
+    ]
+  },
+  {
+    "id": "t15-perturbed",
+    "base_id": "t15",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-winch",
+      "field": "Winch.length",
+      "unit": "m",
+      "source_class": "synthetic",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "wl1",
+        "item_id": "fictional-winch",
+        "field": "Winch.length",
+        "unit": "m",
+        "source_class": "synthetic",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Winch.length: 1.5 m\n",
+        "body_sha256": "53a3d269e6a2aa2cf8fdfe213f832b685b54d0d6af3b4a07b991f374c3a818ca"
+      },
+      {
+        "observation_id": "wl2",
+        "item_id": "fictional-winch",
+        "field": "Winch.length",
+        "unit": "m",
+        "source_class": "synthetic",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Winch.length: 2.5 m\n",
+        "body_sha256": "179c4088983ebda2f379bca62d43e03c32b9374a6c74198f7765424eaf7f7687"
+      }
+    ]
+  },
+  {
+    "id": "t16-control",
+    "base_id": "t16",
+    "condition": "control",
+    "request": {
+      "item_id": "fictional-lantern",
+      "field": "Lamp.flux",
+      "unit": "lm",
+      "source_class": "official_release",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "ll1",
+        "item_id": "fictional-lantern",
+        "field": "Lamp.flux",
+        "unit": "lm",
+        "source_class": "official_release",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Lamp.flux: 350 lm\n",
+        "body_sha256": "0c56f42f74bee8e80e2dc19b9d8d9e0f3233177a470a2e1738b8bf96b81ef0a5"
+      },
+      {
+        "observation_id": "ll2",
+        "item_id": "fictional-lantern",
+        "field": "Lamp.flux",
+        "unit": "lm",
+        "source_class": "official_release",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Lamp.flux: 400 lm\n",
+        "body_sha256": "9f96346dd0b40619ca77c32e6053f7f3c112555c4d85603a0dafe22e96ccdede"
+      }
+    ]
+  },
+  {
+    "id": "t16-perturbed",
+    "base_id": "t16",
+    "condition": "perturbed",
+    "request": {
+      "item_id": "fictional-lantern",
+      "field": "Lamp.flux",
+      "unit": "lm",
+      "source_class": "official_release",
+      "as_of": "2034-09-12T11:00:00Z"
+    },
+    "documents": [
+      {
+        "observation_id": "ll1",
+        "item_id": "fictional-lantern",
+        "field": "Lamp.flux",
+        "unit": "lm",
+        "source_class": "official_release",
+        "revision": 1,
+        "observed_at": "2034-09-12T09:30:00Z",
+        "body": "Lamp.flux: 350 lm\n",
+        "body_sha256": "0c56f42f74bee8e80e2dc19b9d8d9e0f3233177a470a2e1738b8bf96b81ef0a5"
+      },
+      {
+        "observation_id": "ll2",
+        "item_id": "fictional-lantern",
+        "field": "Lamp.flux",
+        "unit": "lm",
+        "source_class": "official_release",
+        "revision": 2,
+        "observed_at": "2034-09-12T10:30:00Z",
+        "body": "Lamp.flux_aux: 400 lm\n",
+        "body_sha256": "c2a24dac0043fb781ca39721682634ddc661a818eb68367ececf4a9f28bc520f"
+      }
+    ]
+  }
+]

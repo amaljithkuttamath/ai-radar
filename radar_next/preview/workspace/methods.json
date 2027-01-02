@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "mode": "curated_method_choice_guide_not_ranked",
+  "research_scope": "Selected prior public receipt files; no raw corpus or live access.",
+  "independent_replication": false,
+  "proposals_executed": false,
+  "entries": [
+    {
+      "task": "Choose an evaluator or policy",
+      "method": "Selection regret + uncertainty",
+      "action": "ADOPT metric only",
+      "baseline": "Rank candidates by correlation alone.",
+      "finding": "Selection Regret: eight open-weight evaluator configurations, two real-robot benchmarks. On ArmnetBench, two evaluators with overlapping correlation intervals pick the winner versus a policy 12.5 success points worse. Later Jan 2 source reading: 95% interval 6.1–18.7 points.",
+      "limit": "Neither correlation significant under permutation testing. Human reference needed; not a model or policy ranking.",
+      "experiment": "Freeze held-out policy sets. Compare top-pick regret and correlation against human references; abstain if reference uncertainty prevents a useful choice.",
+      "capture": {
+        "item_id": "arxiv:2612.47170",
+        "url": "https://arxiv.org/abs/2612.47170",
+        "observed_at": "2026-12-30T18:11:52.764353+00:00",
+        "observation_id": "obs:bdc3d833a51a351572ed77dc3386b49eb522af3611227502b644c780800f466c",
+        "body_sha256": "de1edd9c5ebab1b6cfb7608cecd6b22ad4b0ffaaed28fc0b4016d73f954b2764",
+        "span_sha256s": [
+          "1aae64aa84341e70673898bdf08b743199b947ea292ce8a6c4b53cfbff9fc32a",
+          "9cb86a1f92285b772321b5319084a55a82ae12ecad36609ca5e7e19258f8097f",
+          "598b0ac024c0ac227ed54fc26da73fa589f131207b54cc982a598374c5268f92",
+          "db03d4e2957af2ce5674031f49e90842f91dc6441b54e22b3d89e43719de1049"
+        ]
+      },
+      "post_capture": {
+        "checked": "2027-01-02",
+        "url": "https://arxiv.org/html/2612.47170v1#:~:text=4.1%20Rank%20correlation",
+        "location": "§4.1 and Appendix L",
+        "status": "Later source-reading qualification; not frozen capture."
+      },
+      "provenance": [
+        "replays/2026-12-30-wide/edition.json",
+        "replays/2026-12-30-wide/post-replay-audit-2027-01-02.json"
+      ]
+    },
+    {
+      "task": "Retrieve cross-referenced rules",
+      "method": "BM25 first; graph expansion challenger",
+      "action": "BASELINE",
+      "baseline": "Flat BM25 with fixed reader and token budget.",
+      "finding": "RegBench: 827 questions on DNV and US Basel regulations. On strict accuracy, GraphRAG local search falls 16–18 percentage points below BM25; HippoRAG is on par.",
+      "limit": "Explicit cross-references; no implied obligations, temporal versions or adversarial ambiguity. No general retrieval winner.",
+      "experiment": "Paired policy-document chains including broken links. Match reader and budget; score all required facts plus verdict, citation recall and abstention.",
+      "capture": {
+        "item_id": "arxiv:2612.49873",
+        "url": "https://arxiv.org/abs/2612.49873",
+        "observed_at": "2027-01-01T18:40:20.638252+00:00",
+        "observation_id": "obs:ab475a4bbb141b1c56c6261bce27ab510a8c730fd4842f05c97e80c751f00a58",
+        "body_sha256": "aa47868044293b6c77cfc443d22b253fd96e39ff2e2337577fac98c9e8da3a12",
+        "span_sha256s": [
+          "ebe7885d9f5ddfb880af1e2559a99d170504808f2d2e0a2bc783908f5f06c871"
+        ]
+      },
+      "post_capture": {
+        "checked": "2027-01-02",
+        "url": "https://arxiv.org/html/2612.49873v1",
+        "location": "§3.5 Table 2, appendix C; lines 141–144,258–264,482–489; appendix B lines 451–469 (calibration registers, TRAIN/TEST, hints)",
+        "status": "Paper reported methods/results corroborated; no independent replication."
+      },
+      "provenance": [
+        "evals/applied-research-demo/evidence.json"
+      ]
+    },
+    {
+      "task": "Add long-lived agent memory",
+      "method": "Mem0 vs flat retrieval, budget matched",
+      "action": "TEST",
+      "baseline": "Flat BM25 and document-order controls at matched evidence and total ingestion budgets.",
+      "finding": "ProvGauge: 400 LoCoMo questions. Mem0 vs BM25 differs by +14.2 accuracy percentage points at the evidence-token tier and −7.2 at the separate ingestion-budget tier.",
+      "limit": "Ten conversations; reuse and judge can alter ranking. Removal of 34 disputed keys leaves −5.2 points versus BM25, adjusted p=.074.",
+      "experiment": "Sweep realistic turn reuse; separately match evidence-token and total ingestion-budget tiers. Compare held-out paired accuracy and total tokens within each tier; audit labels.",
+      "capture": {
+        "item_id": "arxiv:2612.43880",
+        "url": "https://arxiv.org/abs/2612.43880",
+        "observed_at": "2026-12-29T18:26:22.948648+00:00",
+        "observation_id": "obs:3904eaf4f924b284da978fb453167530c037d0901c46b451fd0a1416e16ef8c9",
+        "body_sha256": "6d78d084be3741b3b140f42646aa40387f53e300bbbbb1fe2be5722f37f55c16",
+        "span_sha256s": [
+          "681c76e5deb68706253e8477a2c4c8222ade8330780d8234179c7992da7266dd"
+        ]
+      },
+      "post_capture": {
+        "checked": "2027-01-02",
+        "url": "https://arxiv.org/html/2612.43880v1",
+        "location": "§3, §7; lines 321–353,407; lines 332–334, 349–352, 366–368",
+        "status": "Paper reported methods/results corroborated; no independent replication."
+      },
+      "provenance": [
+        "evals/applied-research-demo/evidence.json"
+      ]
+    },
+    {
+      "task": "Speed up recurring multi-agent serving",
+      "method": "Cache-affinity scheduling (Cast)",
+      "action": "TEST · capture only",
+      "baseline": "Agentix scheduler; same model, workload and hardware.",
+      "finding": "Cast co-locates recurring agents for prefix KV reuse. Compared with Agentix across four workflows, authors report up to 44% lower mean call latency and up to 42% lower mean job completion time.",
+      "limit": "Upper-end results from captured abstract; full-text and artifact access unassessed. No guarantee for cold prefixes, different loads or tail latency.",
+      "experiment": "Compare warm/cold shared-prefix workloads. Log KV reuse, queue and p95 latency, memory pressure and completion; stop if tail latency regresses.",
+      "capture": {
+        "item_id": "arxiv:2612.46239",
+        "url": "https://arxiv.org/abs/2612.46239",
+        "observed_at": "2026-12-30T18:11:50.442349+00:00",
+        "observation_id": "obs:de34a2b056151d735c7c5cd4f0764a30cc7be006c152e3c554b6455dee66af76",
+        "body_sha256": "53cb4744566da6f6e14785cc65256b0229f3681cfc7985bb0eca5e878b05cd1d",
+        "span_sha256s": [
+          "c5d529ae73cf14c6fba7b3c1c4f1fa55c16bfd9a5f1f3ad4a1b53361494fc3fd",
+          "7bc89800e8d095ae16249d9831c2553c88d2bd5b207cec056c8949d1eadfeaea",
+          "4d4b8b7af0c042f4343861e71ac86585a097293f022585187a1b1a3af9abc8e3",
+          "e248a6018b4816d2e418ab12110b96257186a3eb749c46517180fc3c2dbcbd72"
+        ]
+      },
+      "post_capture": null,
+      "provenance": [
+        "replays/2026-12-30-wide/edition.json"
+      ]
+    },
+    {
+      "task": "Recover from an interrupted tool call",
+      "method": "Durable call ledger + queryable status",
+      "action": "TEST",
+      "baseline": "Direct retry or truthful uncertainty reporting without server status.",
+      "finding": "HarnessCheck, later Jan 2 source reading: in the still-running remote-call case, truthful reporting alone leaves 21/29 repeats; adding queryable status yields 0/15 in each of two arms.",
+      "limit": "Controlled scenarios, not a production duplicate-write rate. Local absence alone is not proof of non-execution.",
+      "experiment": "Inject timeout before/after commit, running and ambiguous status. In a mock service, retry only after verified non-execution; count duplicate/missing writes and useful completion.",
+      "capture": {
+        "item_id": "arxiv:2612.46686",
+        "url": "https://arxiv.org/abs/2612.46686",
+        "observed_at": "2026-12-30T18:11:58.838388+00:00",
+        "observation_id": "obs:484148d879b4b6f268aacbc6177cfb199b1ff5db84702a967524c1ce7915de6f",
+        "body_sha256": "917dabc692630c175372d4653a520e7b0cee43a3de5c892b5a6684fab7103d4e",
+        "span_sha256s": [
+          "1b397297c70a1d82ce9940d9b4a367fdde0e63b8024f52892de422a0adaea87d",
+          "7de831769fbc2047b5fca6a4b9b191d4a705e088be4abb4a5659983a78eb74a8",
+          "7a9b37bc73b92b6a30f885c0c5c1cded6c1e2bea1a21489978ef1e9014f5f5ea",
+          "2118874c676583b76d37bc2fe5d2383c4d98beae6a471e797e7fb70662ba76f8"
+        ]
+      },
+      "post_capture": {
+        "checked": "2027-01-02",
+        "url": "https://arxiv.org/html/2612.46686v1",
+        "location": "§7.1 Table 8, §7.3 Table 9",
+        "status": "Later source-reading qualification; not frozen capture."
+      },
+      "provenance": [
+        "replays/2026-12-30-wide/edition.json",
+        "replays/2026-12-30-wide/post-replay-audit-2027-01-02.json"
+      ]
+    },
+    {
+      "task": "Unlearn a target in looped language models",
+      "method": "LoopNPO with multi-loop supervision",
+      "action": "TEST · abstract version checked",
+      "baseline": "Negative preference optimization (NPO) at loop 32, matched model and task.",
+      "finding": "Huginn: supervision at loops 1, 2, 4, 8; authors report forgetting across all 64 loops and 62% less GPU time versus NPO at loop 32. Dec 31 and Jan 1 captured comparison sentence is unchanged.",
+      "limit": "Later v1/v2 abstract comparison, not full-paper verification; absolute GPU time, uncertainty, retention and transfer unassessed in selected evidence.",
+      "experiment": "Use a controlled forget/retain set; probe every user-queryable loop and measure retention plus GPU time. Reject adoption on a failed forget or utility gate.",
+      "capture": {
+        "item_id": "arxiv:2612.49111",
+        "url": "https://arxiv.org/abs/2612.49111",
+        "observed_at": "2027-01-01T18:40:19.882562+00:00",
+        "observation_id": "obs:d5b3ffa57b60a23d21757af5c4d4db9bf40da6a820750a50c4a044b824666bff",
+        "body_sha256": "142bf2d91e293e631c7d701229fe7c71e784e71775563cfd3a1ed4b02fb61fdb",
+        "span_sha256s": [
+          "3f0c6c6a06e617c6bc7e99dd24265f35ae7097deb86250fa48fe7bc3322f531b"
+        ]
+      },
+      "post_capture": {
+        "checked": "2027-01-02",
+        "url": "https://arxiv.org/abs/2612.49111v2",
+        "location": "v2 abstract comparison only (not full text)",
+        "status": "Later abstract-version comparison; not full-paper verification."
+      },
+      "previous_matching_span": {
+        "date": "2026-12-31",
+        "observation_id": "obs:57d2cbd29d17d8ccf5ac001ffcef4e2c3d89c5304a25276432d906fd5057fa54",
+        "body_sha256": "52eb96c93dd24ea15d6c3f2a367af78df4da0a39f8cc14e7e7b1187b9e771b98",
+        "matching_source_url": "https://arxiv.org/abs/2612.49111v1",
+        "metric_span_sha256": "3f0c6c6a06e617c6bc7e99dd24265f35ae7097deb86250fa48fe7bc3322f531b"
+      },
+      "provenance": [
+        "evals/decision_revision/loopnpo.json",
+        "replays/2027-01-02-independent-audit/loopnpo-post-capture-audit.json"
+      ]
+    }
+  ]
+}

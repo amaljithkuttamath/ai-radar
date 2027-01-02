@@ -12,3 +12,10 @@ assert.ok(labels.includes("12/24")&&labels.includes("20/24")&&labels.includes("2
 assert.ok(labels.includes("4/16")&&labels.includes("8/8"));
 assert.throws(()=>vmctx.showBlind({...receipt,case_variants:25}),/Unexpected challenge scope/);
 console.log("Blind view frozen-score contract passed");
+const typed=JSON.parse(fs.readFileSync(path.join(__dirname,"../../evals/typed_evidence_candidate/blind_0713/scores.json"),"utf8"));
+vmctx.showTyped(typed);
+const typedLabels=ids["typed-results"].children[0].children.map(x=>x.textContent);
+assert.ok(typedLabels.includes("Strict success: 32/32"));
+assert.ok(typedLabels.includes("Correct abstentions: 14/14"));
+assert.throws(()=>vmctx.showTyped({...typed,scope:"empirical_population"}),/Unexpected typed scope/);
+console.log("Typed blind view scope contract passed");
